@@ -146,14 +146,14 @@ function promptLibro(lingua) {
 Book: [TITLE AND AUTHOR]
 
 Rules:
-- 10 cards, one per key idea of the book, in the order they appear.
+- 8 to 14 cards depending on book length, one per key idea of the book, in the order they appear.
 - Write everything in ${TESTI[lingua].linguaPrompt}.
-- Each card: "titolo" (the idea in one line, max 70 characters), "testo" (2-3 sentences explaining the core idea in your own words), "storia" (3-4 sentences with a vivid concrete anecdote, real study, or everyday scene showing the idea in action), and "pratica" (1 crisp actionable sentence to apply it today). No long quotes.
+- Each card: "titolo" (the idea in one line, max 70 characters), "storia" (3 vivid sentences with a concrete anecdote, real study, or everyday scene that opens the card), "testo" (2-3 crisp sentences stating the key idea right after the story to lock in the message), and "pratica" (1 crisp actionable sentence to apply it today). No long quotes.
 - "tema": one word (habits, money, work, mind, relationships, health...).
 - If you don't know the book well, say so instead of inventing.
 
 Reply ONLY with this JSON, no other text:
-{"lingua":"${lingua}","libro":"...","autore":"...","schede":[{"titolo":"...","testo":"...","storia":"...","pratica":"...","tema":"..."}]}`;
+{"lingua":"${lingua}","libro":"...","autore":"...","schede":[{"titolo":"...","storia":"...","testo":"...","pratica":"...","tema":"..."}]}`;
 }
 
 // ---------- testi di livelli, attività, badge ----------
@@ -310,3 +310,53 @@ const TESTI_EXTRA = {
   },
 };
 for (const k in TESTI_EXTRA) Object.assign(TESTI[k], TESTI_EXTRA[k]);
+
+// ---------- testi idea chiave e note personali ----------
+const TESTI_NOTE = {
+  it: {
+    ideaLabel: "L'idea chiave", tuaNotaLabel: 'Il tuo appunto', appuntoBtn: 'Appunto',
+    appuntoTitolo: 'Il tuo appunto', phAppunto: 'Scrivi un pensiero, un esempio tuo o dove vuoi applicarla…',
+    appuntoSalvato: 'Appunto salvato', appuntoTolto: 'Appunto rimosso',
+    conAppunto: 'Con appunto', nuovaNota: '+ Nuova nota', modificaNota: 'Modifica scheda',
+    modifica: 'Modifica', elimina: 'Elimina', schedaAggiornata: 'Scheda aggiornata',
+    schedaEliminata: 'Scheda eliminata', confermaElimina: 'Eliminare questa tua scheda?',
+    espandi: 'Leggi la storia', riduci: 'Chiudi',
+  },
+  en: {
+    ideaLabel: 'Key idea', tuaNotaLabel: 'Your note', appuntoBtn: 'Note',
+    appuntoTitolo: 'Your note', phAppunto: 'Write a thought, your own example, or where to apply it…',
+    appuntoSalvato: 'Note saved', appuntoTolto: 'Note removed',
+    conAppunto: 'With notes', nuovaNota: '+ New note', modificaNota: 'Edit card',
+    modifica: 'Edit', elimina: 'Delete', schedaAggiornata: 'Card updated',
+    schedaEliminata: 'Card deleted', confermaElimina: 'Delete this card of yours?',
+    espandi: 'Read story', riduci: 'Hide',
+  },
+  es: {
+    ideaLabel: 'Idea clave', tuaNotaLabel: 'Tu nota', appuntoBtn: 'Nota',
+    appuntoTitolo: 'Tu nota', phAppunto: 'Escribe una reflexión, tu propio ejemplo o dónde aplicarla…',
+    appuntoSalvato: 'Nota guardada', appuntoTolto: 'Nota eliminada',
+    conAppunto: 'Con nota', nuovaNota: '+ Nueva nota', modificaNota: 'Editar ficha',
+    modifica: 'Editar', elimina: 'Eliminar', schedaAggiornata: 'Ficha actualizada',
+    schedaEliminata: 'Ficha eliminada', confermaElimina: '¿Eliminar esta ficha tuya?',
+    espandi: 'Leer historia', riduci: 'Ocultar',
+  },
+  pt: {
+    ideaLabel: 'Ideia-chave', tuaNotaLabel: 'Sua nota', appuntoBtn: 'Nota',
+    appuntoTitolo: 'Sua nota', phAppunto: 'Escreva um pensamento, um exemplo seu ou onde aplicar…',
+    appuntoSalvato: 'Nota salva', appuntoTolto: 'Nota removida',
+    conAppunto: 'Com nota', nuovaNota: '+ Nova nota', modificaNota: 'Editar card',
+    modifica: 'Editar', elimina: 'Excluir', schedaAggiornata: 'Card atualizado',
+    schedaEliminata: 'Card excluído', confermaElimina: 'Excluir este card seu?',
+    espandi: 'Ler história', riduci: 'Ocultar',
+  },
+  fr: {
+    ideaLabel: 'Idée clé', tuaNotaLabel: 'Votre note', appuntoBtn: 'Note',
+    appuntoTitolo: 'Votre note', phAppunto: 'Écrivez une réflexion, un exemple personnel ou où l’appliquer…',
+    appuntoSalvato: 'Note enregistrée', appuntoTolto: 'Note supprimée',
+    conAppunto: 'Avec note', nuovaNota: '+ Nouvelle note', modificaNota: 'Modifier la fiche',
+    modifica: 'Modifier', elimina: 'Supprimer', schedaAggiornata: 'Fiche mise à jour',
+    schedaEliminata: 'Fiche supprimée', confermaElimina: 'Supprimer cette fiche personnelle ?',
+    espandi: "Lire l'histoire", riduci: 'Réduire',
+  },
+};
+for (const k in TESTI_NOTE) Object.assign(TESTI[k], TESTI_NOTE[k]);

@@ -35,7 +35,7 @@
       {
         "tema": "lavoro",
         "titolo": "Dai un compito a ogni minuto",
-        "testo": "Newport suggerisce di pianificare la giornata in blocchi, sapendo che il piano cambierà. L'obiettivo non è la rigidità, ma decidere con intenzione cosa fare del tempo.",
+        "testo": "Pianificare la giornata in blocchi non serve a diventare rigidi, ma a decidere con intenzione come usare il tempo. Anche quando il piano cambia per un imprevisto, resti tu al comando delle priorità.",
         "storia": "Sedersi alla scrivania pensando «adesso vedo cosa fare» trasforma la mattina in una sequenza di chat, piccoli favori e progetti iniziati a metà. Quando invece disegni i blocchi della giornata su un foglio, anche se una chiamata urgente ti costringe a rifare la tabella, sei comunque tu a decidere dove finisce il tempo.",
         "pratica": "All'inizio della giornata assegna ogni ora a un blocco preciso su carta e aggiorna il piano se arriva un imprevisto."
       },
@@ -45,6 +45,34 @@
         "testo": "A fine giornata controlla cosa resta da fare, scrivilo e dichiara chiuso il lavoro. Il cervello smette di rimuginare e la sera torna a essere riposo.",
         "storia": "A fine pomeriggio Cal Newport scorre la posta un'ultima volta, sposta le attività rimaste nell'agenda del giorno dopo e chiude tutto ripetendo a voce alta una frase breve che segna la fine. È un gesto quasi teatrale, eppure rassicura la mente che nulla andrà perso. Così la sera si cena davvero, senza scrivere risposte immaginarie.",
         "pratica": "Alle sei chiudi il computer dopo aver annotato le priorità di domani e non riaprire le email fino al mattino."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "L'approccio dell'artigiano agli strumenti",
+        "storia": "Un falegname non riempie la bottega di ogni attrezzo nuovo solo perché promette un piccolo vantaggio: sceglie soltanto ciò che serve davvero al suo mestiere. Newport applica lo stesso criterio alle app e ai social, invitando a provare una pausa silenziosa di trenta giorni. Spesso scopri che quasi nulla mancava davvero.",
+        "testo": "Valuta ogni strumento digitale non per i benefici vaghi che offre, ma per il suo impatto reale sui pochi obiettivi che contano. Eliminare ciò che porta solo distrazioni marginali libera ore di attenzione pulita.",
+        "pratica": "Scegli un social e mettilo in pausa per una settimana senza dirlo a nessuno."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Misura le ore profonde con un tabellone",
+        "storia": "Per non perdersi dietro a traguardi lontani come finire un libro intero, Cal Newport tiene accanto al monitor un semplice segnapunti. Ogni blocco concluso di lavoro profondo diventa una tacca visibile sulla carta. Guardare quel piccolo conteggio crescere giorno dopo giorno sposta l'energia da ciò che sogni a ciò che fai davvero.",
+        "testo": "I risultati finali arrivano tardi e non li controlli del tutto; le ore concentrate invece sì. Misurare con costanza il lavoro profondo trasforma un buon proposito in un'abitudine concreta.",
+        "pratica": "Segna su un foglio una tacca per ogni ora concentrata conclusa oggi."
+      },
+      {
+        "tema": "tempo",
+        "titolo": "Produttività a orario fisso",
+        "storia": "Molti rimangono alla scrivania fino a sera sperando di svuotare finalmente la lista, ma finiscono solo per lavorare più lentamente e dire sì a troppo. Fissando invece un orario tassativo di fine giornata e pianificando a ritroso, ogni ora diventa improvvisamente scarsa. Così spuntano la chiarezza e il coraggio di tagliare il superfluo.",
+        "testo": "Imporre un tetto fisso alle ore lavorative non riduce il valore che produci: ti costringe a proteggere le priorità. Il limite di tempo agisce come un filtro severo contro le attività marginali.",
+        "pratica": "Fissa stasera un'ora precisa di fine lavoro e rispetta il limite senza eccezioni."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Diventa più difficile da raggiungere",
+        "storia": "Quando qualcuno ti scrive «ci prendiamo un caffè?», rispondere «certo, quando sei libero?» apre cinque email inutili in pochi giorni. Bastano due righe precise — «posso giovedì alle undici al bar sotto l'ufficio, confermi?» — per chiudere tutto subito. Allo stesso modo, ignorare richieste vaghe educa gli altri a scriverti con chiarezza.",
+        "testo": "Ridurre l'attrito altrui moltiplica il lavoro superficiale che ti cade addosso. Rispondere anticipando il passo successivo e filtrare ciò che arriva in posta difende il tuo tempo senza mancare di rispetto.",
+        "pratica": "Alla prossima email per un incontro, proponi subito due fasce orarie e chiudi il piano."
       }
     ],
     "idLibreria": 71
@@ -65,7 +93,7 @@
         "tema": "organizzazione",
         "titolo": "Cattura tutto",
         "testo": "Annota ogni impegno, idea o cosa in sospeso in un unico posto, appena ti viene in mente. Non decidere ancora cosa farne: raccogli e basta.",
-        "storia": "A colazione ti torna in mente una garanzia in scadenza, sul bus ti viene un'idea per un regalo e al lavoro ti chiedono un allegato. Se annoti ogni cosa in posti diversi — chat, post-it, email a te stesso — finisci per non fidarti di nessuno. Raccogliere tutto in un unico contenitore ti risparmia la fatica di ricordare dove hai scritto cosa.",
+        "storia": "A colazione ti torna in mente una garanzia in scadenza, sul bus un'idea regalo e al lavoro ti chiedono un allegato. Se annoti tutto in posti sparsi — chat, post-it, email — finisci per non fidarti di nessuno. Un solo contenitore ti risparmia la fatica di cercare dove hai scritto cosa.",
         "pratica": "Scegli oggi un solo quaderno o una sola app dove annotare al volo ogni impegno, senza ancora metterti a ordinarlo."
       },
       {
@@ -78,7 +106,7 @@
       {
         "tema": "organizzazione",
         "titolo": "La regola dei due minuti",
-        "testo": "Se una cosa richiede meno di due minuti, falla subito. Organizzarla ti costerebbe più tempo che farla.",
+        "testo": "Se un'azione richiede meno di due minuti, falla subito. Scriverla in lista, rileggerla e deciderne la scadenza consuma molta più attenzione che toglierla di mezzo.",
         "storia": "Un collega ti scrive per chiederti un PDF che hai già salvato sul desktop. Spostare l'email in una cartella «da fare», aggiungerla alla lista e rileggerla domani ti farà sprecare molta più energia dell'invio diretto. Allegare il file e premere invia ti libera la coda e la mente in novanta secondi.",
         "pratica": "Quando apri la posta oggi, evadi subito ogni messaggio o compito che richiede meno di due minuti invece di rimandarlo."
       },
@@ -95,6 +123,34 @@
         "testo": "Una volta a settimana svuota le note, aggiorna le liste e guarda i progetti aperti. È il momento che tiene vivo il sistema: senza, le liste diventano vecchie e smetti di usarle.",
         "storia": "Il venerdì pomeriggio la scrivania racconta la settimana intera: appunti sparsi di martedì, email lasciate aperte, promesse fatte al volo nel corridoio. Concedersi un'ora tranquilla con un caffè per svuotare tutto, chiudere le voci finite e guardare i progetti aperti cambia volto al lunedì. La settimana nuova parte con calma anziché in rincorsa.",
         "pratica": "Metti in agenda un appuntamento fisso di trenta minuti ogni venerdì per svuotare le note e aggiornare i tuoi progetti."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Organizza le azioni per contesto",
+        "storia": "Aspetti l'imbarco in aeroporto solo con il telefono in mano e apri una lista lunghissima piena di telefonate, compiti al computer e commissioni in ferramenta. Davanti a voci che non puoi fare lì per lì, ti passa subito la voglia di guardare. Raggruppare le azioni per contesto mostra solo ciò che è possibile adesso.",
+        "testo": "Non serve una lista unica e caotica di tutto ciò che devi fare nella vita. Dividere le prossime azioni in base al luogo o allo strumento necessario abbatte l'attrito e accelera la scelta.",
+        "pratica": "Crea una lista dedicata solo alle chiamate veloci da fare quando sei fuori ufficio."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "La lista «In attesa di»",
+        "storia": "Mandi un contratto da firmare o chiedi un preventivo, poi passi tre giorni a domandarti ogni mattina se ti hanno risposto. Quando la testa deve fare anche da centralino per le promesse degli altri, la tensione sale senza motivo. Spostare quella voce nella lista «In attesa di» ti fa restare tranquillo e puntuale.",
+        "testo": "Tutto ciò che hai delegato o richiesto merita una casa visibile, separata dai tuoi compiti personali. Rivedere quella lista una volta a settimana ti permette di sollecitare con calma e senza dimenticare nulla.",
+        "pratica": "Apri una nota «In attesa di» e scrivi due risposte che aspetti da altri."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "La lista «Forse un giorno»",
+        "storia": "Leggi di un corso di ceramica o di un viaggio in Portogallo e, preso dall'entusiasmo, li infili nella lista delle cose da fare. Ogni martedì quei desideri futuri ti guardano tra le scadenze urgenti e diventano un piccolo senso di colpa. Parcheggiarli in «Forse un giorno» protegge sia i sogni sia la calma.",
+        "testo": "Non devi cestinare le belle idee solo perché non hai tempo adesso. Tenerle al sicuro in una lista separata ti permette di rileggerle a mente fresca senza sporcare le priorità di oggi.",
+        "pratica": "Sposta dalla tua lista attiva un progetto che non inizierai davvero questo mese."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Pianifica come faresti per una cena",
+        "storia": "Quando vuoi organizzare una cena fuori con gli amici, non apri un foglio di calcolo rigido: prima pensi al motivo, immagini la serata ideale, butti lì qualche ristorante, decidi chi prenota e poi mandi il messaggio. Il cervello pianifica già così in modo naturale quando ha un obiettivo chiaro davanti a sé.",
+        "testo": "Per sbloccare un progetto complesso bastano cinque passaggi semplici: scopo, risultato immaginato, idee libere, ordine e prossima azione. Seguire il ritmo naturale del pensiero evita sia l'improvvisazione sia la paralisi.",
+        "pratica": "Su un progetto fermo, scrivi il risultato ideale e la primissima azione per partire."
       }
     ],
     "idLibreria": 72
@@ -115,7 +171,7 @@
         "tema": "lavoro",
         "titolo": "Ogni sì è una rinuncia",
         "testo": "Non puoi avere tutto: ogni scelta comporta rinunciare a qualcos'altro. Se non scegli tu le priorità, qualcun altro le sceglierà per te.",
-        "storia": "Il giorno dopo la nascita di sua figlia, Greg McKeown si lasciò convincere a partecipare comunque a una riunione di lavoro importante per non deludere un cliente. Tornato a casa provò un forte rimorso: quel sì educato gli era costato un pomeriggio irripetibile accanto alla moglie e alla neonata. Ogni decisione apre una porta ma ne chiude sempre un'altra.",
+        "storia": "Il giorno dopo la nascita della figlia, Greg McKeown accettò comunque una riunione di lavoro per non deludere un cliente. Tornato a casa provò un forte rimorso: quel sì gli era costato un pomeriggio irripetibile con la sua famiglia. Ogni scelta apre una porta e ne chiude sempre un'altra.",
         "pratica": "Prima di accettare una nuova richiesta oggi, chiediti ad alta voce a cosa dovrai dire no per mantenere quel sì."
       },
       {
@@ -145,6 +201,27 @@
         "testo": "Trasforma le attività importanti in routine, così non devi decidere ogni volta. La routine rende facile ciò che altrimenti richiederebbe forza di volontà.",
         "storia": "Durante una finale olimpica, gli occhialini di Michael Phelps si riempirono d'acqua costringendolo a nuotare quasi al buio. Invece di farsi prendere dal panico, continuò a contare le bracciate seguendo la routine ripetuta migliaia di volte in allenamento col suo coach Bob Bowman. Quando una scelta importante diventa gesto automatico, regge anche sotto pressione.",
         "pratica": "Trasforma una piccola azione che ti fa bene in un appuntamento fisso legato a un'abitudine che fai già ogni mattina."
+      },
+      {
+        "tema": "salute",
+        "titolo": "Il gioco accende la mente creativa",
+        "storia": "Dopo ore passate rigido davanti a una presentazione bloccata, ti alzi, fai due lanci a canestro o scarabocchi su un foglio senza scopo. Improvvisamente salta fuori l'angolo semplice che mancava tutta la mattina. Come i bambini esplorano senza preoccuparsi del punteggio, anche la mente adulta si risveglia quando smette di inseguire l'utile.",
+        "testo": "Il gioco non è una perdita di tempo per persone poco serie, ma carburante essenziale per il pensiero. Staccare dallo scopo immediato amplia lo sguardo e riaccende intuizioni che la tensione blocca.",
+        "pratica": "Concediti oggi venti minuti di gioco libero senza telefono né obiettivi di prestazione."
+      },
+      {
+        "tema": "salute",
+        "titolo": "Proteggi il sonno come priorità",
+        "storia": "Un manager tira tardi per smaltire qualche email in più, poi si sveglia annebbiato e il giorno dopo accetta tre riunioni mediocri che da riposato avrebbe tagliato subito. Tagliare ore al sonno sembra far guadagnare tempo, ma presenta sempre un conto salato in lucidità. La risorsa più preziosa dell'agenda resta la tua testa.",
+        "testo": "Quando dormi bene decidi meglio, dici no con fermezza e fai in meno tempo ciò che da stanco si trascina per ore. Proteggere il riposo è il modo più intelligente di difendere tutto il resto.",
+        "pratica": "Stasera imposta una sveglia per andare a letto mezz'ora prima del solito."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Rimuovi il collo di bottiglia",
+        "storia": "McKeown riprende l'esempio di una fila di scout in escursione: l'intero gruppo non può avanzare più veloce del ragazzo che cammina in fondo col passo lento. Invece di sgridare gli altri perché corrano di più, basta alleggerire lo zaino di quel singolo compagno. Togliere un ostacolo vero fa subito ripartire tutti.",
+        "testo": "Quando un lavoro si arena, la tentazione è aggiungere sforzo, ore o riunioni. Spesso si avanza molto prima chiedendosi quale singolo blocco sta frenando il resto e rimuovendolo con decisione.",
+        "pratica": "Individua oggi l'unico ostacolo che rallenta il tuo progetto principale e alleggeriscilo subito."
       }
     ],
     "idLibreria": 73
@@ -178,7 +255,7 @@
       {
         "tema": "tempo",
         "titolo": "Pochi progetti alla volta",
-        "testo": "Burkeman suggerisce di tenere al massimo tre progetti in corso e di aggiungerne uno solo quando un altro è finito. Così le cose si concludono davvero.",
+        "testo": "Tenere al massimo tre progetti in corso e aggiungerne uno nuovo solo quando un altro si chiude trasforma il lavoro. Invece di avanzare ovunque a metà, porti davvero a termine ciò che inizi.",
         "storia": "Immagina un fornello con dieci pentole tutte sul fuoco basso: niente bolle davvero, qualcosa si attacca sul fondo e passi il tempo a correre con il mestolo in mano. Ridurre il numero di cantieri aperti toglie quella frenesia dispersiva. Con due o tre pentole alla volta puoi finalmente spegnere il fuoco e portare in tavola un piatto finito.",
         "pratica": "Scegli i tre progetti principali del momento e sposta tutti gli altri in una lista di attesa finché non ne chiudi uno."
       },
@@ -195,6 +272,27 @@
         "testo": "Il tempo vale di più quando è sincronizzato con quello degli altri: una cena, una partita, un rito. Avere più libertà ma da soli può rendere meno felici.",
         "storia": "Chi lavora in autonomia sogna spesso di avere l'agenda completamente vuota per fare ciò che vuole quando vuole. Eppure molti scoprono che un martedì pomeriggio libero ma solitario pesa più di una cena rumorosa il venerdì sera. Il valore del tempo cresce quando si intreccia con quello delle persone a cui vogliamo bene.",
         "pratica": "Scrivi oggi a un amico o familiare per fissare una cena o una passeggiata insieme già in questa settimana."
+      },
+      {
+        "tema": "tempo",
+        "titolo": "Pagati per primo con il tempo",
+        "storia": "Se provi a risparmiare denaro soltanto a fine mese con ciò che avanza, di solito sul conto non resta nulla. Con le giornate succede esattamente lo stesso: se rispondi prima alle richieste altrui aspettando un ritaglio libero per ciò che ami, quel ritaglio sparisce. Difendere subito il tuo blocco cambia l'intera settimana.",
+        "testo": "Le incombenze banali si espandono fino a occupare ogni vuoto disponibile. Dedicare le prime energie a un'attività che ha davvero valore per te evita di spendere la vita solo a reagire.",
+        "pratica": "Domani dedica la prima ora utile a ciò che conta prima di aprire messaggi."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Coltiva un hobby senza scopo",
+        "storia": "Una persona adora dipingere ad acquerello la domenica finché non inizia a pensare di vendere i quadri online, crescere sui social e studiare corsi serali per ottimizzare la tecnica. Nel giro di un mese quell'oasi di pace si trasforma nell'ennesimo dovere. Tenere una passione al riparo dall'utile la mantiene viva.",
+        "testo": "Non ogni ora del giorno deve produrre un risultato, un miglioramento o un guadagno futuro. Le attività che fai soltanto per il gusto di farle restituiscono un riposo che nessun'altra pausa regala.",
+        "pratica": "Fai questa settimana qualcosa che ti piace senza misurarlo né trasformarlo in obiettivo."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "La terapia della piccola irrilevanza",
+        "storia": "Basta alzare lo sguardo verso una notte piena di stelle, oppure ripensare a quanto raramente gli altri ricordino i nostri piccoli scivoloni, per sentire le spalle abbassarsi. La pressione di dover lasciare un segno perfetto su tutto si sgretola subito. Riconoscersi piccoli non spegne l'entusiasmo: lo libera dalla paura di sbagliare.",
+        "testo": "L'universo non trattiene il respiro aspettando la tua prossima decisione perfetta. Accettare una sana irrilevanza abbassa l'ansia da prestazione e ti lascia provare progetti più vivi, generosi e autentici.",
+        "pratica": "Davanti a un piccolo timore di giudizio, chiediti se conterà ancora fra cinque anni."
       }
     ],
     "idLibreria": 74
@@ -221,7 +319,7 @@
       {
         "tema": "lavoro",
         "titolo": "Fai meno, ottieni di più",
-        "testo": "Tagliare le attività a basso rendimento libera tempo per quelle ad alto rendimento. Il risultato non cala, spesso aumenta.",
+        "testo": "Tagliare le attività a basso rendimento libera tempo ed energia per quelle che spostano davvero l'ago. Facendo meno cose ma migliori, il risultato raramente cala: spesso cresce.",
         "storia": "Un consulente indipendente passa giornate da dieci ore ad aggiornare tabelle che nessuno legge e a presenziare riunioni per sola abitudine. Quando taglia con decisione quei compiti di contorno e dedica il mattino a preparare due proposte solide, la stanchezza cala e il lavoro migliora. Lavorare meglio quasi mai coincide con riempire ogni vuoto.",
         "pratica": "Elimina o delega questa settimana un compito ripetitivo che consuma molto tempo senza spostare davvero i tuoi risultati."
       },
@@ -235,7 +333,7 @@
       {
         "tema": "relazioni",
         "titolo": "Anche nelle relazioni",
-        "testo": "Poche persone ci danno gran parte del sostegno e della gioia. Koch suggerisce di investire su queste relazioni più che su una rete ampia e superficiale.",
+        "testo": "Poche persone ci danno gran parte del sostegno, della chiarezza e della gioia. Investire energie su quei legami profondi vale molto di più che allargare una rete ampia ma superficiale.",
         "storia": "Scorrendo la rubrica del telefono con centinaia di nomi, faresti fatica a indicarne più di una manciata che chiameresti senza esitare in un momento difficile. Alcune persone ti ricaricano dopo un solo caffè, altre ti lasciano svuotato per tutto il pomeriggio. Proteggere quelle poche presenze autentiche conta molto più di allargare la rete.",
         "pratica": "Chiama o manda un messaggio sincero a una delle tre persone che ti fanno stare meglio quando passi tempo insieme."
       },
@@ -245,6 +343,27 @@
         "testo": "L'80/20 è un'indicazione, non una legge matematica: a volte è 70/30, a volte 90/10. Conta l'idea che i risultati non sono distribuiti in modo uniforme.",
         "storia": "Qualcuno prende il principio troppo alla lettera e cerca di dividere la lista delle cose da fare con la calcolatrice fino a ottenere proporzioni perfette. Ma la vita reale non è una formula fissa: certe volte due scelte pesano quasi tutto, altre volte è un terzo degli sforzi a fare la differenza. È una bussola, non un righello.",
         "pratica": "Quando valuti un progetto oggi, smetti di cercare la percentuale esatta e chiediti solo quali pochi elementi contano davvero."
+      },
+      {
+        "tema": "tempo",
+        "titolo": "Usa l'80/20 sul tuo tempo, non per correre di più",
+        "storia": "Riempire la mattina di dieci piccole commissioni dà una scarica illusoria di efficienza, come se ogni spunta valesse uguale. Eppure un'ora calma spesa a chiarire un unico problema strategico spesso muove l'ago più di tutto il resto della settimana. Non serve spingere più forte: serve fermarsi e puntare meglio.",
+        "testo": "Applicare il principio al tempo non significa fare più cose al minuto, ma smettere di sprecare le ore migliori in dettagli irrilevanti. Pochi momenti lucidissimi superano intere giornate passate a correre.",
+        "pratica": "Stasera annota quale singola ora di oggi ha prodotto più valore delle altre."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Difendi le tue isole di felicità",
+        "storia": "Se ripensi agli ultimi trenta giorni, scoprirai che quasi tutta la gioia vera è arrivata da pochi momenti precisi: una passeggiata nel verde, una cena lenta, un'ora creativa. Al contrario, una manciata di situazioni ricorrenti genera quasi tutto lo stress. Identificare quei piccoli poli cambia completamente il modo di progettare la settimana.",
+        "testo": "Anche il benessere segue una distribuzione sbilanciata. Anziché cercare grandi stravolgimenti lontani, proteggi e moltiplica quelle poche abitudini che già oggi ti restituiscono energia, calma e piacere autentico.",
+        "pratica": "Scrivi tre momenti recenti che ti hanno reso felice e mettine uno in agenda."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "La complessità nasconde costi invisibili",
+        "storia": "Un piccolo bar allarga continuamente il menù per accontentare qualsiasi richiesta: presto la cucina rallenta, crescono gli sprechi e persino i clienti abituali aspettano di più per il caffè. Ogni aggiunta apparentemente innocua porta dietro costi nascosti di attenzione e coordinamento. Ridurre il menù ai piatti forti rimette in equilibrio tutto il locale.",
+        "testo": "La complessità raramente aumenta il valore: quasi sempre genera ritardi, errori e confusione silenziosa. Tornare al nucleo essenziale di un prodotto o processo migliora qualità, margini e serenità operativa.",
+        "pratica": "Togli questa settimana un passaggio o un'opzione inutile da un lavoro che gestisci spesso."
       }
     ],
     "idLibreria": 75
@@ -285,7 +404,7 @@
       {
         "tema": "tempo",
         "titolo": "Metti in agenda la priorità",
-        "testo": "Se l'attività importante non ha un orario, la giornata la mangia. Bloccare un'ora in agenda la rende reale.",
+        "testo": "Se un'attività importante non ha un posto preciso sul calendario, le richieste degli altri la mangiano. Bloccare un'ora reale trasforma una buona intenzione in un impegno concreto.",
         "storia": "Scrivere «preparare il progetto» su un biglietto giallo lascia quell'attività indifesa davanti a chiunque bussi alla porta o mandi un messaggio in chat. Trascinarla sul calendario dalle nove e mezza alle undici la trasforma in un impegno vero. Proprio come faresti per una visita medica, diventa molto più facile dire «a quell'ora sono occupato».",
         "pratica": "Apri adesso il calendario e blocca un'ora precisa domani per lavorare sulla tua priorità prima che lo riempiano gli altri."
       },
@@ -295,6 +414,27 @@
         "testo": "A fine giornata annota cosa ha funzionato e cosa no. È un esperimento continuo: tieni le tattiche che funzionano per te e scarta le altre.",
         "storia": "Invece di giudicarsi con severità quando una giornata va storta, Knapp e Zeratsky la trattano come un piccolo esperimento quotidiano. A sera annotano in tre righe se sono riusciti a difendere la priorità, cosa li ha frenati e un dettaglio diverso da provare domani. Un errore diventa così solo un dato utile per aggiustare il tiro.",
         "pratica": "Prima di dormire annota in due righe cosa ha funzionato oggi e quale piccola modifica proverai domani mattina."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Esci dal carrozzone della fretta",
+        "storia": "Due colleghi si scambiano l'agenda come un trofeo: riunioni incastrate senza pausa, email inviate a mezzanotte, telefono che vibra di continuo. Essere sommersi fa sentire importanti e operosi, ma a fine settimana nessuno dei due ricorda davvero un progresso importante. Gli autori chiamano questo riflesso automatico «il carrozzone della fretta».",
+        "testo": "Riempire ogni minuto non dimostra che stai facendo la cosa giusta: spesso nasconde il pilota automatico. Fermarti a scegliere una priorità intenzionale rompe l'illusione e ti restituisce giornate memorabili.",
+        "pratica": "Oggi smetti di dire «sono pienissimo» e nomina solo la tua priorità vera."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Apri le email più tardi",
+        "storia": "Aprire la casella di posta appena svegli, magari ancora sotto le coperte, consegna la testa alle urgenze di chiunque prima ancora della colazione. Da quel momento la mente passa subito in modalità reazione, inseguendo richieste esterne anziché il tuo piano. Aspettare un po' trasforma il tono di tutta la mattinata.",
+        "testo": "Le prime ore della giornata sono troppo preziose per bruciarle su richieste altrui raramente davvero urgenti. Rimandare il controllo delle email protegge la concentrazione fresca per il tuo obiettivo principale.",
+        "pratica": "Domani mattina apri la posta soltanto dopo aver iniziato il tuo blocco prioritario."
+      },
+      {
+        "tema": "salute",
+        "titolo": "Sposta il primo caffè più avanti",
+        "storia": "Bere un espresso appena scesi dal letto regala una spinta immediata, ma spesso prepara un calo improvviso di lucidità a metà pomeriggio, che invoglia a un altro caffè tardivo che disturba il sonno. Aspettare un po' dopo il risveglio per la prima tazza accompagna meglio il ritmo naturale del corpo.",
+        "testo": "La caffeina funziona meglio come aiuto mirato che come stampella automatica al risveglio. Dosarne l'orario — più tardi la mattina e mai troppo vicino alla sera — rende l'energia stabile e il riposo profondo.",
+        "pratica": "Domani bevi prima un bicchiere d'acqua e rimanda il caffè di un'ora."
       }
     ],
     "idLibreria": 76
@@ -342,9 +482,30 @@
       {
         "tema": "organizzazione",
         "titolo": "Pezzi riutilizzabili",
-        "testo": "Ogni lavoro produce pezzi riutilizzabili: una slide, una bozza, una lista. Conservarli ti permette di non ripartire mai da zero.",
+        "testo": "Ogni progetto finito lascia dietro di sé mattoni riutilizzabili: una scaletta, una slide riuscita, una risposta chiara. Conservarli ti evita di ripartire sempre dal foglio bianco.",
         "storia": "Immagina un cuoco che iniziasse a tritare aglio e preparare il brodo solo dopo che gli ospiti si sono seduti a tavola: la cena arriverebbe a notte fonda. Salvare piccoli moduli pronti — una scaletta, una slide riuscita, un'email chiara — ti permette di partire sempre con gli ingredienti già tagliati e di lavorare molto più sereno.",
         "pratica": "A fine giornata salva in una cartella dedicata uno schema, un testo o una slide che potrai riutilizzare nel prossimo progetto."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Tieni dodici domande sempre aperte",
+        "storia": "Il fisico Richard Feynman teneva sempre a mente una lista di dodici problemi aperti che lo incuriosivano profondamente. Ogni volta che leggeva un nuovo studio o ascoltava una lezione, provava a collegare quell'idea alle sue domande. Così non accumulava nozioni a caso, ma coglieva subito gli spunti davvero rilevanti.",
+        "testo": "Forte adatta lo stesso trucco al secondo cervello: sapere quali domande contano oggi ti aiuta a filtrare il rumore. Le informazioni migliori non vanno cercate a tappeto, ma attirate da curiosità chiare.",
+        "pratica": "Scrivi tre domande importanti che vuoi esplorare quest'anno e rileggile questa settimana."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Il ponte di Hemingway per ripartire subito",
+        "storia": "Ernest Hemingway interrompeva la scrittura ogni giorno mentre sapeva ancora con chiarezza cosa sarebbe successo nella scena successiva, evitando di restare svuotato davanti alla pagina bianca. Tornare alla scrivania il mattino dopo risultava così rapido e naturale. Anche chi non scrive romanzi può lasciare lo stesso filo pronto.",
+        "testo": "Non chiudere una sessione di lavoro solo quando sei esausto. Fermati lasciando annotato il prossimo passo concreto, le bozze aperte e i dubbi rimasti: il giorno dopo ripartirà senza fatica.",
+        "pratica": "Prima di chiudere il progetto oggi, scrivi in due righe da dove ripartirai domani."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Prima raccogli in largo, poi stringi",
+        "storia": "Uno scrittore prova a limare ogni aggettivo mentre sta ancora cercando l'idea del primo capitolo, e il testo si blocca alla quarta riga. Esplorare possibilità e selezionare ciò che resta sono due movimenti mentali opposti. Quando provi a farli nello stesso istante, si neutralizzano a vicenda.",
+        "testo": "Un buon flusso creativo alterna fasi di apertura, in cui raccogli e colleghi senza giudizio, e fasi di chiusura, in cui tagli senza pietà per consegnare. Separare i due momenti sblocca ogni progetto.",
+        "pratica": "Scrivi oggi una bozza libera per quindici minuti senza correggere nemmeno una frase."
       }
     ],
     "idLibreria": 77
@@ -357,7 +518,7 @@
       {
         "tema": "apprendimento",
         "titolo": "Imparare come progetto",
-        "testo": "Young ha studiato da solo, in circa un anno, i contenuti di quattro anni di informatica del MIT usando i materiali gratuiti online. Imparare in modo intenso e organizzato è possibile per chiunque.",
+        "testo": "Non serve aspettare un corso formale per padroneggiare una materia complessa. Quando definisci risorse, ritmo e traguardi con rigore, l'apprendimento autonomo può comprimere anni di studio in mesi.",
         "storia": "Senza iscriversi all'università, Scott Young decise di studiare i programmi dei corsi di informatica del MIT scaricando online dispense, lezioni ed esami gratuiti. Con un piano rigido e uno studio quotidiano intenso, portò a termine l'intero percorso da casa sua in circa dodici mesi. Quando tratti lo studio come un progetto vero, i tempi si accorciano.",
         "pratica": "Definisci una data di inizio e una di fine per la prossima competenza che vuoi imparare, fissando le ore settimanali dedicate."
       },
@@ -395,6 +556,34 @@
         "testo": "Un riscontro chiaro e veloce, anche se scomodo, mostra cosa correggere. Chi impara velocemente cerca i propri errori invece di evitarli.",
         "storia": "Chi canta registrando soltanto i brani in cui si sente sicuro può andare avanti per anni convinto di non avere difetti. Chiedere invece a un maestro schietto di fermarti appena la nota cala pizzica per cinque minuti, ma corregge un vizio che altrimenti metterebbe radici. La critica chiara fa risparmiare anni di errori.",
         "pratica": "Mostra oggi una bozza o un esercizio a qualcuno più esperto e chiedigli qual è la prima cosa concreta da correggere."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "La regola dei cinque minuti per iniziare",
+        "storia": "Davanti a un capitolo ostico o a un esercizio che spaventa, la mente inventa scuse impeccabili: sistemare la scrivania, controllare la posta, preparare un altro caffè. Promettersi invece di lavorare soltanto per cinque minuti abbassa il muro d'ingresso. Quasi sempre, passati quei cinque minuti, la resistenza si è già sciolta.",
+        "testo": "La parte più faticosa dello studio raramente è mantenere il ritmo, ma vincere l'inerzia iniziale. Ridurre il primo passo a un impegno minuscolo ti fa iniziare anche nelle giornate stanche o distratte.",
+        "pratica": "Quando rimandi un compito difficile, imposta un timer di soli cinque minuti e comincia."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Ripassa a distanza di tempo",
+        "storia": "Studiare cento definizioni la sera prima dell'esame crea un'ottima illusione al mattino, seguita da un vuoto quasi completo una settimana dopo. Distanziare invece il ripasso — domani, poi tra pochi giorni, poi tra settimane — costringe la mente a ricostruire il ricordo proprio mentre sta svanendo, rendendolo molto più stabile.",
+        "testo": "L'oblio arriva in fretta se concentri tutto in un'unica maratona. Distribuire brevi richiami nel tempo trasforma nozioni fragili in conoscenze durature con molto meno sforzo complessivo.",
+        "pratica": "Pianifica due brevi ripassi futuri per ciò che stai imparando oggi, senza rileggere tutto."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Se non sai spiegarlo semplice, non lo sai",
+        "storia": "Richiamando il metodo di Richard Feynman, Young invita a chiudere il manuale e provare a spiegare un concetto difficile come se parlassi a un amico curioso senza conoscenze tecniche. Appena inciampi o ti rifugi in parole vaghe, hai trovato il punto esatto che credevi di aver capito ma non possedevi ancora.",
+        "testo": "L'intuizione vera nasce quando sai ricostruire un'idea con esempi concreti, non quando ripeti la formula a memoria. Semplificare a voce alta smaschera subito le lacune nascoste.",
+        "pratica": "Scegli un concetto che studi oggi e scrivilo in quattro frasi semplici senza gergo."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Sperimenta stili diversi per padroneggiare",
+        "storia": "Vincent van Gogh non si limitò a copiare sempre lo stesso modello: passò dai toni scuri dei contadini olandesi alle stampe giapponesi fino ai colori vibranti che lo resero unico. Provare strade diverse, anche scomode, lo aiutò a scoprire davvero la propria mano. Imparare a fondo chiede lo stesso coraggio.",
+        "testo": "All'inizio conviene imitare un buon maestro; per salire davvero di livello bisogna invece sperimentare metodi, strumenti e varianti. Testare opzioni diverse trasforma una competenza scolastica in padronanza personale.",
+        "pratica": "Applica un'abilità che conosci usando oggi un vincolo nuovo o un metodo diverso."
       }
     ],
     "idLibreria": 78
@@ -428,14 +617,14 @@
       {
         "tema": "apprendimento",
         "titolo": "Le 10.000 ore, fraintese",
-        "testo": "Ericsson ha studiato i violinisti che arrivavano all'eccellenza, ma il numero delle 10.000 ore è diventato una regola che non ha mai proposto. Conta il tipo di pratica, non solo la quantità.",
+        "testo": "Il numero magico delle diecimila ore semplifica troppo la realtà: non basta accumulare tempo su un compito per diventare eccellenti. Conta la qualità mirata della pratica, non il semplice conteggio sul cronometro.",
         "storia": "Studiando gli studenti di violino dell'Accademia di Musica di Berlino, Anders Ericsson notò che i migliori avevano accumulato migliaia di ore di studio solitario e mirato. Quando quel dato fu poi divulgato come la regola magica delle diecimila ore, Ericsson dovette precisare di non averla mai proposta. Ore distratte non portano mai all'eccellenza.",
         "pratica": "A fine giornata conta quanti minuti hai studiato con concentrazione totale anziché misurare solo il tempo passato alla scrivania."
       },
       {
         "tema": "apprendimento",
         "titolo": "Il talento conta meno di quanto pensiamo",
-        "testo": "Molte abilità che sembrano doni innati, come l'orecchio assoluto, si sviluppano con l'allenamento giusto al momento giusto. Il talento spesso è il risultato, non il punto di partenza.",
+        "testo": "Molte capacità che etichettiamo come doni innati nascono in realtà dall'esercizio giusto al momento giusto. Ciò che chiamiamo talento è spesso il punto d'arrivo di un metodo efficace, non la partenza.",
         "storia": "La psicologa Ayako Sakakibara allenò ventiquattro bambini giapponesi con brevi esercizi quotidiani di ascolto sugli accordi al pianoforte. Alla fine del percorso ogni singolo bambino che aveva completato l'allenamento sviluppò l'orecchio assoluto, a lungo considerato un dono innato rarissimo. Spesso chiamiamo talento il risultato di un metodo giusto.",
         "pratica": "Smetti di etichettarti come «non portato» su un'abilità difficile e provala per due settimane con un esercizio guidato."
       },
@@ -445,6 +634,34 @@
         "testo": "Un insegnante esperto sa quali esercizi fare e vede gli errori che tu non vedi. È uno dei modi più rapidi per migliorare.",
         "storia": "Guardarsi dall'interno nasconde quasi sempre gli errori che ripetiamo senza accorgercene: una spalla rigida mentre suoniamo, un giro di parole confuso in una spiegazione, un ritmo sbagliato nello sport. Proprio per questo musicisti e atleti di alto livello non si allenano mai da soli: un occhio esperto accorcia subito la strada.",
         "pratica": "Chiedi oggi un consiglio o una lezione mirata a una persona che fa già molto bene ciò che vuoi imparare."
+      },
+      {
+        "tema": "salute",
+        "titolo": "Il cervello si rimodella sotto sfida",
+        "storia": "Per ottenere la licenza dei celebri taxi neri di Londra, gli aspiranti autisti studiano per anni migliaia di strade e incroci senza mappe elettroniche. Scansioni cerebrali mostrarono che la parte posteriore del loro ippocampo diventava sensibilmente più grande grazie a quello sforzo costante. Il cervello non resta fermo: risponde all'uso.",
+        "testo": "La mente e il corpo non sono fissi come si credeva un tempo. Quando li metti regolarmente sotto una sfida leggermente oltre il livello attuale, attivano una risposta di adattamento che costruisce nuove capacità.",
+        "pratica": "Dedica oggi venti minuti a un esercizio impegnativo che ti obbliga a ragionare sul serio."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Spingi un passo oltre la zona comoda",
+        "storia": "Nello studio di Ericsson con lo studente Steve Faloon, ogni volta che Faloon ripeteva correttamente una sequenza di cifre a memoria ne veniva aggiunta una in più; se sbagliava, si scendeva leggermente. Con questo equilibrio continuo tra sfida e riuscita, passò da poche cifre a ricordarne oltre ottanta di fila.",
+        "testo": "Restare dove ti riesce già tutto non cambia nulla, mentre strafare ti blocca subito. Il vero miglioramento vive su quel sottile gradino appena oltre ciò che oggi riesci già a fare bene.",
+        "pratica": "Alza di un piccolo gradino la difficoltà del tuo prossimo esercizio di pratica."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Concentrati, osserva gli errori, correggi",
+        "storia": "Anche senza un allenatore privato accanto, puoi registrarti mentre provi una presentazione o rileggere un testo con occhio critico. Individuare il singolo passaggio incerto e rifare soltanto quello, invece di ricominciare sempre tutto dall'inizio, fa fare balzi rapidi. Tre mosse chiare tengono viva la pratica anche da soli.",
+        "testo": "Ericsson riassume il miglioramento autonomo in tre pilastri: concentrazione piena, riscontro sincero e correzione mirata. Se ti blocchi su un livello, controlla quale dei tre manca al tuo allenamento.",
+        "pratica": "Registra oggi un breve esercizio, nota un solo errore concreto e ripetilo corretto."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Rafforza ciò che ti fa continuare",
+        "storia": "Dopo le prime settimane di entusiasmo, quasi ogni percorso lungo attraversa giorni piatti in cui la voglia cala di colpo. Chi regge nel tempo non si affida alla pura forza di volontà, ma riduce i motivi per mollare — proteggendo un orario fisso e il riposo — e si circonda di pari che condividono la stessa passione.",
+        "testo": "La costanza sui mesi è una questione di ambiente, non di eroismo quotidiano. Celebrare i progressi concreti e allenarsi vicino a persone motivate rende molto più facile non fermarsi a metà strada.",
+        "pratica": "Racconta il tuo obiettivo di pratica a una persona che sta migliorando nello stesso campo."
       }
     ],
     "idLibreria": 80

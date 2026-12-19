@@ -23,10 +23,11 @@ function linguaIniziale() {
 }
 function statoVuoto() {
   return { lingua: linguaIniziale(), salvati: {}, raccolte: [], lettura: {}, visti: {}, mie: [], importate: [],
-    eventi: [], fatte: {}, attivita: null, badge: {} };
+    note: {}, eventi: [], fatte: {}, attivita: null, badge: {} };
 }
 let S;
 try { S = Object.assign(statoVuoto(), JSON.parse(localStorage.getItem(CHIAVE) || '{}')); } catch { S = statoVuoto(); }
+if (!S.note || typeof S.note !== 'object') S.note = {};
 const salva = () => localStorage.setItem(CHIAVE, JSON.stringify(S));
 const T = (k, ...a) => { const v = (TESTI[S.lingua] || TESTI.en)[k] ?? TESTI.en[k]; return typeof v === 'function' ? v(...a) : v; };
 if (!S.attivita) { S.attivita = attivitaIniziali(); salva(); }
@@ -182,16 +183,35 @@ function copertina(libro, mini) {
 }
 
 const SVG_SHARE = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>';
+const SVG_NOTA = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>';
 const svgSegnalibro = (on) => `<svg viewBox="0 0 24 24" width="16" height="16" fill="${on ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>`;
 function aggiornaBtnSalva(btn, on) {
   btn.classList.toggle('on', !!on);
   btn.innerHTML = `${svgSegnalibro(on)}<span>${esc(on ? T('salvata') : T('salva'))}</span>`;
 }
+function aggiornaNotaCard(cardEl, c) {
+  if (!cardEl) return;
+  const testo = (S.note[c.id] || '').trim();
+  const btn = cardEl.querySelector('.nota-btn');
+  if (btn) btn.classList.toggle('has-nota', !!testo);
+  const corpo = cardEl.querySelector('.carta-corpo');
+  if (!corpo) return;
+  let box = corpo.querySelector('.mia-nota-box');
+  if (testo) {
+    if (!box) { box = el('div', 'mia-nota-box'); corpo.append(box); }
+    box.innerHTML = `<span class="mia-nota-lab">${esc(T('tuaNotaLabel'))}</span><p>${esc(testo)}</p>`;
+  } else if (box) {
+    box.remove();
+  }
+}
 async function condividiScheda(c) {
   vibra(10);
-  const righe = [`${c.titolo}`, '', c.testo];
+  const righe = [`${c.titolo}`];
   if (c.storia) righe.push('', `${T('storiaLabel')}: ${c.storia}`);
+  righe.push('', `${T('ideaLabel')}: ${c.testo}`);
   if (c.pratica) righe.push('', `${T('praticaLabel')}: ${c.pratica}`);
+  const app = (S.note[c.id] || '').trim();
+  if (app) righe.push('', `${T('tuaNotaLabel')}: ${app}`);
   righe.push('', `— ${c.libro}${c.autore ? ' (' + c.autore + ')' : ''}`);
   const testo = righe.join('\n');
   if (navigator.share) {
@@ -205,12 +225,15 @@ async function condividiScheda(c) {
 function carta(c, inRipasso = false) {
   const s = S.salvati[c.id];
   const m = metaDi(c.libro);
+  const nota = (S.note[c.id] || '').trim();
   const w = el('div', 'carta');
   w.style.setProperty('--bg', m.colori.bg);
   w.style.setProperty('--ac', m.colori.accent);
   const pos = c.totaleLibro > 1 && c.indice ? `<span class="scheda-pos">${c.indice}/${c.totaleLibro}</span>` : '';
   const storiaHtml = c.storia ? `<div class="storia"><div class="storia-lab">${esc(T('storiaLabel'))}</div><p>${esc(c.storia)}</p></div>` : '';
+  const ideaHtml = `<div class="idea"><div class="idea-lab">${esc(T('ideaLabel'))}</div><p class="concetto">${esc(c.testo)}</p></div>`;
   const praticaHtml = c.pratica ? `<div class="pratica"><span class="pratica-ico">→</span><div><b>${esc(T('praticaLabel'))}:</b> ${esc(c.pratica)}</div></div>` : '';
+  const notaHtml = !inRipasso && nota ? `<div class="mia-nota-box"><span class="mia-nota-lab">${esc(T('tuaNotaLabel'))}</span><p>${esc(nota)}</p></div>` : '';
   w.innerHTML = `
     <div class="fonte" ${!inRipasso && c.origine !== 'mia' ? 'role="button" tabindex="0"' : ''}>
       <span class="mini-cop"></span>
@@ -219,18 +242,21 @@ function carta(c, inRipasso = false) {
     </div>
     <div class="carta-corpo">
       <h2>${esc(c.titolo)}</h2>
-      <p class="concetto">${esc(c.testo)}</p>
       ${storiaHtml}
+      ${ideaHtml}
       ${praticaHtml}
+      ${notaHtml}
     </div>
     <div class="azioni">
       <span class="tema ${c.origine === 'mia' ? 'mia' : ''}">${c.origine === 'mia' ? T('tuaNota') : esc(c.tema)}</span>
+      <button type="button" class="ico nota-btn ${nota ? 'has-nota' : ''}" aria-label="${esc(T('appuntoBtn'))}" title="${esc(T('appuntoBtn'))}">${SVG_NOTA}</button>
       <button type="button" class="ico copia-btn" aria-label="${esc(T('condividi'))}" title="${esc(T('condividi'))}">${SVG_SHARE}</button>
       <button type="button" class="ico salva-btn"></button>
     </div>`;
   const salvaBtn = w.querySelector('.salva-btn');
   aggiornaBtnSalva(salvaBtn, !!s);
   salvaBtn.onclick = (e) => { e.stopPropagation(); vibra(14); toggleSalva(c.id, salvaBtn); };
+  w.querySelector('.nota-btn').onclick = (e) => { e.stopPropagation(); vibra(10); apriAppunto(c, w); };
   w.querySelector('.copia-btn').onclick = (e) => { e.stopPropagation(); condividiScheda(c); };
   const fonte = w.querySelector('.fonte');
   if (!inRipasso && c.origine !== 'mia') {
@@ -241,7 +267,7 @@ function carta(c, inRipasso = false) {
   if (!inRipasso) {
     let ultimoTap = 0;
     const corpo = w.querySelector('.carta-corpo');
-    corpo.addEventListener('touchend', (e) => {
+    corpo.addEventListener('touchend', () => {
       const ora = Date.now();
       if (ora - ultimoTap < 310 && ora - ultimoTap > 40) {
         const pulse = el('div', 'cuore-tap', svgSegnalibro(true));
@@ -361,30 +387,154 @@ function disegnaRipasso() {
   box.append(w, sugg);
 }
 
+// ---------- appunti personali e note proprie ----------
+function apriAppunto(c, cardEl = null) {
+  const dlg = $('#dlg-nota');
+  const ta = $('#dlg-nota-testo');
+  const del = $('#dlg-nota-elimina');
+  $('#dlg-nota-meta').textContent = `${c.libro} · ${c.titolo}`;
+  const attuale = (S.note[c.id] || '').trim();
+  ta.value = attuale;
+  del.hidden = !attuale;
+  del.onclick = () => {
+    delete S.note[c.id]; salva();
+    aggiornaNotaCard(cardEl, c);
+    dlg.close('del');
+    toast(T('appuntoTolto'));
+    if ($('#v-salvati').classList.contains('attiva')) disegnaSalvati();
+  };
+  dlg.onclose = () => {
+    if (dlg.returnValue !== 'ok') return;
+    const v = ta.value.trim();
+    if (v) { S.note[c.id] = v; toast(T('appuntoSalvato')); }
+    else { delete S.note[c.id]; if (attuale) toast(T('appuntoTolto')); }
+    salva();
+    aggiornaNotaCard(cardEl, c);
+    if ($('#v-salvati').classList.contains('attiva')) disegnaSalvati();
+  };
+  dlg.showModal();
+  requestAnimationFrame(() => ta.focus());
+}
+
+let miaInModifica = null;
+function apriMiaNota(esistente = null) {
+  miaInModifica = esistente;
+  const dlg = $('#dlg-mia');
+  const form = $('#form-mia');
+  $('#dlg-mia-titolo').textContent = esistente ? T('modificaNota') : T('aggiungi');
+  form.libro.value = esistente?.libro || '';
+  form.titolo.value = esistente?.titolo || '';
+  form.storia.value = esistente?.storia || '';
+  form.testo.value = esistente?.testo || '';
+  form.pratica.value = esistente?.pratica || '';
+  form.tema.value = esistente?.tema || '';
+  const del = $('#dlg-mia-elimina');
+  del.hidden = !esistente;
+  del.onclick = () => {
+    if (!esistente || !confirm(T('confermaElimina'))) return;
+    S.mie = S.mie.filter((x) => x.id !== esistente.id);
+    delete S.salvati[esistente.id];
+    delete S.note[esistente.id];
+    salva(); aggiornaBadge(); disegnaFiltri(); disegnaFeed(); disegnaSalvati();
+    dlg.close(); toast(T('schedaEliminata'));
+  };
+  $('#dlg-mia-annulla').onclick = () => dlg.close();
+  form.onsubmit = (e) => {
+    e.preventDefault();
+    const f = new FormData(form);
+    const dati = {
+      lingua: S.lingua,
+      libro: f.get('libro').trim(),
+      autore: '',
+      titolo: f.get('titolo').trim(),
+      storia: (f.get('storia') || '').trim(),
+      testo: f.get('testo').trim(),
+      pratica: (f.get('pratica') || '').trim(),
+      tema: (f.get('tema') || '').trim(),
+      origine: 'mia',
+    };
+    if (miaInModifica) {
+      const idx = S.mie.findIndex((x) => x.id === miaInModifica.id);
+      if (idx >= 0) S.mie[idx] = { ...S.mie[idx], ...dati };
+      salva(); toast(T('schedaAggiornata'));
+    } else {
+      dati.id = 'm' + hash(dati.libro + '|' + dati.titolo + '|' + Date.now());
+      S.mie.push(dati);
+      premia('nota', dati.id);
+      toast(T('aggiuntaFeed'));
+    }
+    disegnaFiltri(); disegnaFeed(); disegnaSalvati();
+    dlg.close();
+  };
+  dlg.showModal();
+  requestAnimationFrame(() => form.libro.focus());
+}
+$('#btn-nuova-nota').onclick = () => { vibra(10); apriMiaNota(null); };
+
 // ---------- salvati ----------
+const CON_APPUNTO = '__appunto__';
+const MIE_SALVATI = '__mie__';
 function disegnaSalvati() {
-  const miei = Object.entries(S.salvati).filter(([id]) => inLingua(id));
+  const mieiSalvati = Object.entries(S.salvati).filter(([id]) => inLingua(id));
+  const conAppunto = Object.keys(S.note).filter((id) => (S.note[id] || '').trim() && inLingua(id));
+  const mieLista = tutte().filter((c) => c.origine === 'mia');
   const chips = $('#raccolte'); chips.innerHTML = '';
-  const nomi = [...new Set(miei.map(([, s]) => s.raccolta))];
-  for (const r of [null, ...nomi]) {
-    const n = r === null ? miei.length : miei.filter(([, s]) => s.raccolta === r).length;
-    const b = el('button', 'chip' + (r === filtroRaccolta ? ' attiva' : ''), `${esc(r ?? T('tutte'))} ${n}`);
-    b.onclick = () => { filtroRaccolta = r; disegnaSalvati(); };
+  const nomi = [...new Set(mieiSalvati.map(([, s]) => s.raccolta))];
+  const vociChip = [[null, `${T('tutte')} ${mieiSalvati.length}`]];
+  for (const r of nomi) vociChip.push([r, `${r} ${mieiSalvati.filter(([, s]) => s.raccolta === r).length}`]);
+  if (conAppunto.length) vociChip.push([CON_APPUNTO, `${T('conAppunto')} ${conAppunto.length}`]);
+  if (mieLista.length) vociChip.push([MIE_SALVATI, `${T('leMie')} ${mieLista.length}`]);
+  if (filtroRaccolta && !vociChip.some(([v]) => v === filtroRaccolta)) filtroRaccolta = null;
+  for (const [v, label] of vociChip) {
+    const b = el('button', 'chip' + (v === filtroRaccolta ? ' attiva' : ''), esc(label));
+    b.onclick = () => { filtroRaccolta = v; disegnaSalvati(); };
     chips.append(b);
   }
+  requestAnimationFrame(() => chips.querySelector('.chip.attiva')?.scrollIntoView({ inline: 'center', block: 'nearest' }));
   const box = $('#salvati'); box.innerHTML = '';
-  const voci = miei.filter(([, s]) => filtroRaccolta === null || s.raccolta === filtroRaccolta)
-    .sort((a, b) => (b[1].quando || '').localeCompare(a[1].quando || ''));
-  if (!voci.length) box.append(el('div', 'vuoto', T('nessunaSalvata')));
-  for (const [id, s] of voci) {
-    const c = perId(id);
+  let items = [];
+  if (filtroRaccolta === CON_APPUNTO) {
+    items = conAppunto.map((id) => ({ c: perId(id), s: S.salvati[id] || null })).filter((x) => x.c);
+  } else if (filtroRaccolta === MIE_SALVATI) {
+    items = mieLista.slice().reverse().map((c) => ({ c, s: S.salvati[c.id] || null }));
+  } else {
+    items = mieiSalvati
+      .filter(([, s]) => filtroRaccolta === null || s.raccolta === filtroRaccolta)
+      .sort((a, b) => (b[1].quando || '').localeCompare(a[1].quando || ''))
+      .map(([id, s]) => ({ c: perId(id), s }))
+      .filter((x) => x.c);
+  }
+  if (!items.length) box.append(el('div', 'vuoto', T('nessunaSalvata')));
+  for (const { c, s } of items) {
+    const nota = (S.note[c.id] || '').trim();
+    const metaLabel = c.origine === 'mia'
+      ? `${c.libro} · ${T('tuaNota')}`
+      : s ? `${c.libro} · ${s.raccolta}` : `${c.libro} · ${T('tuaNotaLabel')}`;
     const v = el('div', 'voce', `
-      <div class="meta"><span>${esc(c.libro)} · ${esc(s.raccolta)}</span><button>${T('togli')}</button></div>
-      <h3>${esc(c.titolo)}</h3><p>${esc(c.testo)}</p>
+      <div class="meta"><span>${esc(metaLabel)}</span>${s ? `<button type="button" class="voce-togli">${esc(T('togli'))}</button>` : ''}</div>
+      <h3>${esc(c.titolo)}</h3>
+      <p class="voce-idea">${esc(c.testo)}</p>
       ${c.storia ? `<p class="voce-storia">${esc(c.storia)}</p>` : ''}
-      ${c.pratica ? `<div class="voce-pratica">→ ${esc(c.pratica)}</div>` : ''}`);
+      ${c.pratica ? `<div class="voce-pratica">→ ${esc(c.pratica)}</div>` : ''}
+      ${nota ? `<div class="voce-nota"><b>${esc(T('tuaNotaLabel'))}:</b> ${esc(nota)}</div>` : ''}
+      <div class="voce-azioni">
+        ${c.storia ? `<button type="button" class="voce-esp">${esc(T('espandi'))}</button>` : ''}
+        <button type="button" class="voce-appunto">${esc(T('appuntoBtn'))}</button>
+        ${c.origine === 'mia' ? `<button type="button" class="voce-mod">${esc(T('modifica'))}</button>` : ''}
+        <button type="button" class="voce-share">${esc(T('condividi'))}</button>
+      </div>`);
     v.style.setProperty('--ac', metaDi(c.libro).colori.accent);
-    v.querySelector('button').onclick = () => { delete S.salvati[id]; salva(); aggiornaBadge(); disegnaSalvati(); };
+    const togliBtn = v.querySelector('.voce-togli');
+    if (togliBtn) togliBtn.onclick = () => { delete S.salvati[c.id]; salva(); aggiornaBadge(); disegnaSalvati(); };
+    const espBtn = v.querySelector('.voce-esp');
+    if (espBtn) {
+      const stEl = v.querySelector('.voce-storia');
+      espBtn.onclick = () => { const ap = stEl.classList.toggle('aperta'); espBtn.textContent = ap ? T('riduci') : T('espandi'); };
+    }
+    v.querySelector('.voce-appunto').onclick = () => apriAppunto(c);
+    const modBtn = v.querySelector('.voce-mod');
+    if (modBtn) modBtn.onclick = () => apriMiaNota(c);
+    v.querySelector('.voce-share').onclick = () => condividiScheda(c);
     box.append(v);
   }
 }

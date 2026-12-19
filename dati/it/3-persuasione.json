@@ -35,9 +35,9 @@
       {
         "tema": "persuasione",
         "titolo": "Simpatia e autorità",
-        "testo": "Diciamo più facilmente sì a chi ci piace, a chi ci somiglia e a chi ci fa complimenti. E seguiamo chi mostra segni di autorità: titoli, divise, competenza. Spesso anche quando non dovremmo.",
+        "testo": "Un segnale di autorità — un titolo, una divisa, un abito elegante — ci spinge a fidarci senza fare domande. Lo stesso accade con la simpatia: diciamo più facilmente sì a chi ci somiglia, ci fa complimenti o ci sta semplicemente a cuore.",
         "storia": "In un famoso esperimento di strada, un uomo attraversava col rosso per vedere quanti passanti lo imitassero. Vestito in giacca e cravatta trascinava con sé una piccola folla distratta; in abiti trasandati quasi nessuno gli dava retta. Nessuno si era fermato a chiedersi chi fosse davvero: il segnale esteriore aveva spento il senso critico.",
-        "pratica": "Davanti a un titolo o a un camice, chiediti sempre se quella persona è esperta proprio di quel tema."
+        "pratica": "Davanti a un titolo o a un camice, chiediti se quella persona è esperta di quel tema."
       },
       {
         "tema": "persuasione",
@@ -45,6 +45,48 @@
         "testo": "Le cose sembrano più preziose quando sono rare o stanno per finire. \"Ultimi posti\" e \"solo fino a venerdì\" funzionano per questo. Difesa: chiediti se lo vorresti anche senza la fretta.",
         "storia": "In uno studio sulla scelta dei biscotti, due barattoli contenevano dolci identici: uno era colmo, l'altro ne aveva soltanto due sul fondo. I partecipanti giudicarono più buoni e desiderabili i biscotti del barattolo quasi vuoto. Ancora di più quando li avevano visti sparire sotto i propri occhi pochi secondi prima.",
         "pratica": "Quando vedi un conto alla rovescia o 'ultimi pezzi', aspetta ventiquattr'ore prima di comprare."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "L'effetto contrasto",
+        "storia": "Un commesso esperto non mostra mai prima la cravatta e poi la giacca: fa sempre il contrario. Quando il cliente ha già scelto un abito importante, proporre una camicia o una cintura subito dopo cambia la scala del prezzo. Accanto alla spesa principale, gli accessori sembrano improvvisamente piccoli.",
+        "testo": "Non valutiamo mai un oggetto in assoluto, ma rispetto a quello che abbiamo appena visto. Un agente immobiliare può mostrare prima una casa deludente per far brillare la successiva: l'ordine di presentazione altera subito la percezione del valore.",
+        "pratica": "Quando valuti un extra costoso, chiediti se lo compreresti allo stesso prezzo da solo."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "Il potere della parola \"perché\"",
+        "storia": "In un noto esperimento davanti a una fotocopiatrice universitaria, chi chiedeva di passare avanti aggiungendo 'perché ho fretta' veniva accontentato quasi sempre. La vera sorpresa arrivò quando qualcuno usò una ragione vuota: 'perché devo fare delle copie'. Anche quella giustificazione banale bastò a far cedere il posto.",
+        "testo": "Un principio base del comportamento umano è che accettiamo più volentieri una richiesta se è accompagnata da una motivazione. Il nostro cervello reagisce alla parola \"perché\" come a un segnale automatico, senza sempre controllare quanto sia solido l'argomento che segue.",
+        "pratica": "Quando fai una richiesta, spiega sempre in modo chiaro e onesto il motivo dietro la domanda."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "La porta in faccia",
+        "storia": "In uno studio di Cialdini alcuni ricercatori fermarono degli studenti chiedendo di fare da accompagnatori volontari per due anni a ragazzi in difficoltà: quasi tutti rifiutarono. Subito dopo proposero una richiesta molto più piccola, un solo pomeriggio allo zoo. Sentendo di dover ricambiare il passo indietro, molti accettarono.",
+        "testo": "È la tecnica del rifiuto e ripiegamento: chi fa una concessione dopo un no attiva il senso di reciprocità dell'altro. Oltre a sembrare più piccola per contrasto, la seconda proposta viene vissuta come un compromesso a cui è scortese rispondere con un altro rifiuto.",
+        "pratica": "In una trattativa, osserva se la richiesta iniziale sembra estrema solo per far apparire ragionevole la seconda."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "La tecnica del colpo basso",
+        "storia": "In alcune concessionarie un venditore offre un'auto a un prezzo irresistibile, lasciando il cliente firmare i moduli e immaginarsi già al volante. Poi si allontana con una scusa e torna dicendo che il direttore ha tolto uno sconto per un errore. Spesso il cliente compra comunque.",
+        "testo": "Quando diciamo sì a una scelta, iniziamo subito a costruirle attorno motivi nuovi: il colore perfetto, la comodità, il tempo risparmiato. Anche quando cade il vantaggio iniziale che ci aveva convinto, quelle nuove ragioni bastano a tenerci agganciati all'impegno già preso.",
+        "pratica": "Se cambiano le condizioni dopo il tuo sì, chiediti se accetteresti l'accordo ripartendo da zero."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "L'effetto spettatore in mezzo alla folla",
+        "storia": "Quando una persona si sente male in una piazza affollata, spesso i passanti si lanciano occhiate rapide senza muoversi: ognuno interpreta la calma altrui come segno che non sia nulla di grave. Cialdini racconta che la svolta arriva solo quando la vittima indica qualcuno con precisione: 'Tu con la giacca blu, chiama un'ambulanza'.",
+        "testo": "La riprova sociale diventa pericolosa nelle emergenze, dove l'incertezza ci porta a imitare l'immobilismo degli altri. Per rompere quella paralisi e vincere la responsabilità diffusa serve rivolgersi a una persona precisa, togliendo ogni dubbio su chi debba agire.",
+        "pratica": "In caso di bisogno davanti a molti, indica una singola persona e affidale un compito chiaro."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "L'associazione con le buone notizie",
+        "storia": "Nell'antichità i messaggeri che portavano la notizia di una sconfitta rischiavano la vita, anche senza avere colpa della battaglia. Oggi lo stesso riflesso tocca ai meteorologi in televisione quando annunciano pioggia nel fine settimana: il pubblico tende istintivamente a detestarli, come se avessero chiamato loro il temporale.",
+        "testo": "Colleghiamo automaticamente i nostri giudizi su una persona agli eventi che la accompagnano, che siano positivi o negativi. Per lo stesso meccanismo una notizia discussa durante una buona cena o vicino a qualcuno che ammiriamo ci appare subito più convincente.",
+        "pratica": "Quando devi dare un parere o una proposta importante, scegli un contesto disteso e privo di tensioni."
       }
     ],
     "idLibreria": 21
@@ -92,9 +134,30 @@
       {
         "tema": "vendita",
         "titolo": "Ogni incontro deve far avanzare",
-        "testo": "Un incontro va bene se il cliente si impegna a un passo concreto: un secondo appuntamento, l'invio di documenti, una prova. \"Ci sentiamo\" non è un progresso.",
+        "testo": "Rackham distingue tra semplici continuazioni, come un vago \"ci sentiamo\", e veri avanzamenti. Un incontro riesce solo quando il cliente si impegna in un passo concreto: una prova, l'invio di documenti o un secondo appuntamento con chi decide.",
         "storia": "Alla fine di una lunga presentazione, il cliente sorride: 'Ottimo, mandami tutto via mail e ci aggiorniamo'. Il venditore inesperto risponde entusiasta e torna a casa convinto di aver fatto centro, poi non riceve più risposta. Chi padroneggia il metodo chiede subito: 'Quale prossimo passo concreto fissiamo per decidere insieme?'.",
         "pratica": "Chiudi ogni riunione proponendo una data precisa e un impegno concreto per entrambi."
+      },
+      {
+        "tema": "vendita",
+        "titolo": "Bisogni impliciti ed espliciti",
+        "storia": "Durante una visita commerciale il cliente sospira: 'La gestione delle ferie con questi fogli è un incubo'. Un venditore inesperto si illumina e inizia subito a vendere il software, ma si sente rispondere che quest'anno non ci sono soldi. Quello sfogo segnalava un fastidio, non ancora la volontà di cambiare.",
+        "testo": "Rackham distingue tra bisogni impliciti, cioè semplici insoddisfazioni, e bisogni espliciti, ovvero il desiderio dichiarato di agire. Nelle vendite complesse le frasi di lamentela non bastano a chiudere l'accordo: il lavoro del metodo SPIN è trasformarle in un'urgenza reale.",
+        "pratica": "Quando il cliente si lamenta di un problema, non presentare subito: esplora quanto gli pesa davvero."
+      },
+      {
+        "tema": "vendita",
+        "titolo": "Vantaggi e benefici veri",
+        "storia": "Un tecnico spiega con orgoglio che il nuovo impianto ha un motore silenzioso e consuma meno energia: sono caratteristiche e vantaggi generici, ma il cliente sbadiglia. Tutto cambia quando collega la funzione a ciò che l'azienda aveva appena chiesto: 'Questo risolve i fermi notturni che vi stanno bloccando le consegne'.",
+        "testo": "La ricerca di Rackham separa nettamente caratteristiche, vantaggi generici e benefici veri. Un beneficio nasce solo quando dimostri come il tuo prodotto risponde a un bisogno esplicito già espresso dal cliente; spiegare funzioni non richieste genera soltanto noia o obiezioni.",
+        "pratica": "Prima di elencare i pregi della tua offerta, lega ogni punto a un'esigenza già detta dall'altro."
+      },
+      {
+        "tema": "vendita",
+        "titolo": "Prevenire le obiezioni",
+        "storia": "Un responsabile commerciale chiede ai migliori venditori quali risposte magiche usino per ribattere a 'Costa troppo'. Con sua sorpresa scopre che quasi non si trovano mai a doverlo fare. Chi guida bene la conversazione non corre a difendersi alla fine: evita di far nascere l'obiezione presentando il valore solo quando serve.",
+        "testo": "Le obiezioni spesso non sono difetti del prezzo, ma sintomi di una proposta arrivata troppo presto o scollegata dai bisogni del cliente. Imparare a schivarle con domande efficaci vale molto più che collezionare formule brillanti per ribattere quando l'altro si è già chiuso.",
+        "pratica": "Se ricevi spesso la stessa obiezione sul prezzo, controlla se presenti la soluzione prima di creare valore."
       }
     ],
     "idLibreria": 22
@@ -107,7 +170,7 @@
       {
         "tema": "decisioni",
         "titolo": "Ogni scelta ha un'architettura",
-        "testo": "Il modo in cui le opzioni sono presentate (ordine, predefinita, parole) cambia cosa scegliamo. Non esiste una presentazione neutra: chi la progetta influenza sempre.",
+        "testo": "Non esiste un modo neutro di presentare le opzioni: ordine, posizione e opzione predefinita indirizzano già il nostro sguardo. Chi disegna uno scaffale, un modulo o una schermata diventa un architetto delle scelte e influenza ciò che gli altri decideranno.",
         "storia": "Carolyn dirige la mensa di una grande scuola e nota che gli studenti mangiano troppo cibo spazzatura. Senza vietare nulla e senza cambiare il menu, sposta frutta e insalate all'altezza degli occhi e mette i dolci negli scaffali più scomodi. Solo cambiando l'ordine sul bancone, i ragazzi iniziano a riempire il vassoio in modo più sano.",
         "pratica": "Sistema casa o scrivania mettendo a portata di mano ciò che vuoi usare di più."
       },
@@ -121,9 +184,9 @@
       {
         "tema": "decisioni",
         "titolo": "Umani, non calcolatori",
-        "testo": "L'economia classica immagina persone perfettamente razionali. Le persone vere hanno poca attenzione, poca forza di volontà e molte abitudini. Le regole vanno pensate per loro.",
+        "testo": "L'economia classica immagina individui freddi e perfettamente razionali. Le persone vere, invece, hanno poca attenzione, abitudini radicate e forza di volontà limitata. Un buon sistema va progettato per come siamo davvero, non per come dovremmo essere.",
         "storia": "Prima di una cena con gli amici, Richard Thaler posò in salotto una ciotola di anacardi per l'aperitivo. Tutti continuarono a mangiarli senza fermarsi, rischiando di rovinarsi l'appetito prima del piatto principale. Quando li portò via in cucina, gli ospiti lo ringraziarono: la ragione sapeva fermarsi, la mano vicina alla ciotola no.",
-        "pratica": "Sposta fuori vista le distrazioni che ti tentano quando sei stanco invece di fidarti della forza di volontà."
+        "pratica": "Sposta fuori vista ciò che ti tenta quando sei stanco, invece di affidarti alla forza di volontà."
       },
       {
         "tema": "soldi",
@@ -142,9 +205,37 @@
       {
         "tema": "decisioni",
         "titolo": "Le norme sociali spingono",
-        "testo": "Dire alle persone cosa fanno gli altri cambia il loro comportamento: sapere che la maggior parte dei vicini consuma meno energia fa ridurre i consumi. Funziona anche con le tasse e il riciclo.",
+        "testo": "Sapere come si comporta la maggioranza orienta le nostre azioni su consumi, tasse e riciclo. Attenzione però all'effetto boomerang: chi è già virtuoso rischia di peggiorare se scopre di fare molto più degli altri, a meno di ricevere un piccolo segnale di approvazione.",
         "storia": "In California un gruppo di famiglie ricevette una scheda che confrontava i propri consumi elettrici con la media del quartiere. Chi spendeva di più ridusse subito le bollette pur di non restare indietro rispetto ai vicini. I ricercatori scoprirono però che serviva una faccina sorridente per i virtuosi, altrimenti si sentivano autorizzati a consumare di più.",
         "pratica": "Se vuoi incoraggiare un buon comportamento in famiglia o in squadra, rendi visibile l'esempio della maggioranza."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "L'effetto ancoraggio",
+        "storia": "Chiedete a un amico di stimare la popolazione di Milwaukee dopo avergli ricordato quella di Chicago: quasi certamente sparerà una cifra troppo alta. Se invece partite da una cittadina molto piccola come Green Bay, la stima scenderà di colpo. Il primo numero ascoltato fissa il punto di partenza nella mente.",
+        "testo": "Quando dobbiamo valutare qualcosa di incerto partiamo da un'ancora, anche irrilevante, e ci spostiamo troppo poco da quel numero. Per questo le cifre suggerite in un modulo di donazione o il prezzo iniziale di un listino guidano silenziosamente quanto siamo disposti a spendere.",
+        "pratica": "Prima di trattare un prezzo o fare una stima, scrivi il tuo riferimento reale in modo indipendente."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "La trappola della disponibilità",
+        "storia": "Subito dopo un grande terremoto la corsa ad assicurare la casa aumenta all'improvviso, anche se la probabilità fisica di una scossa non è affatto cambiata. Poi, col passare dei mesi senza notizie, molte famiglie disdicono la polizza perché la paura si è sbiadita. Valutiamo il pericolo in base a quanto il ricordo è fresco.",
+        "testo": "La nostra mente stima la frequenza di un evento guardando con quanta facilità ci tornano esempi in memoria. Gli episodi drammatici e recenti deformano il calcolo del rischio, spingendoci a temere pericoli rari mentre trascuriamo quelli quotidiani e silenziosi.",
+        "pratica": "Davanti a una notizia che ti spaventa, controlla i dati reali prima di cambiare piano o spesa."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Il feedback tempestivo",
+        "storia": "Le macchine fotografiche digitali hanno un pregio che le vecchie pellicole non avevano: mostrano subito sullo schermo se l'immagine è sfocata o tagliata male. Allo stesso modo una spia sul cruscotto dell'auto ti avvisa che manca olio prima che il motore si fermi. Senza un segnale immediato si ripete l'errore al buio.",
+        "testo": "Il miglior modo per aiutare le persone a fare meglio è dare loro un ritorno chiaro quando qualcosa va bene o sta per andare storto. Un'architettura delle scelte efficace non aspetta la fine dell'anno per presentare il conto: segnala subito l'errore, mentre si può correggere.",
+        "pratica": "Crea un piccolo segnale settimanale che ti mostri subito se stai uscendo rotta da un obiettivo."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Mappare numeri e risultati",
+        "storia": "Leggere 'dodici megapixel' o scoprire che un gelato contiene centinaia di calorie dice poco a chi non è esperto. Molto più chiaro tradurre quel numero in vita reale: quanto grande puoi stampare la foto, o quanti minuti di corsa servono per smaltire quel dolce. Allora la scelta diventa finalmente comprensibile.",
+        "testo": "Quando un'opzione è espressa in sigle tecniche, la gente fatica a collegarla al proprio benessere concreto. Una buona architettura traduce unità astratte in effetti quotidiani, aiutando ciascuno a confrontare alternative complesse — da un mutuo a una tariffa telefonica — senza perdersi.",
+        "pratica": "Quando spieghi un numero tecnico a qualcuno, traducilo sempre nell'effetto concreto sulla sua giornata."
       }
     ],
     "idLibreria": 23
@@ -158,28 +249,28 @@
         "tema": "dialettica",
         "titolo": "Avere ragione non è essere nel giusto",
         "testo": "Schopenhauer distingue la ricerca della verità dall'arte di vincere una discussione. Nelle dispute spesso vince chi usa meglio i trucchi, non chi ha ragione. Conoscerli serve a difendersi.",
-        "storia": "A cena Marco porta dati chiari e parla con calma per difendere un'idea sul bilancio del condominio. Elena gli taglia la strada con una battuta tagliente che fa ridere tutti i presenti e cambia subito tono alla stanza. Alla fine del dolce molti pensano che Elena abbia avuto ragione, anche se i numeri di Marco non sono mai stati smentiti.",
-        "pratica": "Quando assisti a un dibattito acceso, separa la bravura oratoria di chi parla dalla solidità dei fatti."
+        "storia": "A cena Marco porta dati chiari e parla con calma per difendere un'idea sulle spese del condominio. Elena lo interrompe con una battuta tagliente che fa ridere tutti e ribalta l'umore della tavola. Alla fine della serata molti danno ragione a lei, anche se nessuno ha smentito i numeri di Marco.",
+        "pratica": "In un dibattito acceso, separa sempre la bravura retorica di chi parla dalla solidità dei fatti."
       },
       {
         "tema": "dialettica",
         "titolo": "L'ampliamento",
         "testo": "Uno stratagemma classico: estendere l'affermazione dell'avversario oltre quello che ha detto, così da renderla più facile da attaccare. Difesa: riporta sempre la discussione a cosa hai detto davvero.",
         "storia": "Durante una riunione Chiara dice: 'La sera vorrei che i ragazzi spegnessero lo smartphone un'ora prima di dormire'. L'interlocutore ribatte indignato: 'Ah, quindi vorresti vietare la tecnologia e isolarli dal mondo!'. È un'esagerazione comoda: se Chiara si mette a giustificarsi su una frase mai detta, ha già perso il filo.",
-        "pratica": "Se qualcuno gonfia una tua frase per attaccarla, ripeti con calma le tue parole esatte prima di rispondere."
+        "pratica": "Se qualcuno gonfia una tua frase, ripeti con calma le tue parole esatte prima di replicare."
       },
       {
         "tema": "dialettica",
         "titolo": "Le ammissioni sparse",
         "testo": "Si fanno accettare singole premesse in ordine sparso, così l'altro non vede dove si vuole arrivare. Poi si tira la conclusione. Difesa: chiedi dove porta la domanda prima di rispondere.",
         "storia": "In ufficio un collega ti ferma con tre domande in apparenza innocue: 'Siamo d'accordo che la qualità conta?', 'E che il tempo stringe?', 'E che non possiamo permetterci errori?'. Tu annuisci distratto a tutte e tre. Solo allora chiude il cerchio: 'Benissimo, allora devi firmare subito il preventivo del mio fornitore storico'.",
-        "pratica": "Quando ricevi una serie di domande chiuse in fila, chiedi dove voglia arrivare il ragionamento prima di dire sì."
+        "pratica": "Davanti a una raffica di domande chiuse, chiedi dove porti il ragionamento prima di annuire."
       },
       {
         "tema": "dialettica",
         "titolo": "Far arrabbiare l'avversario",
         "testo": "Chi è arrabbiato ragiona peggio e sbaglia. Provocare l'altro è uno stratagemma per vincere senza argomenti. Difesa: se senti salire la rabbia, rallenta e torna ai fatti.",
-        "storia": "Nel mezzo di un confronto serrato sul progetto, un avversario lascia cadere una frecciatina sarcastica su un vecchio ritardo. L'altro sente salire il sangue alla testa, alza la voce e si dimentica i dati preparati per la riunione. Chi ha lanciato la provocazione non ha portato una sola prova, ma davanti agli altri appare lucido e padrone della scena.",
+        "storia": "Durante un confronto serrato sul progetto, un avversario lascia cadere una frecciatina su un vecchio ritardo. L'altro perde la calma, alza la voce e dimentica i dati preparati apposta per la riunione. Chi ha provocato non ha portato nessuna prova, eppure davanti a tutti sembra l'unico lucido.",
         "pratica": "Quando una battuta ti punge durante una discussione, fai un respiro lento e rispondi restando sui fatti."
       },
       {
@@ -193,8 +284,15 @@
         "tema": "dialettica",
         "titolo": "Discuti solo con chi ascolta",
         "testo": "Il consiglio finale di Schopenhauer: discutere solo con chi accetta le buone ragioni e sa riconoscere un torto. Con gli altri la discussione è tempo perso.",
-        "storia": "Davanti a un caffè parli con un amico che ascolta davvero le tue obiezioni e a un certo punto dice: 'Sotto questa luce non l'avevo mai visto'. La sera dopo, a cena, uno zio ripete gli stessi slogan alzando il volume senza sentire una parola. Con il secondo non c'è nulla da dimostrare: conviene sorridere e cambiare argomento.",
+        "storia": "Davanti a un caffè parli con un amico che ascolta davvero le tue obiezioni e ammette: 'Così non l'avevo mai vista'. La sera dopo, a cena, uno zio ripete gli stessi slogan alzando la voce. Con il secondo non c'è nulla da dimostrare: conviene sorridere e cambiare discorso.",
         "pratica": "Se ti accorgi che l'altro non ascolta per capire, chiudi serenamente il confronto e risparmia energia."
+      },
+      {
+        "tema": "dialettica",
+        "titolo": "L'appello all'autorità",
+        "storia": "Durante una discussione sull'organizzazione del lavoro, invece di rispondere a un'obiezione pratica, un dirigente cita solenne una massima in latino o il nome di un famoso economista che nessuno ha mai letto. La stanza si ammutolisce per soggezione e l'obiezione cade. L'autorità ha sostituito il ragionamento.",
+        "testo": "Schopenhauer nota che la maggior parte delle persone preferisce piegarsi a un nome celebre piuttosto che giudicare con la propria testa. È uno stratagemma comodo quando mancano prove dirette: per smontarlo basta riportare il discorso sulla questione concreta che avete davanti.",
+        "pratica": "Quando qualcuno cita un esperto per chiudere il discorso, chiedi come quel principio valga nel vostro caso."
       }
     ],
     "idLibreria": 24
@@ -209,12 +307,12 @@
         "titolo": "Carattere, emozione, logica",
         "testo": "La retorica classica individua tre leve: ethos (la credibilità di chi parla), pathos (le emozioni) e logos (gli argomenti). Una persuasione efficace le usa tutte e tre.",
         "storia": "Un manager illustra un taglio di budget leggendo quaranta minuti di tabelle fredde: tutti i conti tornano, eppure nessuno si muove. La settimana seguente presenta lo stesso piano raccontando prima la fatica del team, ricordando i traguardi già raggiunti insieme e poi mostrando tre cifre chiare. Questa volta la sala lo segue convinta.",
-        "pratica": "Prima di un discorso decisivo, verifica che contenga un motivo per fidarsi di te, una storia e una prova."
+        "pratica": "Prima di parlare, verifica di avere un motivo per fidarsi di te, una storia e una prova."
       },
       {
         "tema": "persuasione",
         "titolo": "L'obiettivo è una decisione",
-        "testo": "Litigare vuol dire voler vincere, argomentare vuol dire voler ottenere qualcosa. Prima di discutere chiediti cosa vuoi che l'altro pensi o faccia alla fine.",
+        "testo": "Litigare serve a dimostrare chi vince; argomentare serve a ottenere un risultato reale. Prima di rispondere a una provocazione, fermati un istante e chiarisci a te stesso cosa desideri che l'altro pensi, provi o faccia alla fine.",
         "storia": "A fine giornata scoppia l'ennesima discussione in coppia sul ritardo a cena: 'Non mi avvisi mai!' 'E tu sei sempre ansioso!'. Entrambi vogliono solo uscire vincitori, non trovare pace. Quando uno dei due si ferma e chiarisce cosa desidera — 'La prossima volta mi mandi un messaggio quando parti?' — la lite lascia spazio a un accordo.",
         "pratica": "Prima di iniziare una conversazione difficile, scrivi in una riga cosa vuoi ottenere alla fine."
       },
@@ -230,7 +328,7 @@
         "titolo": "Concedi per guadagnare",
         "testo": "Dare ragione all'altro su un punto ti rende più credibile e lo rende più disposto ad ascoltare. \"Hai ragione che costa di più, ed è per questo che…\"",
         "storia": "Un cliente obietta che il tuo servizio costa più del concorrente. Rispondere sulla difensiva ('No, non è vero, siamo in linea!') irrigidisce subito la conversazione. Dire invece 'Hai ragione, costa di più — ed è proprio quel margine a coprire l'assistenza diretta in giornata' abbassa le difese e ti rende onesto.",
-        "pratica": "Alla prossima obiezione, riconosci ciò che c'è di vero nella frase dell'altro prima di spiegare il tuo punto."
+        "pratica": "Alla prossima obiezione, riconosci ciò che è vero nella frase dell'altro prima di replicare."
       },
       {
         "tema": "persuasione",
@@ -242,9 +340,37 @@
       {
         "tema": "persuasione",
         "titolo": "Definisci tu i termini",
-        "testo": "Chi sceglie le parole controlla la discussione: \"investimento\" o \"spesa\", \"prudenza\" o \"paura\". Cambiare la definizione cambia spesso il giudizio.",
+        "testo": "Le cifre restano le stesse, ma cambiare etichetta ribalta subito il giudizio della stanza. Chi riesce a scegliere le parole giuste — \"investimento\" invece di \"spesa\", \"prudenza\" invece di \"paura\" — orienta la discussione prima ancora di portare nuove prove.",
         "storia": "Durante la revisione del budget annuale una direttrice chiama la formazione interna 'un costo da tagliare'. Il suo collega prende la parola e definisce la stessa voce 'l'investimento per non perdere le persone migliori'. La cifra non è cambiata di un euro, ma attorno al tavolo il clima si è capovolto in un istante.",
         "pratica": "Fai attenzione alle parole che scegli per descrivere una proposta e correggi subito le etichette fuorvianti."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "Il potere del momento giusto",
+        "storia": "Chiedere una settimana di ferie mentre il capo sta fissando un foglio di consegne in ritardo garantisce un no secco prima ancora di finire la frase. Presentare la stessa richiesta dopo una riunione riuscita e un problema risolto apre una porta tutta diversa. Le parole sono identiche, il momento no.",
+        "testo": "I greci chiamavano kairos l'arte di cogliere il momento perfetto per parlare. Una persuasione efficace non dipende solo da ciò che dici, ma da quando lo dici: se l'altro è distratto, stanco o sulla difensiva, anche l'argomento migliore cade nel vuoto.",
+        "pratica": "Se una richiesta è importante, aspetta il momento in cui l'altro ha attenzione e buon umore."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "Parti dalle credenze condivise",
+        "storia": "In una riunione condominiale accesa, un'inquilina non attacca chi si oppone alla caldaia nuova: apre dicendo 'Tutti qui teniamo al comfort dei nostri figli e non vogliamo buttare soldi in riparazioni continue'. Nessuno può contraddirla, perché ha usato proprio i valori dei suoi avversari. Da quella base comune nasce finalmente il dialogo.",
+        "testo": "In retorica il luogo comune non è una frase banale, ma una convinzione condivisa da cui l'altro parte già d'accordo. Iniziare da un terreno solido e familiare riduce le difese e ti permette di costruire il cambiamento senza costringere nessuno a rinnegare le proprie idee.",
+        "pratica": "Prima di proporre una novità, trova una convinzione che già condividi con chi ti ascolta."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "Mostra che vuoi il loro bene",
+        "storia": "Un consulente finanziario potrebbe spingere un cliente a sottoscrivere subito un fondo costoso pur di raggiungere il premio mensile. Invece gli consiglia prima di estinguere il debito più caro sulla carta di credito, anche se questo gli toglie la provvigione immediata. Da quel giorno il cliente non si fiderà più di nessun altro.",
+        "testo": "Per Heinrichs il pilastro più trascurato della credibilità è la benevolenza, il segno visibile che metti l'interesse di chi ascolta davanti al tuo. Quando le persone percepiscono che cerchi davvero il loro vantaggio, ascoltano i tuoi argomenti con una fiducia completamente diversa.",
+        "pratica": "Nelle decisioni delicate, mostra anche il caso in cui non conviene scegliere ciò che offri tu."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "Lascia che l'altro chiuda il cerchio",
+        "storia": "Invece di rimproverare il figlio adolescente dicendogli 'Non usi mai la testa, dovevi studiare', un padre gli ricorda soltanto ciò che il ragazzo ama: 'Vuoi passare il weekend al torneo, giusto? E sai che serve la sufficienza in matematica'. Non aggiunge la morale. Il figlio si ferma e apre il quaderno da solo.",
+        "testo": "L'entimema è un ragionamento che lascia inespresso l'ultimo passaggio, invitando chi ascolta a completarlo da sé. Quando è la persona stessa a tirare la conclusione partendo da ciò che crede già vero, l'idea le appartiene davvero e resiste molto meglio ai ripensamenti.",
+        "pratica": "Invece di dettare la conclusione finale, esponi due premesse chiare e lascia che sia l'altro a unirle."
       }
     ],
     "idLibreria": 25
@@ -266,35 +392,42 @@
         "titolo": "Chi controlla la cornice",
         "testo": "Ogni incontro ha una cornice, cioè un modo di leggere la situazione (chi ha potere, cosa conta). Quando due cornici si scontrano, ne vince una sola. Vincere la cornice viene prima di presentare l'idea.",
         "storia": "In una trattativa cruciale, un importante investitore continua a guardare le notifiche sul telefono e avverte Klaff che gli concede solo pochi minuti. Se Klaff avesse iniziato a correre, avrebbe accettato una cornice da subalterno. Invece chiude il raccoglitore con calma: 'Se oggi è distratto, ci rivediamo quando potrà dedicare la giusta attenzione'.",
-        "pratica": "Se un incontro parte in modo irrispettoso o frettoloso, rimanda con calma invece di subire la cornice altrui."
+        "pratica": "Se un incontro parte in modo frettoloso o irrispettoso, rimanda con calma invece di adattarti."
       },
       {
         "tema": "vendita",
         "titolo": "Sei tu il premio",
         "testo": "Se ti comporti come chi ha bisogno dell'accordo, perdi valore. Comportarti come qualcuno che sceglie con chi lavorare ribalta il rapporto: è il cliente a dover meritare.",
         "storia": "Due consulenti rispondono alla richiesta di una grande azienda. Il primo dice ansioso: 'Mi adatto a tutto, orari e tariffa, pur di lavorare con voi', perdendo subito prestigio. La seconda risponde serena: 'Seguiamo solo pochi progetti a stagione: parliamo dei vostri obiettivi e capiamo se siamo adatti l'uno all'altro'. L'azienda la sceglie in giornata.",
-        "pratica": "Durante una selezione o un preventivo, valuta anche tu se il cliente o il ruolo fanno davvero al caso tuo."
+        "pratica": "In un colloquio o un preventivo, valuta anche tu se il progetto fa davvero al caso tuo."
       },
       {
         "tema": "vendita",
         "titolo": "L'attenzione dura poco",
-        "testo": "Klaff consiglia presentazioni brevi, circa 20 minuti. Oltre, l'attenzione cala. Meglio fermarsi quando l'interesse è alto che spiegare tutto.",
+        "testo": "Anche di fronte al miglior pubblico, l'attenzione regge poco più di venti minuti: oltre quella soglia la fatica prende il sopravvento. Chiudere quando la sala è ancora viva e incuriosita vale molto più che svuotare ogni dettaglio dell'ultima slide.",
         "storia": "A venti minuti dall'inizio della presentazione i decisori annuiscono, fanno domande vive e sembrano pronti al passo successivo. Preso dall'entusiasmo, il relatore tira fuori altre trenta slide per 'spiegare proprio ogni dettaglio'. All'uscita l'energia si è spenta e la frase finale che si ricordano è solo che l'incontro è stato lungo.",
         "pratica": "Imposta un timer a venti minuti per presentare la parte centrale e lascia il resto alle domande."
       },
       {
         "tema": "vendita",
         "titolo": "Crea curiosità",
-        "testo": "Una piccola storia con tensione e una decisione aperta tiene alta l'attenzione molto più di un elenco di caratteristiche. La curiosità tiene sveglio chi ascolta.",
+        "testo": "Un elenco di caratteristiche spegne in fretta la sala; un racconto aperto con una tensione reale accende subito il bisogno di sapere come finisce. Finché l'ascoltatore cerca una risposta, resta presente e smette di guardare altrove.",
         "storia": "Un relatore apre con la solita formula: 'Siamo un'azienda leader con tre divisioni integrate'. La sala si spegne in cinque secondi. Il relatore successivo inizia così: 'Martedì abbiamo perso il nostro cliente storico in dieci minuti, ed è stata la svolta migliore dell'anno'. In un attimo non c'è più nessuno che controlla il telefono.",
         "pratica": "Apri la tua prossima presentazione con una domanda o un piccolo episodio in sospeso invece della biografia."
       },
       {
         "tema": "vendita",
         "titolo": "Attenzione al bisogno di approvazione",
-        "testo": "Cercare segni di approvazione (\"ha senso?\", \"le piace?\") comunica debolezza. Presenta con sicurezza e lascia all'altro il tempo di decidere.",
+        "testo": "Chiedere continue conferme — \"ha senso?\", \"le piace?\" — rivela insicurezza e spinge l'altro a dubitare del tuo valore. Esporre la proposta con voce calma e sostenere qualche secondo di silenzio comunica sicurezza e lascia al cliente spazio per decidere.",
         "storia": "Al termine di ogni slide un venditore nervoso cerca lo sguardo del cliente e ripete: 'Tutto chiaro? Vi piace? Ha senso secondo voi?'. Più chiede conferme, più trasmette insicurezza sul proprio lavoro. Una collega espone invece il prezzo con voce ferma, chiude la frase e regge due secondi di silenzio: è il cliente a rompere l'attesa.",
         "pratica": "Dopo aver espresso una proposta o una tariffa, taci per qualche secondo senza cercare approvazione."
+      },
+      {
+        "tema": "vendita",
+        "titolo": "Sottraiti alla trappola dei dettagli",
+        "storia": "Nel bel mezzo di una presentazione brillante, un dirigente ti interrompe fissando la nota di un foglio Excel: vuole verificare al centesimo una stima minore sul terzo anno. Se accetti la sfida e ti immergi nei numeri, la sala perde slancio e tu diventi un tecnico sotto esame. Klaff risponde breve e torna subito alla visione d'insieme.",
+        "testo": "Chi controlla la cornice dell'analista usa domande tecniche troppo presto per spegnere l'entusiasmo e toglierti autorevolezza. Durante il pitch conviene soddisfare i dati essenziali con un cenno rapido e riportare subito il discorso alla storia che conta davvero.",
+        "pratica": "Se ti interrompono con dettagli minori, offri una risposta breve e rimanda il foglio tecnico a fine incontro."
       }
     ],
     "idLibreria": 26
@@ -321,7 +454,7 @@
       {
         "tema": "marketing",
         "titolo": "Persone come noi",
-        "testo": "\"Le persone come noi fanno cose come questa.\" Scegliamo molto per appartenenza: compriamo ciò che comprano quelli a cui vogliamo assomigliare.",
+        "testo": "Godin riassume così la forza dell'appartenenza: \"Le persone come noi fanno cose come questa\". Molte scelte non nascono dal calcolo tecnico, ma dal desiderio di riconoscerci in un gruppo e condividere i suoi simboli, gusti e valori.",
         "storia": "Sabato mattina due amici si preparano per un'uscita in montagna. Uno indossa scarpe da corsa famose viste in ogni spot televisivo; l'altro sceglie un marchio tecnico poco noto, quasi sempre infangato, usato dai veterani del rifugio. Nessuno li ha costretti: stanno semplicemente dicendo, con un acquisto, a quale comunità sentono di appartenere.",
         "pratica": "Chiediti quale comunità ammira il tuo destinatario e parla usando i codici che riconosce come suoi."
       },
@@ -345,6 +478,27 @@
         "testo": "Si diventa credibili mantenendo le promesse più e più volte, nel tempo. Un messaggio ripetuto con coerenza vale più di una campagna brillante una volta sola.",
         "storia": "Un ristorante apre con una serata inaugurale strepitosa e recensioni entusiaste ovunque, poi nel giro di un mese inizia a servire piatti frettolosi: la sala si svuota. All'angolo una trattoria modesta porta in tavola pane caldo e accoglienza identica ogni sera da anni. Non fa pubblicità, eppure ha sempre la fila fuori.",
         "pratica": "Scegli una piccola promessa concreta e mantienila sempre, ogni volta che interagisci con gli altri."
+      },
+      {
+        "tema": "marketing",
+        "titolo": "Il privilegio del permesso",
+        "storia": "Una palestra bombarda di chiamate a freddo centinaia di sconosciuti a cena, ricevendo solo risposte brusche e numeri bloccati. Un piccolo studio vicino offre invece una guida gratuita sulla postura a chi sceglie di iscriversi alla newsletter. Quando invia un invito ai corsi, scrive a persone che aspettavano davvero una sua parola.",
+        "testo": "Il marketing di permesso trasforma l'attenzione in un privilegio da guadagnare, non in un diritto da strappare con interruzioni rumorose. Un messaggio atteso, personale e utile per chi lo riceve costruisce nel tempo un rapporto che nessuna pubblicità invadente può comprare.",
+        "pratica": "Chiedi sempre il consenso esplicito prima di inviare proposte e manda solo ciò che vale il tempo altrui."
+      },
+      {
+        "tema": "marketing",
+        "titolo": "Inizia dagli innovatori",
+        "storia": "Quando arrivano i primi lettori digitali di libri, molti appassionati tradizionali giurano che non abbandoneranno mai la carta. Le aziende intelligenti non sprecano budget a litigare con gli scettici: parlano invece a chi viaggia spesso e desidera portare dieci romanzi in zaino. Solo dopo il loro entusiasmo anche gli altri iniziano a provare.",
+        "testo": "Le novità si diffondono partendo dai curiosi che cercano soluzioni nuove, non dalla maggioranza cauta che vuole conferme. Concentrati su chi è pronto ad adottare la tua idea oggi: se li conquisti davvero, il passaparola ti aiuterà a raggiungere tutto il resto del pubblico.",
+        "pratica": "Smetti di convincere chi ti dice sempre no e dedica energia alle poche persone davvero curiose di provare."
+      },
+      {
+        "tema": "marketing",
+        "titolo": "Il prezzo racconta una storia",
+        "storia": "Un artigiano del cuoio prova a vendere le sue borse cucite a mano a un prezzo stracciato per attirare più clienti, ma riceve solo sospetti sulla qualità della pelle. Quando alza la tariffa in linea con la cura reale del lavoro, cambiano clienti e commenti. Il cartellino parla prima ancora della descrizione.",
+        "testo": "Il prezzo non è soltanto un calcolo di costi e margini: è uno degli indizi più forti sulla tua identità e su chi vuoi servire. Un prezzo basso racconta risparmio e velocità; uno alto promette cura, esclusività o fiducia, aiutando le persone giuste a riconoscerti.",
+        "pratica": "Verifica che il prezzo che chiedi rispecchi davvero il valore e l'immagine che vuoi trasmettere."
       }
     ],
     "idLibreria": 27
@@ -359,21 +513,21 @@
         "titolo": "Vendiamo tutti, ogni giorno",
         "testo": "Anche chi non fa il venditore passa molto tempo a convincere gli altri: un'idea al capo, un progetto a un collega, una regola ai figli. Saper persuadere è una competenza di tutti.",
         "storia": "Quando Daniel Pink chiese a migliaia di lavoratori in settori diversi come passassero la giornata, emerse una sorpresa: anche chi non aveva un ruolo commerciale dedicava gran parte del tempo a convincere gli altri. L'insegnante che accende l'interesse di una classe distratta o il medico che guida una dieta stanno persuadendo ogni mattina.",
-        "pratica": "Riconosci una situazione di oggi in cui dovrai convincere qualcuno e preparala con la stessa cura di un incontro importante."
+        "pratica": "Individua una situazione di oggi in cui dovrai convincere qualcuno e preparala con cura."
       },
       {
         "tema": "vendita",
         "titolo": "Sintonia",
         "testo": "Mettersi nei panni dell'altro, capire i suoi interessi e adattarsi un po' al suo modo di parlare. Chi ha meno potere nella situazione spesso lo fa meglio, perché è costretto a osservare.",
         "storia": "In un noto esperimento, ai partecipanti fu chiesto di disegnarsi in fretta una 'E' sulla fronte. Chi si sentiva in una posizione di potere la tracciava dritta per se stesso, illeggibile da fuori. Chi invece si sentiva con meno potere tendeva a disegnarla al contrario, così che chi stava di fronte potesse leggerla senza fatica.",
-        "pratica": "Prima di rispondere a qualcuno, prova per un minuto a riformulare la situazione dal suo punto di vista."
+        "pratica": "Prima di ribattere, prova a riformulare per un istante la situazione dal punto di vista dell'altro."
       },
       {
         "tema": "vendita",
         "titolo": "Gli ambiversi vendono meglio",
         "testo": "Non sono gli estroversi puri a vendere di più, ma chi sta nel mezzo: sa parlare e sa ascoltare. Troppa insistenza allontana, troppo silenzio non convince.",
         "storia": "Lo psicologo Adam Grant analizzò i risultati di un grande gruppo di venditori telefonici, aspettandosi di trovare i più estroversi in cima alla classifica. A sorpresa, a vendere di più erano gli ambiversi, cioè le persone nel mezzo. Sapevano proporre con energia, ma soprattutto sapevano fermarsi ad ascoltare invece di travolgere il cliente.",
-        "pratica": "Nella prossima trattativa o colloquio, bilancia le parole: dopo ogni proposta fai una domanda e ascolta fino in fondo."
+        "pratica": "Nella prossima trattativa, dopo ogni proposta fai una domanda e ascolta fino in fondo."
       },
       {
         "tema": "vendita",
@@ -394,7 +548,28 @@
         "titolo": "Servire, non manipolare",
         "testo": "Prima di convincere qualcuno chiediti: se accetta, la sua vita migliorerà? Quando la vendita finisce, il mondo è meglio di prima? Se la risposta è no, stai manipolando.",
         "storia": "Due meccanici guardano la stessa auto che fa un rumore sospetto. Il primo spinge per sostituire l'intero impianto, guadagnando di più ma lasciando il cliente pieno di dubbi. Il secondo stringe un bullone allentato, fa spendere poco e spiega cosa tenere d'occhio. Quel cliente torna da lui per anni e gli manda tre amici.",
-        "pratica": "Prima di spingere una proposta, chiediti sinceramente se la consiglieresti allo stesso modo anche a un caro amico."
+        "pratica": "Prima di spingere una proposta, chiediti se la consiglieresti identica a un caro amico."
+      },
+      {
+        "tema": "vendita",
+        "titolo": "Il pitch in forma di domanda",
+        "storia": "Durante un confronto elettorale decisivo, Ronald Reagan evitò di leggere un lungo elenco di risultati economici. Guardò il pubblico negli occhi e fece una sola domanda secca: 'State meglio oggi rispetto a quattro anni fa?'. In un istante ogni spettatore smise di ascoltare uno slogan e iniziò a cercare la risposta dentro la propria vita.",
+        "testo": "Una frase affermativa si può contestare facilmente; una domanda ben posta costringe l'altro a rispondere con le proprie ragioni. Funziona soprattutto quando i tuoi argomenti sono solidi, perché chi arriva da solo alla conclusione ne resta convinto molto più a lungo.",
+        "pratica": "Se hai buone prove dalla tua parte, trasforma la tua tesi principale in una domanda diretta."
+      },
+      {
+        "tema": "vendita",
+        "titolo": "Improvvisa con il \"sì, e...\"",
+        "storia": "In una riunione creativa un collega propone un'idea insolita per il lancio, ma un altro lo frena subito: 'Sì, ma non abbiamo tempo né budget'. Il silenzio cala e nessuno propone più niente. Chi conosce le regole del teatro d'improvvisazione ribalta il clima con 'Sì, e potremmo partire con una versione ridotta da testare lunedì'.",
+        "testo": "Le conversazioni di vendita e persuasione non seguono mai un copione rigido. Sostituire il solito \"sì, ma...\" con \"sì, e...\" accetta l'offerta dell'altro come punto di partenza, mantiene aperta l'energia della stanza e aiuta a costruire insieme la soluzione.",
+        "pratica": "Per un giorno intero, quando qualcuno propone un'idea, vieta il \"sì, ma\" e prova il \"sì, e\"."
+      },
+      {
+        "tema": "vendita",
+        "titolo": "Offri una via d'uscita chiara",
+        "storia": "In un celebre esperimento universitario sulla vaccinazione contro il tetano, un gruppo ricevette opuscoli spaventosi sui rischi della malattia, ma quasi nessuno andò in clinica. Un secondo gruppo ricevette in più una semplice mappa del campus e gli orari precisi del servizio: la partecipazione salì di netto.",
+        "testo": "La chiarezza non serve solo a spaventare o motivare: serve soprattutto a spianare il passo immediato. Quando aiuti qualcuno a capire con precisione dove andare, a che ora e quale piccola mossa fare subito, togli l'attrito che blocca l'intenzione migliore.",
+        "pratica": "Dopo aver convinto qualcuno a cambiare, indica sempre un singolo primo passo con luogo e data."
       }
     ],
     "idLibreria": 28
@@ -414,7 +589,7 @@
       {
         "tema": "marketing",
         "titolo": "Se confondi, perdi",
-        "testo": "Il cervello cerca di risparmiare energia: se un messaggio è complicato, lo ignora. Meglio un messaggio chiaro e semplice di uno brillante e confuso.",
+        "testo": "Il cervello cerca sempre di risparmiare energia e scarta d'istinto tutto ciò che richiede troppo sforzo per essere capito. Un messaggio semplice e concreto batte ogni formula brillante ma opaca: la chiarezza trattiene l'attenzione, la confusione la uccide.",
         "storia": "Apri due siti web per organizzare il trasloco. Il primo ti accoglie con: 'Attiviamo sinergie integrate per accompagnare la tua transizione spaziale': in cinque secondi chiudi la scheda. Il secondo dice: 'Imballiamo, trasportiamo e rimontiamo casa tua in un giorno senza graffi'. Sai subito cosa offre e resti a leggere.",
         "pratica": "Mostra il tuo messaggio a un amico estraneo al settore: se esita a spiegarti cosa fai, semplificalo."
       },
@@ -428,7 +603,7 @@
       {
         "tema": "marketing",
         "titolo": "La guida ha empatia e autorità",
-        "testo": "Per fidarsi della guida, il cliente deve sentire che lo capisci (\"so com'è frustrante…\") e che sai cosa fare (esperienza, risultati, testimonianze).",
+        "testo": "Una guida convincente non si presenta mai solo con i propri titoli: sa unire empatia e autorità. Mostrare che comprendi la frustrazione altrui apre la porta alla fiducia; condividere la tua esperienza dimostra che sai davvero accompagnarlo fuori dal problema.",
         "storia": "Una coppia esausta incontra una consulente del sonno per il neonato. Un esperto freddo attacca subito con tabelle e regole rigide: mostra competenza, ma non rassicura nessuno. Una buona guida inizia dicendo: 'So quanto sfianchi svegliarsi quattro volte a notte', e solo poi aggiunge: 'Abbiamo accompagnato tante famiglie a tornare a dormire serene'.",
         "pratica": "Quando offri aiuto, apri riconoscendo la difficoltà vissuta dall'altro e poi mostra come sai risolverla."
       },
@@ -442,9 +617,16 @@
       {
         "tema": "marketing",
         "titolo": "Mostra la posta in gioco",
-        "testo": "Racconta sia cosa succede se il cliente agisce (il successo) sia cosa rischia se non fa niente. Senza qualcosa in gioco la storia non interessa.",
+        "testo": "Nessuna storia regge senza conseguenze reali: occorre mostrare cosa si guadagna agendo e cosa si rischia restando fermi. Un messaggio che evita di ricordare il prezzo dell'inazione risulta gradevole ma piatto, incapace di spingere qualcuno a decidere.",
         "storia": "Un servizio di archiviazione sul cloud scrive: 'Backup automatico veloce e sicuro', ma la frase scivola via senza lasciare traccia. Cambia tono quando precisa la posta in gioco: 'Non perdere anni di foto di famiglia o mesi di lavoro se il computer si rompe all'improvviso'. Solo vedendo cosa rischia, la persona smette di rimandare.",
         "pratica": "Accanto al vantaggio della tua proposta, ricorda con onestà cosa costa continuare a rimandare."
+      },
+      {
+        "tema": "marketing",
+        "titolo": "Il test dei cinque secondi",
+        "storia": "Donald Miller chiede spesso agli imprenditori di immaginare un uomo delle caverne che apre il loro sito web per cinque secondi scarsi. Se in quel lampo non riesce a capire cosa vendono, in che modo gli migliora la vita e quale pulsante premere per comprarlo, chiude e va via. Le foto spettacolari non lo trattengono.",
+        "testo": "Nessun cliente dovrebbe faticare per decifrare la tua proposta di valore. Superare il test dei cinque secondi significa rispondere a colpo d'occhio a tre sole domande — cosa offri, come aiuti chi arriva e cosa fare ora — usando parole essenziali nella prima schermata.",
+        "pratica": "Fai guardare la tua presentazione o il tuo sito per cinque secondi e chiedi cosa abbia capito."
       }
     ],
     "idLibreria": 29
@@ -471,7 +653,7 @@
       {
         "tema": "persuasione",
         "titolo": "Il peso di ciò che si ha già",
-        "testo": "Siamo legati a quello che facciamo già, anche se non funziona. Mostrare il costo di restare fermi rende il cambiamento meno spaventoso del non cambiare.",
+        "testo": "Le persone danno più valore a ciò che possiedono o conoscono già, anche quando funziona male. Per sbloccare il cambiamento non basta elogiare il nuovo: conviene mostrare con chiarezza quanto costa davvero continuare a restare fermi.",
         "storia": "Una piccola impresa usa da anni un programma lento che obbliga a ricopiare dati a mano, eppure rifiuta di cambiarlo perché 'ci siamo abituati e sappiamo dove mettere le mani'. Quando il consulente somma sulla lavagna tutte le ore sprecate ogni mese, restare fermi smette di sembrare la scelta sicura e diventa l'opzione più costosa.",
         "pratica": "Metti nero su bianco quanto tempo, soldi o energie si perdono ogni mese a lasciare tutto com'è."
       },
@@ -485,16 +667,30 @@
       {
         "tema": "persuasione",
         "titolo": "Incertezza: fai provare",
-        "testo": "Le persone rimandano ciò che non conoscono. Una prova gratuita, un piccolo esperimento o una garanzia abbassano il rischio percepito e sbloccano la decisione.",
+        "testo": "Ciò che non conosciamo ci appare rischioso, così rimandiamo anche scelte utili. Una prova gratuita, un piccolo test reversibile o una garanzia trasparente abbattono il timore di sbagliare e trasformano un'esitazione lunga in un primo passo concreto.",
         "storia": "All'inizio del commercio online quasi nessuno voleva comprare scarpe senza averle prima provate in negozio: il timore di sbagliare taglia bloccava ogni ordine. Aziende come Zappos azzerarono quella paura offrendo spedizione e reso gratuiti. La possibilità di provare senza rischi sciolse la diffidenza e cambiò le abitudini.",
         "pratica": "Riduci il rischio di chi esita offrendo una piccola prova, un campione o un test senza impegno."
       },
       {
         "tema": "persuasione",
         "titolo": "Prove da più fonti",
-        "testo": "Per i cambiamenti grandi una sola voce non basta. Sentirlo da più persone diverse, in tempi vicini, rende il messaggio credibile e fa cambiare idea.",
+        "testo": "Di fronte a un cambiamento importante, una sola voce — soprattutto se interessata — raramente basta. Sentire la stessa idea confermata da persone diverse e indipendenti, in momenti ravvicinati, dà peso al messaggio e rende molto più facile fidarsi.",
         "storia": "Quando un responsabile elogia da solo un nuovo metodo di lavoro, il gruppo tende a liquidarlo come 'la sua solita mania'. Ma quando nella stessa settimana la stessa idea arriva anche da un collega stimato, da un cliente soddisfatto e da un amico di settore, il messaggio cambia peso e le resistenze si sciolgono.",
         "pratica": "Per sostenere una proposta importante, fai emergere esperienze e voci diverse invece di ripeterla solo tu."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "Punta al centro convincibile",
+        "storia": "Chi guida una campagna elettorale sa bene che bussare alla porta dei rivali più accaniti brucia solo tempo prezioso, mentre parlare ai fedelissimi non sposta il risultato finale. La vera differenza si fa bussando agli indecisi che si trovano a metà strada, ancora disposti ad ascoltare prima di scegliere.",
+        "testo": "Non tutte le persone oppongono la stessa resistenza al cambiamento. Prima di impegnare energie a convincere gli irriducibili, conviene individuare chi si trova nella fascia centrale: un piccolo sforzo su chi è già vicino a muoversi produce risultati enormemente maggiori.",
+        "pratica": "In un progetto di gruppo, coinvolgi prima gli indecisi invece di logorarti con gli irriducibili."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "Fai emergere il divario interiore",
+        "storia": "Quando un medico ordina a un paziente di smettere di fumare elencando malattie e pericoli, spesso riceve soltanto scuse difensive. Un approccio più efficace rovescia le domande: 'Cosa conta di più per te nei prossimi anni? E come si concilia questo con le sigarette?'. Di fronte a quella distanza, è il paziente a trovare il motivo per cambiare.",
+        "testo": "Nessuno ama ricevere prediche esterne, ma quasi tutti soffrono nel vedere una contraddizione tra ciò in cui credono e ciò che fanno. Aiutare una persona a scoprire quel divario da sola spegne le difese e accende una spinta al cambiamento molto più duratura.",
+        "pratica": "Invece di fare prediche, chiedi all'altro quale valore conta di più e se guida davvero le sue scelte."
       }
     ],
     "idLibreria": 30

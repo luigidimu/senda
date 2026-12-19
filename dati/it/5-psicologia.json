@@ -7,44 +7,100 @@
       {
         "tema": "mente",
         "titolo": "Sistema 1 e Sistema 2",
-        "testo": "Il Sistema 1 pensa in modo veloce, automatico e intuitivo; il Sistema 2 è lento, faticoso e ragionato. Usiamo quasi sempre il primo, che funziona bene ma cade in errori prevedibili.",
+        "testo": "La mente lavora su due marce: il Sistema 1 è rapido, automatico e intuitivo; il Sistema 2 è lento, faticoso e analitico. Per risparmiare energie ci affidiamo quasi sempre al primo, che sbaglia in modi prevedibili.",
         "storia": "Nell'indovinello di Kahneman, una mazza e una pallina costano 1,10 € e la mazza costa 1 € più della pallina. Al volo il Sistema 1 urla «10 centesimi». Solo se rallenti e attivi il Sistema 2 vedi che il conto torna con 5 centesimi per la pallina e 1,05 € per la mazza.",
         "pratica": "Quando una risposta ti sembra ovvia subito, fermati dieci secondi e verificala con un rapido calcolo."
       },
       {
         "tema": "mente",
         "titolo": "Quello che vedi è tutto quello che c'è",
-        "testo": "La mente costruisce una storia coerente con le poche informazioni che ha e non si chiede cosa manca. Per questo ci sentiamo sicuri anche quando sappiamo pochissimo.",
+        "testo": "Il nostro cervello cuce subito una storia coerente con i pochi indizi disponibili e ignora ciò che resta fuori campo. È così che nascono giudizi affrettati accompagnati da una falsa sensazione di certezza.",
         "storia": "Nel libro Kahneman chiede: «Lucia sarà una brava direttrice? È intelligente e determinata». Quasi tutti rispondono subito di sì, sedotti da quei due aggettivi. Nessuno chiede cosa manchi all'appello, per esempio se Lucia sia onesta, capace di ascoltare o addirittura crudele.",
         "pratica": "Prima di giudicare una persona o una proposta, scrivi quale informazione decisiva potrebbe ancora mancare."
       },
       {
         "tema": "decisioni",
         "titolo": "L'ancoraggio",
-        "testo": "Un numero visto prima, anche casuale, influenza le stime successive. Se un prezzo parte da 1.000 €, 700 sembrano un affare, anche se il valore vero è 400.",
+        "testo": "Qualunque numero visto in partenza, anche del tutto casuale, diventa il riferimento con cui pesiamo ogni stima successiva. Riconoscere questa ancora mentale aiuta a non farsi trascinare dal primo prezzo offerto.",
         "storia": "In un celebre esperimento, Kahneman e Tversky fecero girare una ruota truccata che si fermava solo sul 10 o sul 65. Subito dopo chiesero la percentuale di Paesi ONU africani. Pur sapendo che la ruota era casuale, chi aveva visto il 65 diede stime molto più alte di chi aveva visto il 10.",
         "pratica": "Prima di guardare il prezzo iniziale in una trattativa, annota quanto vale davvero quel bene."
       },
       {
         "tema": "soldi",
         "titolo": "Le perdite pesano di più",
-        "testo": "Perdere 100 € ci fa soffrire più di quanto ci faccia piacere guadagnarne 100: secondo le ricerche, circa il doppio. Questo ci rende prudenti nelle scelte e restii a chiudere una posizione in perdita.",
+        "testo": "Una perdita fa più male di quanto un guadagno equivalente faccia piacere: nelle ricerche di Kahneman, circa il doppio. Questa asimmetria spiega perché difendiamo lo status quo e tardiamo a tagliare scelte che non funzionano.",
         "storia": "Prova il test di Kahneman: accetteresti il lancio di una moneta in cui perdi 100 € con croce e vinci 150 € con testa? Anche se sulla carta conviene, moltissimi rifiutano. Il fastidio di perdere frena il cervello finché il guadagno possibile non si avvicina al doppio.",
         "pratica": "Esiti a chiudere una posizione in perdita? Chiediti se oggi la ricompreresti allo stesso prezzo."
       },
       {
         "tema": "lavoro",
         "titolo": "La fallacia della pianificazione",
-        "testo": "Sottovalutiamo quasi sempre tempi e costi dei nostri progetti, perché immaginiamo lo scenario migliore. Rimedio: guarda quanto ci hanno messo progetti simili, non solo il tuo piano.",
+        "testo": "Quando stimiamo tempi e costi di un progetto guardiamo quasi sempre al nostro scenario ideale, sottovalutando gli imprevisti. Il rimedio più solido è la visione esterna: controllare quanto ci hanno messo progetti simili.",
         "storia": "Coordinando una squadra per scrivere un manuale scolastico sulle decisioni, Kahneman chiese quanto ci sarebbe voluto. Tutti stimarono un paio d'anni. Un collega esperto spiegò però che team simili mollavano a metà o impiegavano sette-dieci anni; il manuale ne richiese otto.",
         "pratica": "Prima di fissare una scadenza, chiedi a chi ha già chiuso un progetto simile quanto è durato."
       },
       {
         "tema": "mente",
         "titolo": "Il sé che ricorda",
-        "testo": "Ricordiamo un'esperienza soprattutto per il momento più intenso e per come finisce, non per la durata. Un finale piacevole può migliorare il ricordo di tutta l'esperienza.",
+        "testo": "Non giudichiamo un'esperienza dalla media di ogni minuto vissuto, ma soprattutto dal suo picco più intenso e dal finale. Ecco perché un'uscita curata o un epilogo sereno cambiano il ricordo di tutto il percorso.",
         "storia": "In uno studio sulla colonscopia citato da Kahneman, alcuni pazienti fecero un esame più lungo, ma con due minuti finali di fastidio lieve. Sorprendentemente, chi aveva subito la prova più lunga la ricordava come meno dolorosa. La memoria non somma i minuti: fotografa il picco e il finale.",
         "pratica": "Chiudi ogni riunione o giornata intensa dedicando gli ultimi minuti a un gesto chiaro e disteso."
+      },
+      {
+        "tema": "mente",
+        "titolo": "L'euristica della disponibilità",
+        "storia": "Kahneman chiede spesso alle coppie che vivono insieme quale percentuale dei lavori domestici svolge ciascuno. Puntualmente la somma supera di gran lunga il cento per cento. Non è malafede: ciascuno ricorda con nitidezza la propria spazzatura buttata ieri e nota molto meno i gesti silenziosi dell'altro.",
+        "testo": "Stimiamo la frequenza di un evento da quanto facilmente ci tornano in mente esempi vividi. Le notizie drammatiche o i nostri sforzi recenti distorcono la percezione reale, facendoci sovrastimare ciò che salta di più all'occhio.",
+        "pratica": "Prima di giudicare quanto è probabile un rischio, controlla i dati reali invece dei titoli recenti."
+      },
+      {
+        "tema": "mente",
+        "titolo": "La storia di Linda e la probabilità",
+        "storia": "Nel celebre test di Kahneman e Tversky, Linda è brillante, laureata in filosofia e molto attenta alla giustizia sociale. Quasi tutti ritengono più probabile che sia «impiegata di banca e attivista femminista» invece che soltanto «impiegata di banca». La storia suona così coerente da battere la logica elementare.",
+        "testo": "Un racconto ricco di dettagli plausibili sembra sempre più probabile di una descrizione generica, anche quando è logicamente impossibile. Il Sistema 1 confonde la coerenza narrativa con la probabilità matematica, cadendo nella fallacia della congiunzione.",
+        "pratica": "Quando una teoria ti convince per i suoi dettagli vividi, chiediti se un'ipotesi più semplice basta."
+      },
+      {
+        "tema": "mente",
+        "titolo": "La regressione verso la media",
+        "storia": "Addestrando i piloti israeliani, Kahneman sentì un istruttore giurare che lodare un atterraggio perfetto portava male, perché il tentativo dopo peggiorava sempre. Al contrario, gridare dopo uno scarso portava miglioramenti. In realtà entrambi i piloti stavano semplicemente tornando verso il proprio livello medio abituale.",
+        "testo": "Dopo una prestazione eccezionale o disastrosa, il risultato successivo tende naturalmente a riavvicinarsi alla media per puro caso. Dimenticando questa legge statistica, inventiamo cause inesistenti e finiamo per premiare i rimproveri più degli incoraggiamenti.",
+        "pratica": "Dopo un picco improvviso o un crollo isolato, osserva tre risultati di fila prima di cambiare metodo."
+      },
+      {
+        "tema": "mente",
+        "titolo": "L'effetto alone",
+        "storia": "Correggendo gli esami dei suoi studenti, Kahneman notò che leggere tutti i temi dello stesso ragazzo alterava il suo voto: un primo buon paragrafo migliorava il giudizio anche sugli errori finali. Iniziò a valutare domanda per domanda, scoprendo di diventare molto più equo e coerente.",
+        "testo": "Una prima impressione forte colora l'intera valutazione di una persona, di un prodotto o di una squadra. L'effetto alone semplifica il compito del Sistema 1, ma nasconde difetti concreti e amplifica sia le simpatie sia le antipatie.",
+        "pratica": "Quando valuti candidati o idee, giudica un solo criterio alla volta prima di fare la somma."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Come è incorniciata una scelta",
+        "storia": "Nel libro Kahneman mostra due medici che comunicano lo stesso esito di un intervento rischioso. Il primo dice: «A un mese dall'operazione, novanta pazienti su cento sono ancora vivi». Il secondo avverte: «Dieci su cento muoiono». I numeri coincidono, ma quasi tutti scelgono di farsi operare solo dal primo.",
+        "testo": "Il modo in cui una scelta viene formulata guida l'emozione prima che intervenga la ragione. Guardare una proposta come guadagno o come perdita può capovolgere le nostre preferenze, anche quando i fatti oggettivi restano identici.",
+        "pratica": "Davanti a una decisione delicata, riscrivi i dati sia in termini di guadagno sia di perdita."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Pensare in senso ampio",
+        "storia": "Se un collega rifiuta una singola scommessa in cui perde cento euro o ne vince duecento, sembra prudente. Se però rifiuta di ripeterla cento volte di fila, sta rinunciando a un guadagno quasi certo. Guardare ogni rischio isolato inganna anche chi ragiona con attenzione.",
+        "testo": "Affrontare una scelta per volta fa sembrare ogni piccolo rischio intollerabile. Allargare l'inquadratura e valutare l'insieme di decisioni simili riduce l'avversione alle perdite e aiuta a cogliere opportunità vantaggiose nel lungo periodo.",
+        "pratica": "Controlla investimenti e progetti sul lungo periodo invece di reagire ogni giorno alle singole oscillazioni."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Il premortem per vedere i rischi",
+        "storia": "Prima di varare un piano aziendale, tutti al tavolo sorridono e annuiscono per non guastare l'atmosfera. Kahneman consiglia allora l'esercizio di Gary Klein: immaginare di essere avanti di un anno e scoprire che il progetto è miseramente fallito. In pochi minuti affiorano dubbi che nessuno osava dire.",
+        "testo": "Il premortem legittima il dissenso quando tutti sono ancora innamorati dell'idea. Cambiare prospettiva e cercare le cause di un ipotetico disastro spezza l'ottimismo di gruppo e svela punti deboli che resterebbero nascosti.",
+        "pratica": "Prima di avviare un piano importante, scrivi per cinque minuti tre motivi concreti per cui fallirebbe."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Quando l'intuizione è affidabile",
+        "storia": "Durante un incendio in una casa, un comandante esperto ordinò di uscire di colpo senza sapere perché: un attimo dopo il pavimento crollò. Kahneman studiò casi come questo scoprendo che quell'istinto non era magia, ma riconoscimento silenzioso di segnali reali come calore anomalo e silenzio del fuoco.",
+        "testo": "L'intuizione degli esperti merita fiducia solo in presenza di due condizioni: un contesto abbastanza regolare e un riscontro rapido e chiaro sugli errori passati. Dove regna il caso puro, come nel breve termine in borsa, la sicurezza non prova competenza.",
+        "pratica": "Prima di fidarti di un «sesto senso», chiediti se in quel campo hai ricevuto feedback frequenti."
       }
     ],
     "idLibreria": 41
@@ -57,44 +113,58 @@
       {
         "tema": "senso",
         "titolo": "L'ultima libertà",
-        "testo": "Frankl, sopravvissuto ai campi di concentramento, racconta che si può togliere tutto a un uomo tranne una cosa: la libertà di scegliere con quale atteggiamento affrontare ciò che gli accade.",
+        "testo": "Anche nelle condizioni più estreme resta intatto uno spazio che nessuno può confiscarci: la scelta del proprio atteggiamento interiore. Non possiamo decidere sempre cosa ci accade, ma possiamo decidere come rispondervi.",
         "storia": "Ad Auschwitz Frankl perse tutto: abiti, anello e il manoscritto nascosto nella fodera del cappotto. Nelle stesse baracche vide però due scelte opposte: chi diventava spietato e chi divideva l'ultima crosta di pane confortando i compagni. Nessuno governava le circostanze, ma l'atteggiamento restava ancora libero.",
         "pratica": "Davanti a un imprevisto che non controlli, scegli con calma come rispondere invece di scattare."
       },
       {
         "tema": "senso",
         "titolo": "Chi ha un perché",
-        "testo": "Nei campi resistevano meglio quelli che avevano un motivo per vivere: una persona da ritrovare, un lavoro da finire. Un perché rende sopportabile quasi ogni come.",
+        "testo": "Un motivo concreto per cui resistere sostiene la mente e perfino il corpo nei periodi più bui. Quando lo sguardo trova una persona, un compito o un domani che conta, la fatica del presente diventa sopportabile.",
         "storia": "Frankl ricorda un compagno di prigionia che aveva sognato una voce promettergli la liberazione per fine marzo. Attaccandosi a quella data resistette per mesi; quando marzo finì senza cambiare nulla, la speranza crollò di colpo, si ammalò e morì pochi giorni dopo. Senza attesa, cede anche il corpo.",
         "pratica": "Scrivi su un foglio un legame o un traguardo concreto che dà senso alla tua settimana."
       },
       {
         "tema": "senso",
         "titolo": "Tre fonti di senso",
-        "testo": "Per Frankl il senso si trova in tre modi: creando qualcosa o facendo un lavoro, amando qualcuno o vivendo un'esperienza, e scegliendo come affrontare una sofferenza inevitabile.",
+        "testo": "Il senso della vita nasce da tre strade precise: compiere un'opera utile, amare profondamente qualcuno o qualcosa, e assumere un atteggiamento dignitoso davanti a una sofferenza che non si può cambiare.",
         "storia": "Nel suo studio di Vienna, Frankl ricevette un anziano medico distrutto per la morte della moglie. Gli chiese: «Dottore, cosa sarebbe successo se fosse morto prima lei?». «Sarebbe stata una tragedia, lei non avrebbe retto», rispose; e Frankl gli mostrò che portando quel dolore glielo aveva risparmiato.",
         "pratica": "In una giornata dura, scegli una via: un lavoro ben fatto, un gesto d'amore o dignità."
       },
       {
         "tema": "senso",
         "titolo": "La felicità non si insegue",
-        "testo": "Più si mira direttamente alla felicità, più sfugge. Arriva come effetto collaterale quando ci si dedica a qualcosa o a qualcuno più grande di sé.",
+        "testo": "Più trasformi la felicità in un bersaglio diretto, più finisce per sfuggirti. Compare piuttosto come effetto collaterale quando sposti l'attenzione su un lavoro ben fatto, una causa o una persona che ami.",
         "storia": "Stasera prova a ordinarti di addormentarti subito: più ti controlli, più fissi il soffitto sveglio. Appena ti concentri su un capitolo tranquillo o sul respiro, il sonno scende da solo. Per Frankl la felicità funziona allo stesso modo: arriva mentre ti dedichi a qualcosa che conta.",
         "pratica": "Smetti di chiederti se sei felice e concentrati per un'ora su qualcosa che vuoi fare bene."
       },
       {
         "tema": "senso",
         "titolo": "La vita ci fa domande",
-        "testo": "Invece di chiedersi cosa ci aspettiamo dalla vita, Frankl propone di chiedersi cosa la vita si aspetta da noi, oggi. Il senso è concreto e cambia da persona a persona e da momento a momento.",
+        "testo": "Capovolgere la prospettiva cambia tutto: invece di esigere risposte dalla vita, conviene chiedersi cosa la vita si aspetti da noi oggi. Il senso è sempre concreto e cambia da una giornata all'altra.",
         "storia": "Immagina due neolaureati davanti allo stesso annuncio di lavoro. Il primo resta sul divano a scorrere offerte chiedendosi quale azienda saprà appagarlo, sempre più fermo. Il secondo accetta un ruolo imperfetto, nota un problema del gruppo e inizia a risolverlo: capovolgere la domanda rimette in moto.",
         "pratica": "Stamattina chiediti quale bisogno concreto hai davanti che aspetta proprio una tua iniziativa."
       },
       {
         "tema": "senso",
         "titolo": "Il vuoto di senso",
-        "testo": "Frankl osserva che molte persone soffrono di un senso di vuoto e lo riempiono con distrazioni, consumo o ricerca di potere. Trovare uno scopo è il rimedio più profondo.",
+        "testo": "Quando rallentano le scadenze e manca una direzione chiara, affiora un senso di vuoto che molti tentano di coprire con rumore, consumo o distrazioni continue. Ritrovare uno scopo autentico resta l'antidoto più duraturo.",
         "storia": "Frankl la chiamava «nevrosi della domenica». Dal lunedì al venerdì corri tra sveglie e chiamate senza tempo per ascoltarti; poi arriva la festa, il rumore cade e affiora un vuoto pesante. Per zittirlo, molti aprono d'istinto lo schermo, comprano oggetti inutili o litigano per sciocchezze.",
         "pratica": "Nel prossimo momento libero, lascia spento lo schermo per dieci minuti e ascolta cosa desideri davvero."
+      },
+      {
+        "tema": "salute",
+        "titolo": "L'intenzione paradossa",
+        "storia": "Un paziente temeva a tal punto di sudare davanti agli altri da entrare in panico appena incontrava qualcuno, scatenando proprio il sudore. Frankl gli propose un gioco assurdo: sforzarsi con umorismo di sudare più di chiunque altro nella stanza. Appena ci provò davvero, l'ansia si sgonfiò e la pelle restò asciutta.",
+        "testo": "Più lottiamo con rabbia contro un sintomo d'ansia, più lo alimentiamo con la paura di ripeterlo. L'intenzione paradossa usa ironia e distacco per spezzare quel circolo vizioso, permettendo alla mente di ridimensionare il timore.",
+        "pratica": "Quando temi di arrossire o agitarti, accetta l'idea con un pizzico di ironia invece di combatterla."
+      },
+      {
+        "tema": "senso",
+        "titolo": "La forza dell'umorismo",
+        "storia": "Durante il lavoro estenuante nel campo, Frankl e un amico chirurgo fecero il patto di inventare ogni giorno una scena buffa sul loro ritorno a casa. Immaginavano una cena elegante in cui, per vecchia abitudine, supplicavano il padrone di casa di pescare i piselli dal fondo della pentola come nella zuppa del lager.",
+        "testo": "L'umorismo non nega la durezza della realtà, ma crea qualche centimetro di spazio interiore tra te e il dolore. Riuscire a sorridere anche solo per un istante restituisce la tua dignità quando tutto intorno schiaccia.",
+        "pratica": "In una giornata pesante, cerca con un amico uno sguardo ironico che alleggerisca un po' la tensione."
       }
     ],
     "idLibreria": 42
@@ -107,44 +177,65 @@
       {
         "tema": "mente",
         "titolo": "Mentalità fissa e di crescita",
-        "testo": "Chi ha una mentalità fissa pensa che talento e intelligenza siano dati una volta per tutte. Chi ha una mentalità di crescita pensa che si possano sviluppare con impegno e strategie. Questa convinzione cambia come affronti le sfide.",
+        "testo": "Chi adotta una mentalità fissa vive talento e intelligenza come doti immutabili da difendere. Chi coltiva una mentalità di crescita li vede come capacità allenabili con metodo, feedback e perseveranza.",
         "storia": "Due grafici appena assunti ricevono una critica dura sul loro primo progetto. Il primo chiude il file convinto di non avere «l'occhio giusto» ed evita sfide ambiziose. La seconda prende appunti, studia tre riferimenti quella sera e porta una bozza migliore l'indomani: stessa partenza, due bussole opposte.",
         "pratica": "Se oggi un compito ti viene male, testa una strategia nuova prima di giudicare il tuo talento."
       },
       {
         "tema": "mente",
         "titolo": "Il fallimento come informazione",
-        "testo": "Con la mentalità fissa un errore dice \"non sono capace\". Con quella di crescita dice \"questo metodo non ha funzionato\". La seconda lettura ti fa riprovare, la prima ti fa smettere.",
+        "testo": "Uno stesso scivolone racconta due storie opposte. La mentalità fissa lo legge come una sentenza sulla propria identità; quella di crescita lo usa come un dato utile per correggere il tiro e riprovarci meglio.",
         "storia": "Dopo una presentazione storta davanti al cliente, Chiara esce pensando: «Non sono fatta per parlare in pubblico». La sera riascolta i primi due minuti e nota una svista tecnica: correva troppo e saltava l'esempio iniziale. Leggere l'errore come dato concreto le restituisce subito voglia di riprovare.",
         "pratica": "Dopo uno scivolone, annota cosa ha tradito il metodo e un solo ritocco per ritentare."
       },
       {
         "tema": "mente",
         "titolo": "Il potere di \"non ancora\"",
-        "testo": "\"Non so farlo\" chiude, \"non so farlo ancora\" apre. Una parola sola trasforma un limite in un punto del percorso.",
+        "testo": "Dire «non ci riesco» chiude la partita e ti blocca dove sei. Aggiungere «ancora» trasforma un limite apparente in una tappa provvisoria, rimettendo subito in moto curiosità ed esercizio mirato.",
         "storia": "Dweck racconta di un liceo di Chicago che cambiò una sola espressione nelle pagelle: al posto della bocciatura, gli studenti non pronti leggevano «Non ancora». Spariva il marchio del fallimento definitivo. I ragazzi capivano di trovarsi semplicemente a metà salita e tornavano a esercitarsi fino a riuscirci.",
         "pratica": "Quando pensi «non so farlo», aggiungi «ancora» e scegli il primo piccolo passo per imparare."
       },
       {
         "tema": "mente",
         "titolo": "Loda l'impegno, non il talento",
-        "testo": "Nelle ricerche di Dweck, i bambini lodati per l'intelligenza evitavano le sfide per non sembrare meno bravi. Quelli lodati per l'impegno sceglievano compiti più difficili e miglioravano.",
+        "testo": "Celebrare doti innate rende le persone fragili e spaventate dagli errori, perché ogni difficoltà minaccia la loro reputazione. Premiare strategia, attenzione e costanza spinge invece ad affrontare compiti sempre più stimolanti.",
         "storia": "Negli studi di Dweck e Mueller sui puzzle, metà dei bambini veniva lodata per l'intelligenza e metà per l'impegno. Al momento di scegliere il gioco seguente, quasi tutti i «molto intelligenti» optarono per quello facile pur di difendere l'etichetta. Quelli lodati per lo sforzo puntarono alla sfida più dura.",
         "pratica": "Oggi, quando elogi qualcuno, premia la strategia o la costanza usata invece della sua bravura innata."
       },
       {
         "tema": "mente",
         "titolo": "Lo sforzo non è una vergogna",
-        "testo": "Con la mentalità fissa, dover faticare sembra la prova di non essere portati. Con quella di crescita, la fatica è proprio ciò che ti rende bravo.",
+        "testo": "Nella mentalità fissa dover faticare sembra la prova di non essere abbastanza portati. Nella realtà è proprio lo sforzo costante e mirato ciò che trasforma un principiante impacciato in qualcuno davvero competente.",
         "storia": "Guardando un pianista suonare dal vivo o una tennista chiudere un punto impeccabile, sembra tutto nato leggero e naturale. Dietro quella fluidità si nascondono ore goffe, errori ripetuti e bozze strappate che nessuno applaude. Fingere che riesca tutto senza fatica nutre solo la paura di sembrare incapaci.",
         "pratica": "Mostra a una persona fidata una bozza ancora imperfetta invece di aspettare la versione lucida."
       },
       {
         "tema": "relazioni",
         "titolo": "Vale anche nelle relazioni",
-        "testo": "Chi pensa che una relazione funzioni solo se è perfetta fin dall'inizio vive i problemi come una condanna. Chi pensa che si possa costruire li vive come qualcosa su cui lavorare insieme.",
+        "testo": "Credere che un rapporto funzioni solo se è senza attriti trasforma ogni incomprensione in una minaccia definitiva. Vedere l'amore come qualcosa che si costruisce giorno dopo giorno aiuta a riparare insieme i momenti tesi.",
         "storia": "Dopo una cena chiusa con toni bruschi, una coppia resta in silenzio sul divano. Con la mentalità fissa riaffiora il dubbio: «Se fossimo davvero fatti l'uno per l'altra, non litigheremmo mai». Con quella di crescita uno prende fiato e dice: «Stasera eravamo stanchi; come possiamo parlarci meglio la prossima volta?».",
         "pratica": "Al prossimo attrito con chi ami, sostituisci «siamo sempre così» con «come possiamo gestirlo meglio?»."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Il cervello è come un muscolo",
+        "storia": "In una scuola descritta da Dweck, alcuni studenti che faticavano molto in matematica ascoltarono una semplice lezione: ogni esercizio impegnativo fa crescere nuove connessioni tra i neuroni, proprio come l'allenamento rafforza i muscoli. Sapere come lavora il cervello riaccese la curiosità anche in chi si era già arreso.",
+        "testo": "Comprendere che l'intelligenza si trasforma fisicamente attraverso lo studio cambia la percezione della fatica. Un problema difficile smette di essere un verdetto sulle proprie capacità e diventa lo strumento esatto con cui potenziare la mente.",
+        "pratica": "Quando ti blocchi su qualcosa di nuovo, ricorda che proprio quel disagio sta costruendo nuove connessioni."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Il capo con il complesso del genio",
+        "storia": "Dweck analizza dirigenti brillanti convinti di essere infallibili e superiori a tutti. Nelle loro aziende nessuno osava segnalare un errore per timore di umiliazioni, e i collaboratori più acuti venivano messi da parte. Pur avendo talenti enormi, la cultura della paura finiva per accecare il vertice.",
+        "testo": "La mentalità fissa ai piani alti trasforma l'impresa in un palcoscenico dedicato all'ego del leader. Un ambiente sano premia invece chi ammette i dubbi, chiede aiuto e fa crescere le persone migliori attorno a sé.",
+        "pratica": "In riunione, chiedi apertamente quale punto debole vedono gli altri nella tua idea invece di difenderla."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Attento alla falsa mentalità di crescita",
+        "storia": "Molti genitori e insegnanti, letto il concetto di mentalità di crescita, hanno cominciato a lodare soltanto il sudore, anche davanti a strategie sbagliate: «Bravissimo, ti sei impegnato tanto!». Dweck ha chiarito nell'edizione aggiornata che lodare lo sforzo sterile non aiuta, e che tutti conserviamo piccoli punti sensibili in cui scatta la difesa.",
+        "testo": "La vera mentalità di crescita non consiste nel dichiararsi aperti o applaudire qualsiasi tentativo. Richiede onestà nel riconoscere quando diventiamo difensivi, apertura verso critiche scomode e coraggio di cambiare strategia finché non arriva il progresso.",
+        "pratica": "Individua un ambito in cui ti irriti alle critiche e accogli oggi un solo suggerimento concreto."
       }
     ],
     "idLibreria": 43
@@ -157,44 +248,72 @@
       {
         "tema": "concentrazione",
         "titolo": "Cos'è il flusso",
-        "testo": "Il flusso è lo stato in cui sei così assorbito da quello che fai che perdi la nozione del tempo e smetti di pensare a te stesso. Sono i momenti che le persone ricordano come i più soddisfacenti.",
+        "testo": "Nel flusso tutta l'attenzione è assorbita dal compito: scompaiono il rumore di fondo, il controllo ossessivo sull'orologio e la preoccupazione per se stessi. Proprio queste ore piene lasciano i ricordi di maggiore soddisfazione.",
         "storia": "Intervistando scalatori, scacchisti e musicisti, Csikszentmihalyi raccoglieva sempre le stesse parole. Un arrampicatore sulla roccia dimentica il mutuo e come appare da fuori: esistono solo la presa sotto le dita e il respiro successivo. Fame, fatica e orologio spariscono, lasciando un senso nitido di vitalità.",
         "pratica": "Dedica oggi quarantacinque minuti senza notifiche a un compito che assorbe tutta la tua attenzione."
       },
       {
         "tema": "concentrazione",
         "titolo": "Sfida e capacità in equilibrio",
-        "testo": "Il flusso arriva quando la difficoltà è appena sopra le tue capacità. Troppo facile porta noia, troppo difficile porta ansia. Regola la sfida per stare in mezzo.",
+        "testo": "Il flusso vive in una fascia precisa, appena oltre le nostre capacità attuali. Se il compito è troppo semplice arriva la noia; se appare fuori portata scatta l'ansia che frena ogni azione.",
         "storia": "Pensa al tennis: contro un principiante sbadigli dopo dieci minuti e giochi svogliato. Contro un professionista rincorri palline impossibili e l'ansia ti irrigidisce. Solo quando l'avversario è appena più bravo di te ogni scambio si accende e azzera i pensieri sparsi.",
         "pratica": "Se un'attività annoia aggiungi un piccolo vincolo; se mette ansia spezzala in passi più facili."
       },
       {
         "tema": "concentrazione",
         "titolo": "Obiettivi chiari e riscontro immediato",
-        "testo": "Serve sapere cosa stai cercando di fare e capire subito se sta andando bene. Per questo giochi e sport generano il flusso così facilmente: le regole e il punteggio sono chiari.",
+        "testo": "La concentrazione profonda ha bisogno di sapere quale passo fare e di capire in fretta se sta funzionando. Per questo sport, musica e lavori manuali catturano la mente molto meglio di traguardi vaghi e remoti.",
         "storia": "Con in lista una voce vaga come «lavorare al progetto», dopo cinque minuti controlli già la posta: niente ti dice se avanzi davvero. Guarda invece chi prepara un sugo o muove i pezzi a scacchi: ogni gesto offre un segnale immediato e ti aggancia subito al passo dopo.",
         "pratica": "Prima di iniziare a lavorare, trasforma l'obiettivo in un risultato visibile verificabile entro un'ora."
       },
       {
         "tema": "lavoro",
         "titolo": "Il paradosso del lavoro",
-        "testo": "Nelle ricerche di Csikszentmihalyi le persone vivevano più momenti di flusso al lavoro che nel tempo libero, ma dicevano di preferire il tempo libero. Il riposo passivo, come la TV, raramente dà soddisfazione.",
+        "testo": "Le attività strutturate e impegnative generano molta più vitalità del riposo passivo davanti a uno schermo. Eppure continuiamo a sognare ore vuote, dimenticando che il piacere autentico nasce quasi sempre dalla partecipazione attiva.",
         "storia": "Per misurare il benessere reale, Csikszentmihalyi diede ai volontari dei cercapersone che suonavano a caso durante la giornata. Il risultato spiazzò tutti: le persone riferivano più momenti di energia, concentrazione e soddisfazione al lavoro che stravaccate sul divano la sera. Eppure continuavano a chiedere più tempo libero.",
         "pratica": "Stasera sostituisci mezz'ora di schermo passivo con uno svago attivo, come cucinare, leggere o disegnare."
       },
       {
         "tema": "senso",
         "titolo": "Attività che valgono di per sé",
-        "testo": "Le esperienze migliori sono quelle che facciamo per il piacere di farle, non per un premio esterno. Trasformare parte del lavoro in qualcosa che ci interessa per sé lo rende più leggero.",
+        "testo": "Le esperienze migliori sono autoteliche: si compiono per la soddisfazione stessa di farle, non solo per un premio esterno. Portare cura e curiosità personale dentro i compiti ordinari trasforma la routine in coinvolgimento.",
         "storia": "Nel libro compare Rico Medellín, un operaio di Chicago che ripeteva lo stesso gesto centinaia di volte a turno. Anziché cedere alla noia, trasformò la catena in un gioco di precisione, rifinendo ogni movimento per battere il proprio ritmo. Il lavoro restava identico, ma la cura personale lo rese vivo.",
         "pratica": "Trasforma un compito ripetitivo di oggi in una piccola sfida di precisione o ritmo personale."
       },
       {
         "tema": "mente",
         "titolo": "Mettere ordine nella mente",
-        "testo": "Quando la mente non ha niente su cui concentrarsi, tende a riempirsi di preoccupazioni. Dare all'attenzione un obiettivo è uno dei modi più efficaci per stare bene.",
+        "testo": "Senza un bersaglio preciso, l'attenzione scivola facilmente verso rimpianti, timori e ruminazioni ripetitive. Offrirle un gesto concreto e ordinato è uno dei modi più rapidi per ritrovare calma e lucidità.",
         "storia": "Domenica sera senza piani, la mente ripesca una frase storta di venerdì e salta subito alle bollette. Basta però puntare un timer e riordinare una libreria o impastare del pane perché quel brusio cali di colpo: l'attenzione non riesce a preoccuparsi e concentrarsi insieme.",
         "pratica": "Appena i pensieri girano in tondo, dai alle mani un compito ordinato per quindici minuti."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Il tempo si trasforma",
+        "storia": "Intervistando chirurghi, ballerine e musicisti, Csikszentmihalyi notava spesso uno strano racconto sull'orologio. Dopo un'operazione delicatissima durata ore, un medico si meravigliò convinto fossero passati pochi minuti. Allo stesso modo, una pattinatrice in gara percepiva un singolo salto rapido dilatarsi abbastanza da controllare ogni dettaglio del movimento.",
+        "testo": "Quando l'attenzione si fonde del tutto con il compito, scompare la sensazione monotona del tempo che pesa. Ore intere possono volare leggere oppure un secondo può rallentare, segno che la mente smette di sorvegliare l'esterno.",
+        "pratica": "Concediti un blocco di lavoro senza guardare l'orologio, guidato solo da un timer silenzioso."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "La conversazione come forma di flusso",
+        "storia": "Due amici si siedono al tavolo per un caffè veloce, lasciando il telefono spento in tasca. Invece di aspettare il proprio turno per raccontare la propria giornata, si fanno domande vere e seguono il filo dei pensieri l'uno dell'altro. Un'ora vola e entrambi escono ricaricati e visti davvero.",
+        "testo": "Il flusso non è soltanto un'esperienza solitaria: nasce spesso nei dialoghi autentici. Ascoltare con presenza piena, senza giudicare né preparare subito la replica, trasforma uno scambio ordinario in energia condivisa e legame più profondo.",
+        "pratica": "Nel prossimo caffè con un amico, lascia il telefono lontano e fai una domanda di approfondimento in più."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Il flusso può anche intrappolare",
+        "storia": "Un giocatore d'azzardo davanti alle slot o uno stacanovista incastrato nelle scadenze vivono entrambi regole limpide, tensione e riscontri continui. Anche loro possono perdere la nozione del tempo ed estraniarsi dal mondo. Eppure, quando si fermano, la vita attorno appare impoverita e fuori equilibrio.",
+        "testo": "Csikszentmihalyi avverte che il flusso è moralmente neutro: assorbe tanto nelle arti e nello sport quanto in attività sterili o rischiose. Per costruire vero benessere occorre chiedersi se ciò che ci cattura ci faccia davvero crescere.",
+        "pratica": "Scegli una distrazione che ti ruba ore con feedback rapidi e sostituiscila con una sfida costruttiva."
+      },
+      {
+        "tema": "senso",
+        "titolo": "Dare un senso unitario alla vita",
+        "storia": "Molte persone collezionano brevi momenti piacevoli che però tirano in direzioni opposte: ambizione feroce al mattino, evasione passiva la sera, promesse familiari trascurate. Chi costruisce invece una vita autotelica lega lavoro, affetti e curiosità dentro un filo comune che orienta le energie senza continue lacerazioni.",
+        "testo": "I singoli momenti di flusso migliorano la giornata, ma la serenità duratura arriva quando gli obiettivi si sostengono a vicenda. Dare coerenza alle proprie priorità riduce lo spreco mentale e trasforma la vita intera in un percorso sensato.",
+        "pratica": "Scrivi tre priorità chiave del tuo anno e verifica se la tua agenda settimanale le rispecchia."
       }
     ],
     "idLibreria": 44
@@ -207,44 +326,72 @@
       {
         "tema": "decisioni",
         "titolo": "Tutto è relativo",
-        "testo": "Giudichiamo le cose confrontandole con quello che c'è vicino. Un'opzione \"esca\" poco conveniente fa sembrare un affare quella accanto: per questo gli abbonamenti hanno spesso un'opzione intermedia che nessuno sceglie.",
+        "testo": "Raramente valutiamo un oggetto o un'offerta per ciò che vale in assoluto: lo misuriamo sempre rispetto a ciò che gli sta accanto. Per questo un'opzione esca poco conveniente riesce a spingerci verso quella voluta dal venditore.",
         "storia": "Ariely mostrò agli studenti tre abbonamenti reali di The Economist: solo digitale a 59 dollari, solo carta a 125, carta più digitale a 125. Quasi tutti scelsero il pacchetto doppio, convinti dell'affare. Tolto il finto «solo carta», la maggioranza passò di colpo al digitale da 59.",
         "pratica": "Davanti a tre prezzi, copri l'opzione intermedia e scegli valutando solo ciò che ti serve."
       },
       {
         "tema": "decisioni",
         "titolo": "La magia del gratis",
-        "testo": "\"Gratis\" non è solo un prezzo basso, cambia il modo in cui decidiamo. Scegliamo spesso un'opzione gratuita peggiore rispetto a una quasi gratuita molto migliore.",
+        "testo": "La parola «gratis» non equivale a un semplice sconto fino a zero: abbassa la guardia e accende un entusiasmo sproporzionato. Così finiamo spesso per scegliere qualcosa di inferiore pur di non pagare un piccolo prezzo.",
         "storia": "Su un tavolo universitario Ariely offriva un cioccolatino Lindt a 15 centesimi e una comune caramella Hershey's a 1 centesimo: quasi tutti preferivano il Lindt. Quando abbassò entrambi di un solo centesimo — Lindt a 14 e caramella gratis — la maggioranza afferrò quella peggiore.",
         "pratica": "Prima di prendere qualcosa gratis, valuta quanto costa davvero in tempo, spazio e attenzione."
       },
       {
         "tema": "relazioni",
         "titolo": "Norme sociali e norme di mercato",
-        "testo": "Aiutiamo volentieri un amico a traslocare, ma se ci offre pochi euro ci sentiamo offesi. Quando entrano i soldi, le relazioni passano dalle regole sociali a quelle di mercato, ed è difficile tornare indietro.",
+        "testo": "Le relazioni umane reggono su gratuità, rispetto e reciprocità; gli scambi economici seguono invece calcolo e tariffa. Appena introduciamo il denaro dentro un legame affettivo, le norme sociali si incrinano e faticano a tornare.",
         "storia": "Ariely cita un asilo israeliano che, stanco dei ritardi all'uscita, introdusse una piccola multa per i genitori. Invece di scendere, i ritardi raddoppiarono: il denaro aveva trasformato il senso di colpa verso le maestre in un servizio a buon mercato. Anche tolta la multa, il ritardo rimase.",
         "pratica": "Ringrazia un amico per un favore con un gesto personale o un invito, mai con pochi euro."
       },
       {
         "tema": "decisioni",
         "titolo": "Ancore arbitrarie",
-        "testo": "In un esperimento, le persone che scrivevano le ultime cifre di un numero personale erano poi disposte a pagare di più per gli stessi oggetti se le cifre erano alte. Un numero qualsiasi orienta il prezzo che sembra giusto.",
+        "testo": "Anche una cifra del tutto scollegata dal valore reale può fissarsi in testa e orientare le nostre offerte future. Una volta accettata la prima ancora, tutte le decisioni successive finiscono per seguirla con coerenza.",
         "storia": "Al MIT Ariely chiese agli studenti di scrivere le ultime due cifre del proprio codice previdenziale accanto a oggetti come vino o tastiere, come fossero prezzi. Poi li mise all'asta: chi aveva cifre sopra l'80 offrì molto più di chi le aveva sotto il 20.",
         "pratica": "Stabilisci il budget massimo di un acquisto prima di guardare i prezzi suggeriti dal mercato."
       },
       {
         "tema": "decisioni",
         "titolo": "Sopravvalutiamo ciò che possediamo",
-        "testo": "Quando una cosa è nostra le diamo più valore di quanto ne daremmo comprandola. Chi vende chiede quasi sempre più di quanto chi compra è disposto a pagare.",
+        "testo": "Appena un bene diventa nostro, iniziamo a vederne soprattutto i pregi e il dispiacere di lasciarlo andare. Questo attaccamento crea una forbice enorme tra quanto chiediamo per vendere e quanto offriremmo per comprare.",
         "storia": "Alla Duke University i biglietti per una sfida di basket molto attesa andavano estratti a sorte. Ariely chiese a chi li aveva vinti a quanto li avrebbe venduti e a chi li aveva persi quanto avrebbe pagato. Chi li possedeva pretendeva somme enormi rispetto agli altri.",
         "pratica": "Per decidere se vendere o buttare un oggetto, chiediti se oggi lo ricompreresti allo stesso prezzo."
       },
       {
         "tema": "abitudini",
         "titolo": "Scadenze per battere la procrastinazione",
-        "testo": "Negli esperimenti di Ariely, gli studenti con scadenze fissate da altri lavoravano meglio di quelli liberi di organizzarsi. Chi si fissava scadenze da solo stava nel mezzo: meglio di niente.",
+        "testo": "La tentazione di rimandare al futuro vince quasi sempre quando manca un confine chiaro. Imporci scadenze intermedie, meglio ancora se visibili ad altri, aiuta il presente a collaborare con il nostro interesse futuro.",
         "storia": "Ariely diede tre tesine identiche a tre classi: la prima poteva consegnarle quando voleva, la seconda fissava date da sola, la terza seguiva scadenze rigide decise da lui. Il gruppo più disciplinato vinse sui voti; chi aveva libertà totale si ridusse all'ultimo e andò peggio.",
         "pratica": "Spezza un progetto che rimandi in tre tappe e comunica le date precise a qualcuno."
+      },
+      {
+        "tema": "mente",
+        "titolo": "A mente fredda non ci conosciamo",
+        "storia": "Negli studi di Ariely alla Berkeley, alcuni studenti calmi e lucidi prevedevano con sicurezza come si sarebbero comportati in situazioni intense. Quando furono poi esposti davvero a forti emozioni e impulsi, quelle previsioni saltarono completamente: la versione agitata rispondeva in modo opposto rispetto a quella tranquilla.",
+        "testo": "Quando siamo sereni sottovalutiamo enormemente la forza di rabbia, desiderio, paura o fame. Per prendere decisioni affidabili non basta affidarsi al buon senso futuro: serve prevenire le tentazioni mentre la mente è ancora lucida.",
+        "pratica": "Prepara ora la regola da seguire quando sarai stanco o arrabbiato, prima che scatti la situazione calda."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Il potere delle aspettative",
+        "storia": "Al MIT Ariely offriva agli studenti due bicchieri di birra: una normale e una insaporita segretamente con poche gocce di aceto balsamico. Chi non sapeva dell'ingrediente la apprezzava spesso quanto l'altra. Chi invece lo sapeva prima di bere storceva il naso ancora prima che il liquido toccasse le labbra.",
+        "testo": "Le aspettative non influenzano soltanto il giudizio finale: plasmano ciò che percepiamo nel momento stesso dell'esperienza. Marchi, presentazioni e prezzi creano filtri reali capaci di migliorare o rovinare un gusto, un servizio e perfino un sollievo.",
+        "pratica": "Prima di giudicare un prodotto costoso, chiediti quanto vale senza guardare marca, confezione o recensioni."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Tener aperte troppe porte costa caro",
+        "storia": "In un gioco al computer creato da Ariely, gli studenti cliccavano tra tre porte colorate per guadagnare denaro. Pur avendo già scoperto quale rendeva di più, continuavano a saltare verso le altre appena minacciavano di restringersi e sparire. Per non perdere opzioni inferiori, incassavano molto meno.",
+        "testo": "La paura di chiudere definitivamente una possibilità ci spinge a rincorrere strade secondarie mentre trascuriamo quella più promettente. Scegliere davvero significa accettare qualche rinuncia consapevole per liberare tempo, risorse e attenzione.",
+        "pratica": "Chiudi oggi un impegno secondario che tieni vivo solo per timore di perdere un'eventuale occasione."
+      },
+      {
+        "tema": "mente",
+        "titolo": "La nostra onestà ha un margine",
+        "storia": "In un dormitorio universitario Ariely lasciò sei lattine di bibita nel frigorifero comune e, poco dopo, sei banconote da un dollaro su un piattino identico. Nel giro di poche ore tutte le lattine svanirono misteriosamente. Le banconote restarono intatte al loro posto fino alla fine dell'esperimento.",
+        "testo": "Quasi nessuno vuole sentirsi un ladro rubando denaro diretto, ma quando il vantaggio è astratto o indiretto la mente trova subito una scusa innocua. Ricordare questa zona grigia aiuta a progettare regole chiare invece di fidarsi solo della buona volontà.",
+        "pratica": "Rendi trasparenti i piccoli confini di denaro o tempo nel lavoro, evitando aree grigie ambigue."
       }
     ],
     "idLibreria": 45
@@ -255,46 +402,88 @@
     "autore": "Bessel van der Kolk",
     "schede": [
       {
-        "tema": "salute mentale",
+        "tema": "salute",
         "titolo": "Lo stress resta nel corpo",
-        "testo": "Per van der Kolk le esperienze molto dolorose non restano solo nei ricordi: lasciano il corpo in uno stato di allarme, con tensione, insonnia e reazioni forti anche a stimoli piccoli.",
+        "testo": "Le esperienze traumatiche non restano confinate nei ricordi verbali: modificano i circuiti automatici di difesa. Anche quando il pericolo è lontano, il corpo continua a reagire con tensione, insonnia e ipervigilanza.",
         "storia": "Mesi dopo un brutto tamponamento, una donna siede tranquilla al bar. Un furgone frena di colpo fuori dalla vetrina: prima ancora che la mente valuti la scena, il cuore martella, le spalle si chiudono e le mani gelano. Il corpo ha già reagito allo shock di allora.",
         "pratica": "Quando senti ansia improvvisa, rilassa prima spalle, mascella e respiro per trenta secondi."
       },
       {
-        "tema": "salute mentale",
+        "tema": "salute",
         "titolo": "L'allarme che non si spegne",
-        "testo": "Dopo un trauma, il sistema che segnala il pericolo può restare acceso. Il corpo reagisce come se la minaccia fosse ancora presente, anche quando la mente sa che è passata.",
+        "testo": "Quando il sistema di allerta resta bloccato sulla soglia massima, segnali innocui vengono letti come minacce immediate. Guarire significa aiutare la parte istintiva del cervello a riconoscere che l'emergenza è davvero finita.",
         "storia": "Van der Kolk paragona il cervello traumatizzato a un rilevatore di fumo tarato troppo in alto. Non suona soltanto in un incendio: urla anche mentre tosti il pane o bolli la pentola. Una porta sbattuta o una voce secca bastano a riaccendere l'allerta come davanti al pericolo reale.",
         "pratica": "Davanti a una reazione eccessiva, nomina tre oggetti reali nella stanza per tornare al presente."
       },
       {
-        "tema": "salute mentale",
+        "tema": "salute",
         "titolo": "Le parole non bastano sempre",
-        "testo": "Raccontare cosa è successo aiuta, ma spesso non è sufficiente, perché la memoria del trauma è anche fisica. Per questo l'autore dà importanza agli approcci che coinvolgono il corpo.",
+        "testo": "Spiegare a voce un dolore aiuta a dargli ordine, ma non scioglie da solo le tracce fisiche impresse nel sistema nervoso. Per questo una cura efficace integra spesso il dialogo con approcci che coinvolgono direttamente il corpo.",
         "storia": "Negli ambulatori di van der Kolk molti pazienti raccontano traumi terribili con tono piatto, come leggessero un giornale. Poi basta invitarli a osservare petto o gola perché il respiro si spezzi e arrivino le lacrime. La mente descrive la storia, ma la tensione resta sotto le parole.",
         "pratica": "Mentre racconti un momento difficile, nota in quale parte del corpo senti più peso."
       },
       {
-        "tema": "salute mentale",
+        "tema": "salute",
         "titolo": "Ritrovare la sicurezza nel corpo",
-        "testo": "Pratiche come il respiro, lo yoga, il movimento e la consapevolezza delle sensazioni aiutano a sentirsi di nuovo al sicuro nel proprio corpo. Sono strumenti da affiancare, non da sostituire, all'aiuto professionale.",
+        "testo": "Respiro controllato, movimento consapevole e pratiche corporee insegnano gradualmente che le sensazioni interne non sono nemiche. Sono strumenti preziosi per riappropriarsi di sé, da affiancare a un percorso terapeutico competente.",
         "storia": "Alcuni pazienti evitavano specchi o silenzio perché ascoltare il proprio battito li spaventava. Durante una pratica lenta di yoga, una donna sentì all'improvviso i piedi saldi sul tappetino e le spalle scendere: si commosse scoprendo di poter abitare il corpo senza fuggire.",
         "pratica": "Fai oggi cinque respiri lenti, con l'espirazione leggermente più lunga e i piedi ben saldi."
       },
       {
         "tema": "relazioni",
         "titolo": "Le relazioni curano",
-        "testo": "Sentirsi visti e al sicuro con altre persone è uno dei fattori più protettivi. Il sostegno di chi ci sta vicino aiuta il sistema nervoso a calmarsi.",
+        "testo": "Sentirsi ascoltati e al sicuro vicino a persone fidate è tra le difese più potenti contro il trauma. Il nostro sistema nervoso si calma molto più facilmente attraverso la presenza altrui che da solo.",
         "storia": "Dopo uno spavento forte, chiudersi in camera ripetendosi «va tutto bene» raramente placa il battito. Sedersi vicino a un amico calmo che ascolta senza giudicare e ti porge una tazza calda scioglie le spalle in pochi minuti: un sistema nervoso teso si acquieta vicino a una presenza stabile.",
         "pratica": "In una settimana tesa, scrivi a una persona fidata per sentirvi senza dover risolvere nulla."
       },
       {
-        "tema": "salute mentale",
+        "tema": "salute",
         "titolo": "Si può guarire",
-        "testo": "Il messaggio del libro è che gli effetti del trauma non sono permanenti: con l'aiuto giusto il cervello e il corpo possono ritrovare equilibrio. Chiedere aiuto a un professionista è il primo passo.",
+        "testo": "Le ferite emotive profonde lasciano segni reali, ma non rappresentano una condanna irreversibile. Grazie alla plasticità del cervello e al giusto supporto professionale, è possibile sciogliere la tensione e recuperare presenza nella vita quotidiana.",
         "storia": "Chi convive da anni con allerta, insonnia o torpore finisce spesso per pensare: «Ormai sono fatto così». Van der Kolk ricorda invece che il cervello resta plastico anche da adulti: come la paura ha segnato sentieri di difesa, cure mirate e nuova sicurezza possono riaprire equilibrio.",
         "pratica": "Se un peso passato continua a bloccarti, prenota oggi un primo colloquio con un professionista."
+      },
+      {
+        "tema": "salute",
+        "titolo": "Il silenzio della parte razionale",
+        "storia": "Mentre i pazienti di van der Kolk riascoltavano dentro uno scanner la descrizione dei propri traumi, le immagini cerebrali mostravano un dato impressionante. L'area di Broca, fondamentale per trasformare i pensieri in parole chiare, si spegneva quasi del tutto, mentre il centro della paura brillava acceso.",
+        "testo": "Quando riaffiora un ricordo traumatico non manca la voglia di spiegarsi: è il circuito del linguaggio a interrompersi sotto l'onda dell'allarme. Chiedere a una persona sconvolta un racconto logico e immediato raramente funziona; prima serve ritrovare calma fisica.",
+        "pratica": "Se qualcuno è molto turbato, offri prima acqua e silenzio invece di incalzarlo con domande."
+      },
+      {
+        "tema": "salute",
+        "titolo": "Quando il corpo si congela",
+        "storia": "Davanti a un'aggressione o a un incidente spaventoso, molti rimangono immobili, incapaci di urlare o scappare. Anni dopo si torturano chiedendosi perché non abbiano reagito. Riprendendo la teoria polivagale di Stephen Porges, van der Kolk chiarisce che quel blocco non è resa volontaria, ma un freno d'emergenza biologico.",
+        "testo": "Oltre a combattere o fuggire, il sistema nervoso possiede una terza difesa automatica: spegnere movimento ed emozioni quando la minaccia appare inevitabile. Comprendere questa reazione aiuta a sciogliere la vergogna che spesso accompagna i sopravvissuti.",
+        "pratica": "Quando ripensi a un blocco passato, ricordati che il corpo ha scelto la difesa allora disponibile."
+      },
+      {
+        "tema": "salute",
+        "titolo": "La finestra di tolleranza",
+        "storia": "Durante una conversazione delicata, due reazioni opposte segnalano l'uscita dall'equilibrio: la voce accelera e il battito esplode, oppure lo sguardo si spegne nel vuoto e non arriva più alcuna sensazione. In nessuno dei due estremi la mente riesce davvero ad ascoltare, scegliere o rielaborare.",
+        "testo": "Per imparare e guarire serve rimanere nella finestra di tolleranza, la fascia intermedia in cui proviamo emozioni forti senza restarne sommersi né intorpiditi. Riconoscere i primi segnali fisici consente di rallentare prima di perdere il controllo.",
+        "pratica": "Quando ti senti troppo agitato o spento, fai una breve pausa di movimento prima di riprendere."
+      },
+      {
+        "tema": "salute",
+        "titolo": "Il potere del ritmo condiviso",
+        "storia": "Nel libro van der Kolk racconta progetti di coro e teatro con ragazzi segnati da abusi e isolamento. Quando respirano insieme sulle stesse battute o ripetono una coreografia semplice, le spalle rigide si aprono e compaiono sorrisi spontanei. Il gruppo offre una sincronia che rassicura senza interrogatori.",
+        "testo": "Cantare, danzare, camminare a passo uguale o recitare inviano al sistema nervoso un messaggio primordiale di appartenenza e sicurezza. Il ritmo condiviso ricrea quella sintonizzazione corporea che spesso i traumi precoci avevano spezzato.",
+        "pratica": "Partecipa ogni settimana a un'attività ritmica in gruppo, come canto, ballo, corsa o sport di squadra."
+      },
+      {
+        "tema": "salute",
+        "titolo": "Scrivere per dare forma al caos",
+        "storia": "Riprendendo gli studi di James Pennebaker, van der Kolk osservò che persone invitate a scrivere in privato di esperienze dolorose per giorni consecutivi mostravano benefici sorprendenti nel tempo. Mettere nero su bianco frammenti rimasti sospesi aiutava la mente a organizzarli invece di lasciarli vagare come mine.",
+        "testo": "La scrittura espressiva permette di osservare un ricordo difficile dall'esterno, costruendo un filo con inizio, sviluppo e conclusione. Anche senza inviare il testo a nessuno, dare nome alle sensazioni riduce il peso della repressione silenziosa.",
+        "pratica": "Dedica dieci minuti su carta privata a un pensiero pesante, scrivendo liberamente senza rileggerlo subito."
+      },
+      {
+        "tema": "salute",
+        "titolo": "Trovare il proprio centro attivo",
+        "storia": "In un corso di autodifesa raccontato nel libro, donne che da anni si sentivano invisibili o vulnerabili provarono a gridare un «no» fermo e a spingere indietro un'imbottitura. Al primo tentativo la voce tremava; poi arrivarono postura salda e lacrime di sollievo nel sentirsi finalmente capaci di agire.",
+        "testo": "Il cuore del trauma è l'impotenza di non poter reagire quando serve. Recuperare la sensazione di poter dire no, muoversi e difendere il proprio spazio insegna al corpo che il passato è concluso.",
+        "pratica": "Esercitati questa settimana a esprimere un piccolo confine chiaro con voce calma e ferma."
       }
     ],
     "idLibreria": 46
@@ -307,44 +496,72 @@
       {
         "tema": "mente",
         "titolo": "L'elefante e il cavaliere",
-        "testo": "La mente è come un cavaliere (la ragione) su un elefante (le emozioni e gli automatismi). Il cavaliere può guidare, ma se l'elefante vuole andare altrove vince lui. Cambiare vuol dire convincere l'elefante, non solo il cavaliere.",
+        "testo": "La ragione somiglia a un cavaliere seduto sopra un elefante molto più grande, fatto di emozioni e automatismi. Per cambiare davvero abitudini o direzione non basta convincere chi guida: bisogna preparare il terreno a chi cammina.",
         "storia": "Domenica sera decidi lucidamente di svegliarti presto lunedì, correre e mangiare leggero. Alle sei suona la sveglia, fuori fa freddo e il letto è morbido: in tre secondi trovi scuse perfette per girarti dall'altra parte. Il cavaliere aveva fatto un discorso; l'elefante ha deciso.",
         "pratica": "Stasera prepara vestiti e ambiente per rendere l'abitudine di domani semplice anche da stanco."
       },
       {
         "tema": "mente",
         "titolo": "Il negativo pesa di più",
-        "testo": "La mente reagisce più forte alle cose negative che a quelle positive. Per questo una critica ci rimane in testa più di dieci complimenti.",
+        "testo": "La nostra attenzione è tarata per proteggerci dai pericoli prima che per assaporare le fortune. Per questo un rimprovero, una perdita o un volto ostile lasciano un'impronta molto più tenace di dieci approvazioni sincere.",
         "storia": "Chiudi una presentazione ottima: dieci colleghi sorridono e ti scrivono messaggi gentili. Solo uno in fondo alla sala aggrotta la fronte con una domanda brusca. Tornando a casa non ricordi un solo complimento: rivedi soltanto quel viso contratto in continuazione.",
         "pratica": "Quando una critica ti blocca, scrivi anche tre riscontri positivi concreti ricevuti di recente."
       },
       {
         "tema": "felicità",
         "titolo": "Ci si abitua a tutto",
-        "testo": "Dopo un miglioramento (un aumento, una casa nuova) torniamo presto al nostro livello di felicità di prima. Inseguire sempre la cosa successiva non porta a una felicità stabile.",
+        "testo": "Molti miglioramenti materiali offrono una spinta breve e poi diventano la nuova normalità. Rincorrere di continuo il traguardo successivo regala solo picchi passeggeri se non si cura anche ciò che conta davvero ogni giorno.",
         "storia": "Insegui per due anni un'auto nuova o una casa più luminosa. La prima settimana noti ogni dettaglio con gioia: il silenzio, la vista, gli spazi puliti. Qualche mese dopo è solo sfondo quotidiano e lo sguardo cerca già il prossimo miglioramento.",
         "pratica": "Prima di un grosso acquisto, chiediti se ti farà ancora piacere notarlo dopo sei mesi."
       },
       {
         "tema": "felicità",
         "titolo": "La formula della felicità",
-        "testo": "Haidt riassume così: la felicità dipende da una base personale, dalle condizioni di vita e dalle attività che scegli. Alcune condizioni contano davvero: relazioni, controllo sul proprio tempo, evitare rumore e lunghi spostamenti.",
+        "testo": "Il benessere stabile nasce dall'incontro tra la nostra base temperamentale, alcune condizioni esterne concrete e le attività scelte con cura. Ridurre fastidi quotidiani cronici come traffico e rumore porta più sollievo di molti lussi.",
         "storia": "Haidt separa ciò a cui ci adattiamo da ciò che non perdona. Ti abitui in fretta a un salotto più grande, che smette di sollevarti l'umore. Non ti abitui quasi mai a un'ora di traffico ogni mattina o a una parete rumorosa: tagliare quegli attriti pesa più di un divano nuovo.",
         "pratica": "Scegli oggi un piccolo attrito ripetitivo della settimana, come una notifica o una coda, e riducilo."
       },
       {
         "tema": "mente",
         "titolo": "Le difficoltà possono far crescere",
-        "testo": "Molte persone, dopo un periodo difficile, dicono di aver scoperto forze che non sapevano di avere e di aver cambiato le priorità. L'avversità non è mai desiderabile, ma può insegnare.",
+        "testo": "Nessuno si augura una crisi, ma superarla spesso ridimensiona paure e superficialità. Molte persone riscoprono risorse impreviste, rafforzano i legami autentici e imparano a distinguere ciò che merita davvero tempo ed energia.",
         "storia": "Dopo aver perso un lavoro sicuro, una persona attraversa settimane di paura e disorientamento. Costretta a semplificare spese, chiedere aiuto e rimettere in fila le priorità, scopre risorse insospettate e quali legami reggono anche senza il biglietto da visita. Nessuno cerca la tempesta, ma a volte ripulisce la vista.",
         "pratica": "In un momento difficile, annota una forza personale che questo ostacolo ti sta facendo emergere."
       },
       {
         "tema": "felicità",
         "titolo": "La felicità sta nel mezzo",
-        "testo": "La felicità non si trova solo dentro di sé né solo fuori: nasce dal rapporto giusto con le persone, con il lavoro e con qualcosa di più grande di sé.",
+        "testo": "Cercare serenità solo chiudendosi nella propria mente o solo accumulando successi esterni raramente funziona. Il benessere più ricco prende forma nelle relazioni tra te, gli altri, un lavoro significativo e uno scopo più ampio.",
         "storia": "Haidt paragona la felicità a una pianta: non basta il seme chiuso né la luce da sola, serve l'incontro tra radici, terra e sole. Isolarti nella testa o rincorrere trofei esterni lascia vuoto. È lavorando con cura accanto a persone stimate che la serenità arriva davvero.",
         "pratica": "Dedica questa settimana un'ora a un progetto utile condiviso con persone che stimi."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Il principio di reciprocità",
+        "storia": "Per curiosità, lo psicologo Phillip Kunz spedì centinaia di cartoline di Natale firmate col suo nome a perfetti sconosciuti. Ricevette indietro un numero enorme di biglietti e perfino lunghe lettere affettuose di risposta. Quasi nessuno si chiese chi fosse il mittente: l'impulso a ricambiare un gesto gentile scattava spontaneo.",
+        "testo": "La reciprocità è uno dei collanti più forti delle società umane. Offrire attenzione, piccoli favori e riconoscenza costruisce fiducia duratura, mentre pretendere senza mai restituire svuota rapidamente anche i rapporti più stretti.",
+        "pratica": "Oggi manda un messaggio sincero di apprezzamento a una persona che ti ha aiutato di recente."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "La pagliuzza nell'occhio dell'altro",
+        "storia": "Se un automobilista ti taglia la strada lo bolli subito come egoista e pericoloso; se fai la stessa manovra per andare in ospedale o perché sei in ritardo, trovi immediatamente una spiegazione comprensiva. Haidt ricorda che il cavaliere non è un giudice neutrale, ma l'avvocato difensore del nostro elefante.",
+        "testo": "Giudichiamo i comportamenti altrui con severità istintiva mentre giustifichiamo i nostri con indulgente creatività. Riconoscere questa ipocrisia naturale frena i conflitti inutili e invita a cercare il contesto dietro gli errori degli altri.",
+        "pratica": "Quando un errore altrui ti fa infuriare, immagina almeno due scusanti plausibili prima di rispondere."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "L'attaccamento ci rende più forti",
+        "storia": "In una stanza di giochi, un bambino con un genitore presente e attento esplora ogni angolo con coraggio, tornando solo ogni tanto a cercarlo con lo sguardo. Se la figura di riferimento sparisce o appare fredda, il gioco si blocca e il piccolo resta paralizzato nella paura.",
+        "testo": "Anche da adulti una base sicura non ci rende dipendenti, ma più intraprendenti. Sapere che esiste un legame stabile a cui appoggiarsi abbassa l'allarme emotivo e libera energie per affrontare sfide esterne.",
+        "pratica": "Coltiva una relazione di fiducia in cui entrambi possiate chiedere aiuto senza paura del giudizio."
+      },
+      {
+        "tema": "felicità",
+        "titolo": "Lo stupore ci fa uscire dall'io",
+        "storia": "Affacciato davanti a una gola immensa al tramonto o testimone di un gesto inatteso di generosità, senti improvvisamente rallentare il solito monologo sulle tue incombenze. Quel brivido silenzioso di meraviglia fa sembrare i piccoli attriti quotidiani molto più minuscoli di cinque minuti prima.",
+        "testo": "Haidt descrive lo stupore e l'elevazione morale come esperienze verticali che zittiscono per un attimo l'egocentrismo. Esporsi alla bellezza della natura, dell'arte o della bontà altrui riallinea la mente verso qualcosa di più grande.",
+        "pratica": "Questa settimana concediti venti minuti all'aperto o davanti a un'opera d'arte, senza scattare foto."
       }
     ],
     "idLibreria": 47
@@ -357,44 +574,72 @@
       {
         "tema": "mente",
         "titolo": "La coscienza è la punta dell'iceberg",
-        "testo": "Gran parte di ciò che il cervello fa avviene senza che ce ne accorgiamo. La parte cosciente è piccola e spesso arriva dopo che le decisioni sono già state prese.",
+        "testo": "Quasi tutto il lavoro del cervello si svolge dietro le quinte, fuori dal raggio della nostra consapevolezza. L'«io» che crede di comandare ogni dettaglio spesso prende soltanto atto di decisioni già preparate altrove.",
         "storia": "Eagleman paragona la coscienza al dirigente che legge solo il riassunto finale preparato dopo che tutta l'azienda ha già lavorato. Quando una palla vola verso il viso, le mani si alzano e gli occhi si chiudono subito: il tuo «io» cosciente scopre la parata quando è già avvenuta.",
         "pratica": "Prima di una scelta complessa, dormici sopra una notte lasciando lavorare il cervello in silenzio."
       },
       {
         "tema": "mente",
         "titolo": "Il cervello è una squadra di rivali",
-        "testo": "Dentro di noi ci sono sistemi diversi che vogliono cose diverse: il dolce subito e la linea domani. Le scelte nascono da questa competizione interna.",
+        "testo": "Dentro la nostra testa convivono reti neurali con priorità spesso incompatibili: sollievo immediato contro benessere futuro. I comportamenti apparentemente contraddittori nascono da questo tiro alla fune silenzioso tra interessi interni.",
         "storia": "Venerdì sera una parte di te vuole guardare un'altra puntata, l'altra ricorda il treno del mattino. Non è ipocrisia: Eagleman spiega che reti neurali diverse puntano a orizzonti opposti e si contendono la guida. Chi afferra per un attimo il microfono decide il gesto.",
         "pratica": "Quando sai che domani avrai poca forza, crea oggi un piccolo vincolo a tuo favore."
       },
       {
         "tema": "mente",
         "titolo": "Gli automatismi sono una risorsa",
-        "testo": "Guidare, scrivere sulla tastiera, giocare a tennis: quando un'abilità diventa automatica, la eseguiamo meglio senza pensarci. Pensarci troppo può addirittura peggiorarla.",
+        "testo": "Con la pratica ripetuta il cervello trasferisce le abilità complesse a circuiti rapidi ed efficienti. Intervenire col pensiero cosciente su un gesto già padroneggiato spesso rallenta, irrigidisce e peggiora la prestazione.",
         "storia": "Ripensa alla prima settimana di guida: mani rigide sul volante, occhi bloccati tra frizione e cambio, panico se qualcuno ti parlava. Mesi dopo viaggi in autostrada chiacchierando senza pensare a un solo pedale. Se però provi a spiegare a voce un parcheggio a S, ti inceppi subito.",
         "pratica": "Dopo aver provato bene un discorso, sul palco concentrati sull'intento invece che sui singoli gesti."
       },
       {
         "tema": "mente",
         "titolo": "Vediamo ciò che il cervello costruisce",
-        "testo": "La percezione non è una fotografia del mondo, ma una ricostruzione del cervello basata su aspettative ed esperienze. Per questo le illusioni ottiche ci ingannano anche quando sappiamo che lo sono.",
+        "testo": "Gli occhi non scattano fotografie neutre del mondo: forniscono indizi che il cervello interpreta usando aspettative e memoria. Ricordarlo aiuta a restare aperti quando un'altra persona legge lo stesso episodio diversamente.",
         "storia": "Eagleman ricorda l'illusione della scacchiera in ombra: due caselle, una alla luce e una nell'ombra, sembrano nettamente una scura e una chiara. Anche dopo aver coperto lo sfondo e visto che sono identiche, appena togli la maschera il cervello torna a mostrartele diverse.",
         "pratica": "Durante un disaccordo su un fatto, ascolta l'altra versione sapendo che anche tu completi i vuoti."
       },
       {
         "tema": "mente",
         "titolo": "Ciò che non sappiamo di noi",
-        "testo": "Spesso diamo spiegazioni ragionevoli di scelte che sono nate altrove. Essere consapevoli di questo invita a un po' di umiltà nel giudicare noi stessi e gli altri.",
+        "testo": "La parte verbale della mente ama inventare spiegazioni logiche anche per impulsi di cui ignora l'origine reale. Riconoscere questo talento da narratore insegna maggiore umiltà nel giudicare le proprie scelte e quelle altrui.",
         "storia": "Negli studi sul cervello diviso citati da Eagleman, quando l'emisfero destro leggeva «cammina», la persona si alzava in piedi. Chiesto il perché, la parte verbale sinistra inventava subito una scusa convincente — «volevo prendere qualcosa da bere» — credendo davvero alla propria spiegazione.",
         "pratica": "Se difendi con foga una scelta impulsiva, chiediti prima quale emozione ti abbia davvero mosso."
       },
       {
         "tema": "mente",
         "titolo": "Una domanda per la giustizia",
-        "testo": "Se molti comportamenti dipendono da come è fatto il cervello, Eagleman propone di pensare la giustizia guardando più alla prevenzione e alla riabilitazione che alla sola punizione.",
+        "testo": "Se scelte e autocontrollo dipendono anche dalla biologia cerebrale, le colpe non sono sempre nitide come vorremmo. Guardare alla prevenzione e alla riabilitazione permette sistemi più efficaci e umani rispetto alla sola vendetta.",
         "storia": "Eagleman racconta il caso reale di Charles Whitman, ex marine senza precedenti violenti colpito da forti emicranie e impulsi aggressivi, che lasciò un biglietto chiedendo di esaminargli il cervello. L'autopsia rivelò un tumore che premeva sull'amigdala, aprendo domande difficili su cura, prevenzione e giustizia.",
         "pratica": "Davanti a un errore altrui, chiediti anche quale contesto potrebbe prevenire che si ripeta domani."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Le pupille decidono prima di noi",
+        "storia": "Eagleman cita un esperimento in cui venivano mostrate a dei volontari due fotografie quasi identiche dello stesso volto. L'unico ritocco riguardava l'ampiezza delle pupille, leggermente più dilatate in una sola copia. Quasi tutti preferivano quella versione, pur giurando che le immagini fossero identiche e senza sapere spiegare perché.",
+        "testo": "Il cervello raccoglie e interpreta segnali sottili che la coscienza non registra affatto. Molte simpatie, diffidenze e prime impressioni che chiamiamo intuito nascono da calcoli silenziosi compiuti dietro le quinte.",
+        "pratica": "Quando una prima impressione ti orienta troppo, concedi all'altra persona una seconda occasione concreta."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Il punto cieco che non vediamo",
+        "storia": "Ogni occhio umano possiede una zona priva di recettori, dove esce il nervo ottico. Eppure, guardando la stanza in questo momento, non vedi nessun buco nero. Il cervello riempie automaticamente la lacuna con il colore e la trama vicina, convincendoti di osservare una tela continua e impeccabile.",
+        "testo": "La nostra mente non ama segnalare le proprie zone d'ombra: le ricopre in silenzio con ciò che si aspetta di trovare. Lo stesso accade nei giudizi quotidiani, dove colmiamo l'ignoranza senza nemmeno percepirla.",
+        "pratica": "Davanti a un tema che credi di conoscere bene, annota una domanda a cui non sai rispondere."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Il contratto con il nostro io futuro",
+        "storia": "Sapendo che non avrebbe resistito al canto letale delle sirene, Ulisse si fece legare all'albero maestro e tappò con la cera le orecchie dei compagni. Eagleman cita proprio questo mito per mostrare la soluzione migliore nella lotta tra circuiti neurali: legare in anticipo le mani al proprio io impulsivo.",
+        "testo": "Affidarsi alla sola forza di volontà nei momenti critici fallisce quasi sempre. Creare vincoli pratici mentre si è lucidi trasforma la disciplina in un automatismo e toglie terreno ai rivali interni più miopi.",
+        "pratica": "Crea un piccolo vincolo automatico, come lasciare lo smartphone a caricare fuori dalla camera."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Il cervello chiuso al buio",
+        "storia": "Eagleman ricorda che il cervello vive sigillato nel buio silenzioso del cranio, toccando il mondo solo tramite impulsi elettrici. Lo dimostrò il neuroscienziato Paul Bach-y-Rita con strumenti capaci di tradurre le immagini di una telecamera in lievi vibrazioni sulla lingua: dopo un po' di pratica, persone cieche riuscivano a orientarsi.",
+        "testo": "Per il cervello non conta quale senso trasporti i dati, ma solo la coerenza degli schemi che riceve. Questa straordinaria plasticità permette di adattarsi a strumenti nuovi, ambienti imprevisti e perfino gravi limiti fisici.",
+        "pratica": "Prova ogni tanto a svolgere un gesto familiare con una mano diversa per stimolare flessibilità."
       }
     ],
     "idLibreria": 48
@@ -407,44 +652,65 @@
       {
         "tema": "decisioni",
         "titolo": "Troppe opzioni paralizzano",
-        "testo": "Avere qualche scelta è un bene, ma oltre una certa soglia più opzioni portano a decidere peggio, a rimandare o a non scegliere affatto.",
+        "testo": "Una moderata libertà di scelta arricchisce la vita, ma superare la soglia trasforma l'abbondanza in fatica mentale. Più alternative compaiono sul tavolo, più aumentano esitazione, ansia di sbagliare e rinuncia finale.",
         "storia": "Nello studio di Iyengar e Lepper citato da Schwartz, una gastronomia offriva un giorno ventiquattro gusti di marmellata in assaggio e un altro appena sei. Davanti ai ventiquattro vasetti si fermavano più curiosi. Alla cassa, però, molti più clienti comprarono un barattolo dal tavolo semplice da sei.",
         "pratica": "Davanti a decine di alternative, taglia subito la lista a tre opzioni e decidi solo lì."
       },
       {
         "tema": "decisioni",
         "titolo": "Chi massimizza e chi si accontenta",
-        "testo": "Chi vuole sempre la scelta migliore (massimizzatore) spesso ottiene risultati un po' migliori ma è meno soddisfatto. Chi cerca una scelta abbastanza buona vive meglio la decisione.",
+        "testo": "Chi insegue sempre l'opzione perfetta spreca energie infinite e resta spesso logorato dal dubbio di non aver cercato abbastanza. Puntare a qualcosa di abbastanza buono regala decisioni più serene e più spazio per goderle.",
         "storia": "Due amici cercano un cappotto nero. Chi si accontenta prova tre capi, sceglie quello caldo e ben tagliato in venti minuti e va a bere un caffè sereno. Il massimizzatore gira nove negozi e recensioni fino a notte, poi si addormenta chiedendosi se ne esistesse uno migliore.",
         "pratica": "Prima di cercare online, scrivi tre criteri minimi e fermati alla prima opzione valida."
       },
       {
         "tema": "decisioni",
         "titolo": "Il costo delle alternative scartate",
-        "testo": "Più opzioni hai, più pensi a quelle che hai lasciato. Ogni alternativa scartata toglie un po' di piacere a quella scelta.",
+        "testo": "Ogni scelta implica lasciarne indietro molte altre, e ogni pregio delle opzioni scartate pesa come un costo invisibile. Più alternative confronti, più facile diventa intaccare il piacere di ciò che hai scelto davvero.",
         "storia": "Sei indeciso tra una settimana silenziosa in montagna e il mare vivace. Prenoti i boschi e trovi un sole splendido; eppure scorrendo foto di spiagge sul telefono senti una puntura di rimpianto sottrarre piacere al sentiero. Invece di viverti il posto, fai il conto con ciò che manca.",
         "pratica": "Appena hai scelto un'opzione, chiudi subito le schede del browser con le alternative scartate."
       },
       {
         "tema": "decisioni",
         "titolo": "Le aspettative alzano l'asticella",
-        "testo": "Con tante opzioni ci aspettiamo di trovare quella perfetta. Quando la realtà è normale, ci delude. Aspettative ragionevoli rendono più felici.",
+        "testo": "Davanti a scaffali sconfinati ci convinciamo che la combinazione impeccabile debba esistere per forza. Così anche un risultato molto buono finisce per deluderci, misurato contro un ideale irrealistico nato dall'abbondanza.",
         "storia": "Schwartz ricorda com'era facile comprare i jeans quando esisteva un solo taglio rigido: nessuno si aspettava la seta e se vestivano bene si era contenti. Oggi tra dieci tagli, lavaggi e tessuti, dopo un'ora nei camerini anche il paio migliore delude rispetto all'ideale immaginato.",
         "pratica": "Quando valuti un progetto o un acquisto, punta a «molto buono» invece di pretendere la perfezione."
       },
       {
         "tema": "decisioni",
         "titolo": "Le scelte definitive soddisfano di più",
-        "testo": "Sembra strano, ma siamo più contenti delle scelte che non possiamo cambiare: smettiamo di confrontare e ci godiamo quello che abbiamo.",
+        "testo": "Tenere aperta la porta del ripensamento sembra proteggerci, ma prolunga i confronti e l'incertezza. Quando una decisione diventa definitiva, la mente smette di esaminare alternative e lavora per apprezzare ciò che possiede.",
         "storia": "Confronta un maglione in saldo finale e uno uguale con trenta giorni per renderlo gratis. Con il cartellino ancora aperto al reso, ogni volta che apri l'armadio continui a giudicarlo. A scelta chiusa, invece, il cervello smette di dubitare e impara ad apprezzare ciò che hai.",
         "pratica": "Dopo una scelta convinta, considerala definitiva e investi energia nel farla funzionare bene."
       },
       {
         "tema": "decisioni",
         "titolo": "Scegli quando scegliere",
-        "testo": "Non tutte le decisioni meritano la stessa fatica. Concentra la ricerca su quelle importanti e per il resto usa regole semplici o abitudini.",
+        "testo": "Dedicare analisi minuziose a ogni decisione banale prosciuga rapidamente la concentrazione disponibile. Conviene riservare energia alle scelte davvero importanti e affidare le altre a criteri semplici e abitudini ben collaudate.",
         "storia": "Un manager perde venti minuti al mattino scegliendo cosa ordinare a pranzo e altri dieci decidendo che quaderno usare. Arriva già sfinito alla riunione decisiva sul bilancio. Le routine semplici sui dettagli salvano energie preziose per le scelte che pesano davvero sul futuro.",
         "pratica": "Automatizza una piccola scelta feriale ripetitiva, come la colazione, senza rinegoziarla ogni mattina."
+      },
+      {
+        "tema": "felicità",
+        "titolo": "Quando la colpa ricade sempre su di te",
+        "storia": "Quando esistevano solo due corsi di studio o pochi negozi in città, una delusione si poteva attribuire alla sfortuna. Oggi, davanti a decine di percorsi, tariffe e recensioni, chi resta insoddisfatto pensa subito con amarezza: «Con tutte le alternative che avevo, ho sbagliato io». La libertà raddoppia il peso.",
+        "testo": "L'abbondanza estrema sposta ogni aspettativa sulle spalle dell'individuo. Se il mondo offre in teoria una scelta perfetta per ogni desiderio, qualsiasi imperfezione diventa una colpa personale che alimenta rimpianto e autocritica severa.",
+        "pratica": "Dopo una scelta riuscita solo in parte, smetti di colpevolizzarti e chiediti cosa hai imparato."
+      },
+      {
+        "tema": "felicità",
+        "titolo": "La trappola del confronto continuo",
+        "storia": "Scegliere il proprio quartiere o lavoro valutando ciò che serve davvero alla tua famiglia dà quiete. Guardare però ogni sera online case impeccabili, viaggi esotici e carriere scintillanti trasforma una vita dignitosa in una versione minore di qualcos'altro. Il parametro smette di essere il tuo benessere reale.",
+        "testo": "Confrontare la propria realtà ordinaria con le scelte selezionate degli altri fa apparire insufficiente quasi tutto. Riduci la qualità della soddisfazione ogni volta che misuri i tuoi risultati sullo specchio affollato degli altri.",
+        "pratica": "Silenzia per una settimana i profili social che ti spingono a confrontare la tua vita."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "I vincoli che liberano",
+        "storia": "Uno scrittore che decide di sedersi alla scrivania ogni mattina alla stessa ora smette di negoziare con se stesso quando iniziare. Un genitore che tiene spenti gli schermi a cena protegge l'unica ora di ascolto della giornata. Chiudere alcune porte volontariamente restituisce pace e leggerezza al resto.",
+        "testo": "Schwartz ribalta il luogo comune secondo cui più libertà equivale sempre a più benessere. Regole personali chiare su orari, acquisti e priorità tagliano la fatica decisionale e lasciano spazio autentico alla creatività e alla presenza.",
+        "pratica": "Stabilisci una regola fissa senza eccezioni per questa settimana, come niente notifiche durante la cena."
       }
     ],
     "idLibreria": 49
@@ -457,44 +723,65 @@
       {
         "tema": "felicità",
         "titolo": "Siamo pessimi profeti di noi stessi",
-        "testo": "Siamo bravi a immaginare il futuro, ma sbagliamo spesso nel prevedere come ci sentiremo. Sopravvalutiamo quanto ci renderà felici un successo o infelici un fallimento.",
+        "testo": "Sbagliamo quasi sempre nel prevedere quanto forte e quanto a lungo ci toccherà un evento futuro. Sia le vittorie sognate sia le batoste temute raramente lasciano nella routine l'impronta estrema che immaginavamo.",
         "storia": "Gilbert cita ricerche su giovani docenti universitari in attesa del posto fisso. Chi temeva la bocciatura giurava che avrebbe sofferto per anni. Intervistati tempo dopo, i respinti riferivano livelli quotidiani di serenità sorprendentemente vicini a quelli dei promossi: sovrastimiamo sempre durata e forza delle nostre reazioni.",
         "pratica": "Davanti a una delusione pesante, chiediti quanto conterà davvero tra un anno esatto."
       },
       {
         "tema": "mente",
         "titolo": "L'immaginazione riempie i vuoti",
-        "testo": "Quando immaginiamo il futuro, la mente aggiunge dettagli inventati e ne toglie altri importanti. Immaginiamo la vacanza al mare, non le code in autostrada.",
+        "testo": "Quando simuliamo il futuro la mente lavora come un montatore frettoloso: enfatizza le scene principali ed elimina i dettagli ordinari che poi peseranno ogni giorno. Così finiamo per valutare un'immagine parziale.",
         "storia": "Immagina di mangiare domani a colazione un piatto di spaghetti freddi: arricci subito il naso perché la mente dipinge sugo rappreso e pasta scotta. Quando invece sogni il weekend al mare, cancella in automatico code, vento e sabbia nelle scarpe. Scegliamo sempre guardando un manifesto ritoccato.",
         "pratica": "Quando pianifichi un viaggio o un progetto, annota anche due imprevisti noiosi realistici."
       },
       {
         "tema": "mente",
         "titolo": "Il presente colora il futuro",
-        "testo": "Immaginiamo il futuro con le emozioni di oggi: a stomaco pieno facciamo la spesa per la settimana pensando di non avere fame. Per questo le decisioni prese in uno stato emotivo forte vanno rimandate.",
+        "testo": "È difficilissimo immaginare ciò che desidereremo domani senza farci filtrare dalle sensazioni di oggi. Fame, collera o euforia distorcono le previsioni e spingono verso promesse che il nostro io calmo rimpiangerà.",
         "storia": "Fai la spesa alle sei di sera a stomaco vuoto e riempi il carrello di biscotti, patatine e doppie porzioni. Tornaci domenica subito dopo pranzo, sazio, e compri quasi solo insalata e yogurt. In entrambi i casi proietti sul futuro la stessa identica fame di adesso.",
         "pratica": "In piena rabbia, stanchezza o euforia, rimanda di ventiquattro ore mail delicate e acquisti importanti."
       },
       {
         "tema": "mente",
         "titolo": "Il sistema immunitario della mente",
-        "testo": "Quando succede qualcosa di brutto, la mente trova rapidamente modi per dargli un senso e stare meglio. Per questo ci riprendiamo dai colpi più in fretta di quanto pensiamo.",
+        "testo": "Proprio come il corpo ripara ferite fisiche, la mente rielabora delusioni e rifiuti per difendere il nostro equilibrio. Ignorare questa capacità ci rende troppo timorosi davanti agli imprevisti futuri.",
         "storia": "Quando salta la casa desiderata o finisce un amore, i primi giorni sembra impossibile rialzarsi. Poche settimane dopo ti sorprendi a dire: «Forse è andata meglio così, era una via troppo rumorosa». È il sistema immunitario psicologico descritto da Gilbert che ricuce la ferita in silenzio.",
         "pratica": "Dopo un rifiuto recente, aspetta quarantotto ore prima di trarre conclusioni sul tuo futuro."
       },
       {
         "tema": "decisioni",
         "titolo": "Chiedi a chi c'è già passato",
-        "testo": "Il modo migliore per sapere come ti sentirai è chiedere a chi sta già vivendo quella situazione. Funziona meglio che immaginarla, anche se ci fidiamo poco delle esperienze altrui.",
+        "testo": "Chi sta vivendo davvero una situazione offre una bussola molto più affidabile della nostra immaginazione. Eppure tendiamo a ignorare questi racconti, convinti di poter intuire meglio da soli come reagiremo.",
         "storia": "In uno studio di Gilbert sugli incontri veloci, alcune volontarie dovevano prevedere come si sarebbero trovate guardando foto e profilo, sbagliando spesso. Altre non vedevano alcuna foto: sapevano solo quanto era piaciuto l'appuntamento a una sconosciuta, e azzeccarono molto meglio il proprio giudizio finale.",
         "pratica": "Prima di cambiare lavoro o quartiere, parla quindici minuti con chi ci sta già da un anno."
       },
       {
         "tema": "decisioni",
         "titolo": "Poter cambiare idea rende meno felici",
-        "testo": "Negli esperimenti di Gilbert, chi poteva cambiare la propria scelta ne era meno soddisfatto di chi non poteva. Una scelta definitiva mette in moto la mente per apprezzarla.",
+        "testo": "La libertà continua di tornare indietro frena i meccanismi psicologici che ci aiutano a valorizzare una scelta fatta. Fissare un limite chiaro trasforma la rinuncia alle alternative in serenità duratura.",
         "storia": "In un esperimento di Gilbert ed Ebert, alcuni studenti di fotografia stamparono le due foto preferite per tenerne solo una. Metà seppe che la scelta era definitiva; gli altri ebbero giorni per cambiarla. A fine settimana, chi non poteva più scambiarla amava la propria immagine molto di più.",
         "pratica": "Per una buona scelta reversibile, fissati una data precisa oltre cui non rimetterla in discussione."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Ci concentriamo su un solo dettaglio",
+        "storia": "Chi sogna di trasferirsi al sole della California immagina mattine luminose in spiaggia e giornate sempre allegre. Chi vive già lì si sveglia però nel traffico, paga affitti salati e affronta gli stessi impegni noiosi di altrove. Guardare da lontano accende il riflettore solo sul clima, oscurando il resto.",
+        "testo": "Il focalismo ci spinge a ingigantire l'unico aspetto che cambia in un futuro ipotetico, dimenticando che il resto della vita rimarrà quasi invariato. Così sopravvalutiamo l'impatto di un trasloco, di un titolo o di un acquisto.",
+        "pratica": "Prima di un grande cambio, scrivi cinque cose normali della giornata che resteranno uguali."
+      },
+      {
+        "tema": "mente",
+        "titolo": "I ricordi si riscrivono ogni volta",
+        "storia": "Due amici ripensano alla stessa vacanza di qualche anno fa: uno la ricorda piena di risate e tramonti, l'altro soprattutto guasti e pioggia. Non stanno mentendo. Gilbert spiega che il cervello non conserva un filmato intatto, ma ricostruisce ogni scena pescando dettagli sparsi e tingendoli con l'umore di oggi.",
+        "testo": "Anche il passato a cui ci affidiamo per prevedere il futuro è una bozza continuamente corretta. Sapere che la memoria ritocca gli eventi insegna prudenza prima di trasformare un ricordo parziale in regola assoluta.",
+        "pratica": "Dopo una giornata significativa, annota due righe a caldo senza affidarti solo al ricordo futuro."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Perché diffidiamo delle esperienze altrui",
+        "storia": "Pur sapendo che un amico con gusti affini ha detestato un ristorante o un master, molti si convincono di doverlo provare ugualmente perché «io sono diverso». Gilbert nota come l'illusione di essere unici ci spinga a scartare la fonte di previsione più affidabile che possediamo.",
+        "testo": "Siamo più simili gli uni agli altri di quanto amiamo ammettere quando si tratta di reazioni emotive e fatiche quotidiane. Accogliere il riscontro di chi è già passato per quella strada evita errori costosi.",
+        "pratica": "Chiedi il giudizio sincero di chi ha già vissuto la scelta che stai valutando adesso."
       }
     ],
     "idLibreria": 50

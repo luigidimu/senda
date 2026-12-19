@@ -7,44 +7,65 @@
       {
         "tema": "comunicazione",
         "titolo": "Quattro passi: osserva, senti, bisogno, richiesta",
-        "testo": "La comunicazione non violenta ha quattro componenti: descrivi cosa osservi, dici cosa provi, nomini il bisogno che c'è dietro e fai una richiesta concreta. Es.: \"Quando arrivi alle 9:20 a una riunione delle 9, mi sento teso, perché ho bisogno di rispettare i tempi. Puoi avvisarmi se tardi?\"",
-        "storia": "Sara e Matteo chiudono le stesse slide fino a tardi, ma lui manda la bozza al cliente senza avvisarla. Invece di sbottare \"Sei irresponsabile!\", Sara prova i quattro passi: \"Quando hai inviato il file senza controllo, mi sono sentita agitata, perché ho bisogno di affidabilità. Possiamo rileggere insieme prima di ogni invio?\". Matteo abbassa subito le difese e propone una regola semplice.",
+        "testo": "La comunicazione non violenta si regge su quattro elementi: osservazione, sentimento, bisogno e richiesta concreta. Metterli in fila trasforma lo scontro in collaborazione.",
+        "storia": "Sara e Matteo chiudono insieme le slide fino a tardi, ma lui manda la bozza al cliente senza avvisarla. Invece di sbottare \"Sei irresponsabile!\", Sara usa i quattro passi: \"Quando hai inviato il file senza controllo, mi sono agitata: ho bisogno di affidabilità. Rileggiamo insieme prima di inviare?\". Matteo abbassa subito le difese.",
         "pratica": "Prima della prossima conversazione tesa, scrivi i quattro passi su un foglio e leggili una volta."
       },
       {
         "tema": "comunicazione",
         "titolo": "Osservare senza giudicare",
-        "testo": "\"Sei sempre in ritardo\" è un giudizio, \"Questa settimana sei arrivato tardi tre volte\" è un'osservazione. Quando mescoli le due cose, l'altro sente una critica e si difende invece di ascoltare.",
-        "storia": "In cucina, Andrea apre la porta e dice al coinquilino: \"Sei un disordinato cronico, vivi nel caos!\". Il coinquilino risponde subito elencando ogni volta in cui Andrea ha lasciato le scarpe in corridoio, e nessuno lava i piatti. Il giorno dopo Andrea cambia formula: \"Nel lavandino ci sono tre pentole ferme da martedì\". Senza etichette addosso, l'altro guarda i fatti e si alza per sistemarle.",
-        "pratica": "Quando stai per dire \"sempre\", \"mai\" o \"sei un...\", fermati e sostituiscilo con un fatto che vedrebbe anche una telecamera."
+        "testo": "\"Sei sempre in ritardo\" è un giudizio; \"Questa settimana sei arrivato tardi tre volte\" è un'osservazione. Mescolare i due spinge l'altro a difendersi invece di ascoltare.",
+        "storia": "In cucina Andrea sbotta col coinquilino: \"Sei un disordinato cronico!\". L'altro ribatte elencando le scarpe in corridoio e nessuno lava i piatti. Il giorno dopo Andrea cambia formula: \"Nel lavandino ci sono tre pentole ferme da martedì\". Senza etichette addosso, il coinquilino guarda i fatti e si alza a sistemare.",
+        "pratica": "Quando stai per dire \"sempre\", \"mai\" o \"sei un...\", sostituiscilo con un fatto che vedrebbe una telecamera."
       },
       {
         "tema": "emozioni",
         "titolo": "\"Mi sento ignorato\" non è un sentimento",
-        "testo": "Molte frasi che iniziano con \"mi sento\" sono interpretazioni di cosa fa l'altro: ignorato, manipolato, tradito. I sentimenti veri descrivono te: triste, preoccupato, irritato. Nominarli così abbassa la tensione.",
-        "storia": "A cena, Elena nota che Marco controlla il telefono due volte mentre le parla della giornata e sbotta: \"Mi sento completamente abbandonata\". Marco si irrigidisce subito: \"Ma sono qui seduto con te da un'ora!\". La serata finisce in processo. Se invece Elena dicesse \"Sono triste e un po' tesa, ho voglia di stare insieme senza schermi\", Marco capirebbe subito come avvicinarsi invece di difendersi.",
-        "pratica": "Ogni volta che dici \"mi sento\", controlla se puoi sostituire quella parola con un'emozione vera come triste, stanco o sollevato."
+        "testo": "Frasi come \"mi sento ignorato\" o \"tradito\" non nominano emozioni, ma interpretano le azioni altrui. I sentimenti veri parlano solo di te: triste, irritato, sollevato, preoccupato.",
+        "storia": "A cena Marco controlla il telefono due volte e Elena sbotta: \"Mi sento completamente abbandonata\". Lui si irrigidisce subito: \"Ma sono qui con te da un'ora!\". Se Elena dicesse \"Sono triste e tesa, ho voglia di stare insieme senza schermi\", Marco capirebbe subito come avvicinarsi invece di difendersi.",
+        "pratica": "Quando dici \"mi sento\", verifica se puoi usare un'emozione vera come triste, stanco o sereno."
       },
       {
         "tema": "comunicazione",
         "titolo": "Dietro ogni critica c'è un bisogno",
-        "testo": "Una critica o una lamentela è spesso un bisogno espresso male. Invece di rispondere all'attacco, chiediti quale bisogno non è soddisfatto: rispetto, sicurezza, riconoscimento. Rispondere al bisogno sblocca la conversazione.",
-        "storia": "Nel campo profughi di Deheisha, a Betlemme, Marshall Rosenberg presentava il suo metodo a uomini palestinesi. Quando qualcuno capì che era americano, un uomo si alzò gridandogli \"Assassino!\". Poco prima Rosenberg aveva visto candelotti lacrimogeni marcati \"Made in U.S.A.\". Anziché difendersi, gli chiese se fosse furioso per le armi usate contro la sua gente: l'odio lasciò spazio al dialogo.",
-        "pratica": "Alla prossima critica, chiediti in silenzio di cosa ha bisogno l'altro prima di ribattere."
+        "testo": "Dietro una critica o uno sfogo c'è quasi sempre un bisogno rimasto inascoltato: sicurezza, rispetto, ascolto. Rispondere al bisogno anziché all'attacco sblocca anche i dialoghi più duri.",
+        "storia": "Nel campo profughi di Deheisha, Rosenberg spiegava il suo metodo quando un uomo capì che era americano e gli gridò \"Assassino!\". Poco prima aveva visto lacrimogeni marcati \"Made in U.S.A.\". Invece di difendersi, gli chiese se fosse furioso per le armi usate contro la sua gente: l'odio aprì al dialogo.",
+        "pratica": "Alla prossima critica, chiediti in silenzio quale bisogno muove l'altro prima di ribattere."
       },
       {
         "tema": "comunicazione",
         "titolo": "Richiesta, non pretesa",
-        "testo": "Una richiesta è chiara, concreta e accetta un no. Se un no porta a colpe o punizioni, era una pretesa. Le richieste formulate in positivo (\"puoi fare X\") funzionano meglio di quelle in negativo (\"smetti di fare Y\").",
-        "storia": "Chiara chiede al fratello: \"Ti va di accompagnare la mamma alla visita giovedì alle dieci?\". Quando lui risponde che quella mattina ha un esame, Chiara scatta: \"Ecco, non ci sei mai quando serve!\". Quella reazione svela che non era una domanda libera, ma un ordine travestito da cortesia. Una richiesta vera regge il no e apre alternative: \"Okay, dividiamo un taxi o puoi andare tu al ritiro del referto?\".",
-        "pratica": "Quando formuli una richiesta, aggiungi mentalmente la prova del no: se il rifiuto ti farebbe arrabbiare, chiarisci prima il tuo piano B."
+        "testo": "Una richiesta è chiara, concreta e accetta un rifiuto; se un no scatena colpe o rabbia, era una pretesa. Chiedere ciò che vuoi (\"puoi fare X?\") funziona meglio del divieto.",
+        "storia": "Chiara chiede al fratello di accompagnare la mamma alla visita giovedì mattina. Quando lui dice di avere un esame, lei scatta: \"Non ci sei mai quando serve!\". Non era una domanda libera, ma un ordine travestito. Una richiesta vera regge il no e cerca alternative: \"Okay, puoi ritirare almeno il referto?\".",
+        "pratica": "Prima di chiedere un favore, chiediti: \"Come reagirei se mi dicesse no?\". Se ti arrabbieresti, chiarisci il piano B."
       },
       {
         "tema": "relazioni",
         "titolo": "Ascolto empatico",
-        "testo": "Ascoltare con empatia vuol dire cercare i sentimenti e i bisogni dell'altro, senza consigliare, consolare o correggere subito. Una domanda utile: \"Ti senti frustrato perché avresti voluto più aiuto?\"",
-        "storia": "Lorenzo torna a casa sfinito e si sfoga per una riunione andata male con il capo. La compagna parte subito a razzo: \"Devi aggiornare il curriculum, digli chiaramente che così non va!\". Lorenzo si spegne e mormora un secco \"Sì, vedrò\". La sera dopo lei fa l'opposto, resta presente e chiede solo: \"Ti pesa sentirti non considerato dopo tutto lo sforzo di questo mese?\". Lorenzo fa un lungo respiro e racconta tutto.",
-        "pratica": "Quando qualcuno si sfoga con te, resisti alla voglia di consigliare per due minuti e rimanda con parole tue cosa immagini provi."
+        "testo": "Ascoltare con empatia significa cercare i sentimenti e i bisogni dell'altro senza correggere, consolare o consigliare subito. A volte basta restituire con parole tue ciò che immagini provi.",
+        "storia": "Lorenzo torna distrutto dopo una brutta riunione e la compagna parte subito coi consigli: \"Aggiorna il curriculum, fatti rispettare!\". Lui si chiude con un secco \"Vedrò\". La sera dopo lei ascolta in silenzio e chiede: \"Ti pesa non sentirti riconosciuto dopo tutto lo sforzo?\". Lorenzo tira un sospiro e racconta tutto.",
+        "pratica": "Quando qualcuno si sfoga, ascolta due minuti senza consigliare e poi riassumi ciò che immagini provi."
+      },
+      {
+        "tema": "empatia",
+        "titolo": "Auto-empatia: ascolta prima te stesso",
+        "testo": "Non puoi offrire empatia autentica agli altri quando dentro sei vuoto o ti stai rimproverando. Riconoscere prima le tue emozioni e i tuoi bisogni ti restituisce calma e presenza.",
+        "storia": "Prima di entrare in una riunione tesa, Giulia sente la gola stretta e pensa \"Sono proprio inadeguata\". Ferma il giudizio e traduce il nodo in bisogni: sente stanchezza e cerca un po' di chiarezza sul proprio ruolo. Respira a fondo e si siede al tavolo senza più doversi difendere.",
+        "pratica": "Quando ti critichi aspramente, chiediti quale bisogno stai cercando di proteggere dietro quel giudizio."
+      },
+      {
+        "tema": "emozioni",
+        "titolo": "La rabbia segnala un bisogno inascoltato",
+        "testo": "La rabbia non nasce direttamente da ciò che fa l'altro, ma dal giudizio che gli attacchiamo addosso. Trattala come un campanello d'allarme: fermati, respira e nomina il bisogno ferito.",
+        "storia": "Davide rientra a casa e trova la bolletta scaduta sul tavolo: gli sale subito la furia contro la moglie. Invece di esplodere, nota il pensiero che accende la rabbia: \"Non dovrebbe mai scordarsene\". Sotto c'è solo paura e bisogno di sicurezza economica. Parlarne con calma evita un'altra lite.",
+        "pratica": "La prossima volta che provi rabbia, trasforma il pensiero \"non doveva farlo\" nel bisogno che senti trascurato."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Gratitudine che indica il gesto esatto",
+        "testo": "Anche un complimento generico suona come un giudizio dall'alto. Nella comunicazione non violenta si ringrazia nominando tre cose: l'azione precisa, il bisogno soddisfatto e il sentimento che ha acceso.",
+        "storia": "Un manager dice spesso \"Ottimo lavoro!\" in corridoio, ma il team non sente davvero riconosciuto lo sforzo. Un giorno cambia approccio: \"Quando ieri hai riletto il contratto prima dell'invio, mi sono sentito sollevato perché tengo alla precisione. Grazie\". Il collaboratore sorride e ricorda quella frase per settimane.",
+        "pratica": "Oggi ringrazia una persona indicando il gesto esatto che ha fatto e il beneficio che ti ha portato."
       }
     ],
     "idLibreria": 1
@@ -57,44 +78,65 @@
       {
         "tema": "comunicazione",
         "titolo": "Ogni conversazione difficile ne contiene tre",
-        "testo": "C'è la conversazione su cosa è successo, quella sui sentimenti e quella sull'identità (cosa dice di me questa situazione). Gestirla bene vuol dire accorgersi di tutte e tre, non solo dei fatti.",
-        "storia": "Dopo una revisione dura sul lavoro, Luca dice al collega di voler discutere solo le date di consegna. In realtà si sente umiliato per il tono usato in pubblico e teme che il team lo consideri meno bravo di prima. Finché continua a litigare sul calendario, la tensione resta altissima. Appena ammette anche la ferita e il colpo all'orgoglio, riesce finalmente a parlare di ciò che brucia davvero.",
-        "pratica": "Prima di un confronto spinoso, annota tre righe: i fatti successi, come ti senti davvero e quale parte di te ti sembra in gioco."
+        "testo": "Ogni conversazione difficile ne nasconde tre: i fatti (cos'è successo), i sentimenti e l'identità (cosa dice di me). Ignorarne una lascia irrisolto l'intero confronto.",
+        "storia": "Dopo una revisione dura, Luca dice al collega di voler rivedere solo le scadenze. In realtà si sente umiliato per il tono pubblico e teme di apparire meno capace. Finché litiga sul calendario, la tensione non cala. Appena ammette ferita e orgoglio colpito, può finalmente affrontare ciò che brucia davvero.",
+        "pratica": "Prima di un confronto difficile, annota i fatti, come ti senti e cosa temi per te."
       },
       {
         "tema": "comunicazione",
         "titolo": "Smetti di cercare chi ha ragione",
-        "testo": "Spesso ognuno ha una storia diversa perché ha informazioni e interpretazioni diverse. Invece di dimostrare la tua versione, chiedi da dove nasce la sua: è il primo passo per capire il problema vero.",
-        "storia": "Due sorelle organizzano i settant'anni del padre: Giulia invita gli zii di sorpresa, Marta si sente tagliata fuori e le due finiscono a rinfacciarsi vecchi messaggi come in tribunale. Ognuna raccoglie prove per inchiodare l'altra. Quando Giulia smette di difendersi e chiede \"Come ti sei immaginata la festa quando te ne ho parlato?\", scoprono due aspettative diverse, nessuna cattiveria nascosta.",
-        "pratica": "Nel prossimo disaccordo, sospendi le tue prove per un minuto e chiedi all'altro: \"Da quali dettagli nasce la tua versione?\"."
+        "testo": "Due persone vivono storie diverse perché raccolgono dettagli diversi e li interpretano a modo loro. Smettere di cercare chi ha ragione e chiedere da dove nasce la versione altrui apre la soluzione.",
+        "storia": "Per i settant'anni del padre, Giulia invita gli zii a sorpresa e Marta si sente esclusa. Le due si rinfacciano vecchi messaggi come in tribunale per dimostrare chi ha torto. Quando Giulia chiede \"Come ti eri immaginata la festa?\", scoprono due aspettative diverse e nessuna cattiva fede.",
+        "pratica": "Nel prossimo disaccordo, sospendi le tue prove per un minuto e chiedi: \"Da quali dettagli nasce la tua versione?\"."
       },
       {
         "tema": "relazioni",
         "titolo": "Intenzioni e impatto sono due cose",
-        "testo": "Tendiamo a giudicare le intenzioni degli altri dall'impatto che hanno su di noi. Ma l'impatto è un fatto, l'intenzione è un'ipotesi. Puoi dire \"questo mi ha ferito\" senza accusare l'altro di averlo voluto.",
-        "storia": "A metà riunione, Davide interrompe la proposta di Sofia e passa alla slide successiva. Sofia esce furente, convinta che volesse sminuirla davanti al direttore. Quando glielo dice il pomeriggio dopo, \"Mi sono sentita scavalcata davanti a tutti\", Davide resta di stucco: aveva guardato l'orologio temendo di sforare e chiudere la call senza approvazione. Separare effetto e intenzione evita di processare il carattere dell'altro.",
-        "pratica": "Quando qualcuno ti ferisce, descrivi l'effetto su di te evitando verbi che indovinano la sua cattiva fede."
+        "testo": "Spesso deduciamo le intenzioni degli altri dal dolore che proviamo. Ma l'impatto è un fatto certo, l'intenzione è solo un'ipotesi: dì cosa ti ha ferito senza presumere cattiveria.",
+        "storia": "A metà riunione Davide interrompe Sofia e salta alla slide successiva. Lei esce furiosa, sicura che volesse sminuirla davanti al direttore. Quando glielo dice, \"Mi sono sentita scavalcata\", lui resta sorpreso: temeva solo di sforare i tempi della call. Separare l'effetto dall'intenzione evita un processo al carattere.",
+        "pratica": "Quando qualcosa ti ferisce, descrivi l'effetto su di te evitando parole che attribuiscono cattive intenzioni."
       },
       {
         "tema": "relazioni",
         "titolo": "Contributo, non colpa",
-        "testo": "La colpa guarda indietro e cerca un responsabile. Il contributo chiede cosa ha fatto ciascuno per arrivare fin qui, te compreso. È più onesto e permette di cambiare le cose la prossima volta.",
-        "storia": "Una newsletter parte con un link rotto e il team si blocca subito nello scaricabarile: chi ha scritto il testo accusa il tecnico, il tecnico punta il dito sul revisore. La responsabile cambia una sola domanda: \"Cosa ha fatto o tralasciato ciascuno di noi per far passare l'errore?\". In cinque minuti esce il vero buco, mancava un controllo finale su cellulare, e tutti sistemano il processo invece di cercare un colpevole.",
-        "pratica": "Dopo un errore di gruppo, inizia chiedendo \"In cosa ho contribuito io?\" prima di esaminare cosa hanno fatto gli altri."
+        "testo": "La colpa guarda indietro e cerca un bersaglio da punire. Il contributo guarda al ruolo di ciascuno, te compreso, ed è ciò che permette di migliorare davvero.",
+        "storia": "Una newsletter parte con un link rotto e scatta lo scaricabarile tra chi ha scritto, il tecnico e il revisore. La responsabile pone una sola domanda: \"Cosa ha fatto o tralasciato ciascuno di noi per far passare l'errore?\". Emerge subito il controllo mancante su cellulare e sistemano il processo.",
+        "pratica": "Dopo un errore di gruppo, inizia chiedendo \"In cosa ho contribuito io?\" prima di analizzare gli altri."
       },
       {
         "tema": "comunicazione",
         "titolo": "Parti dalla terza storia",
-        "testo": "Apri la conversazione come la racconterebbe un osservatore neutro: \"Mi sembra che vediamo la cosa in modo diverso, vorrei capire il tuo punto di vista e spiegarti il mio.\" Così l'altro non si sente accusato dalla prima frase.",
-        "storia": "La musica dall'appartamento sopra va avanti fino a mezzanotte passata. Bussare dicendo \"Devi smetterla di fare casino ogni sera\" garantisce solo una porta sbattuta. Iniziare come un osservatore neutro cambia subito la scena: \"Sembra che abbiamo orari molto diversi la sera e mi piacerebbe capire come stare bene entrambi\". Il vicino abbassa le spalle e propone lui stesso le cuffie dopo le undici.",
-        "pratica": "Scrivi la prima frase di una discussione difficile come la descriverebbe una terza persona neutra, senza colpe né giudizi."
+        "testo": "La \"terza storia\" apre la conversazione come la racconterebbe un testimone imparziale. Così chi ascolta non si sente sotto accusa dalla prima frase ed è disposto a dialogare.",
+        "storia": "La musica del vicino va avanti oltre mezzanotte. Bussare dicendo \"Smettila di fare casino\" garantisce una porta sbattuta. Aprire come un osservatore neutro cambia la scena: \"Sembra che abbiamo orari diversi la sera, come possiamo stare bene entrambi?\". Il vicino abbassa le spalle e propone le cuffie dopo le undici.",
+        "pratica": "Scrivi la prima frase di un confronto difficile come la descriverebbe una terza persona neutra, senza giudizi."
       },
       {
         "tema": "comunicazione",
         "titolo": "Da messaggio a conversazione di apprendimento",
-        "testo": "Se entri con un messaggio da consegnare, l'altro si chiude. Se entri per capire cosa è successo e cosa prova lui, ottieni informazioni nuove. Usa \"e\" al posto di \"ma\": \"Capisco il tuo punto e io la vedo così\".",
-        "storia": "Una grafica freelance deve scrivere al cliente dopo la quinta richiesta di modifiche extra. La prima bozza suona come un ultimatum secco: \"Capisco che ci tenete al dettaglio, ma non posso lavorare gratis\". Rileggendola sente già il muro che alzerà e cambia una sola congiunzione: \"Capisco che ci tenete al dettaglio, e per restare nei tempi abbiamo bisogno di concordare i cambi fuori budget\". Il cliente risponde calmo e approva la cifra.",
-        "pratica": "Nella prossima email o risposta delicata, sostituisci \"ma\" con \"e\" per tenere dentro sia il punto dell'altro sia il tuo."
+        "testo": "Se entri per consegnare un verdetto, l'altro si chiude; se entri per imparare come la vede, raccogli dati preziosi. Sostituire \"ma\" con \"e\" tiene insieme entrambi i punti di vista.",
+        "storia": "Una grafica freelance deve fermare le modifiche extra di un cliente. La prima bozza è un muro: \"Capisco che ci tenete, ma non lavoro gratis\". Cambia una sola parola: \"Capisco che ci tenete al dettaglio, e per restare nei tempi dobbiamo concordare i cambi fuori budget\". Il cliente approva sereno.",
+        "pratica": "Nella prossima risposta delicata, sostituisci \"ma\" con \"e\" per includere sia la posizione altrui sia la tua."
+      },
+      {
+        "tema": "emozioni",
+        "titolo": "I sentimenti non spariscono se li ignori",
+        "testo": "Le conversazioni difficili non falliscono per eccesso di emozioni, ma per emozioni gestite male o negate. Dare loro un nome semplice e onesto toglie pressione e restituisce lucidità.",
+        "storia": "In ufficio Marta ripete a tutti di voler restare \"professionale\" e non dire che la mancata promozione le brucia. Ma alle riunioni successive taglia corto, fa battute acide e smette di proporre idee. Le emozioni taciute non si sono sciolte: hanno preso il comando del suo tono.",
+        "pratica": "Prima di un confronto delicato, nomina con parole semplici le due emozioni principali che provi davvero."
+      },
+      {
+        "tema": "identità",
+        "titolo": "Esci dalla trappola del tutto o niente",
+        "testo": "La conversazione sull'identità crolla quando ragioniamo per estremi: buono o cattivo, competente o incompetente. Imparare a tenere insieme luci e limiti ti rende più stabile davanti alle critiche.",
+        "storia": "Dopo una presentazione andata storta davanti ai soci, Andrea si ripete che è un incapace e rimanda il progetto successivo. In realtà quel passo falso non cancella anni di lavoro ben fatto. Quando sostituisce \"o sono perfetto o valgo zero\" con \"sono capace e ho sbagliato un passaggio\", torna lucido.",
+        "pratica": "Davanti a un errore, scrivi una frase con \"e\": \"Sono una persona capace e questa volta ho gestito male X\"."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Decidi se vale davvero la pena parlarne",
+        "testo": "Non ogni attrito merita una conversazione difficile. Prima di affrontare qualcuno, verifica se il tema conta davvero per il rapporto, se il silenzio ti avvelena o se puoi davvero lasciare andare.",
+        "storia": "Un collega corregge con pedanteria le virgole di Chiara in una chat di gruppo. Lei sta per fissare un incontro chiarificatore, poi si ferma a soppesare il quadro: è davvero un problema ricorrente, o sta reagendo solo alla stanchezza della settimana? Capisce che può lasciar correre senza covare rancore.",
+        "pratica": "Prima di aprire uno scontro, chiediti: \"Se ne parlo cambia qualcosa? Se lascio perdere, mi resta addosso rancore?\"."
       }
     ],
     "idLibreria": 2
@@ -107,44 +149,72 @@
       {
         "tema": "comunicazione",
         "titolo": "Quando una conversazione è cruciale",
-        "testo": "Una conversazione diventa cruciale quando la posta in gioco è alta, le opinioni sono diverse e le emozioni salgono. Proprio lì tendiamo a fare peggio: o evitiamo il tema o lo affrontiamo male.",
-        "storia": "Nello studio Silence Kills di VitalSmarts e dell'American Association of Critical-Care Nurses, condotto su oltre 1.700 operatori sanitari, l'84% dei medici e il 62% degli infermieri ha dichiarato di aver visto colleghi prendere scorciatoie pericolose. Eppure meno del 10% ne ha parlato direttamente con il collega. Quando la posta è alta e sale la tensione, il silenzio sembra più comodo nell'immediato, anche quando espone le persone a rischi enormi.",
-        "pratica": "Identifica oggi una conversazione che stai rimandando per evitare tensione e fissa in agenda dieci minuti per affrontarla."
+        "testo": "Una conversazione diventa cruciale quando la posta è alta, le opinioni divergono e le emozioni crescono. È proprio il momento in cui il nostro istinto ci spinge a tacere o reagire male.",
+        "storia": "Nello studio Silence Kills su oltre 1.700 operatori sanitari, l'84% dei medici e il 62% degli infermieri avevano visto scorciatoie pericolose dei colleghi. Eppure meno del 10% ne aveva parlato direttamente. Quando posta in gioco ed emozioni salgono, il silenzio sembra più facile anche quando costa caro.",
+        "pratica": "Scegli oggi una conversazione che stai rimandando per tensione e fissa dieci minuti per affrontarla."
       },
       {
         "tema": "comunicazione",
         "titolo": "Il bacino di significato condiviso",
-        "testo": "Ogni persona porta nella conversazione fatti, opinioni e sentimenti. Più cose finiscono nel \"bacino\" comune, migliori sono le decisioni. Il tuo compito è far sentire tutti liberi di aggiungerci la propria parte.",
-        "storia": "Cinque responsabili siedono attorno al tavolo per fissare la data di lancio di un nuovo servizio. L'amministratore parla entusiasta per dieci minuti; il capo tecnico guarda lo schermo perché sa che servono altre due settimane di test, ma non apre bocca per non sembrare pessimista. Il gruppo approva una scadenza impossibile semplicemente perché l'informazione più preziosa non è mai entrata nella stanza.",
-        "pratica": "A fine riunione, chiedi esplicitamente a chi ha parlato meno: \"Qual è la cosa che ci stiamo perdendo o dando per scontata?\"."
+        "testo": "Più fatti, opinioni e dubbi entrano nel bacino di significato condiviso, migliori diventano le scelte. Chi guida il dialogo deve far sentire tutti al sicuro per contribuire.",
+        "storia": "Al tavolo per il lancio di un nuovo servizio, l'amministratore parla entusiasta per dieci minuti. Il capo tecnico sa che servono altre due settimane di test, ma tace per non sembrare pessimista. Il gruppo approva una scadenza impossibile solo perché l'informazione chiave non è mai entrata nella stanza.",
+        "pratica": "A fine riunione chiedi a chi ha parlato meno: \"Cosa ci stiamo perdendo?\"."
       },
       {
         "tema": "emozioni",
         "titolo": "Silenzio e aggressività sono segnali",
-        "testo": "Quando qualcuno tace, cambia argomento o al contrario alza la voce, sta dicendo che non si sente al sicuro. Non rispondere al contenuto: prima ricrea sicurezza, poi torna al tema.",
-        "storia": "Ogni volta che in riunione spunta il tema budget, Paolo cambia discorso con una battuta nervosa oppure risponde con sarcasmo tagliente ai colleghi. La sua responsabile smette di discutere cifre e nomina il segnale con calma: \"Noto che ti irrigidisci quando tocchiamo i costi. Non voglio tagliare alla cieca, mi interessa capire cosa temi di più per il team\". Paolo abbassa le difese e racconta il rischio sulle due nuove assunzioni.",
-        "pratica": "Quando qualcuno tace, devia o alza la voce, fermati sul contenuto e rassicuralo con una frase sulle tue buone intenzioni."
+        "testo": "Il silenzio (evitare, deviare) e la violenza verbale (attaccare, fare sarcasmo) segnalano che l'altro non si sente al sicuro. Non restare sul contenuto: prima ristabilisci sicurezza, poi riprendi il tema.",
+        "storia": "Ogni volta che si parla di budget, Paolo svia con una battuta nervosa o usa sarcasmo tagliente. La responsabile smette di discutere cifre e lo rassicura: \"Noto che ti irrigidisci sui costi; non voglio tagliare alla cieca, mi interessa capire cosa temi\". Paolo si apre sul rischio per due assunzioni.",
+        "pratica": "Quando qualcuno tace o alza la voce, fermati e rassicuralo brevemente sulle tue intenzioni."
       },
       {
         "tema": "comunicazione",
         "titolo": "Parti dal cuore",
-        "testo": "Prima di parlare chiediti: cosa voglio davvero per me, per l'altro e per il rapporto? Questa domanda ti impedisce di scivolare nel voler vincere o nel voler punire.",
-        "storia": "Un collega anziano presenta al cliente una proposta di Elisa prendendosene tutto il merito. Furiosa, lei prepara una mail affilata in copia al direttore per smascherarlo. Prima di premere invio si ferma e si domanda cosa vuole davvero per sé, per lui e per il progetto: stima e collaborazione vera, non una guerra d'ufficio. Cancella la copia al direttore e gli chiede una telefonata privata di dieci minuti.",
-        "pratica": "Quando ti sale la rabbia prima di rispondere, chiediti: \"Sto cercando di risolvere il problema o di vincere la lite?\"."
+        "testo": "Prima di parlare, chiediti cosa desideri davvero per te, per l'altro e per la relazione. Tornare al cuore ti salva dall'impulso di punire, difenderti o vincere la lite.",
+        "storia": "Un collega anziano presenta l'idea di Elisa prendendosene il merito. Furiosa, lei prepara una mail affilata in copia al direttore. Poi si ferma e si domanda cosa voglia davvero per sé, per lui e per il progetto: rispetto e collaborazione, non una faida. Cancella la copia e chiede una telefonata privata.",
+        "pratica": "Quando ti sale la rabbia prima di rispondere, chiediti: \"Voglio risolvere il problema o vincere la discussione?\"."
       },
       {
         "tema": "comunicazione",
         "titolo": "Come dire una cosa scomoda",
-        "testo": "Condividi prima i fatti, poi la tua interpretazione detta in modo provvisorio (\"sto iniziando a pensare che…\"). Poi chiedi la versione dell'altro e invitalo a contraddirti. Sicuro sui fatti, aperto sulle conclusioni.",
-        "storia": "Tommaso nota che il suo amico Luca ha disdetto la cena tre volte in un mese senza proporre una nuova data. Invece di accusarlo con un \"Sei diventato egoista\", parte dal fatto: \"È la terza volta che rimandiamo\". Poi offre un'ipotesi morbida: \"Mi viene il dubbio che ti pesi vederci in questo periodo\". Infine chiede la sua versione, scoprendo che Luca sta affrontando una brutta situazione in famiglia e non sapeva come dirlo.",
-        "pratica": "Per dare un feedback scomodo, usa tre passaggi in fila: \"Ho visto X\", \"Sto iniziando a pensare Y\", \"Come la vedi tu?\"."
+        "testo": "Per condividere qualcosa di scomodo, esponi prima i fatti, poi la tua ipotesi in modo provvisorio, infine invita l'altro a contraddirti. Sii solido sui fatti e aperto sulle conclusioni.",
+        "storia": "Luca disdice la cena con Tommaso tre volte in un mese senza riproporre una data. Invece di accusarlo di egoismo, Tommaso parte dai fatti: \"È la terza volta che rimandiamo. Mi viene il dubbio che vedersi ti pesi in questo periodo. È così?\". Scopre un momento duro in famiglia che Luca faticava a raccontare.",
+        "pratica": "Per un feedback delicato usa tre frasi: \"Ho visto X\", \"Sto pensando Y\", \"Tu come la vedi?\"."
       },
       {
         "tema": "lavoro",
         "titolo": "Chiudi con chi fa cosa entro quando",
-        "testo": "Molte buone conversazioni finiscono nel nulla perché non si decide niente. Chiudi sempre con le azioni: chi fa cosa, entro quando, e come ci si aggiorna.",
-        "storia": "Dopo due ore di riunione intensa e sincera sulla nuova offerta, tutti escono sollevati e d'accordo sulla direzione. Due settimane dopo non è successo nulla: nessuno aveva stabilito chi dovesse sentire il fornitore o rifare il listino. Al tavolo successivo tengono liberi gli ultimi cinque minuti per scrivere tre righe visibili a tutti: responsabile, scadenza precisa e giorno di verifica.",
-        "pratica": "Chiudi ogni discussione importante mandando un riassunto di tre righe con chi fa cosa, entro quale data e quando vi aggiornate."
+        "testo": "Le conversazioni cruciali si perdono spesso nell'ultimo metro, quando l'accordo resta vago. Chiudi sempre definendo con precisione chi fa cosa, entro quando e come verificare i progressi.",
+        "storia": "Dopo due ore di confronto sincero sulla nuova offerta, tutti escono sollevati e d'accordo. Due settimane dopo non si è mosso nulla: nessuno sapeva chi dovesse chiamare il fornitore o aggiornare il listino. Alla riunione dopo dedicano cinque minuti finali a scrivere responsabile, scadenza e data di verifica.",
+        "pratica": "Chiudi ogni discussione importante con un riassunto di tre righe: responsabile, scadenza e data di aggiornamento."
+      },
+      {
+        "tema": "comunicazione",
+        "titolo": "Usa il contrasto per ricreare sicurezza",
+        "testo": "Il contrasto è una coppia di frasi: prima chiarisci ciò che non intendi, poi ciò che intendi davvero. È il modo più rapido per dissolvere un malinteso che minaccia rispetto o scopo comune.",
+        "storia": "Quando Paolo deve chiedere a Laura di rivedere il suo metodo di report, lei si irrigidisce temendo un licenziamento. Paolo corregge subito la percezione: \"Non metto in dubbio il tuo impegno né la qualità del lavoro; voglio solo trovare un formato più veloce per entrambi\". Lei torna subito ad ascoltare.",
+        "pratica": "In un feedback delicato, apri dicendo chiaramente ciò che non vuoi mettere in discussione, poi esponi il tuo punto."
+      },
+      {
+        "tema": "emozioni",
+        "titolo": "Controlla la storia che ti racconti",
+        "testo": "Tra ciò che accade e la nostra rabbia si infila sempre la storia che inventiamo per darci un senso. Smascherare le storie da vittima, cattivo o impotente calma subito le emozioni.",
+        "storia": "Lorenzo non risponde a un messaggio importante per due giorni e Chiara esplode tra sé: \"È egoista e se ne frega di me!\". Quando lo incrocia ha già il tono ostile pronto. Se rilegge i nudi fatti e cerca altre spiegazioni possibili, scopre che Lorenzo aveva il telefono rotto in viaggio.",
+        "pratica": "Prima di reagire a un torto, separa su carta il fatto nudo dalla storia che ti stai raccontando sopra."
+      },
+      {
+        "tema": "ascolto",
+        "titolo": "Fai parlare chi si chiude con curiosità",
+        "testo": "Quando gli altri scivolano nel silenzio o nella difesa, puoi invitarli fuori con quattro mosse: chiedere, rispecchiare ciò che vedi, parafrasare e offrire un'ipotesi rispettosa. La curiosità sincera riapre il dialogo.",
+        "storia": "Un tecnico senior tace di colpo quando in riunione viene cambiata l'architettura del software. Il capo non forza il silenzio ma chiede con calma, rispecchia ciò che coglie nel tono e offre un'ipotesi gentile: \"Sembra che tu veda un rischio serio che ci sta sfuggendo. È così?\". Il tecnico apre il foglio e svela il bug.",
+        "pratica": "Di fronte a un silenzio teso, descrivi con delicatezza cosa noti e invita l'altro a condividere il suo dubbio."
+      },
+      {
+        "tema": "comunicazione",
+        "titolo": "Cerca uno scopo comune per uscire dallo scontro",
+        "testo": "Quando due posizioni si bloccano, smetti di negoziare la soluzione e risali allo scopo che sta dietro. Impegnarsi verso un obiettivo comune trasforma la contesa in ricerca creativa di alternative.",
+        "storia": "Due partner litigano all'infinito: uno vuole andare al mare, l'altro in montagna. Sembra un bivio senza uscita finché chiedono il perché: uno cerca riposo vero, l'altro aria fresca e silenzio lontano dalla folla. Appena trovano lo scopo comune, inventano insieme un posto nuovo che unisce entrambi.",
+        "pratica": "In uno stallo, chiedi a entrambi: \"Al di là della soluzione preferita, cos'è davvero importante ottenere qui?\"."
       }
     ],
     "idLibreria": 3
@@ -155,46 +225,67 @@
     "autore": "Chris Anderson",
     "schede": [
       {
-        "tema": "parlare in pubblico",
+        "tema": "oratoria",
         "titolo": "Un discorso è il regalo di un'idea",
-        "testo": "Lo scopo di un intervento non è mostrare quanto sei bravo, ma lasciare nella testa del pubblico un'idea che prima non c'era. Ogni parte del discorso dovrebbe servire a costruire quell'idea.",
-        "storia": "Sul palco di TED salì Richard Turere, un ragazzo masai di dodici anni del Kenya, con un inglese incerto e nessuna esperienza da oratore. Non provò a fare colpo con formule retoriche o grafiche luccicanti: portò semplicemente un'idea concreta nata di notte, un sistema di luci intermittenti alimentate da vecchie batterie d'auto per tenere i leoni lontani dalle mucche di famiglia. La sala si alzò in piedi ad applaudire perché il regalo era arrivato intero.",
-        "pratica": "Prima di preparare la prossima presentazione, scrivi cosa vorresti che chi ascolta si porti a casa anche dimenticando il tuo nome."
+        "testo": "Un buon discorso non serve a mostrare quanto sei brillante, ma a consegnare al pubblico un'idea che prima non aveva. Ogni frase deve aiutare quell'idea a prendere forma.",
+        "storia": "Sul palco di TED salì Richard Turere, dodicenne masai con un inglese incerto e zero esperienza da oratore. Non cercò effetti speciali: portò un'idea concreta, luci intermittenti per allontanare i leoni dalle mucche di famiglia. La sala si alzò in piedi ad applaudire perché il dono era arrivato intatto.",
+        "pratica": "Prima di preparare una presentazione, scrivi l'unica idea che vorresti restasse anche se dimenticano il tuo nome."
       },
       {
-        "tema": "parlare in pubblico",
+        "tema": "oratoria",
         "titolo": "Trova il filo conduttore",
-        "testo": "Prima di scrivere, riassumi il discorso in una frase di circa 15 parole. Se non ci riesci, l'idea non è ancora chiara a te. Tutto ciò che non sostiene quella frase va tagliato.",
-        "storia": "Per un intervento di quindici minuti sulla logistica urbana, Marta riempie quaranta slide tra batterie, storia dei treni, incentivi fiscali e riciclo. Un collega le chiede di dirgli il messaggio centrale in una sola frase e lei si blocca. Appena lo trova, \"Consegnare in bici costa meno di quanto pensino i negozi di quartiere\", taglia metà delle slide e il discorso diventa limpido dall'inizio alla fine.",
-        "pratica": "Condensa la tua prossima presentazione in una singola frase di quindici parole e cancella ogni slide che non la sostiene."
+        "testo": "Riassumi il tuo intervento in una frase di circa quindici parole prima ancora di scrivere. Se non riesci, il filo conduttore non è chiaro nemmeno a te: taglia tutto ciò che non lo sostiene.",
+        "storia": "Per quindici minuti sulla logistica urbana, Marta riempie quaranta slide tra batterie, treni e incentivi. Un collega le chiede il succo in una frase e lei si blocca. Appena lo trova, \"Consegnare in bici costa meno di quanto pensino i negozi\", taglia metà mazzo e il discorso fila limpido.",
+        "pratica": "Condensa la tua prossima presentazione in una frase di quindici parole ed elimina ogni slide superflua."
       },
       {
-        "tema": "parlare in pubblico",
+        "tema": "oratoria",
         "titolo": "Parti da ciò che il pubblico sa già",
-        "testo": "Un'idea nuova si costruisce un mattone alla volta, partendo da concetti che il pubblico conosce. Gli esempi concreti e le metafore sono i ponti tra quello che sanno e quello che vuoi spiegare.",
-        "storia": "Una sviluppatrice cerca di spiegare cosa sono le API a una sala di fornai e fiorai usando parole come \"endpoint\" e \"payload\". In meno di un minuto la metà guarda il soffitto. Si ferma e prova un ponte familiare a tutti: il cameriere che prende l'ordine al tavolo, lo porta in cucina e torna con il piatto pronto. Un secondo dopo l'intera sala annuisce e fa domande pertinenti.",
-        "pratica": "Quando devi spiegare un concetto tecnico, collegalo a un'immagine della vita di tutti i giorni prima di dire il termine ufficiale."
+        "testo": "Un'idea nuova attecchisce solo se la appoggi a concetti che il pubblico conosce già. Esempi concreti e metafore quotidiane costruiscono il ponte tra noto e ignoto.",
+        "storia": "Una sviluppatrice spiega le API a fornai e fiorai parlando di \"endpoint\" e \"payload\" e perde subito mezza sala. Poi cambia strada con un'immagine familiare: il cameriere che prende l'ordine, lo porta in cucina e torna col piatto pronto. Un istante dopo tutti annuiscono e fanno domande centrate.",
+        "pratica": "Prima di introdurre un termine tecnico, collegalo a un'immagine semplice della vita di ogni giorno."
       },
       {
-        "tema": "parlare in pubblico",
+        "tema": "oratoria",
         "titolo": "Crea un legame prima di spiegare",
-        "testo": "Nei primi minuti il pubblico decide se fidarsi di te. Guardare le persone, essere un po' vulnerabili, raccontare un episodio vero funzionano meglio di un elenco di credenziali.",
-        "storia": "Nel celebre TED Talk del 2012 sull'ingiustizia, l'avvocato Bryan Stevenson non apre leggendo il suo curriculum di Harvard. Racconta la nonna che lo portò fuori per mano dicendogli: \"Penso che tu sia speciale e che tu possa fare tutto ciò che vuoi\". Solo dopo scherza sul fatto che i fratelli gli svelarono che lo diceva a tutti. Quell'umanità tiene la sala agganciata anche sui temi più duri.",
-        "pratica": "Nei primi trenta secondi del prossimo intervento, apri con un breve episodio vero invece dei tuoi titoli."
+        "testo": "Nei primi minuti il pubblico decide se fidarsi di te. Sguardo diretto, un pizzico di vulnerabilità e un episodio vero creano un legame molto più forte di un elenco di titoli.",
+        "storia": "Nel suo TED Talk del 2012 sull'ingiustizia, l'avvocato Bryan Stevenson non apre col curriculum di Harvard. Racconta la nonna che lo teneva per mano dicendogli \"Penso che tu sia speciale\", e scherza sui fratelli che gli svelarono che lo diceva a tutti. Quell'umanità tiene la sala attenta anche sui temi duri.",
+        "pratica": "Apri il prossimo intervento con un breve racconto reale invece che con il tuo curriculum."
       },
       {
-        "tema": "parlare in pubblico",
+        "tema": "oratoria",
         "titolo": "Niente vendita dal palco",
-        "testo": "Il pubblico si accorge subito quando un discorso è una pubblicità travestita e smette di ascoltare. Paradossalmente, chi dà valore senza chiedere niente ottiene più fiducia e più contatti.",
-        "storia": "A una conferenza locale sul design, il primo relatore infila logo, listino e codice sconto della sua agenzia su quasi ogni slide; in sala spuntano subito gli smartphone. La relatrice successiva racconta invece tre errori concreti fatti in un restyling fallito, senza citare i suoi servizi neppure una volta. Appena scende dal palco, si forma una fila lunga per chiederle un contatto.",
-        "pratica": "Controlla la tua prossima presentazione e togli ogni frase promozionale, lasciando solo esempi e consigli utili anche a chi non comprerà nulla."
+        "testo": "Il pubblico fiuta in un secondo un discorso promozionale e spegne l'ascolto. Paradossalmente, chi offre valore puro senza chiedere nulla conquista fiducia duratura.",
+        "storia": "A una conferenza di design, il primo relatore infila logo e sconti su ogni slide: subito compaiono gli smartphone. La relatrice dopo condivide tre errori veri di un restyling fallito, senza vendere nulla. Appena scende dal palco, si forma una coda per chiederle un contatto.",
+        "pratica": "Rileggi le slide prossime e togli ogni frase promozionale, lasciando solo spunti utili anche a chi non acquista."
       },
       {
-        "tema": "parlare in pubblico",
+        "tema": "oratoria",
         "titolo": "Prova ad alta voce, tante volte",
-        "testo": "I discorsi che sembrano spontanei sono quasi sempre provati molte volte. Prova davanti a qualcuno e chiedi dove si è perso: è lì che devi semplificare.",
-        "storia": "Leggendo i suoi appunti in silenzio sul treno, Matteo è convinto che il brindisi per il matrimonio del fratello fili liscio e duri tre minuti. Quando lo prova ad alta voce davanti alla sorella, inciampa nelle frasi troppo lunghe, finisce senza fiato e sfora i sette minuti. Tre giri provati parlando gli fanno tagliare il superfluo finché ogni passaggio suona naturale e leggero.",
-        "pratica": "Prima di un discorso o un colloquio importante, ripetilo almeno tre volte ad alta voce registrando i punti dove perdi il filo."
+        "testo": "I discorsi che sembrano spontanei sono quasi sempre provati molte volte. Ripeterli ad alta voce davanti a qualcuno svela subito dove il ritmo inciampa o si perde attenzione.",
+        "storia": "Sul treno, rileggendo in silenzio gli appunti, Matteo crede che il brindisi per il fratello duri tre minuti esatti. Provandolo ad alta voce con la sorella inciampa nei periodi lunghi, perde fiato e sfora i sette minuti. Tre prove parlate bastano a snellire ogni passaggio finché suona naturale.",
+        "pratica": "Ripeti un discorso importante tre volte ad alta voce, annotando ogni punto in cui ti inceppi o vai lungo."
+      },
+      {
+        "tema": "oratoria",
+        "titolo": "Usa le slide come sfondo, non come copione",
+        "testo": "Le persone non riescono a leggere una slide densa e ascoltarti bene nello stesso momento. Usa lo schermo per mostrare immagini o pochissime parole che amplificano ciò che stai dicendo.",
+        "storia": "Un relatore proietta paragrafi minuscoli e li legge dando le spalle al pubblico per dieci minuti. In sala tutti leggono la schermata in tre secondi e smettono di ascoltare la sua voce. La relatrice dopo mostra una sola foto limpida per concetto e cattura ogni sguardo fino alla fine.",
+        "pratica": "Controlla le prossime slide: se una contiene più di due righe di testo, trasformala in immagine o parola chiave."
+      },
+      {
+        "tema": "oratoria",
+        "titolo": "Parla come a un amico in prima fila",
+        "testo": "Non serve recitare da attore né leggere un testo impostato per risultare autorevoli. La voce migliore sul palco è naturale e viva, come quando racconti qualcosa che ti appassiona a una persona curiosa.",
+        "storia": "Salendo sul palco aziendale, Marco cambia voce e attacca con un tono rigido da annuncio ufficiale memorizzato parola per parola. A metà frase si incarta e la sala si congela. Quando ricomincia sorridendo e guardando un volto attento come fosse un caffè a due, il discorso scorre caldo.",
+        "pratica": "Durante le prove di un discorso, immagina di raccontarlo a un amico seduto davanti a te senza cambiare voce."
+      },
+      {
+        "tema": "oratoria",
+        "titolo": "Chiudi con un finale che rilancia l'idea",
+        "testo": "Il finale lascia l'ultima impronta nella memoria di chi ascolta. Evita di trascinarti verso un grazie sbrigativo: scegli una chiusura limpida che dia forza o futuro all'idea consegnata.",
+        "storia": "Un intervento appassionato sul riciclo si spegne con un timido \"Ecco, questo è tutto, grazie per l'ascolto e se avete domande...\". L'emozione costruita svanisce in due secondi. Un finale studiato, che richiama l'immagine iniziale o affida una visione chiara, fa restare il messaggio a lungo dopo l'applauso.",
+        "pratica": "Scrivi e memorizza parola per parola l'ultima frase del tuo prossimo discorso, eliminando ogni chiusura debole."
       }
     ],
     "idLibreria": 4
@@ -207,44 +298,65 @@
       {
         "tema": "ascolto",
         "titolo": "Ascoltare è un'abilità attiva",
-        "testo": "Ascoltare non è stare zitti aspettando il proprio turno. È prestare attenzione a cosa dice l'altro, a come lo dice e a cosa non dice. Come ogni abilità, migliora con la pratica.",
-        "storia": "Durante un colloquio di lavoro, Fabio sta zitto educatamente mentre la candidata spiega perché ha lasciato l'azienda precedente, annuendo in automatico. Non si accorge della pausa esitante quando lei nomina il vecchio capo e lascia scivolare via un dettaglio decisivo. A fine giornata capisce che restare in silenzio aspettando il proprio turno non equivale ad ascoltare sul serio.",
-        "pratica": "Nella prossima conversazione, presta attenzione anche a un solo cambiamento di tono o esitazione e chiedi all'altro di raccontartelo meglio."
+        "testo": "Ascoltare davvero richiede attenzione attiva a ciò che l'altro dice, al tono con cui lo dice e a ciò che evita di dire. È un'abilità che si allena ogni giorno.",
+        "storia": "Durante un colloquio, Fabio resta zitto e annuisce educatamente mentre la candidata spiega perché ha lasciato l'azienda precedente. Non coglie però l'esitazione netta nel nominare il vecchio capo e lascia passare un dettaglio cruciale. Restare in silenzio aspettando il proprio turno non equivale ad ascoltare.",
+        "pratica": "Nella prossima conversazione nota un cambio di tono o una pausa e chiedi gentilmente di raccontarne di più."
       },
       {
         "tema": "ascolto",
         "titolo": "Smetti di preparare la risposta",
-        "testo": "Mentre l'altro parla, spesso stiamo già pensando a cosa dire. Così perdiamo metà del messaggio. Prova a lasciar finire la frase prima di decidere come rispondere.",
-        "storia": "Kate Murphy cita gli studi del sociologo Charles Derber sulla differenza tra risposta di deviazione e risposta di supporto. Anna dice: \"Sono sfinita, il mio cane è stato malissimo tutta la settimana\". L'amica ribatte subito spostando la scena su di sé: \"Ti capisco, l'anno scorso il mio mi è costato una fortuna dal veterinario!\". Una risposta di supporto resta invece sul racconto dell'altro: \"Che spavento, cos'ha avuto e come stai?\".",
-        "pratica": "Quando un amico ti racconta un problema, evita di rispondere con \"anche a me\" e fagli almeno una domanda per restare sulla sua storia."
+        "testo": "Quando prepari la risposta mentre l'altro parla, o riporti subito il discorso su di te, perdi metà del messaggio. Lascia chiudere la frase e resta sulla sua storia prima di reagire.",
+        "storia": "Kate Murphy cita il sociologo Charles Derber sulle risposte di deviazione e di supporto. Quando Anna dice \"Il mio cane è stato malissimo\", un'amica devia su di sé: \"Anche il mio l'anno scorso mi è costato una fortuna!\". Una risposta di supporto resta invece lì: \"Che spavento, cos'ha avuto e come stai?\".",
+        "pratica": "Quando qualcuno ti confida un problema, evita \"anche a me\" e fai prima almeno una domanda sulla sua esperienza."
       },
       {
         "tema": "ascolto",
         "titolo": "Domande per curiosità, non per controllo",
-        "testo": "Le domande migliori nascono dalla curiosità vera: \"com'è andata?\", \"cosa ti ha colpito?\". Le domande che contengono già la risposta o servono a correggere l'altro chiudono la conversazione.",
-        "storia": "Il figlio torna da allenamento di calcio con il muso lungo e Laura attacca subito: \"Hai giocato male vero? Non hai corso abbastanza?\". È un rimprovero travestito da domanda, e lui sparisce in camera dicendo \"Lasciami stare\". La settimana dopo Laura prova la curiosità pulita: \"Com'è andata oggi, c'è stato un momento strano?\". Il ragazzo si siede al tavolo della cucina e parla per venti minuti.",
-        "pratica": "Riformula la tua prossima domanda eliminando ogni risposta già suggerita, iniziando con \"come\" oppure \"cosa\"."
+        "testo": "Le domande migliori nascono da curiosità sincera (\"come?\", \"cosa?\"). Le domande che contengono già una sentenza o una risposta attesa chiudono la conversazione in pochi secondi.",
+        "storia": "Il figlio torna dall'allenamento con il muso lungo e Laura attacca: \"Hai giocato male vero? Non hai corso abbastanza?\". Lui si chiude in camera borbottando. La settimana dopo cambia tono: \"Com'è andata oggi, c'è stato un momento strano?\". Il ragazzo si siede e parla per venti minuti.",
+        "pratica": "Riformula la prossima domanda eliminando giudizi impliciti e iniziando con \"come\" o \"cosa\"."
       },
       {
         "tema": "ascolto",
         "titolo": "Il silenzio fa spazio",
-        "testo": "Una breve pausa dopo che l'altro ha finito di parlare spesso lo spinge ad aggiungere la parte più importante. Non avere fretta di riempire ogni silenzio.",
-        "storia": "Durante un confronto su un progetto in ritardo, Giulia chiede al collega cosa abbia rallentato il lavoro. Lui risponde con una frase comoda: \"È mancato un po' di tempo\". Invece di riempire subito il vuoto, Giulia annuisce e mantiene un silenzio morbido per quattro secondi. Senza fretta, il collega sospira e tira fuori il nodo vero: temeva di dirle che le richieste del cliente si contraddicevano.",
-        "pratica": "Dopo che l'altra persona ha finito di rispondere a una domanda importante, conta lentamente fino a tre prima di parlare tu."
+        "testo": "Una breve pausa dopo che l'altro ha finito spinge spesso ad aggiungere ciò che conta davvero. Non avere fretta di riempire ogni vuoto nella conversazione.",
+        "storia": "Su un progetto in ritardo Giulia chiede al collega cosa abbia rallentato il lavoro. Lui risponde con un comodo \"È mancato tempo\". Anziché parlare subito, lei annuisce e aspetta quattro secondi in silenzio. Senza pressione, lui sospira e svela il nodo vero: richieste contraddittorie del cliente.",
+        "pratica": "Quando qualcuno conclude una risposta importante, conta lentamente fino a tre prima di prendere parola."
       },
       {
         "tema": "relazioni",
         "titolo": "Sentirsi ascoltati crea il legame",
-        "testo": "Le persone si sentono vicine a chi le ascolta davvero, più che a chi parla bene. Ascoltare è uno dei modi più semplici per far sentire qualcuno importante.",
-        "storia": "A una cena tra conoscenti, Luca fa di tutto per risultare brillante raccontando viaggi e battute ad effetto. Eppure a fine serata tutti restano seduti vicino a Nadia, che non ha quasi parlato di sé: ricordava un dettaglio accennato un'ora prima e chiedeva follow-up caldi che facevano illuminare le persone. Salutandosi, molti dicono di aver fatto la chiacchierata più bella dell'anno proprio con lei.",
-        "pratica": "Alla prossima uscita sociale, poniti l'obiettivo di scoprire una passione o una sfida vera dell'altro invece di raccontare le tue."
+        "testo": "Le persone si sentono legate a chi le ascolta davvero, non a chi si esibisce meglio. Far sentire qualcuno capito e curioso vale più di qualsiasi aneddoto brillante.",
+        "storia": "A cena Luca si impegna a fare colpo con battute e viaggi spettacolari. Eppure a fine serata tutti restano vicino a Nadia, che ha parlato poco di sé: ricordava piccoli dettagli detti prima e faceva domande calde. Molti salutano dicendo di aver fatto la chiacchierata più bella dell'anno.",
+        "pratica": "Alla prossima uscita, scopri una sfida o passione vera di chi hai davanti invece di raccontare le tue."
       },
       {
         "tema": "ascolto",
         "titolo": "Ascolta anche chi la pensa diversamente",
-        "testo": "Tendiamo ad ascoltare solo chi conferma le nostre idee. Ascoltare chi non è d'accordo non vuol dire cambiare idea, ma capire meglio il mondo e le persone.",
-        "storia": "Al pranzo della domenica, lo zio Roberto difende un'idea sulla viabilità in centro che a Federica sembra assurda. Di solito partono subito le repliche acide e si rovina il caffè. Stavolta Federica sceglie di capire prima di ribattere: \"Cos'è successo questa settimana che ti ha fatto arrabbiare così?\". Scopre che il furgone delle consegne del negozio è rimasto bloccato tre volte: non cambia idea, ma i toni si placano e si parlano da persone.",
-        "pratica": "La prossima volta che qualcuno esprime un'opinione lontana dalla tua, chiedigli quale esperienza lo ha portato a vederla così."
+        "testo": "Ascoltiamo volentieri chi ci dà ragione, ma cresciamo ascoltando chi diverge. Non significa cambiare opinione per forza, bensì capire l'esperienza da cui nasce un altro punto di vista.",
+        "storia": "Al pranzo domenicale lo zio Roberto difende un'idea sulla viabilità che a Federica sembra assurda. Invece delle solite repliche acide, stavolta chiede: \"Cos'è successo questa settimana che ti ha fatto arrabbiare così?\". Scopre che il furgone del negozio è rimasto bloccato tre volte: i toni si placano subito.",
+        "pratica": "Quando senti un'opinione lontana dalla tua, chiedi quale esperienza concreta ha portato l'altro a vederla così."
+      },
+      {
+        "tema": "ascolto",
+        "titolo": "Attento ai pregiudizi con chi conosci bene",
+        "testo": "Più siamo vicini a qualcuno, più diamo per scontato di averlo già capito. Questo ci porta ad ascoltare peggio proprio famiglia e amici stretti: serve la stessa curiosità che riservi agli estranei.",
+        "storia": "Due coniugi sposati da vent'anni finiscono sempre le frasi l'uno dell'altra convinti di sapere già cosa pensi il partner. Quando lei accenna a un disagio sul lavoro, lui minimizza con un automatico \"È solo stress di fine mese\". Non si accorge che lei sta valutando davvero di cambiare strada.",
+        "pratica": "Chiedi a qualcuno di vicino una cosa che pensi di sapere già e ascolta senza interrompere."
+      },
+      {
+        "tema": "ascolto",
+        "titolo": "Anche un telefono sul tavolo divide l'attenzione",
+        "testo": "Ascoltare è anche una scelta fisica di presenza. La semplice vista di uno schermo sul tavolo riduce l'intimità della conversazione e fa percepire all'altro che la tua attenzione non è del tutto sua.",
+        "storia": "Durante una cena a due, il cellulare di Simone resta capovolto accanto al bicchiere, silenzioso ma sempre lì. Anche senza suonare, sposta una parte dello sguardo e ricorda all'amica che un messaggio potrebbe interromperli da un momento all'altro. Appena lo mette in borsa, il dialogo diventa subito più profondo.",
+        "pratica": "Nel prossimo incontro importante, metti il telefono in tasca o in borsa fuori vista prima di iniziare a parlare."
+      },
+      {
+        "tema": "ascolto",
+        "titolo": "Riconosci quando la tua riserva d'ascolto è piena",
+        "testo": "Ascoltare in profondità consuma vera energia mentale ed emotiva. Quando sei esausto, fingere attenzione danneggia entrambi: dichiarare con calore il tuo limite protegge il rapporto meglio di un ascolto distratto.",
+        "storia": "Dopo otto ore di riunioni intense, Elena si siede ad ascoltare un'amica in crisi ma scopre di avere la mente vuota e irritabile. Invece di fingere attenzione guardando l'orologio, è sincera: \"Ci tengo tanto a te, stasera sono fusa: ci sentiamo domani con la testa fresca?\". L'amica apprezza l'onestà.",
+        "pratica": "Quando sei troppo stanco per ascoltare, proponi di rimandare la chiacchierata al giorno dopo."
       }
     ],
     "idLibreria": 5
@@ -257,44 +369,65 @@
       {
         "tema": "comunicazione",
         "titolo": "Tre tipi di conversazione",
-        "testo": "Ogni conversazione è soprattutto di uno di tre tipi: pratica (cosa facciamo?), emotiva (come ci sentiamo?) o sociale (chi siamo?). Molte incomprensioni nascono quando uno parla di fatti e l'altro di emozioni.",
-        "storia": "Valentina torna a casa scossa e racconta al compagno che un collega le ha tolto la parola in riunione davanti ai clienti. Lui prende subito carta e penna e snocciola tre modi per rispondergli via email il giorno dopo. Valentina si chiude infastidita: lei cercava ascolto per l'amarezza (conversazione emotiva), mentre lui era scattato in modalità piano d'azione (conversazione pratica).",
-        "pratica": "Appena qualcuno inizia a raccontarti un problema, chiediti se sta cercando una soluzione, un abbraccio emotivo o un confronto sul proprio ruolo."
+        "testo": "Ogni dialogo rientra soprattutto in tre tipi: pratico (cosa facciamo?), emotivo (come ci sentiamo?) o sociale (chi siamo?). Molte incomprensioni nascono parlando due registri diversi senza accorgersene.",
+        "storia": "Valentina rientra scossa perché un collega le ha tolto la parola davanti ai clienti. Il compagno prende carta e penna ed elenca subito come rispondere via mail il giorno dopo. Lei si chiude infastidita: cercava empatia per l'amarezza, mentre lui era partito in modalità soluzione pratica.",
+        "pratica": "All'inizio di uno sfogo, chiediti se l'altro cerca una soluzione pratica, ascolto emotivo o un confronto identitario."
       },
       {
         "tema": "comunicazione",
         "titolo": "Il principio della corrispondenza",
-        "testo": "Ci si capisce quando si fa lo stesso tipo di conversazione. Se l'altro racconta un problema per sfogarsi e tu gli dai soluzioni, non vi incontrate. Prima capisci che conversazione sta facendo.",
-        "storia": "Charles Duhigg racconta il caso del chirurgo oncologo Behfar Ehdaie: circa il 40% dei suoi pazienti con tumore alla prostata rifiutava la sorveglianza attiva che lui raccomandava e sceglieva interventi invasivi. Parlando con il negoziatore Deepak Malhotra, capì che lui stava facendo una conversazione pratica fatta di percentuali, mentre i pazienti erano fermi su una conversazione emotiva guidata dalla paura. Quando iniziò a chiedere prima cosa li spaventasse, i dialoghi cambiarono del tutto.",
-        "pratica": "Se senti che non vi capite anche parlando chiaro, fermati e chiedi: \"In questo momento hai voglia di sfogarti o di cercare una soluzione?\"."
+        "testo": "Per capirsi davvero occorre fare lo stesso tipo di conversazione nello stesso momento. Prima di spiegare soluzioni o ragionamenti, sintonizzati sul registro in cui si trova l'altra persona.",
+        "storia": "Il chirurgo Behfar Ehdaie notava che molti pazienti con tumore alla prostata rifiutavano la sorveglianza attiva e sceglievano interventi invasivi. Confrontandosi col negoziatore Deepak Malhotra, capì il divario: lui offriva dati pratici, i pazienti parlavano per paura emotiva. Chiedere prima cosa li spaventasse trasformò quei colloqui.",
+        "pratica": "Se vi girate intorno senza capirvi, chiedi: \"Ora hai bisogno di sfogarti o di cercare una soluzione insieme?\"."
       },
       {
         "tema": "ascolto",
         "titolo": "Ripeti per verificare",
-        "testo": "Fai una domanda, ascolta, ripeti con parole tue cosa hai capito e chiedi se è giusto. Questo ciclo dimostra che vuoi capire davvero, ed è utile soprattutto nei disaccordi.",
-        "storia": "Due soci discutono da mezz'ora sull'idea di alzare i prezzi senza fare un passo avanti, interrompendosi a vicenda. A un certo punto uno dei due si ferma e prova a verificare: \"Se ti seguo bene, non sei contrario all'aumento in sé, temi solo che i clienti storici si sentano spiazzati se cambiamo tutto di colpo. È così?\". L'altro si rilassa di colpo: \"Esatto, finalmente ci siamo!\", e trovano la soluzione in cinque minuti.",
-        "pratica": "Nel bel mezzo del prossimo disaccordo, ripeti con parole tue il timore principale dell'altro e chiedi: \"Ho centrato il punto o manca qualcosa?\"."
+        "testo": "Chiedere, ascoltare, ripetere con parole tue e chiedere conferma crea una prova concreta che vuoi capire. Questo piccolo ciclo disinnesca gran parte degli scontri accesi.",
+        "storia": "Due soci discutono da mezz'ora sull'aumento dei prezzi interrompendosi a vicenda. Uno si ferma e verifica: \"Se capisco bene, non sei contro l'aumento, temi solo di spiazzare i clienti storici cambiando tutto di colpo. È così?\". L'altro si rilassa di colpo: \"Esatto!\", e in cinque minuti trovano il piano.",
+        "pratica": "Nel prossimo disaccordo, riassumi il timore principale dell'altro e chiedi: \"Ho centrato il punto o manca qualcosa?\"."
       },
       {
         "tema": "comunicazione",
         "titolo": "Le domande profonde",
-        "testo": "Le domande su valori, esperienze e sentimenti (\"cosa ti è piaciuto di quel lavoro?\") creano legami molto più delle domande sui fatti (\"dove lavori?\"). E costano poco: basta farle.",
-        "storia": "A un aperitivo di lavoro, Carlo ripete dieci volte \"Di cosa ti occupi?\" ricevendo in cambio la solita frase imparata a memoria per il biglietto da visita. Poi cambia domanda con una vicina: \"Qual è la parte del tuo lavoro che ti accende ancora oggi?\". Le spalle si abbassano, lo sguardo si sveglia e due sconosciuti iniziano una chiacchierata vera che entrambi ricordano ancora la mattina dopo.",
-        "pratica": "Alla prossima conoscenza nuova, sostituisci \"che lavoro fai?\" con una domanda su cosa gli piace o lo sorprende di quello che fa."
+        "testo": "Le domande profonde su valori, scelte ed esperienze creano legame molto più rapidamente di quelle sui semplici fatti. Basta spostare leggermente la mira dalla superficie al significato.",
+        "storia": "A un aperitivo di lavoro Carlo ripete \"Che lavoro fai?\" ottenendo risposte standard da biglietto da visita. Poi prova con la vicina: \"Qual è la parte del tuo lavoro che ti accende ancora?\". Le spalle si sciolgono, lo sguardo si illumina e nasce un dialogo vero che entrambi ricordano.",
+        "pratica": "La prossima volta che conosci qualcuno, chiedigli cosa gli piace o lo sorprende davvero di ciò che fa."
       },
       {
         "tema": "relazioni",
         "titolo": "Nei conflitti c'entra l'identità",
-        "testo": "Molti scontri sembrano sui fatti ma riguardano chi siamo: il gruppo, i valori, il ruolo. Riconoscere l'identità dell'altro abbassa la difesa e rende possibile parlare del merito.",
-        "storia": "In un'assemblea di quartiere per una nuova pista ciclabile, il dibattito sui parcheggi esplode in urla. Sulla carta si discute di metri d'asfalto; sotto la superficie i negozianti leggono \"la nostra attività non vi interessa\" e i ciclisti sentono \"la nostra sicurezza non vale\". Solo quando un portavoce riconosce apertamente l'orgoglio e il sacrificio di entrambi i gruppi il pubblico smette di gridare e guarda la mappa.",
-        "pratica": "Quando uno scontro su dettagli banali si scalda troppo, nomina e rispetta ciò che conta per l'orgoglio o i valori di chi hai davanti."
+        "testo": "I conflitti che esplodono sui dettagli riguardano quasi sempre l'identità: il gruppo, i valori, il ruolo sociale. Riconoscere apertamente ciò che conta per l'altro abbassa subito la guardia.",
+        "storia": "In assemblea di quartiere la discussione su una pista ciclabile degenera in urla sui parcheggi. Sotto quei metri d'asfalto i negozianti sentono ignorato il proprio sacrificio e i ciclisti sentono trascurata la sicurezza. Quando un portavoce riconosce entrambi i valori in gioco, le grida cedono il passo alla mappa.",
+        "pratica": "Quando una discussione banale si scalda, nomina con rispetto il valore o l'orgoglio che vedi in gioco per l'altro."
       },
       {
         "tema": "comunicazione",
         "titolo": "Fai notare gli obiettivi di ciascuno",
-        "testo": "All'inizio di una conversazione importante chiarisci cosa cerca ognuno. Molti dialoghi falliscono solo perché uno vuole decidere e l'altro vuole essere ascoltato.",
-        "storia": "Serena chiama il fratello dopo una settimana faticosa per sfogarsi sulle cure dei genitori anziani. Lui, sentendo un elenco di difficoltà, pensa che debba subito preparare un foglio con turni e spese, e dopo dieci minuti entrambi suonano tesi. Serena chiarisce l'obiettivo al volo: \"Adesso voglio solo buttare fuori il peso senza decidere niente; domani sistemiamo il calendario insieme\". Il fratello tira un sospiro di sollievo e ascolta.",
-        "pratica": "All'inizio di una telefonata o riunione delicata, di' chiaramente in una frase cosa speri di ottenere da quella chiacchierata."
+        "testo": "Dichiarare in anticipo cosa cerca ciascuno evita che uno spinga per decidere mentre l'altro chiede solo spazio. Un'intesa di dieci secondi salva mezz'ora di frustrazione reciproca.",
+        "storia": "Serena chiama il fratello sfinita per parlare delle cure ai genitori anziani. Sentendo difficoltà, lui si mette subito a organizzare turni e spese, alzando la tensione. Lei chiarisce l'obiettivo: \"Stasera voglio solo sfogarmi senza decidere nulla; domani guardiamo il calendario\". Lui tira un sospiro e ascolta.",
+        "pratica": "In apertura di una telefonata delicata, di' in una frase cosa speri di ottenere da quella conversazione."
+      },
+      {
+        "tema": "emozioni",
+        "titolo": "Ascolta le emozioni che passano dal tono",
+        "testo": "Quando parliamo, il tono di voce, le pause e la postura spesso svelano più delle parole scelte. Riconoscere gentilmente ciò che senti nell'altro apre il passo alla conversazione emotiva.",
+        "storia": "In videochiamata, un collega risponde \"Nessun problema, ci penso io\" ma ha la voce piatta e le spalle chiuse. Ignorando le parole di facciata, Sara nomina il segnale: \"Dici che va bene ma mi sembri stanco morto, quanto ti sta pesando?\". Lui sospira e ammette di essere oltre il limite.",
+        "pratica": "Nella prossima call presta attenzione a un segnale di stanchezza o tensione nella voce e chiedi con tatto come sta."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "La vulnerabilità reciproca apre la fiducia",
+        "testo": "Una piccola apertura sincera invita l'altro a ricambiare sullo stesso livello. Quando mostri per primo un dubbio o una fragilità reale, abbassi le maschere e acceleri la fiducia.",
+        "storia": "Al nuovo team nessuno osa fare domande per non apparire inesperto, e l'atmosfera resta gelida. Il giorno in cui la responsabile ammette davanti a tutti di essersi persa su un passaggio tecnico e chiede aiuto, scatta un sollievo palpabile: in pochi minuti altri tre condividono i propri dubbi.",
+        "pratica": "Oggi condividi un piccolo dubbio autentico o un errore imparato, senza drammi, invece di mostrare solo sicurezze."
+      },
+      {
+        "tema": "ascolto",
+        "titolo": "La risata segnala connessione, non solo battute",
+        "testo": "Gran parte delle risate in una conversazione non nasce da battute divertenti, ma dal bisogno umano di segnalare calore e appartenenza. Accogliere e ricambiare questi piccoli segnali costruisce sintonia.",
+        "storia": "Durante una trattativa delicata, i due interlocutori sorridono e ridono di una piccola gaffe iniziale. Non era una barzelletta memorabile, eppure il clima si scioglie di colpo: entrambi hanno mandato un segnale inconscio che dice \"siamo dalla stessa parte\". Da lì il negoziato scorre senza più irrigidimenti.",
+        "pratica": "Nota oggi quante volte sorridi o ridi in dialogo non per una battuta, ma per far sentire l'altro accolto."
       }
     ],
     "idLibreria": 6
@@ -307,44 +440,51 @@
       {
         "tema": "scrittura",
         "titolo": "Parti dalla conclusione",
-        "testo": "In una email o una presentazione di lavoro, metti prima la risposta, poi le ragioni. Chi legge capisce subito il punto e può decidere quanto approfondire.",
-        "storia": "Negli anni Sessanta, lavorando tra gli uffici McKinsey di Cleveland, Londra, Parigi e Düsseldorf, Barbara Minto notò un difetto identico in consulenti di lingue diverse: scrivevano le relazioni come gialli, seguendo l'ordine della ricerca e nascondendo la risposta all'ultima pagina. I dirigenti non avevano tempo di attraversare venti pagine di indizi prima di sapere cosa fare. Minto capovolse la pagina mettendo la conclusione subito in cima.",
-        "pratica": "Rileggi l'ultima email di lavoro che stai per inviare e sposta la richiesta o la risposta principale nella prima riga."
+        "testo": "In email e relazioni di lavoro metti prima la conclusione e poi i motivi che la sostengono. Chi legge coglie subito l'essenziale e decide se e dove approfondire.",
+        "storia": "Negli anni Sessanta Barbara Minto osservò in diversi uffici McKinsey lo stesso errore: consulenti che scrivevano relazioni come gialli, lasciando la risposta all'ultima pagina. I dirigenti non avevano tempo di seguire venti pagine di ricerca prima di sapere cosa fare. Minto capovolse la pagina mettendo subito la conclusione.",
+        "pratica": "Rileggi l'email che stai per inviare e sposta la richiesta o la risposta principale nella prima riga."
       },
       {
         "tema": "scrittura",
         "titolo": "Ogni livello riassume quello sotto",
-        "testo": "Organizza le idee come una piramide: in cima il messaggio principale, sotto i punti che lo sostengono, sotto ancora i dettagli. Ogni idea deve essere il riassunto di quelle sotto di lei.",
-        "storia": "Stefano apre una slide intitolata \"Aggiornamento trimestrale\" zeppa di dodici punti sparsi: campagne social, nuove assunzioni, fatture del server e perfino il guasto al caffè. In sala nessuno capisce se l'azienda stia crescendo o frenando. Racchiudere tutto sotto una frase chiara, \"Ricavi su, margini compressi da due soli costi\", trasforma il caos in lettura immediata.",
-        "pratica": "Per ogni elenco che scrivi, verifica se esiste un'unica frase capace di riassumere tutti i punti sotto."
+        "testo": "La piramide funziona perché ogni idea è la sintesi esatta delle idee che la sostengono sotto di lei. In cima sta il messaggio unico, sotto i pilastri, in basso i dettagli.",
+        "storia": "Stefano proietta una slide intitolata \"Aggiornamento\" piena di dodici voci sparse, dai social fino al guasto del caffè. Nessuno capisce se l'azienda stia crescendo o frenando. Mettere sopra tutto una sintesi netta, \"Ricavi su, margini compressi da due soli costi\", trasforma il caos in lettura immediata.",
+        "pratica": "Davanti a un elenco che hai scritto, verifica se esiste un'unica frase capace di riassumere ogni punto sotto."
       },
       {
         "tema": "scrittura",
         "titolo": "Raggruppa in pochi punti",
-        "testo": "La mente regge bene da 3 a 5 elementi alla volta. Se hai 12 ragioni, raggruppale in 3 categorie. È più facile da ricordare e mostra che hai pensato alla struttura.",
-        "storia": "Per spiegare al capo perché la consegna è slittata, Elena elenca undici motivi diversi uno sotto l'altro, e il capo perde il filo a metà schermo. Prima di inviare si ferma e li raggruppa in tre cestini leggibili: ritardi dei fornitori, cambi di specifica e ferie impreviste. Quando la vede, il manager ricorda tutti e tre i blocchi all'istante e decide dove intervenire.",
-        "pratica": "Se la tua lista supera i cinque punti, raggruppala in tre categorie con un titolo semplice prima di presentarla."
+        "testo": "La mente umana trattiene bene da tre a cinque elementi insieme. Raggruppare dodici punti in tre categorie chiare rende il ragionamento leggibile, memorabile e ordinato.",
+        "storia": "Per spiegare un ritardo, Elena mette in fila undici motivi diversi e il capo si perde a metà pagina. Poi li raccoglie in tre blocchi netti: ritardi dei fornitori, cambi di specifica e ferie impreviste. Il manager li ricorda tutti subito e sa esattamente dove intervenire.",
+        "pratica": "Quando una lista supera cinque voci, raggruppala in tre categorie con titoli semplici prima di inviarla."
       },
       {
         "tema": "scrittura",
         "titolo": "Gruppi senza sovrapposizioni né buchi",
-        "testo": "I punti dello stesso livello non devono sovrapporsi e insieme devono coprire tutto l'argomento. Se due punti dicono la stessa cosa, uniscili; se manca un pezzo, il ragionamento non regge.",
-        "storia": "Presentando i canali di vendita, un analista divide il grafico in \"Social media\", \"Instagram\" e \"Clienti abituali\". Instagram finisce contato due volte mentre passaparola ed email spariscono del tutto, mandando in tilt il direttore. Riorganizzare lo schema con categorie separate e insieme complete fa cadere ogni euro in un solo posto senza zone cieche.",
-        "pratica": "Dividendo un problema in parti, controlla che nessun elemento stia in due gruppi e che non restino buchi."
+        "testo": "Ogni raggruppamento deve evitare sia sovrapposizioni sia buchi (principio MECE). Se due voci si ripetono vanno fuse; se manca una fetta del problema, il ragionamento non tiene.",
+        "storia": "Presentando i canali di vendita, un analista separa \"Social media\", \"Instagram\" e \"Clienti abituali\". Instagram finisce contato due volte mentre email e passaparola spariscono, confondendo il direttore. Separare categorie che non si sovrappongono e insieme coprono tutto fa cadere ogni euro al posto giusto.",
+        "pratica": "Quando dividi un tema in parti, controlla che nessuna voce stia in due gruppi e che non restino vuoti."
       },
       {
         "tema": "scrittura",
         "titolo": "Introduzione: situazione, complicazione, domanda",
-        "testo": "Apri con la situazione che il lettore conosce, poi con la complicazione che la cambia, che fa nascere una domanda. Il resto del documento è la risposta. Es.: \"Il budget era fissato. I costi sono saliti del 15%. Come restiamo nei conti?\"",
-        "storia": "Una nota interna apre con cinque paragrafi piatti sulla storia del reparto prima di accennare al problema reale. Quasi nessuno arriva a metà della prima pagina. Riscritta in tre battute secche aggancia subito: \"Le vendite in negozio tengono. Da gennaio il traffico web cala mentre la logistica sale. Su quale canale conviene puntare?\".",
+        "testo": "Un'introduzione efficace segue tre passi: situazione nota, complicazione che rompe l'equilibrio, domanda a cui il documento risponde. Tutto ciò che segue serve solo a sciogliere quella domanda.",
+        "storia": "Una nota interna apre con cinque paragrafi piatti sulla storia del reparto e nessuno arriva in fondo alla pagina. Riscritta in tre battute aggancia subito: \"Le vendite in negozio tengono. Da gennaio il web cala mentre i costi salgono. Su quale canale conviene puntare?\".",
         "pratica": "Apri la prossima proposta con tre frasi: cosa era stabile, cosa è cambiato e quale domanda risolvi."
       },
       {
         "tema": "scrittura",
         "titolo": "Sotto il titolo, frasi che dicono qualcosa",
-        "testo": "Titoli come \"Analisi dei costi\" non dicono niente. Titoli come \"I costi di trasporto spiegano metà dell'aumento\" danno il messaggio anche a chi legge solo quelli.",
-        "storia": "Sfogliando una relazione stampata, una direttrice finanziaria salta da pagina uno a pagina dieci. Ogni titolo suona come l'indice di un manuale scolastico: \"Premessa\", \"Analisi costi\", \"Conclusioni\". Sostituendo quelle etichette con frasi piene come \"La spedizione espressa pesa per metà dell'aumento\", anche chi legge di corsa coglie tutta la storia.",
-        "pratica": "Trasforma ogni titolo generico della prossima presentazione in una frase che dice subito il risultato."
+        "testo": "I titoli tematici descrivono solo l'argomento e non insegnano nulla. I titoli scritti come frasi piene trasmettono il messaggio anche a chi legge soltanto i titoli.",
+        "storia": "Sfogliando una relazione stampata, la direttrice salta subito da pagina uno a pagina dieci. Ogni titolo è un'etichetta muta: \"Premessa\", \"Costi\", \"Conclusioni\". Sostituendoli con frasi d'azione come \"La spedizione espressa spiega metà dell'aumento\", anche chi scorre in fretta afferra tutto il quadro.",
+        "pratica": "Riscrivi i titoli generici della prossima presentazione trasformandoli in frasi che dicono subito il risultato."
+      },
+      {
+        "tema": "scrittura",
+        "titolo": "Scegli logica deduttiva o induttiva, non mischiarle",
+        "testo": "Ogni livello orizzontale della piramide regge solo con un tipo di logica chiaro: deduttivo (un passo porta al successivo) o induttivo (motivi dello stesso tipo che sommano verso l'alto). Mescolarli indebolisce il pensiero.",
+        "storia": "In una slide sulla strategia, Marco affianca tre righe disordinate: \"I costi salgono\", \"Dobbiamo alzare i prezzi\" e \"Il concorrente è lento\". Un socio legge e si confonde subito. Separare una catena deduttiva (premessa più premessa porta alla conclusione) da un elenco induttivo di motivi paralleli rende l'argomento inattaccabile.",
+        "pratica": "Controlla i punti sotto la tua tesi principale: verifica se sono tutti motivi paralleli o una catena sequenziale."
       }
     ],
     "idLibreria": 7
@@ -357,44 +497,51 @@
       {
         "tema": "comunicazione",
         "titolo": "Chiedere invece di dire",
-        "testo": "Nella nostra cultura del lavoro si premia chi parla e dà risposte. Ma dire mette l'altro in posizione inferiore, chiedere lo coinvolge. Spesso la domanda giusta vale più del consiglio giusto.",
-        "storia": "Una nuova responsabile vuole dimostrare di meritare la promozione, così risponde al volo a ogni dubbio e distribuisce subito la soluzione pronta. Nel giro di poche settimane il team smette di proporre e aspetta istruzioni come un esecutore passivo. Il giorno in cui inizia a chiedere \"Cosa provereste voi al posto mio?\", due collaboratori trovano una scorciatoia molto più pulita della sua.",
-        "pratica": "Oggi, la prima volta che un collega ti chiede una soluzione, trattieni il consiglio e chiedigli: \"Tu che strada tenteresti per prima?\"."
+        "testo": "Nelle aziende occidentali si premia chi parla e risponde, ma dire mette l'altro in posizione inferiore mentre chiedere lo coinvolge. Spesso una buona domanda vale più del consiglio pronto.",
+        "storia": "Una nuova responsabile risponde al volo a ogni dubbio dando subito la soluzione pronta. In poche settimane il team smette di pensare e attende solo ordini. Appena inizia a chiedere \"Cosa provereste voi al posto mio?\", due collaboratori scoprono una scorciatoia più semplice della sua.",
+        "pratica": "Quando un collega ti chiede una risposta, trattieni il consiglio e chiedigli: \"Tu che strada proveresti per prima?\"."
       },
       {
         "tema": "comunicazione",
         "titolo": "Umiltà del qui e ora",
-        "testo": "In molte situazioni dipendi da qualcuno che sa cose che tu non sai, anche se ha un ruolo inferiore. Riconoscerlo e chiedere apertamente è la base di questa umiltà, che non ha niente a che fare con la debolezza.",
-        "storia": "Nel libro, Edgar Schein illustra questo principio in sala operatoria: un chirurgo chiede uno strumento mentre un'infermiera nota un dettaglio o un possibile scambio sul carrello. In una cultura rigida in cui il capo sa tutto per grado, l'infermiera resta zitta temendo una figuraccia. L'umiltà del qui e ora scatta quando chi guida ammette che, in quel preciso istante, qualcun altro vede ciò che gli sta sfuggendo.",
-        "pratica": "In una riunione, riconosci ad alta voce un punto in cui dipendi dallo sguardo o dall'esperienza di un collega più operativo di te."
+        "testo": "In molti momenti critici dipendi da qualcuno che possiede un dettaglio che tu non hai, a prescindere dal ruolo. Riconoscere questa dipendenza è lucidità operativa, non debolezza.",
+        "storia": "Edgar Schein descrive questo principio in sala operatoria: un chirurgo chiede uno strumento mentre l'infermiera nota un possibile scambio sul carrello. Se la gerarchia blocca la voce, lei tace per timore. L'umiltà del qui e ora nasce quando chi guida ammette che un altro vede ciò che gli sfugge.",
+        "pratica": "In una riunione, riconosci ad alta voce un punto in cui dipendi dall'esperienza di chi sta sul campo."
       },
       {
         "tema": "comunicazione",
         "titolo": "Domande che non contengono la risposta",
-        "testo": "\"Non pensi che dovresti…?\" è un consiglio travestito da domanda. Le domande umili sono aperte: \"Cosa sta succedendo?\", \"Come la vedi tu?\". Lasciano all'altro lo spazio per dire cose che non ti aspetti.",
-        "storia": "Guardando una bozza troppo densa, il capo chiede: \"Non pensi che dovresti tagliare metà di queste slide?\". Non è curiosità, è una sentenza con il punto interrogativo in fondo, e il collaboratore si limita ad annuire ubbidiente. Chiedere invece \"Quale passaggio ti sembra più faticoso da seguire per il cliente?\" apre uno scambio vero e fa emergere la slide che confonde davvero.",
-        "pratica": "Prima di fare una domanda, elimina \"non credi che\" e \"non dovresti\" sostituendoli con una richiesta aperta che accetti risposte impreviste."
+        "testo": "Le domande retoriche o pilotate chiudono il dialogo perché suggeriscono già la risposta giusta. L'indagine umile fa domande aperte, pronte ad accogliere qualcosa che non ti aspetti.",
+        "storia": "Guardando una presentazione densa, il capo chiede: \"Non pensi che dovresti tagliare metà slide?\". È una sentenza travestita da domanda, e il collaboratore annuisce ubbidiente. Chiedere invece \"Quale passaggio ti sembra più faticoso da seguire?\" apre uno scambio sincero sul vero punto debole.",
+        "pratica": "Elimina \"non credi che\" e \"non dovresti\" sostituendoli con una domanda aperta che lasci spazio all'imprevisto."
       },
       {
         "tema": "lavoro",
         "titolo": "Chi comanda deve chiedere di più",
-        "testo": "Più sei in alto, meno le persone ti dicono le cose scomode. Se non chiedi attivamente, scopri i problemi troppo tardi. In settori come la sanità o l'aviazione questo silenzio causa incidenti.",
-        "storia": "Una nuova direttrice visita il magazzino e chiede a tutta la sala riunioni: \"Tutto bene, ci sono problemi?\". Trenta teste annuiscono in silenzio. Dopo l'incontro cammina a lato di un carrellista e gli fa una domanda mirata: \"Qual è la parte più lenta del turno del lunedì mattina?\". Scopre così che un lettore codici a barre guasto fa perdere un'ora intera alla squadra ogni giorno.",
-        "pratica": "Sostituisci il generico \"tutto bene?\" con una domanda precisa su un intoppo concreto che chi lavora sul campo vede ogni giorno."
+        "testo": "Più si sale nella gerarchia, più le persone filtrano le notizie scomode. Se non fai domande sincere e mirate sul lavoro reale, i problemi arrivano sul tavolo sempre troppo tardi.",
+        "storia": "Una nuova direttrice visita il magazzino e chiede a trenta persone: \"Tutto bene, ci sono problemi?\". Tutti annuiscono in silenzio. Dopo l'incontro affianca un carrellista e domanda: \"Qual è la parte più lenta del lunedì mattina?\". Scopre così un lettore guasto che fa perdere un'ora al giorno.",
+        "pratica": "Sostituisci il generico \"tutto bene?\" con una domanda precisa su un intoppo concreto di chi lavora lì."
       },
       {
         "tema": "relazioni",
         "titolo": "Relazioni personali, non solo di ruolo",
-        "testo": "Un rapporto solo di ruolo (\"tu fai questo, io quello\") regge finché va tutto bene. Un rapporto in cui ci si conosce un po' come persone permette di dirsi la verità quando serve.",
-        "storia": "Per sei mesi Riccardo e il suo fornitore comunicano soltanto tramite ordini, fatture e solleciti secchi. Quando una consegna resta bloccata in dogana, Riccardo si prepara allo scontro e alle scuse di rito. Un collega che aveva invece dedicato dieci minuti davanti a un caffè a capire i veri ritmi del fornitore fa una telefonata schietta e sblocca una spedizione parziale in venti minuti.",
-        "pratica": "Questa settimana, dedica cinque minuti fuori dall'urgenza a chiedere a un collega o fornitore come sta procedendo davvero il suo lavoro."
+        "testo": "Una relazione puramente di ruolo regge finché tutto fila liscio. Costruire un legame anche minimo sul piano personale rende possibile dirsi la verità quando emerge un imprevisto.",
+        "storia": "Per sei mesi Riccardo e un fornitore si scambiano solo ordini e solleciti secchi. Quando un carico si blocca in dogana, Riccardo si prepara allo scontro. Un collega che aveva preso un caffè con quel fornitore fa una chiamata franca e sblocca una consegna parziale in pochi minuti.",
+        "pratica": "Questa settimana dedica cinque minuti fuori dall'urgenza a chiedere a un fornitore come procede davvero."
       },
       {
         "tema": "comunicazione",
         "titolo": "Fiducia prima delle informazioni",
-        "testo": "Le persone dicono le cose importanti solo a chi si fidano. Fare domande sincere, ascoltare le risposte e non usarle contro chi parla è il modo più rapido per costruire quella fiducia.",
-        "storia": "Dopo una scadenza bucata, un manager inizia una raffica di domande da interrogatorio: \"Chi l'ha approvata? Perché non hai scritto martedì?\". Il gruppo si chiude subito e dà risposte minime per proteggersi. Bastava aprire con tono pulito: \"Voglio capire dove ci siamo incastrati, non cerco un colpevole\". Subito sarebbe emerso il segnale d'allarme rimasto taciuto.",
-        "pratica": "Indagando un problema, chiarisci prima che userai la risposta per migliorare il lavoro e non per punire."
+        "testo": "Le informazioni delicate arrivano solo a chi ispira fiducia. Fare domande autentiche, ascoltare davvero e non trasformare la risposta in una punizione costruisce quel clima rapidamente.",
+        "storia": "Dopo una scadenza saltata, un manager incalza con domande da tribunale: \"Chi l'ha approvata? Perché non avete scritto?\". Tutti si chiudono e rispondono il minimo. Bastava aprire con \"Cerco dove ci siamo incastrati, non un colpevole\" per far emergere subito il segnale d'allarme taciuto.",
+        "pratica": "Quando indaghi un errore, dichiara prima che userai le risposte per migliorare il processo e non per punire."
+      },
+      {
+        "tema": "ascolto",
+        "titolo": "Distingui la domanda umile da quella diagnostica",
+        "testo": "Anche le domande diagnostiche più cortesi dirigono il pensiero dell'altro dentro la tua mappa. L'indagine umile vera lascia aperta la strada e permette di scoprire dettagli che non potevi immaginare.",
+        "storia": "Davanti a un collaboratore in difficoltà, il capo chiede con tono gentile: \"Hai provato a parlarne con Marco?\". Sembra aiuto, ma spinge già la conversazione nella direzione scelta dal capo. Una domanda umile resta pulita: \"Quali opzioni stai valutando?\". Così il collaboratore riflette e trova da sé la mossa migliore.",
+        "pratica": "Quando qualcuno ti racconta un problema, evita di suggerire soluzioni travestite da domande e chiedi cosa sta pensando lui."
       }
     ],
     "idLibreria": 8
@@ -407,44 +554,72 @@
       {
         "tema": "scrittura",
         "titolo": "Taglia le parole inutili",
-        "testo": "La scrittura confusa è piena di parole che non servono: \"al fine di\" invece di \"per\", \"in questo momento\" invece di \"ora\". Rileggi e togli tutto ciò che non aggiunge significato.",
-        "storia": "William Zinsser correggeva gli articoli dei suoi studenti con un gesto gentile ma implacabile: invece di cancellare le parole di troppo con righe rosse, le chiudeva tra parentesi quadre [ ]. Le prime bozze tornavano piene zeppe di quadre, interi paragrafi messi in dubbio. Anni dopo molti ex allievi gli scrivevano che quelle parentesi continuavano a seguirli nella testa ogni volta che scrivevano un testo.",
-        "pratica": "Rileggi un tuo messaggio già pronto e metti mentalmente tra parentesi ogni espressione superflua: se il senso regge, cancellala."
+        "testo": "La scrittura confusa è piena di parole di riempimento: \"al fine di\" al posto di \"per\", \"in questo momento\" al posto di \"ora\". Rimuovere il superfluo raddoppia subito la forza del testo.",
+        "storia": "William Zinsser correggeva i testi degli studenti chiudendo le parole superflue tra parentesi quadre [ ], senza cancellarle di rosso. Le prime bozze tornavano piene zeppe di quadre, interi paragrafi messi in dubbio. Anni dopo molti allievi gli scrivevano che quelle parentesi continuavano a guidarli mentre scrivevano.",
+        "pratica": "Rileggi un tuo testo e metti tra parentesi ciò che si può togliere: se il senso regge, taglialo."
       },
       {
         "tema": "scrittura",
         "titolo": "Scrittura chiara, pensiero chiaro",
-        "testo": "Se non riesci a scrivere una cosa in modo semplice, di solito non l'hai ancora capita. Prima di scrivere chiediti: cosa voglio dire, esattamente? Poi scrivilo.",
-        "storia": "Scrivendo la pagina di lancio di una nuova app, Matteo si ripara dietro formule gonfiate come \"soluzione olistica integrata ad alto valore aggiunto\". Guardando lo schermo capisce che non sa dire nemmeno lui cosa fa davvero il prodotto in una frase sola. Togliersi di dosso il fumo lo costringe a chiarirsi le idee finché spunta la riga giusta: \"Prepara le fatture della settimana in dieci minuti\".",
-        "pratica": "Quando una frase ti viene contorta, fermati dallo scrivere e dilla ad alta voce come la spiegheresti a un amico al bar."
+        "testo": "Quando una frase suona contorta, di solito non è ancora chiaro il pensiero che la regge. Chiediti cosa vuoi dire davvero, senza paroloni, poi mettilo sulla pagina.",
+        "storia": "Scrivendo la pagina di una nuova app, Matteo si nasconde dietro \"soluzione olistica integrata ad alto valore aggiunto\". Guardando lo schermo si accorge di non sapere spiegare cosa fa il prodotto. Eliminare il gergo lo costringe a chiarirsi la testa finché esce: \"Prepara le fatture in dieci minuti\".",
+        "pratica": "Quando una frase si ingarbuglia, dilla prima ad alta voce come la spiegheresti a un amico al bar."
       },
       {
         "tema": "scrittura",
         "titolo": "Verbi attivi e parole concrete",
-        "testo": "\"Il cliente ha firmato\" è più forte di \"è stata effettuata la firma da parte del cliente\". I verbi attivi e le parole concrete fanno vedere le cose; il gergo e le forme passive le nascondono.",
-        "storia": "Un avviso aziendale recita: \"Verrà effettuata una riduzione delle tempistiche di evasione delle richieste ferie da parte dell'ufficio competente\". I dipendenti scrollano le spalle e chiudono la mail senza fidarsi. Bastano pochi tagli per far tornare una persona viva e un'azione chiara: \"Da maggio l'ufficio approva le ferie entro due giorni\". La frase finalmente si vede.",
-        "pratica": "Cerca nella tua prossima email un verbo passivo o un sostantivo astratto e trasformali in chi fa cosa con un verbo attivo."
+        "testo": "I verbi attivi e i nomi concreti fanno vedere le persone e le azioni. Le forme passive e il gergo burocratico nascondono le responsabilità e spengono chi legge.",
+        "storia": "Un avviso interno annuncia: \"Verrà effettuata una riduzione delle tempistiche di evasione ferie da parte dell'ufficio competente\". Nessuno si sente coinvolto né ci crede. Pochi tagli restituiscono un soggetto vivo e un verbo chiaro: \"Da maggio l'ufficio approva le ferie entro due giorni\".",
+        "pratica": "Cerca un verbo passivo o un sostantivo astratto nella prossima email e riscrivilo con chi fa cosa."
       },
       {
         "tema": "scrittura",
         "titolo": "Riscrivere è scrivere",
-        "testo": "La prima stesura non è mai quella buona, nemmeno per i professionisti. Il lavoro vero è rileggere, tagliare e riscrivere finché ogni frase fa il suo lavoro.",
-        "storia": "In apertura del libro, Zinsser racconta di un incontro in una scuola del Connecticut dove parlò accanto a un chirurgo e scrittore dilettante, che chiama Dr. Brock. Il medico disse ai ragazzi che scrivere è puro divertimento: si butta tutto sul foglio giallo a fine turno e non si riscrive mai nulla. Zinsser replicò secco che scrivere bene è mestiere duro: la prima stesura è solo materia grezza, la chiarezza nasce riscrivendo.",
-        "pratica": "Non inviare mai un testo importante alla prima stesura: lascialo riposare almeno dieci minuti e rileggilo pronto a tagliare il 20%."
+        "testo": "Nessun professionista azzecca la forma migliore al primo tentativo. L'essenza della scrittura sta nel tornare sul testo, tagliare, spostare e riscrivere finché ogni frase regge il proprio peso.",
+        "storia": "In una scuola del Connecticut Zinsser parlò accanto al chirurgo Dr. Brock, che raccontò di scrivere di getto su blocchi gialli senza rileggere mai, trovandolo divertente. Zinsser replicò secco che scrivere bene è mestiere duro: la prima stesura è solo materia grezza, la chiarezza si scolpisce riscrivendo.",
+        "pratica": "Lascia riposare un testo importante almeno dieci minuti, poi rileggilo pronto a tagliare un quinto delle parole."
       },
       {
         "tema": "scrittura",
         "titolo": "Scrivi come parli a una persona",
-        "testo": "Il tono migliore è quello di una persona che parla a un'altra, non di un ufficio che scrive a un pubblico. Usa \"io\" e \"tu\" quando puoi: rende il testo umano e leggibile.",
-        "storia": "Una piccola libreria deve avvisare un cliente di un ritardo e prepara un messaggio ingessato: \"Si prega la spettabile clientela di prendere atto del disservizio logistico in corso\". Chi legge si sente respinto da un modulo automatico. Riscritto pensando a una persona vera diventa: \"Mi dispiace, il pacco arriva giovedì invece di martedì. Ti ho già rimborsato la spedizione\". Il tono umano disinnesca subito la rabbia.",
-        "pratica": "Prima di inviare una comunicazione di lavoro, rileggila immaginando di parlare a un solo lettore seduto davanti a te."
+        "testo": "Lo stile migliore è quello di una persona che parla con chiarezza a un'altra, non di un ufficio rivolto alla folla. Usare \"io\" e \"tu\" rende subito il testo umano.",
+        "storia": "Per segnalare un ritardo, una libreria scrive: \"Si prega la spettabile clientela di prendere atto del disservizio logistico\". Sembra un muro automatico. Riscritta pensando a un lettore vero diventa: \"Mi dispiace, il pacco arriva giovedì invece di martedì. Ti ho già rimborsato la spedizione\". La tensione sparisce.",
+        "pratica": "Rileggi la prossima comunicazione immaginando di parlare a una sola persona seduta di fronte a te."
       },
       {
         "tema": "scrittura",
         "titolo": "Inizio che aggancia, fine che si ferma",
-        "testo": "La prima frase deve far venire voglia di leggere la seconda. E quando hai detto quello che dovevi, smetti: le conclusioni lunghe e i riassunti finali indeboliscono il testo.",
-        "storia": "Chi scrive una newsletter spreca spesso tre paragrafi a schiarirsi la voce con \"In un mondo sempre più frenetico...\". Poi in fondo riassume da capo tutto ciò che ha già spiegato. Tagliando il cappello iniziale il testo parte subito dalla scena più viva. Chiudendo dopo l'ultima immagine forte lascia al lettore la voglia di tornare.",
-        "pratica": "Taglia la prima frase generica del tuo prossimo testo e fermati subito dopo l'ultimo punto forte."
+        "testo": "La prima frase ha un solo compito: farti leggere la seconda. E quando hai detto l'essenziale, fermati subito: le conclusioni gonfie annacquano tutto ciò che precede.",
+        "storia": "Molte newsletter sprecano tre paragrafi a scaldare i motori con \"In un mondo sempre più frenetico...\". Poi, sul finale, ripetono da capo tutto il testo. Tagliando il cappello iniziale si entra subito nella scena viva; chiudendo sull'immagine più forte il lettore resta colpito.",
+        "pratica": "Cancella la prima frase generica del prossimo testo e chiudi subito dopo l'ultimo punto memorabile."
+      },
+      {
+        "tema": "scrittura",
+        "titolo": "Sii te stesso, non imitare lo stile altrui",
+        "testo": "Non puoi scrivere con forza se indossi la voce di un altro. La credibilità nasce dall'essere autentici e rilassati sul foglio, affidandosi al proprio modo reale di osservare il mondo.",
+        "storia": "Per scrivere articoli professionali, Giulia copia le frasi fredde e solenni dei consulenti che ammira, e il risultato suona rigido e anonimo. Quando smette di travestirsi e mette sulla pagina la propria voce schietta, con gli esempi quotidiani che nota davvero, i lettori iniziano a risponderle entusiasti.",
+        "pratica": "Rileggi un tuo testo e riscrivi con voce semplice ogni frase troppo rigida."
+      },
+      {
+        "tema": "scrittura",
+        "titolo": "Proteggi l'unità di tono, persona e tempo",
+        "testo": "L'unità è il collante silenzioso della prosa chiara. Scegli dall'inizio pronome, tempo verbale, tono e idea centrale, poi proteggi quella coerenza dalla prima all'ultima riga.",
+        "storia": "Un articolo aziendale apre in prima persona al passato, a metà salta al \"noi\" astratto al presente e chiude con un appello pomposo al futuro. Il lettore perde il filo senza capire perché il testo lo affatichi. Fissare una sola voce, un solo tempo e un solo filo restituisce subito armonia.",
+        "pratica": "Prima di pubblicare un testo, controlla in una lettura rapida di non aver cambiato pronome o tempo senza motivo."
+      },
+      {
+        "tema": "scrittura",
+        "titolo": "Diffida di aggettivi e avverbi che gonfiano",
+        "testo": "Avverbi come \"molto\" o \"totalmente\" e aggettivi generici di solito segnalano un nome o un verbo troppo debole. Scegli parole esatte e lascia che il fatto parli senza puntelli.",
+        "storia": "Un comunicato parla di \"un'innovazione davvero rivoluzionaria e incredibilmente veloce\" ma lascia il lettore del tutto indifferente. Bastano un sostantivo e un verbo precisi: \"Il modulo riduce l'attesa da tre giorni a dieci minuti\". Spariti gli aggettivi urlati, la forza della frase emerge da sola.",
+        "pratica": "Cerca nel tuo prossimo testo parole come \"molto\", \"davvero\" o \"incredibile\" e sostituiscile con un dettaglio preciso."
+      },
+      {
+        "tema": "scrittura",
+        "titolo": "Ascolta il ritmo leggendo ad alta voce",
+        "testo": "Anche chi legge in silenzio ascolta la prosa con l'orecchio interno. Alternare frasi brevi e lunghe crea ritmo; leggere ad alta voce rivela all'istante intoppi, ripetizioni e cadute di fiato.",
+        "storia": "In silenzio sullo schermo, un paragrafo di quattro frasi tutte della stessa lunghezza sembra ordinato. Appena Chiara lo legge ad alta voce sente una nenia monotona che fa perdere attenzione. Accorciare una frase secca e lasciarne respirare una più lunga dà subito slancio e musica al testo.",
+        "pratica": "Prima di inviare un testo che conta, leggilo una volta ad alta voce e snellisci i punti dove inciampi."
       }
     ],
     "idLibreria": 9
@@ -457,44 +632,72 @@
       {
         "tema": "comunicazione",
         "titolo": "La maledizione della conoscenza",
-        "testo": "Quando sai una cosa, non riesci più a immaginare come sia non saperla. Per questo gli esperti spiegano male: saltano passaggi che per loro sono ovvi. Spiega come se l'altro partisse da zero.",
-        "storia": "Nel 1990 alla Stanford University la psicologa Elizabeth Newton divise i volontari in chi batteva il ritmo di canzoni famose sul tavolo e chi provava a indovinarle. I battitori sentivano nella testa l'intera melodia e stimavano che gli ascoltatori avrebbero azzeccato il 50% dei brani. Su 120 canzoni battute ne furono indovinate solo 3: il 2,5%. Una volta che sai la musica, non riesci più a sentire solo colpi sul legno.",
-        "pratica": "Prima di inviare una spiegazione a chi non è del mestiere, falla leggere a un amico esterno e chiedigli cosa non ha capito."
+        "testo": "Quando conosci bene un argomento, non riesci più a immaginare cosa provi chi non lo sa. Gli esperti saltano passaggi ovvi per loro ma decisivi per chi ascolta: parti sempre da zero.",
+        "storia": "Nel 1990 a Stanford, Elizabeth Newton fece battere il ritmo di canzoni famose sul tavolo: i battitori stimavano che il 50% sarebbe stato indovinato. Su 120 tentativi gli ascoltatori ne azzeccarono solo 3 (2,5%). Quando senti la musica in testa non riesci più a percepire semplici colpi sul legno.",
+        "pratica": "Prima di inviare una spiegazione tecnica, falla leggere a una persona esterna e chiedi dove si è persa."
       },
       {
         "tema": "comunicazione",
         "titolo": "Semplice: trova il nucleo",
-        "testo": "Un messaggio semplice non è un messaggio banale, è un messaggio ridotto all'essenziale. Chiediti: se le persone ricordassero una sola cosa, quale dovrebbe essere?",
-        "storia": "Quando un manager del marketing propose di servire insalate Caesar al pollo sui voli di Southwest Airlines perché piacevano ai passeggeri, il CEO Herb Kelleher applicò un solo filtro: \"Ci aiuta a restare la compagnia aerea a basso costo?\". Le insalate complicavano cucine, pulizia e tempi di sosta, quindi la risposta fu no. Un nucleo chiaro di poche parole guidava ogni scelta meglio di un manuale di cento pagine.",
-        "pratica": "Scrivi qual è l'unica priorità che dovrebbe guidare il tuo progetto e usala oggi per scartare almeno un'idea secondaria."
+        "testo": "Un'idea semplice non è banale, è essenziale: sceglie cosa conta davvero e scarta il resto. Chiediti quale unica cosa vorresti che restasse impressa anche dopo settimane.",
+        "storia": "Quando il marketing propose insalate Caesar sui voli di Southwest Airlines perché apprezzate dai passeggeri, il CEO Herb Kelleher chiese una sola cosa: \"Ci aiuta a restare la compagnia più economica?\". Complicavano soste e pulizia, quindi disse no. Un principio semplice batteva un manuale intero.",
+        "pratica": "Scrivi la priorità numero uno del tuo progetto e usala oggi per scartare almeno un'attività secondaria."
       },
       {
         "tema": "comunicazione",
         "titolo": "Inaspettato: apri un vuoto",
-        "testo": "Le persone prestano attenzione quando qualcosa rompe le loro aspettative e restano attente se apri una domanda a cui vogliono una risposta. La curiosità nasce da un vuoto di conoscenza.",
-        "storia": "Una consulente apre il seminario con la slide \"L'importanza del risparmio previdenziale\" e vede metà sala scivolare sullo smartphone. Poi cambia approccio con una domanda spiazzante: \"Perché due colleghi con lo stesso stipendio vanno in pensione con centomila euro di differenza?\". Di colpo si alzano tutti gli sguardi, agganciati finché non scoprono la risposta.",
-        "pratica": "Apri la prossima presentazione con una domanda o un contrasto che rompa le attese prima di spiegare."
+        "testo": "La sorpresa cattura l'attenzione spezzando lo schema atteso; il vuoto di conoscenza la mantiene viva finché non offri la risposta. Prima apri la curiosità, poi consegna la spiegazione.",
+        "storia": "A un seminario sul risparmio, la slide \"Importanza della previdenza\" fa scivolare metà sala sullo smartphone. La consulente cambia apertura: \"Perché due colleghi con lo stesso stipendio arrivano alla pensione con centomila euro di differenza?\". Tutti alzano la testa finché non ottengono la risposta.",
+        "pratica": "Apri la prossima presentazione con una domanda o un contrasto spiazzante prima di dare i dati."
       },
       {
         "tema": "comunicazione",
         "titolo": "Concreto: fai vedere",
-        "testo": "\"Ottimizzare le risorse\" non si ricorda, \"un panino da 3 € al giorno sono 750 € l'anno\" sì. Le immagini concrete si attaccano alla memoria come il velcro, le astrazioni scivolano via.",
-        "storia": "Nel 1992 Art Silverman del Center for Science in the Public Interest trovò 37 grammi di grassi saturi in un sacchetto medio di popcorn al cinema. Un numero tecnico lascia freddi tutti, così lo tradusse in tavola: equivaleva a pancetta e uova, un Big Mac con patatine e una bistecca messi insieme. La notizia fece il giro del mondo.",
-        "pratica": "Sostituisci la prossima cifra astratta con un confronto visivo della vita quotidiana."
+        "testo": "Le astrazioni scivolano via; le immagini concrete restano attaccate come velcro. Traduci ogni numero o concetto generico in oggetti ed esperienze che chiunque vede in un attimo.",
+        "storia": "Nel 1992 Art Silverman rilevò 37 grammi di grassi saturi in un sacchetto medio di popcorn del cinema. Invece di diffondere una tabella fredda, lo tradusse visivamente: pancetta e uova, un Big Mac con patatine e una bistecca messi insieme. Quella scena fece il giro del mondo.",
+        "pratica": "Sostituisci la prossima cifra astratta con un paragone visivo della vita quotidiana."
       },
       {
         "tema": "comunicazione",
         "titolo": "Credibile ed emotivo",
-        "testo": "Un dettaglio vivido o un dato che si può verificare rendono un messaggio credibile. E le persone si muovono per una persona, non per una statistica: raccontare un caso concreto smuove più di un numero.",
-        "storia": "Durante una raccolta fondi per borse di studio locali, il team proietta tre slide di medie nazionali e raccoglie quasi nulla. Poi cambia strategia e racconta uno studente che rischia di lasciare le superiori senza l'abbonamento dell'autobus. Accanto al suo volto mette il costo preciso della tessera. Molti offrono aiuto già prima delle domande finali.",
-        "pratica": "Quando presenti dati importanti, abbina sempre al numero principale una storia singola che gli dia un volto."
+        "testo": "I dettagli vividi rendono credibile ciò che dici, ma è la storia di una singola persona a spingere all'azione. Un volto muove molto più di una media statistica.",
+        "storia": "Per finanziare borse di studio, il gruppo proietta tre slide di medie nazionali e raccoglie quasi zero. Poi mostra uno studente che rischia di lasciare la scuola senza abbonamento del bus e affianca il costo esatto della tessera. Le prime offerte arrivano ancora prima della fine.",
+        "pratica": "Abbina sempre al numero principale di una presentazione il caso concreto di una persona reale."
       },
       {
         "tema": "comunicazione",
         "titolo": "Le storie insegnano cosa fare",
-        "testo": "Una storia funziona come una simulazione: chi ascolta si immagina nella situazione e impara come comportarsi. Per questo le storie restano molto più a lungo delle regole.",
-        "storia": "L'antropologo Julian Orr studiò i tecnici delle fotocopiatrici Xerox. Nelle pause caffè non parlavano del meteo, ma si scambiavano storie di guasti assurdi e tentativi andati a vuoto. I fratelli Heath osservano che quei racconti agiscono come simulatori di volo mentali: i più giovani imparano come cavarsela prima ancora di aprire il manuale.",
-        "pratica": "Invece di dettare una regola al team, racconta un episodio reale in cui ha fatto la differenza."
+        "testo": "Una buona storia fa molto più che intrattenere: mostra in pratica come affrontare situazioni difficili. Chi ascolta si allena mentalmente e ricorda la lezione più di qualsiasi regola astratta.",
+        "storia": "L'antropologo Julian Orr osservò che i tecnici Xerox in pausa caffè non parlavano del meteo, ma si scambiavano storie di guasti bizzarri e soluzioni improvvise. I fratelli Heath spiegano che quei racconti agiscono come simulatori di volo: i nuovi imparano come muoversi prima ancora di aprire il manuale.",
+        "pratica": "Invece di enunciare una regola al team, racconta un episodio concreto in cui ha cambiato il risultato."
+      },
+      {
+        "tema": "comunicazione",
+        "titolo": "Usa un'analogia per agganciare l'ignoto",
+        "testo": "Le analogie riciclano schemi mentali già pronti nella testa di chi ascolta. Invece di descrivere da zero un concetto complesso, aggancialo a qualcosa che il pubblico conosce a occhi chiusi.",
+        "storia": "Per vendere un film di fantascienza e terrore agli studi di Hollywood senza leggere cinquanta pagine di trama, bastò un'analogia fulminante: \"Alien è come Lo squalo su un'astronave\". Chiunque afferrò tono, paura e suspense in un secondo. L'idea attraversò uffici interi restando intatta.",
+        "pratica": "Quando presenti un'idea nuova, prova a riassumerla con la formula: \"È come [cosa nota], ma per [contesto nuovo]\"."
+      },
+      {
+        "tema": "comunicazione",
+        "titolo": "Offri una prova che l'altro può verificare da sé",
+        "testo": "Quando il pubblico può verificare un'affermazione da solo, lo scetticismo crolla più in fretta che davanti a qualsiasi autorità. Trasforma la tua tesi in una prova semplice che l'altro può toccare con mano.",
+        "storia": "Nel dibattito presidenziale del 1980 contro Jimmy Carter, Ronald Reagan evitò elenchi tecnici sull'economia e pose agli elettori una domanda verificabile subito: \"State meglio oggi rispetto a quattro anni fa?\". Nessun esperto o grafico poteva ribattere contro il ricordo diretto di ogni famiglia.",
+        "pratica": "Invece di promettere un risultato astratto, proponi un test veloce che l'interlocutore può fare subito."
+      },
+      {
+        "tema": "emozioni",
+        "titolo": "Aggancia l'idea all'identità, non solo al vantaggio",
+        "testo": "Spesso le persone agiscono più per coerenza con chi sentono di essere che per un freddo calcolo di convenienza. Collegare il messaggio a un'identità condivisa o a un valore vivo accende un'energia duratura.",
+        "storia": "In Texas le campagne contro i rifiuti che ricordavano multe e dovere civico non cambiavano le abitudini dei giovani. Lo slogan \"Don't Mess with Texas\" capovolse il gioco facendo leva sull'orgoglio locale: un vero texano non sporca la propria terra. L'idea si diffuse subito sulle strade.",
+        "pratica": "Quando vuoi motivare un'azione, domandati quale valore o identità rende spontaneo sceglierla."
+      },
+      {
+        "tema": "comunicazione",
+        "titolo": "Scegli una delle tre trame che restano",
+        "testo": "Le storie che ispirano si riconoscono in tre schemi: Sfida (superare ostacoli enormi), Connessione (abbattere distanze umane) e Creatività (trovare una soluzione brillante). Scegli la trama in base all'energia che vuoi accendere.",
+        "storia": "Un direttore racconta ai nuovi assunti la prima consegna impossibile salvata di notte collaborando col magazzino. La storia non serve a fare scena, ma ricalca uno schema eterno che spinge all'azione e al coraggio. I fratelli Heath mostrano che le storie più efficaci ripercorrono sempre tre trame: Sfida, Connessione e Creatività.",
+        "pratica": "Per motivare il team oggi, racconta un episodio reale usando lo schema Sfida, Connessione oppure Creatività."
       }
     ],
     "idLibreria": 10

@@ -34,7 +34,10 @@
   </section>
 
   <section id="v-salvati" class="view">
-    <div id="raccolte" class="chips"></div>
+    <div class="salvati-testa">
+      <div id="raccolte" class="chips"></div>
+      <button type="button" id="btn-nuova-nota" class="chip chip-nuova" data-t="nuovaNota"></button>
+    </div>
     <div id="salvati" class="lista"></div>
   </section>
 
@@ -61,8 +64,8 @@
         <input name="libro" data-tp="phLibro" required list="elenco-libri">
         <datalist id="elenco-libri"></datalist>
         <input name="titolo" data-tp="phTitolo" required maxlength="90">
-        <textarea name="testo" data-tp="phTesto" rows="4" required></textarea>
         <textarea name="storia" data-tp="phStoria" rows="3"></textarea>
+        <textarea name="testo" data-tp="phTesto" rows="3" required></textarea>
         <input name="pratica" data-tp="phPratica" maxlength="140">
         <input name="tema" data-tp="phTema">
         <button class="primario" data-t="salvaScheda"></button>
@@ -104,6 +107,36 @@
     <div class="riga">
       <button value="annulla" data-t="annulla"></button>
       <button value="ok" class="primario" data-t="salva"></button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-nota">
+  <form method="dialog">
+    <h3 data-t="appuntoTitolo"></h3>
+    <p id="dlg-nota-meta" class="nota"></p>
+    <textarea id="dlg-nota-testo" rows="4" data-tp="phAppunto"></textarea>
+    <div class="riga">
+      <button type="button" id="dlg-nota-elimina" class="pericolo" data-t="elimina"></button>
+      <button value="annulla" data-t="annulla"></button>
+      <button value="ok" class="primario" data-t="salva"></button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-mia">
+  <form id="form-mia">
+    <h3 id="dlg-mia-titolo"></h3>
+    <input name="libro" data-tp="phLibro" required list="elenco-libri">
+    <input name="titolo" data-tp="phTitolo" required maxlength="90">
+    <textarea name="storia" data-tp="phStoria" rows="3"></textarea>
+    <textarea name="testo" data-tp="phTesto" rows="3" required></textarea>
+    <input name="pratica" data-tp="phPratica" maxlength="140">
+    <input name="tema" data-tp="phTema">
+    <div class="riga">
+      <button type="button" id="dlg-mia-elimina" class="pericolo" data-t="elimina"></button>
+      <button type="button" id="dlg-mia-annulla" data-t="annulla"></button>
+      <button type="submit" class="primario" data-t="salva"></button>
     </div>
   </form>
 </dialog>
