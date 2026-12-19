@@ -39,7 +39,7 @@ let filtroRaccolta = null;
 
 // Dati di ogni libro (copertina, colori della categoria, sommario), per titolo.
 const META = {};
-const COLORI_BASE = { bg: '#184b46', accent: '#24b3a7', coverAccent: '#24b3a7', text: '#d9efea' };
+const COLORI_BASE = { bg: 'var(--navy-2)', accent: 'var(--oro)', coverAccent: 'var(--oro)', text: 'var(--crema)' }; // colori della palette in style.css
 const metaDi = (libro) => META[libro] || { libro, autore: '', categoria: '', colori: COLORI_BASE, copertina: '', starterPack: false };
 const vibra = (ms = 12) => { if (navigator.vibrate && !riduciMovimento()) navigator.vibrate(ms); };
 
