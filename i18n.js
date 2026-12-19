@@ -320,7 +320,7 @@ const TESTI_NOTE = {
     conAppunto: 'Con appunto', nuovaNota: '+ Nota', modificaNota: 'Modifica scheda',
     modifica: 'Modifica', elimina: 'Elimina', schedaAggiornata: 'Scheda aggiornata',
     schedaEliminata: 'Scheda eliminata', confermaElimina: 'Eliminare questa tua scheda?',
-    espandi: 'Leggi la storia', riduci: 'Chiudi',
+    espandi: 'Leggi la storia', riduci: 'Chiudi', giraScheda: 'Gira la scheda',
   },
   en: {
     ideaLabel: 'Key idea', tuaNotaLabel: 'Your note', appuntoBtn: 'Note',
@@ -329,7 +329,7 @@ const TESTI_NOTE = {
     conAppunto: 'With notes', nuovaNota: '+ New note', modificaNota: 'Edit card',
     modifica: 'Edit', elimina: 'Delete', schedaAggiornata: 'Card updated',
     schedaEliminata: 'Card deleted', confermaElimina: 'Delete this card of yours?',
-    espandi: 'Read story', riduci: 'Hide',
+    espandi: 'Read story', riduci: 'Hide', giraScheda: 'Flip the card',
   },
   es: {
     ideaLabel: 'Idea clave', tuaNotaLabel: 'Tu nota', appuntoBtn: 'Nota',
@@ -338,7 +338,7 @@ const TESTI_NOTE = {
     conAppunto: 'Con nota', nuovaNota: '+ Nueva nota', modificaNota: 'Editar ficha',
     modifica: 'Editar', elimina: 'Eliminar', schedaAggiornata: 'Ficha actualizada',
     schedaEliminata: 'Ficha eliminada', confermaElimina: '¿Eliminar esta ficha tuya?',
-    espandi: 'Leer historia', riduci: 'Ocultar',
+    espandi: 'Leer historia', riduci: 'Ocultar', giraScheda: 'Gira la ficha',
   },
   pt: {
     ideaLabel: 'Ideia-chave', tuaNotaLabel: 'Sua nota', appuntoBtn: 'Nota',
@@ -347,7 +347,7 @@ const TESTI_NOTE = {
     conAppunto: 'Com nota', nuovaNota: '+ Nova nota', modificaNota: 'Editar card',
     modifica: 'Editar', elimina: 'Excluir', schedaAggiornata: 'Card atualizado',
     schedaEliminata: 'Card excluído', confermaElimina: 'Excluir este card seu?',
-    espandi: 'Ler história', riduci: 'Ocultar',
+    espandi: 'Ler história', riduci: 'Ocultar', giraScheda: 'Vire o card',
   },
   fr: {
     ideaLabel: 'Idée clé', tuaNotaLabel: 'Votre note', appuntoBtn: 'Note',
@@ -356,7 +356,7 @@ const TESTI_NOTE = {
     conAppunto: 'Avec note', nuovaNota: '+ Nouvelle note', modificaNota: 'Modifier la fiche',
     modifica: 'Modifier', elimina: 'Supprimer', schedaAggiornata: 'Fiche mise à jour',
     schedaEliminata: 'Fiche supprimée', confermaElimina: 'Supprimer cette fiche personnelle ?',
-    espandi: "Lire l'histoire", riduci: 'Réduire',
+    espandi: "Lire l'histoire", riduci: 'Réduire', giraScheda: 'Retourner la fiche',
   },
 };
 for (const k in TESTI_NOTE) Object.assign(TESTI[k], TESTI_NOTE[k]);

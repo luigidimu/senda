@@ -254,6 +254,33 @@ main {
 .scheda.dentro .carta-corpo > :nth-child(2) { transition-delay: .04s; }
 .scheda.dentro .carta-corpo > :nth-child(3) { transition-delay: .08s; }
 .scheda.dentro .carta-corpo > :nth-child(4) { transition-delay: .12s; }
+/* scheda a due lati (Feed): davanti la storia, girata l'idea chiave e la pratica. Con metà del testo per lato i caratteri crescono. */
+.a-due-lati .carta-corpo { cursor: pointer; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+.a-due-lati .lato { display: flex; flex-direction: column; gap: 11px; flex: 1 0 auto; }
+.a-due-lati .lato-lezione, .a-due-lati.girata .lato-storia { display: none; }
+.a-due-lati.girata .lato-lezione { display: flex; }
+.a-due-lati h2 { font-size: 22px; margin-top: 4px; }
+.a-due-lati .storia { background: none; border: 0; padding: 0; }
+.a-due-lati .storia-lab { font-size: 10px; margin-bottom: 7px; }
+.a-due-lati .storia p { font-size: 16px; line-height: 1.56; }
+.a-due-lati .idea { padding: 14px 15px; }
+.a-due-lati .idea-lab { font-size: 10px; margin-bottom: 7px; }
+.a-due-lati .idea p.concetto { font-size: 16.5px; line-height: 1.5; }
+.a-due-lati .pratica { font-size: 14px; line-height: 1.45; padding: 11px 13px; margin-top: 0; }
+.gira-btn {
+  margin-top: auto; align-self: center; display: inline-flex; align-items: center; gap: 7px;
+  padding: 9px 17px; border-radius: 99px; cursor: pointer; font: inherit; font-size: 13px; font-weight: 600; color: var(--crema);
+  background: color-mix(in srgb, var(--ac, var(--oro)) 15%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ac, var(--oro)) 42%, transparent);
+  transition: transform .15s var(--ease-out), background .18s ease;
+}
+.gira-btn:active { transform: scale(.95); }
+.gira-btn .ic { width: 15px; height: 15px; }
+.lati { display: inline-flex; gap: 4px; flex: none; }
+.lati i { width: 6px; height: 6px; border-radius: 50%; background: color-mix(in srgb, var(--grigio) 35%, transparent); transition: background .2s ease, transform .2s var(--ease-out); }
+.a-due-lati .lati i:first-child, .a-due-lati.girata .lati i:last-child { background: var(--ac, var(--oro)); transform: scale(1.15); }
+.a-due-lati.girata .lati i:first-child { background: color-mix(in srgb, var(--grigio) 35%, transparent); transform: none; }
+
 .fine { height: 100%; scroll-snap-align: start; display: grid; place-items: center; text-align: center; padding: 30px; color: var(--grigio); line-height: 1.6; }
 
 /* ===== RIPASSO ===== */

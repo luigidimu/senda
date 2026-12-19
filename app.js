@@ -187,6 +187,7 @@ const ICONE = {
   fiamma: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2.5 3.4 6 6.2 6 10.5a6 6 0 1 1-12 0c0-2.5 1.3-4.6 3-6.5.2 1.8 1.2 3 2.5 3C11 7.6 11.2 5 12 3z"/></svg>',
   spunta: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 10 18 19 7"/></svg>',
   chiudi: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>',
+  gira: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><polyline points="20 4 20 9 15 9"/></svg>',
   freccia: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>',
   chevron: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>',
   storia: '<svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H10a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4.5A2.5 2.5 0 0 0 2 19.5z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H14a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h5.5a2.5 2.5 0 0 1 2.5 2.5z"/></svg>',
@@ -210,7 +211,7 @@ function aggiornaNotaCard(cardEl, c) {
   const testo = (S.note[c.id] || '').trim();
   const btn = cardEl.querySelector('.nota-btn');
   if (btn) btn.classList.toggle('has-nota', !!testo);
-  const corpo = cardEl.querySelector('.carta-corpo');
+  const corpo = cardEl.querySelector('.lato-lezione') || cardEl.querySelector('.carta-corpo');
   if (!corpo) return;
   let box = corpo.querySelector('.mia-nota-box');
   if (testo) {
@@ -250,18 +251,34 @@ function carta(c, inRipasso = false) {
   const ideaHtml = `<div class="idea"><div class="idea-lab">${ICONE.idea}${esc(T('ideaLabel'))}</div><p class="concetto">${esc(c.testo)}</p></div>`;
   const praticaHtml = c.pratica ? `<div class="pratica"><span class="pratica-ico">${ICONE.freccia}</span><div><b>${esc(T('praticaLabel'))}:</b> ${esc(c.pratica)}</div></div>` : '';
   const notaHtml = !inRipasso && nota ? `<div class="mia-nota-box"><span class="mia-nota-lab">${ICONE.nota}${esc(T('tuaNotaLabel'))}</span><p>${esc(nota)}</p></div>` : '';
-  w.innerHTML = `
-    <div class="fonte" ${!inRipasso && c.origine !== 'mia' ? 'role="button" tabindex="0"' : ''}>
-      <span class="mini-cop"></span>
-      <div class="fonte-testo"><b>${esc(c.libro)}</b>${c.autore ? '<br>' + esc(c.autore) : ''}</div>
-      ${pos}
-    </div>
-    <div class="carta-corpo">
+  // nel Feed la scheda ha due lati, come su Deepstash: davanti la storia, girata l'idea chiave e la pratica
+  const dueLati = !inRipasso && !!c.storia;
+  const corpoHtml = dueLati ? `
+      <div class="lato lato-storia">
+        <h2>${esc(c.titolo)}</h2>
+        ${storiaHtml}
+        <button type="button" class="gira-btn">${esc(T('giraScheda'))}${ICONE.gira}</button>
+      </div>
+      <div class="lato lato-lezione" aria-hidden="true">
+        <h2>${esc(c.titolo)}</h2>
+        ${ideaHtml}
+        ${praticaHtml}
+        ${notaHtml}
+      </div>` : `
       <h2>${esc(c.titolo)}</h2>
       ${storiaHtml}
       ${ideaHtml}
       ${praticaHtml}
-      ${notaHtml}
+      ${notaHtml}`;
+  if (dueLati) w.classList.add('a-due-lati');
+  w.innerHTML = `
+    <div class="fonte" ${!inRipasso && c.origine !== 'mia' ? 'role="button" tabindex="0"' : ''}>
+      <span class="mini-cop"></span>
+      <div class="fonte-testo"><b>${esc(c.libro)}</b>${c.autore ? '<br>' + esc(c.autore) : ''}</div>
+      ${dueLati ? '<span class="lati" aria-hidden="true"><i></i><i></i></span>' : ''}
+      ${pos}
+    </div>
+    <div class="carta-corpo">${corpoHtml}
     </div>
     <div class="azioni">
       <span class="tema ${c.origine === 'mia' ? 'mia' : ''}">${c.origine === 'mia' ? T('tuaNota') : esc(c.tema)}</span>
@@ -281,9 +298,9 @@ function carta(c, inRipasso = false) {
   }
   w.querySelector('.mini-cop').replaceWith(copertina(c.libro, true));
   if (!inRipasso) {
-    // doppio tocco = salva (mai toglie, come il "mi piace"). Sul telefono arrivano sia i touchend sia il dblclick:
-    // il secondo viene ignorato per non aprire due volte la finestra.
-    let ultimoTap = 0, ultimoSalvaTap = 0;
+    // tocco singolo = gira la scheda; doppio tocco = salva (mai toglie, come il "mi piace").
+    // Il giro aspetta un attimo per capire se arriva il secondo tocco.
+    let attesaTap = 0, ultimoSalvaTap = 0;
     const corpo = w.querySelector('.carta-corpo');
     const salvaConTap = () => {
       const ora = Date.now(); if (ora - ultimoSalvaTap < 600) return; ultimoSalvaTap = ora;
@@ -292,16 +309,51 @@ function carta(c, inRipasso = false) {
       vibra(15);
       if (!S.salvati[c.id]) toggleSalva(c.id, salvaBtn);
     };
-    corpo.addEventListener('touchend', () => {
-      const ora = Date.now();
-      if (ora - ultimoTap < 310 && ora - ultimoTap > 40) salvaConTap();
-      ultimoTap = ora;
-    }, { passive: true });
-    corpo.addEventListener('dblclick', salvaConTap);
+    corpo.addEventListener('click', (e) => {
+      if (e.target.closest('.gira-btn')) { clearTimeout(attesaTap); attesaTap = 0; giraCarta(w, c); return; }
+      if (attesaTap) { clearTimeout(attesaTap); attesaTap = 0; salvaConTap(); return; }
+      attesaTap = setTimeout(() => { attesaTap = 0; if (dueLati) giraCarta(w, c); }, 250);
+    });
+    if (dueLati) {
+      // scorrere di lato gira la scheda: verso sinistra si va alla lezione, verso destra si torna alla storia
+      let x0 = null, y0 = 0;
+      corpo.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+      corpo.addEventListener('touchend', (e) => {
+        if (x0 === null) return;
+        const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
+        if (Math.abs(dx) < 50 || Math.abs(dy) > Math.abs(dx) * 0.7) return;
+        const girata = w.classList.contains('girata');
+        if ((dx < 0 && !girata) || (dx > 0 && girata)) { clearTimeout(attesaTap); attesaTap = 0; giraCarta(w, c, dx < 0 ? 1 : -1); }
+      }, { passive: true });
+    }
     // se il testo non sta nella carta (telefoni bassi), sfuma il fondo finché non si scorre fino in fondo
     corpo.addEventListener('scroll', () => segnaAltroTesto(corpo), { passive: true });
   }
   return w;
+}
+
+// gira la scheda tra storia e lezione con un mezzo giro in 3D; la vista conta quando si arriva alla lezione
+function giraCarta(w, c, verso = 0) {
+  if (!w.classList.contains('a-due-lati') || w.dataset.gira) return;
+  const versoLezione = !w.classList.contains('girata');
+  const dir = verso || (versoLezione ? 1 : -1);
+  const corpo = w.querySelector('.carta-corpo');
+  const cambia = () => {
+    w.classList.toggle('girata', versoLezione);
+    w.querySelector('.lato-storia').setAttribute('aria-hidden', versoLezione);
+    w.querySelector('.lato-lezione').setAttribute('aria-hidden', !versoLezione);
+    corpo.scrollTop = 0; segnaAltroTesto(corpo);
+    if (versoLezione) { vibra(10); segnaVista(c.id); }
+  };
+  if (riduciMovimento() || !w.animate) { cambia(); return; }
+  w.dataset.gira = '1';
+  const opz = { composite: 'add' };
+  w.animate([{ transform: 'perspective(1100px) rotateY(0deg)' }, { transform: `perspective(1100px) rotateY(${-90 * dir}deg)` }],
+    { ...opz, duration: 170, easing: 'cubic-bezier(.5,0,.9,.6)' }).finished.then(() => {
+    cambia();
+    return w.animate([{ transform: `perspective(1100px) rotateY(${90 * dir}deg)` }, { transform: 'perspective(1100px) rotateY(0deg)' }],
+      { ...opz, duration: 260, easing: 'cubic-bezier(.2,.8,.3,1)' }).finished;
+  }).finally(() => { delete w.dataset.gira; });
 }
 
 function segnaAltroTesto(corpo) {
@@ -339,7 +391,9 @@ function disegnaFeed(vaiAId = null) {
   osservatore?.disconnect();
   osservatore = new IntersectionObserver((voci) => {
     for (const v of voci) if (v.isIntersecting) {
-      v.target.classList.add('dentro'); segnaVista(v.target.dataset.id);
+      v.target.classList.add('dentro');
+      // le schede a due lati contano come lette quando si gira sulla lezione (giraCarta)
+      if (!v.target.querySelector('.a-due-lati')) segnaVista(v.target.dataset.id);
       const corpo = v.target.querySelector('.carta-corpo'); setTimeout(() => segnaAltroTesto(corpo), 350); // dopo l'entrata animata
     }
   }, { root: feed, threshold: 0.7 });
