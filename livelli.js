@@ -52,14 +52,14 @@ function aggiornaGiorno() {
   const w = chiaveSettimana(d); const lu = new Date(w + 'T12:00'); let giorni = 0;
   for (let i = 0; i < 7; i++) { const x = new Date(lu); x.setDate(lu.getDate() + i); if (giornoFatto(dataLocale(x))) giorni++; }
   const bonus = S.eventi.some((e) => e.t === 'settimana' && e.r === w);
-  if (giorni >= 5 && !bonus) { S.eventi.push({ d, t: 'settimana', p: PUNTI.settimana, r: w }); setTimeout(() => festa(T('settimanaChiusa'), '🏁'), 900); }
+  if (giorni >= 5 && !bonus) { S.eventi.push({ d, t: 'settimana', p: PUNTI.settimana, r: w }); setTimeout(() => festa(T('settimanaChiusa'), 'bandiera'), 900); }
   if (giorni < 5 && bonus) S.eventi = S.eventi.filter((e) => !(e.t === 'settimana' && e.r === w));
   dopoPunti(prima);
 }
 
 function dopoPunti(livelloPrima) {
   const l = livelloDa(xpTotale());
-  if (l > livelloPrima) setTimeout(() => festa(T('nuovoLivello', l, T('tappe')[l - 1]), '⛰️'), 400);
+  if (l > livelloPrima) setTimeout(() => festa(T('nuovoLivello', l, T('tappe')[l - 1]), 'vetta'), 400);
   puntiVolanti();
   controllaBadge(); salva(); disegnaTesta();
 }
@@ -94,14 +94,14 @@ const BADGE = [
 ];
 function controllaBadge() {
   for (const [id, prova] of BADGE) {
-    if (!S.badge[id] && prova()) { S.badge[id] = oggi(); setTimeout(() => festa(T('badgeNuovo', T('badge')[id][0]), '★'), 1400); }
+    if (!S.badge[id] && prova()) { S.badge[id] = oggi(); setTimeout(() => festa(T('badgeNuovo', T('badge')[id][0]), 'stella'), 1400); }
   }
 }
 
 // ---------- disegno ----------
 function disegnaTesta() {
   const l = livelloDa(xpTotale()); const s = serie().n;
-  $('#testa-livello').textContent = `${T('liv')} ${l}` + (s ? ` · ${s}🔥` : '');
+  $('#testa-livello').innerHTML = `${esc(T('liv'))} ${l}` + (s ? `<span class="testa-serie">${ICONE.fiamma}${s}</span>` : '');
 }
 
 function sentieroSvg(l) {
@@ -110,10 +110,11 @@ function sentieroSvg(l) {
   // curva morbida: ogni tratto è una curva di Bézier con i controlli in verticale
   const curva = (pts) => pts.map((q, i) => i ? `C${pts[i - 1][0]} ${pts[i - 1][1] - 15} ${q[0]} ${q[1] + 15} ${q[0]} ${q[1]}` : `M${q[0]} ${q[1]}`).join(' ');
   const linea = curva(p); const fatta = curva(p.slice(0, l));
+  const [qx, qy] = p[l - 1];
   const punti = p.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="${i === l - 1 ? 9 : 5}" class="${i < l ? 'su' : 'giu'}${i === l - 1 ? ' qui' : ''}"/>` +
     (i === l - 1 ? `<text x="${x > 180 ? x - 16 : x + 16}" y="${y + 5}" text-anchor="${x > 180 ? 'end' : 'start'}">${esc(T('tappe')[i])}</text>` : '')).join('');
   return `<svg viewBox="0 0 360 320" class="sentiero-svg"><path d="M150 320 L250 40 L340 320 Z" class="monte"/><path d="M200 320 L290 120 L360 320 Z" class="monte2"/>
-    <path d="${linea}" class="traccia"/><path d="${fatta}" class="traccia-fatta"/>${punti}</svg>`;
+    <path d="${linea}" class="traccia"/><path d="${fatta}" class="traccia-fatta"/><circle cx="${qx}" cy="${qy}" r="14" class="qui-alone"/>${punti}</svg>`;
 }
 
 function disegnaSentiero() {
@@ -129,9 +130,18 @@ function disegnaSentiero() {
       <div class="liv-xp">${xp} ${T('punti')}</div></div>
     <div class="barra"><i style="width:${perc}%"></i></div>
     <p class="nota">${prossima ? T('mancano', prossima - xp, T('tappe')[l]) : T('vetta')}</p>
-    <div class="serie"><b>${n}</b> ${T('giorniFila')} · ×${moltiplicatore(n).toFixed(1)} ${riposoQuesta ? '· ' + T('riposoUsato') : ''}</div>
+    <div class="serie"><b>${n}</b> ${S.lingua === 'it' && n === 1 ? 'giorno di lettura di fila' : T('giorniFila')} · ×${moltiplicatore(n).toFixed(1)} ${riposoQuesta ? '· ' + T('riposoUsato') : ''}</div>
     <p class="nota">${T('comePunti')}</p>`;
   box.append(top);
+  const traccia = top.querySelector('.traccia-fatta');
+  if (traccia && typeof traccia.getTotalLength === 'function' && !riduciMovimento()) {
+    const len = traccia.getTotalLength();
+    if (len > 0) {
+      traccia.style.strokeDasharray = String(len);
+      traccia.style.strokeDashoffset = String(len);
+      requestAnimationFrame(() => requestAnimationFrame(() => { traccia.style.strokeDashoffset = '0'; }));
+    }
+  }
 
   // attività
   const att = el('div', 'pannello');
@@ -140,9 +150,9 @@ function disegnaSentiero() {
   for (const a of S.attivita) {
     const fatte = fatteSettimana(a.id); const ok = fatteOggi.includes(a.id);
     const r = el('div', 'att' + (ok ? ' fatta' : ''), `
-      <button class="spunta">${ok ? '✓' : ''}</button>
-      <div class="att-testo"><b>${esc(a.nome)}</b><span>${T('settimanaConta', fatte, a.obiettivo)}${fatte >= a.obiettivo ? ' ✓' : ''}</span></div>
-      <button class="x" title="${T('togli')}">×</button>`);
+      <button class="spunta" aria-label="${esc(a.nome)}">${ok ? ICONE.spunta : ''}</button>
+      <div class="att-testo"><b>${esc(a.nome)}</b><span>${T('settimanaConta', fatte, a.obiettivo)}${fatte >= a.obiettivo ? ' ' + ICONE.spunta : ''}</span></div>
+      <button class="x" title="${T('togli')}" aria-label="${T('togli')}">${ICONE.chiudi}</button>`);
     r.querySelector('.spunta').onclick = () => toggleAttivita(a.id);
     r.querySelector('.x').onclick = () => { if (confirm(T('togliAttivita', a.nome))) { S.attivita = S.attivita.filter((x) => x.id !== a.id); salva(); disegnaSentiero(); } };
     att.append(r);
@@ -157,7 +167,7 @@ function disegnaSentiero() {
   const griglia = el('div', 'badge-griglia');
   for (const [id] of BADGE) {
     const [nome, desc] = T('badge')[id]; const preso = S.badge[id];
-    griglia.append(el('div', 'bdg' + (preso ? ' preso' : ''), `<div class="bdg-ico">${preso ? '★' : '☆'}</div><b>${esc(nome)}</b><span>${esc(desc)}</span>`));
+    griglia.append(el('div', 'bdg' + (preso ? ' preso' : ''), `<div class="bdg-ico">${preso ? ICONE.stella : ICONE.stellaVuota}</div><b>${esc(nome)}</b><span>${esc(desc)}</span>`));
   }
   bd.append(griglia); box.append(bd);
 

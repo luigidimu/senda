@@ -12,7 +12,7 @@ const TESTI = {
     tabFeed: 'Feed', tabRipasso: 'Ripasso', tabSalvati: 'Salvati', tabIo: 'Io',
     lingua: 'Lingua', lettura: 'Lettura',
     letturaNota: (n) => `Obiettivo: 15 minuti al giorno, 5 giorni su 7. Il giorno conta se premi il tasto o se scorri almeno ${n} schede.`,
-    hoLetto: 'Ho letto 15 minuti oggi', oggiSegnato: 'Oggi segnato ✓ (tocca per togliere)', segnato: 'Segnato. Bravo.',
+    hoLetto: 'Ho letto 15 minuti oggi', oggiSegnato: 'Oggi fatto (tocca per togliere)', segnato: 'Segnato.',
     giorni: ['L', 'M', 'M', 'G', 'V', 'S', 'D'], giornoFatto: 'Giorno di lettura fatto',
     aggiungi: 'Aggiungi una tua scheda', phLibro: 'Libro', phTitolo: "L'idea in una riga", phTesto: 'Spiegala con parole tue (2-4 frasi)',
     phTema: 'Tema (es. soldi, abitudini, lavoro)', salvaScheda: 'Salva scheda', aggiuntaFeed: 'Scheda aggiunta al feed',
@@ -161,10 +161,10 @@ const TESTI_LIVELLI = {
   it: {
     tabSentiero: 'Sentiero', liv: 'Liv.', punti: 'punti',
     tappe: ['Partenza', 'Primo passo', 'Sentiero', 'Bosco', 'Ruscello', 'Collina', 'Altopiano', 'Cresta', 'Rifugio', 'Vetta'],
-    nuovoLivello: (l, n) => `Livello ${l}: ${n}!`, settimanaChiusa: 'Settimana chiusa: +50 punti',
-    mancano: (n, t) => `Mancano ${n} punti per «${t}»`, vetta: 'Sei in vetta. Continua a camminare.',
+    nuovoLivello: (l, n) => `Livello ${l}: ${n}`, settimanaChiusa: 'Settimana chiusa: +50 punti',
+    mancano: (n, t) => `${n} punti a «${t}»`, vetta: 'Sei in vetta.',
     giorniFila: 'giorni di lettura di fila', riposoUsato: 'riposo della settimana usato',
-    comePunti: 'Punti: giorno di lettura 20 (× serie), ripasso ricordato 5, tua scheda 10, attività 10, settimana chiusa 50, scheda scorsa 1 (max 15 al giorno). Un giorno saltato a settimana non rompe la serie.',
+    comePunti: 'Giorno di lettura 20 punti (moltiplicato per la serie), ripasso ricordato 5, scheda tua 10, attività 10, settimana chiusa 50, scheda vista 1 (max 15 al giorno). Un giorno saltato a settimana non rompe la serie.',
     attivitaTitolo: 'Attività di oggi', attivitaNota: 'Segna quello che hai fatto. Ogni attività vale 10 punti.',
     attivitaBase: [['Allenamento', 3], ['Pasti sani', 5], ['A letto in orario', 5]],
     settimanaConta: (f, o) => `${f}/${o} questa settimana`, togliAttivita: (n) => `Togliere «${n}»?`,
@@ -263,9 +263,9 @@ for (const k in TESTI_LIB) Object.assign(TESTI[k], TESTI_LIB[k]);
 
 // ---------- testi della home ----------
 const TESTI_HOME = {
-  it: { tabHome: 'Home', leggiOra: 'Leggi ora', oggiFatto: 'Lettura di oggi fatta', oggiMancano: (n) => `Ancora ${n} schede per oggi`,
+  it: { tabHome: 'Home', leggiOra: 'Leggi ora', oggiFatto: 'Lettura di oggi fatta', oggiMancano: (n) => (n === 1 ? 'Ultima scheda per oggi' : `${n} schede per oggi`),
     libriFatti: 'libri finiti', schedeViste: 'schede viste', delPercorso: 'del percorso', continua: 'Continua a leggere', iniziaQui: 'Inizia da qui',
-    libroCompletato: 'Libro completato!', schedeDi: (v, t) => `${v} di ${t} schede lette`, leggi: 'Inizia a leggere', continuaLibro: 'Continua', rileggi: 'Rileggi' },
+    libroCompletato: 'Libro completato', schedeDi: (v, t) => `${v} di ${t} schede lette`, leggi: 'Inizia a leggere', continuaLibro: 'Continua', rileggi: 'Rileggi' },
   en: { tabHome: 'Home', leggiOra: 'Read now', oggiFatto: "Today's reading done", oggiMancano: (n) => `${n} more cards today`,
     libriFatti: 'books done', schedeViste: 'cards seen', delPercorso: 'of the path', continua: 'Keep reading', iniziaQui: 'Start here',
     libroCompletato: 'Book completed!', schedeDi: (v, t) => `${v} of ${t} cards read`, leggi: 'Start reading', continuaLibro: 'Continue', rileggi: 'Read again' },
@@ -286,7 +286,7 @@ const TESTI_EXTRA = {
   it: {
     storiaLabel: 'La storia', praticaLabel: 'In pratica', copiata: 'Scheda copiata',
     condividi: 'Condividi', idee: (n) => `${n} idee`,
-    phStoria: 'Storia o esempio concreto (facoltativo)', phPratica: 'Azione pratica in 1 frase (facoltativo)',
+    phStoria: 'Storia o esempio concreto (facoltativo)', phPratica: 'Un gesto concreto per provarla (facoltativo)',
   },
   en: {
     storiaLabel: 'The story', praticaLabel: 'In practice', copiata: 'Card copied',
@@ -315,9 +315,9 @@ for (const k in TESTI_EXTRA) Object.assign(TESTI[k], TESTI_EXTRA[k]);
 const TESTI_NOTE = {
   it: {
     ideaLabel: "L'idea chiave", tuaNotaLabel: 'Il tuo appunto', appuntoBtn: 'Appunto',
-    appuntoTitolo: 'Il tuo appunto', phAppunto: 'Scrivi un pensiero, un esempio tuo o dove vuoi applicarla…',
+    appuntoTitolo: 'Il tuo appunto', phAppunto: 'Un pensiero tuo, un episodio o dove provarla…',
     appuntoSalvato: 'Appunto salvato', appuntoTolto: 'Appunto rimosso',
-    conAppunto: 'Con appunto', nuovaNota: '+ Nuova nota', modificaNota: 'Modifica scheda',
+    conAppunto: 'Con appunto', nuovaNota: '+ Nota', modificaNota: 'Modifica scheda',
     modifica: 'Modifica', elimina: 'Elimina', schedaAggiornata: 'Scheda aggiornata',
     schedaEliminata: 'Scheda eliminata', confermaElimina: 'Eliminare questa tua scheda?',
     espandi: 'Leggi la storia', riduci: 'Chiudi',

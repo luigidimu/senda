@@ -90,7 +90,7 @@
       "category": "01-comunicazione",
       "title": "Conversazioni difficili",
       "author": "Douglas Stone, Bruce Patton, Sheila Heen",
-      "summary": "Guida nata ad Harvard per affrontare dialoghi tesi trasformandoli in confronti costruttivi.",
+      "summary": "Guida nata ad Harvard per affrontare dialoghi tesi e trasformarli in confronti utili.",
       "starterPack": false,
       "hasCover": true,
       "coverPath": "covers/01-comunicazione/conversazioni-difficili.webp"
@@ -180,7 +180,7 @@
       "category": "02-relazioni",
       "title": "Come trattare gli altri e farseli amici",
       "author": "Dale Carnegie",
-      "summary": "Il manuale intramontabile su empatia, tatto, interesse sincero e gestione delle relazioni.",
+      "summary": "Classico pratico su empatia, tatto, interesse sincero e rapporti con le persone.",
       "starterPack": true,
       "hasCover": true,
       "coverPath": "covers/02-relazioni/come-trattare-gli-altri.webp"
@@ -720,7 +720,7 @@
       "category": "07-crescita-personale",
       "title": "L'ostacolo è la via",
       "author": "Ryan Holiday",
-      "summary": "Trasformare imprevisti, fallimenti e vincoli in occasioni di miglioramento concreto.",
+      "summary": "Usare imprevisti, errori e vincoli per crescere invece di subirli.",
       "starterPack": false,
       "hasCover": true,
       "coverPath": "covers/07-crescita-personale/l-ostacolo-e-la-via.webp"

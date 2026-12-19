@@ -106,7 +106,7 @@ function disegnaStorico() {
       const si = giornoFatto(k); if (si) fatti++;
       box.append(el('div', 'g' + (si ? ' si' : '') + (k > oggi() ? ' futuro' : ''), d.getDate()));
     }
-    box.append(el('div', 'sett', `${fatti}/5 ${fatti >= 5 ? '✓' : ''}`));
+    box.append(el('div', 'sett', `${fatti}/5 ${fatti >= 5 ? ICONE.spunta : ''}`));
   }
   $('#ho-letto').textContent = S.lettura[oggi()]?.man ? T('oggiSegnato') : T('hoLetto');
 }
@@ -128,7 +128,7 @@ function segnaVista(id) {
   S.lettura[d].n++;
   aggiornaBarraFeed();
   premia('vista', id);
-  if (S.lettura[d].n === SCHEDE_PER_GIORNO) { aggiornaGiorno(); disegnaSettimana(); festa(T('giornoFatto'), '📖'); }
+  if (S.lettura[d].n === SCHEDE_PER_GIORNO) { aggiornaGiorno(); disegnaSettimana(); festa(T('giornoFatto'), 'libro'); }
   const c = perId(id);
   if (c && primaVolta) { const ids = tutte().filter((x) => x.libro === c.libro).map((x) => x.id); if (ids.length > 1 && ids.every((i) => S.visti[i])) festa(T('libroCompletato'), null, c.libro); }
 }
@@ -182,9 +182,24 @@ function copertina(libro, mini) {
   return img;
 }
 
-const SVG_SHARE = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>';
-const SVG_NOTA = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>';
-const svgSegnalibro = (on) => `<svg viewBox="0 0 24 24" width="16" height="16" fill="${on ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>`;
+const ICONE = {
+  fiamma: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2.5 3.4 6 6.2 6 10.5a6 6 0 1 1-12 0c0-2.5 1.3-4.6 3-6.5.2 1.8 1.2 3 2.5 3C11 7.6 11.2 5 12 3z"/></svg>',
+  spunta: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 10 18 19 7"/></svg>',
+  chiudi: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>',
+  freccia: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>',
+  chevron: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>',
+  storia: '<svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H10a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4.5A2.5 2.5 0 0 0 2 19.5z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H14a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h5.5a2.5 2.5 0 0 1 2.5 2.5z"/></svg>',
+  idea: '<svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.3L19 10l-5.1 1.7L12 17l-1.9-5.3L5 10l5.1-1.7z"/></svg>',
+  nota: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>',
+  condividi: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>',
+  libro: '<svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H10a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4.5A2.5 2.5 0 0 0 2 19.5z"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H14a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h5.5a2.5 2.5 0 0 1 2.5 2.5z"/></svg>',
+  bandiera: '<svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2.5 4.5L16 13H5"/></svg>',
+  vetta: '<svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 20 6-11 4 6 3-4 5 9z"/><circle cx="16" cy="5.5" r="1.5"/></svg>',
+  stella: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polygon fill="currentColor" stroke="none" points="12 3 14.9 8.9 21.4 9.8 16.7 14.4 17.8 20.9 12 17.8 6.2 20.9 7.3 14.4 2.6 9.8 9.1 8.9"/></svg>',
+  stellaVuota: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 3 14.9 8.9 21.4 9.8 16.7 14.4 17.8 20.9 12 17.8 6.2 20.9 7.3 14.4 2.6 9.8 9.1 8.9"/></svg>',
+  scintilla: '<svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.3L19 10l-5.1 1.7L12 17l-1.9-5.3L5 10l5.1-1.7z"/><path d="M19 16l.7 2 .3.3 2 .7-2 .7-.3.3-.7 2-.7-2-.3-.3-2-.7 2-.7.3-.3z"/></svg>',
+};
+const svgSegnalibro = (on) => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="${on ? 'currentColor' : 'none'}" d="M6 3h12v18l-6-4-6 4z"/></svg>`;
 function aggiornaBtnSalva(btn, on) {
   btn.classList.toggle('on', !!on);
   btn.innerHTML = `${svgSegnalibro(on)}<span>${esc(on ? T('salvata') : T('salva'))}</span>`;
@@ -199,7 +214,7 @@ function aggiornaNotaCard(cardEl, c) {
   let box = corpo.querySelector('.mia-nota-box');
   if (testo) {
     if (!box) { box = el('div', 'mia-nota-box'); corpo.append(box); }
-    box.innerHTML = `<span class="mia-nota-lab">${esc(T('tuaNotaLabel'))}</span><p>${esc(testo)}</p>`;
+    box.innerHTML = `<span class="mia-nota-lab">${ICONE.nota}${esc(T('tuaNotaLabel'))}</span><p>${esc(testo)}</p>`;
   } else if (box) {
     box.remove();
   }
@@ -230,10 +245,10 @@ function carta(c, inRipasso = false) {
   w.style.setProperty('--bg', m.colori.bg);
   w.style.setProperty('--ac', m.colori.accent);
   const pos = c.totaleLibro > 1 && c.indice ? `<span class="scheda-pos">${c.indice}/${c.totaleLibro}</span>` : '';
-  const storiaHtml = c.storia ? `<div class="storia"><div class="storia-lab">${esc(T('storiaLabel'))}</div><p>${esc(c.storia)}</p></div>` : '';
-  const ideaHtml = `<div class="idea"><div class="idea-lab">${esc(T('ideaLabel'))}</div><p class="concetto">${esc(c.testo)}</p></div>`;
-  const praticaHtml = c.pratica ? `<div class="pratica"><span class="pratica-ico">→</span><div><b>${esc(T('praticaLabel'))}:</b> ${esc(c.pratica)}</div></div>` : '';
-  const notaHtml = !inRipasso && nota ? `<div class="mia-nota-box"><span class="mia-nota-lab">${esc(T('tuaNotaLabel'))}</span><p>${esc(nota)}</p></div>` : '';
+  const storiaHtml = c.storia ? `<div class="storia"><div class="storia-lab">${ICONE.storia}${esc(T('storiaLabel'))}</div><p>${esc(c.storia)}</p></div>` : '';
+  const ideaHtml = `<div class="idea"><div class="idea-lab">${ICONE.idea}${esc(T('ideaLabel'))}</div><p class="concetto">${esc(c.testo)}</p></div>`;
+  const praticaHtml = c.pratica ? `<div class="pratica"><span class="pratica-ico">${ICONE.freccia}</span><div><b>${esc(T('praticaLabel'))}:</b> ${esc(c.pratica)}</div></div>` : '';
+  const notaHtml = !inRipasso && nota ? `<div class="mia-nota-box"><span class="mia-nota-lab">${ICONE.nota}${esc(T('tuaNotaLabel'))}</span><p>${esc(nota)}</p></div>` : '';
   w.innerHTML = `
     <div class="fonte" ${!inRipasso && c.origine !== 'mia' ? 'role="button" tabindex="0"' : ''}>
       <span class="mini-cop"></span>
@@ -249,8 +264,8 @@ function carta(c, inRipasso = false) {
     </div>
     <div class="azioni">
       <span class="tema ${c.origine === 'mia' ? 'mia' : ''}">${c.origine === 'mia' ? T('tuaNota') : esc(c.tema)}</span>
-      <button type="button" class="ico nota-btn ${nota ? 'has-nota' : ''}" aria-label="${esc(T('appuntoBtn'))}" title="${esc(T('appuntoBtn'))}">${SVG_NOTA}</button>
-      <button type="button" class="ico copia-btn" aria-label="${esc(T('condividi'))}" title="${esc(T('condividi'))}">${SVG_SHARE}</button>
+      <button type="button" class="ico nota-btn ${nota ? 'has-nota' : ''}" aria-label="${esc(T('appuntoBtn'))}" title="${esc(T('appuntoBtn'))}">${ICONE.nota}</button>
+      <button type="button" class="ico copia-btn" aria-label="${esc(T('condividi'))}" title="${esc(T('condividi'))}">${ICONE.condividi}</button>
       <button type="button" class="ico salva-btn"></button>
     </div>`;
   const salvaBtn = w.querySelector('.salva-btn');
@@ -287,7 +302,21 @@ function carta(c, inRipasso = false) {
   return w;
 }
 
-let osservatore;
+let osservatore, feedRaf = 0;
+function aggiornaProfonditaFeed() {
+  feedRaf = 0;
+  const feed = $('#feed'); if (!feed) return;
+  const centro = feed.scrollTop + feed.clientHeight / 2;
+  const h = Math.max(1, feed.clientHeight);
+  const riduci = riduciMovimento();
+  feed.querySelectorAll('.scheda').forEach((s) => {
+    if (riduci) { s.style.setProperty('--p', '0'); s.style.setProperty('--dir', '0'); return; }
+    const dist = (s.offsetTop + s.offsetHeight / 2 - centro) / h;
+    const p = Math.min(1, Math.abs(dist));
+    s.style.setProperty('--p', p.toFixed(3));
+    s.style.setProperty('--dir', dist < 0 ? '-1' : '1');
+  });
+}
 function disegnaFeed(vaiAId = null) {
   let lista = tutte();
   if (filtroCat === MIE) lista = lista.filter((c) => c.origine === 'mia');
@@ -319,9 +348,15 @@ function disegnaFeed(vaiAId = null) {
     requestAnimationFrame(() => {
       const target = feed.querySelector(`.scheda[data-id="${vaiAId}"]`);
       if (target) { target.classList.add('dentro'); target.scrollIntoView({ behavior: 'instant' }); }
+      aggiornaProfonditaFeed();
     });
+  } else {
+    requestAnimationFrame(aggiornaProfonditaFeed);
   }
-  feed.onscroll = () => { if (fatte < ordine.length && feed.scrollTop + feed.clientHeight * 3 > feed.scrollHeight) altre(); };
+  feed.onscroll = () => {
+    if (fatte < ordine.length && feed.scrollTop + feed.clientHeight * 3 > feed.scrollHeight) altre();
+    if (!feedRaf) feedRaf = requestAnimationFrame(aggiornaProfonditaFeed);
+  };
 }
 
 // ---------- salvataggio ----------
@@ -379,9 +414,13 @@ function disegnaRipasso() {
     w.classList.remove('nascosto'); sugg.remove();
     const az = el('div', 'riga');
     const no = el('button', '', T('nonRicordavo')); const si = el('button', 'primario', T('ricordavo'));
-    no.onclick = (e) => { e.stopPropagation(); vibra(10); s.liv = 0; s.prossimo = piuGiorni(INTERVALLI[0]); premia('ripassoNo', id); fine(); };
-    si.onclick = (e) => { e.stopPropagation(); vibra(18); s.liv = Math.min(s.liv + 1, INTERVALLI.length - 1); s.prossimo = piuGiorni(INTERVALLI[s.liv]); premia('ripasso', id); fine(); };
+    no.onclick = (e) => { e.stopPropagation(); vibra(10); s.liv = 0; s.prossimo = piuGiorni(INTERVALLI[0]); premia('ripassoNo', id); esci('esce-no'); };
+    si.onclick = (e) => { e.stopPropagation(); vibra(18); s.liv = Math.min(s.liv + 1, INTERVALLI.length - 1); s.prossimo = piuGiorni(INTERVALLI[s.liv]); premia('ripasso', id); esci('esce-si'); };
     az.append(no, si); box.append(az);
+  };
+  const esci = (cls) => {
+    if (riduciMovimento()) { fine(); return; }
+    w.classList.add(cls); setTimeout(fine, 190);
   };
   const fine = () => { segnaVista(id); salva(); aggiornaBadge(); disegnaRipasso(); };
   box.append(w, sugg);
@@ -515,7 +554,7 @@ function disegnaSalvati() {
       <h3>${esc(c.titolo)}</h3>
       <p class="voce-idea">${esc(c.testo)}</p>
       ${c.storia ? `<p class="voce-storia">${esc(c.storia)}</p>` : ''}
-      ${c.pratica ? `<div class="voce-pratica">→ ${esc(c.pratica)}</div>` : ''}
+      ${c.pratica ? `<div class="voce-pratica"><span class="voce-freccia">${ICONE.freccia}</span><span>${esc(c.pratica)}</span></div>` : ''}
       ${nota ? `<div class="voce-nota"><b>${esc(T('tuaNotaLabel'))}:</b> ${esc(nota)}</div>` : ''}
       <div class="voce-azioni">
         ${c.storia ? `<button type="button" class="voce-esp">${esc(T('espandi'))}</button>` : ''}
@@ -586,20 +625,30 @@ $('#ripristina').onchange = async (e) => {
 // ---------- navigazione ----------
 let homeDirty = true;
 let homeScrollY = 0;
+function muoviIndicatoreTab() {
+  const ind = $('#tab-ind');
+  const att = $('#tabs button.attiva');
+  if (!ind || !att) return;
+  ind.style.width = `${att.offsetWidth * 0.42}px`;
+  ind.style.transform = `translateX(${att.offsetLeft + att.offsetWidth * 0.29}px)`;
+}
 function mostra(v) {
   const primaHome = $('#v-home');
   if (primaHome.classList.contains('attiva') && v !== 'home') homeScrollY = primaHome.scrollTop;
   document.querySelectorAll('.view').forEach((x) => x.classList.toggle('attiva', x.id === 'v-' + v));
   document.querySelectorAll('#tabs button').forEach((b) => b.classList.toggle('attiva', b.dataset.v === v));
+  muoviIndicatoreTab();
   if (v === 'home') {
     if (homeDirty || !$('#home').childElementCount) { disegnaHome(); homeDirty = false; }
     requestAnimationFrame(() => { $('#v-home').scrollTop = homeScrollY; });
   }
+  if (v === 'feed') requestAnimationFrame(aggiornaProfonditaFeed);
   if (v === 'ripasso') disegnaRipasso();
   if (v === 'salvati') disegnaSalvati();
   if (v === 'io') disegnaStorico();
   if (v === 'sentiero') disegnaSentiero();
 }
+addEventListener('resize', () => { muoviIndicatoreTab(); if ($('#v-feed').classList.contains('attiva')) aggiornaProfonditaFeed(); });
 document.querySelectorAll('#tabs button').forEach((b) => (b.onclick = () => mostra(b.dataset.v)));
 $('#apri-io').onclick = () => mostra('io');
 
@@ -612,6 +661,7 @@ async function avvia() {
   try { LIBRERIA = normalizza(await (await fetch(`libri-${S.lingua}.json`, { cache: 'no-cache' })).json(), 'libreria', S.lingua); }
   catch { LIBRERIA = []; }
   disegnaFiltri(); disegnaFeed(); disegnaSettimana(); aggiornaBadge(); disegnaTesta(); aggiornaBarraFeed();
+  requestAnimationFrame(muoviIndicatoreTab);
   xpMostrati = xpTotale();
   homeDirty = true;
   if ($('#v-home').classList.contains('attiva')) { disegnaHome(); homeDirty = false; }

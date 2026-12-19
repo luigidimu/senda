@@ -9,7 +9,7 @@
         "titolo": "Lavoro profondo e lavoro superficiale",
         "testo": "Il lavoro profondo richiede concentrazione senza distrazioni e produce valore difficile da copiare. Quello superficiale (email, riunioni, chat) è necessario ma facile da sostituire. Il primo è sempre più raro e prezioso.",
         "storia": "Per scrivere le sue opere più complesse, Carl Jung si fece costruire una torre di pietra isolata a Bollingen, senza elettricità né telefoni. Al mattino si chiudeva nello studio privato a riflettere senza interruzioni, tenendo gli impegni clinici separati. È quella frattura netta tra rumore e silenzio che fa nascere idee rare e durature.",
-        "pratica": "Domani mattina blocca novanta minuti senza email né chat per lavorare all'unica attività che richiede davvero la tua mente."
+        "pratica": "Domani mattina blocca novanta minuti senza email né chat per lavorare all'unica attività che richiede tutta la tua attenzione."
       },
       {
         "tema": "concentrazione",
@@ -35,8 +35,8 @@
       {
         "tema": "lavoro",
         "titolo": "Dai un compito a ogni minuto",
-        "testo": "Pianificare la giornata in blocchi non serve a diventare rigidi, ma a decidere con intenzione come usare il tempo. Anche quando il piano cambia per un imprevisto, resti tu al comando delle priorità.",
-        "storia": "Sedersi alla scrivania pensando «adesso vedo cosa fare» trasforma la mattina in una sequenza di chat, piccoli favori e progetti iniziati a metà. Quando invece disegni i blocchi della giornata su un foglio, anche se una chiamata urgente ti costringe a rifare la tabella, sei comunque tu a decidere dove finisce il tempo.",
+        "testo": "Pianificare la giornata in blocchi serve a decidere con intenzione come usare il tempo, senza diventare rigidi. Anche quando il piano cambia per un imprevisto, resti tu al comando delle priorità.",
+        "storia": "Sedersi alla scrivania pensando «adesso vedo cosa fare» fa scivolare la mattina in una sequenza di chat, piccoli favori e progetti iniziati a metà. Quando invece disegni i blocchi della giornata su un foglio, anche se una chiamata urgente ti costringe a rifare la tabella, sei comunque tu a decidere dove finisce il tempo.",
         "pratica": "All'inizio della giornata assegna ogni ora a un blocco preciso su carta e aggiorna il piano se arriva un imprevisto."
       },
       {
@@ -49,15 +49,15 @@
       {
         "tema": "concentrazione",
         "titolo": "L'approccio dell'artigiano agli strumenti",
-        "storia": "Un falegname non riempie la bottega di ogni attrezzo nuovo solo perché promette un piccolo vantaggio: sceglie soltanto ciò che serve davvero al suo mestiere. Newport applica lo stesso criterio alle app e ai social, invitando a provare una pausa silenziosa di trenta giorni. Spesso scopri che quasi nulla mancava davvero.",
+        "storia": "Un falegname non riempie la bottega di ogni attrezzo nuovo solo perché promette un piccolo vantaggio: sceglie soltanto ciò che serve al suo mestiere. Newport applica lo stesso criterio alle app e ai social, invitando a provare una pausa silenziosa di trenta giorni. Spesso scopri che non ti mancava quasi nulla.",
         "testo": "Valuta ogni strumento digitale non per i benefici vaghi che offre, ma per il suo impatto reale sui pochi obiettivi che contano. Eliminare ciò che porta solo distrazioni marginali libera ore di attenzione pulita.",
         "pratica": "Scegli un social e mettilo in pausa per una settimana senza dirlo a nessuno."
       },
       {
         "tema": "lavoro",
         "titolo": "Misura le ore profonde con un tabellone",
-        "storia": "Per non perdersi dietro a traguardi lontani come finire un libro intero, Cal Newport tiene accanto al monitor un semplice segnapunti. Ogni blocco concluso di lavoro profondo diventa una tacca visibile sulla carta. Guardare quel piccolo conteggio crescere giorno dopo giorno sposta l'energia da ciò che sogni a ciò che fai davvero.",
-        "testo": "I risultati finali arrivano tardi e non li controlli del tutto; le ore concentrate invece sì. Misurare con costanza il lavoro profondo trasforma un buon proposito in un'abitudine concreta.",
+        "storia": "Per non perdersi dietro a traguardi lontani come finire un libro intero, Cal Newport tiene accanto al monitor un semplice segnapunti. Ogni blocco concluso di lavoro profondo diventa una tacca visibile sulla carta. Guardare quel piccolo conteggio crescere giorno dopo giorno sposta l'energia da ciò che sogni a ciò che fai.",
+        "testo": "I risultati finali arrivano tardi e non li controlli del tutto; le ore concentrate invece sì. Misurare con costanza il lavoro profondo fa diventare un buon proposito un'abitudine concreta.",
         "pratica": "Segna su un foglio una tacca per ogni ora concentrata conclusa oggi."
       },
       {
@@ -70,7 +70,7 @@
       {
         "tema": "relazioni",
         "titolo": "Diventa più difficile da raggiungere",
-        "storia": "Quando qualcuno ti scrive «ci prendiamo un caffè?», rispondere «certo, quando sei libero?» apre cinque email inutili in pochi giorni. Bastano due righe precise — «posso giovedì alle undici al bar sotto l'ufficio, confermi?» — per chiudere tutto subito. Allo stesso modo, ignorare richieste vaghe educa gli altri a scriverti con chiarezza.",
+        "storia": "Quando qualcuno ti scrive «ci prendiamo un caffè?», rispondere «certo, quando sei libero?» apre cinque email inutili in pochi giorni. Bastano due righe precise («posso giovedì alle undici al bar sotto l'ufficio, confermi?») per chiudere tutto subito. Allo stesso modo, ignorare richieste vaghe educa gli altri a scriverti con chiarezza.",
         "testo": "Ridurre l'attrito altrui moltiplica il lavoro superficiale che ti cade addosso. Rispondere anticipando il passo successivo e filtrare ciò che arriva in posta difende il tuo tempo senza mancare di rispetto.",
         "pratica": "Alla prossima email per un incontro, proponi subito due fasce orarie e chiudi il piano."
       }
@@ -93,14 +93,14 @@
         "tema": "organizzazione",
         "titolo": "Cattura tutto",
         "testo": "Annota ogni impegno, idea o cosa in sospeso in un unico posto, appena ti viene in mente. Non decidere ancora cosa farne: raccogli e basta.",
-        "storia": "A colazione ti torna in mente una garanzia in scadenza, sul bus un'idea regalo e al lavoro ti chiedono un allegato. Se annoti tutto in posti sparsi — chat, post-it, email — finisci per non fidarti di nessuno. Un solo contenitore ti risparmia la fatica di cercare dove hai scritto cosa.",
+        "storia": "A colazione ti torna in mente una garanzia in scadenza, sul bus un'idea regalo e al lavoro ti chiedono un allegato. Se annoti tutto in posti sparsi (chat, post-it, email), finisci per non fidarti di nessuno. Un solo contenitore ti risparmia la fatica di cercare dove hai scritto cosa.",
         "pratica": "Scegli oggi un solo quaderno o una sola app dove annotare al volo ogni impegno, senza ancora metterti a ordinarlo."
       },
       {
         "tema": "organizzazione",
         "titolo": "Qual è la prossima azione?",
         "testo": "\"Preparare la proposta\" non si fa. \"Chiamare Marco per chiedere i dati\" sì. Per ogni impegno, decidi la prossima azione fisica concreta.",
-        "storia": "La voce «sistemare l'auto» resta sulla lista per tre settimane perché suona vaga e pesante, quindi la salti ogni volta che la leggi. Basta riscriverla come «cercare il numero del gommista e chiamarlo» perché la nebbia si diradi. Un passo piccolo e fisico sblocca anche i progetti che rimandi da mesi.",
+        "storia": "La voce «sistemare l'auto» resta sulla lista per tre settimane perché suona vaga e pesante, quindi la salti ogni volta che la leggi. Basta riscriverla come «cercare il numero del gommista e chiamarlo» perché la nebbia si diradi. Un passo piccolo e fisico fa ripartire anche i progetti che rimandi da mesi.",
         "pratica": "Riscrivi la voce più vaga della tua lista indicando la prima azione fisica concreta che puoi fare subito."
       },
       {
@@ -143,13 +143,13 @@
         "titolo": "La lista «Forse un giorno»",
         "storia": "Leggi di un corso di ceramica o di un viaggio in Portogallo e, preso dall'entusiasmo, li infili nella lista delle cose da fare. Ogni martedì quei desideri futuri ti guardano tra le scadenze urgenti e diventano un piccolo senso di colpa. Parcheggiarli in «Forse un giorno» protegge sia i sogni sia la calma.",
         "testo": "Non devi cestinare le belle idee solo perché non hai tempo adesso. Tenerle al sicuro in una lista separata ti permette di rileggerle a mente fresca senza sporcare le priorità di oggi.",
-        "pratica": "Sposta dalla tua lista attiva un progetto che non inizierai davvero questo mese."
+        "pratica": "Sposta dalla tua lista attiva un progetto che non inizierai questo mese."
       },
       {
         "tema": "lavoro",
         "titolo": "Pianifica come faresti per una cena",
         "storia": "Quando vuoi organizzare una cena fuori con gli amici, non apri un foglio di calcolo rigido: prima pensi al motivo, immagini la serata ideale, butti lì qualche ristorante, decidi chi prenota e poi mandi il messaggio. Il cervello pianifica già così in modo naturale quando ha un obiettivo chiaro davanti a sé.",
-        "testo": "Per sbloccare un progetto complesso bastano cinque passaggi semplici: scopo, risultato immaginato, idee libere, ordine e prossima azione. Seguire il ritmo naturale del pensiero evita sia l'improvvisazione sia la paralisi.",
+        "testo": "Per avviare un progetto complesso bastano cinque passaggi semplici: scopo, risultato immaginato, idee libere, ordine e prossima azione. Seguire il ritmo naturale del pensiero evita sia l'improvvisazione sia la paralisi.",
         "pratica": "Su un progetto fermo, scrivi il risultato ideale e la primissima azione per partire."
       }
     ],
@@ -164,8 +164,8 @@
         "tema": "lavoro",
         "titolo": "Meno, ma meglio",
         "testo": "Fare un po' di tutto porta a fare progressi minimi in molte direzioni. Concentrare l'energia su poche cose importanti porta progressi veri in quelle che contano.",
-        "storia": "Il designer Dieter Rams, celebre per gli oggetti Braun dal profilo essenziale, riassumeva il suo lavoro con un motto che ha ispirato direttamente questo libro: «meno, ma meglio». Togliendo ogni tasto inutile e ogni decorazione superflua, i suoi apparecchi risultavano subito più chiari e duraturi. Lo stesso vale per un'agenda troppo piena.",
-        "pratica": "Guarda gli impegni di oggi e taglia l'attività meno utile per dare più respiro a quella che conta davvero."
+        "storia": "Il designer Dieter Rams, celebre per gli oggetti Braun dal profilo essenziale, riassumeva il suo lavoro con un motto che ha ispirato direttamente McKeown: «meno, ma meglio». Togliendo ogni tasto inutile e ogni decorazione superflua, i suoi apparecchi risultavano subito più chiari e duraturi. Lo stesso vale per un'agenda troppo piena.",
+        "pratica": "Guarda gli impegni di oggi e taglia l'attività meno utile per dare più respiro a quella che conta di più."
       },
       {
         "tema": "lavoro",
@@ -177,8 +177,8 @@
       {
         "tema": "lavoro",
         "titolo": "La regola del 90%",
-        "testo": "Valuta un'opportunità da 0 a 100. Se non arriva almeno a 90, consideralo un no. Così lasci spazio alle cose davvero importanti quando arrivano.",
-        "storia": "Un conoscente ti propone di lanciare insieme un progetto secondario che sulla carta ti convince intorno al settanta su cento. Di norma accetteresti lo stesso, finendo per riempire le serate di lavoro tiepido. Classificare quella proposta come un no pulito lascia libera la scrivania per l'occasione davvero entusiasmante che deve ancora arrivare.",
+        "testo": "Valuta un'opportunità da 0 a 100. Se non arriva almeno a 90, consideralo un no. Così lasci spazio alle cose importanti quando arrivano.",
+        "storia": "Un conoscente ti propone di lanciare insieme un progetto secondario che sulla carta ti convince intorno al settanta su cento. Di norma accetteresti lo stesso, finendo per riempire le serate di lavoro tiepido. Classificare quella proposta come un no pulito lascia libera la scrivania per un'occasione che merita il tuo tempo.",
         "pratica": "Dai un voto da zero a cento alla prossima proposta che ricevi e rifiutala con calma se resta sotto il novanta."
       },
       {
@@ -192,21 +192,21 @@
         "tema": "lavoro",
         "titolo": "Lascia un margine",
         "testo": "Le cose richiedono quasi sempre più tempo del previsto. Aggiungere un margine del 50% ai tempi stimati evita la corsa continua e i ritardi a catena.",
-        "storia": "Programmi di chiudere una relazione alle quattro, uscire alle quattro e cinque e arrivare a cena in perfetto orario. Basta una telefonata imprevista o un semaforo bloccato per far crollare l'intero pomeriggio in corse e scuse affannate. Aggiungere un cuscinetto generoso trasforma gli intoppi normali in dettagli facili da assorbire.",
+        "storia": "Programmi di chiudere una relazione alle quattro, uscire alle quattro e cinque e arrivare a cena in perfetto orario. Basta una telefonata imprevista o un semaforo bloccato per far crollare l'intero pomeriggio in corse e scuse affannate. Aggiungere un cuscinetto generoso rende gli intoppi normali facili da assorbire.",
         "pratica": "Oggi prendi il tempo che stimi per un compito o uno spostamento e aggiungici subito metà dello stesso tempo come margine."
       },
       {
         "tema": "lavoro",
         "titolo": "Rendi automatico l'essenziale",
-        "testo": "Trasforma le attività importanti in routine, così non devi decidere ogni volta. La routine rende facile ciò che altrimenti richiederebbe forza di volontà.",
+        "testo": "Rendi routine le attività importanti, così non devi decidere ogni volta. La routine rende facile ciò che altrimenti richiederebbe forza di volontà.",
         "storia": "Durante una finale olimpica, gli occhialini di Michael Phelps si riempirono d'acqua costringendolo a nuotare quasi al buio. Invece di farsi prendere dal panico, continuò a contare le bracciate seguendo la routine ripetuta migliaia di volte in allenamento col suo coach Bob Bowman. Quando una scelta importante diventa gesto automatico, regge anche sotto pressione.",
-        "pratica": "Trasforma una piccola azione che ti fa bene in un appuntamento fisso legato a un'abitudine che fai già ogni mattina."
+        "pratica": "Inserisci una piccola azione che ti fa bene come appuntamento fisso, legata a un'abitudine che fai già ogni mattina."
       },
       {
         "tema": "salute",
         "titolo": "Il gioco accende la mente creativa",
         "storia": "Dopo ore passate rigido davanti a una presentazione bloccata, ti alzi, fai due lanci a canestro o scarabocchi su un foglio senza scopo. Improvvisamente salta fuori l'angolo semplice che mancava tutta la mattina. Come i bambini esplorano senza preoccuparsi del punteggio, anche la mente adulta si risveglia quando smette di inseguire l'utile.",
-        "testo": "Il gioco non è una perdita di tempo per persone poco serie, ma carburante essenziale per il pensiero. Staccare dallo scopo immediato amplia lo sguardo e riaccende intuizioni che la tensione blocca.",
+        "testo": "Giocare alimenta il pensiero invece di sprecare tempo. Staccare dallo scopo immediato amplia lo sguardo e riaccende intuizioni che la tensione blocca.",
         "pratica": "Concediti oggi venti minuti di gioco libero senza telefono né obiettivi di prestazione."
       },
       {
@@ -249,14 +249,14 @@
         "tema": "tempo",
         "titolo": "Scegli cosa trascurare",
         "testo": "Visto che non puoi fare tutto, la domanda giusta è cosa lasciare indietro. Decidere consapevolmente cosa trascurare è meglio che trascurare a caso.",
-        "storia": "Una persona guarda la chitarra impolverata in salotto e ogni sera si sente in colpa per non averla toccata, oltre a restare indietro con messaggi e serie. Un'altra decide con serenità che quest'anno non la studierà e non risponderà subito alle chat di gruppo. Scegliere cosa lasciare fuori trasforma il senso di colpa in libertà.",
+        "storia": "Una persona guarda la chitarra impolverata in salotto e ogni sera si sente in colpa per non averla toccata, oltre a restare indietro con messaggi e serie. Un'altra decide con serenità che quest'anno non la studierà e non risponderà subito alle chat di gruppo. Decidere cosa lasciare fuori toglie il senso di colpa e lascia più libertà.",
         "pratica": "Scrivi due cose a cui hai deciso di rinunciare consapevolmente questo mese, così puoi smettere di sentirti in colpa."
       },
       {
         "tema": "tempo",
         "titolo": "Pochi progetti alla volta",
-        "testo": "Tenere al massimo tre progetti in corso e aggiungerne uno nuovo solo quando un altro si chiude trasforma il lavoro. Invece di avanzare ovunque a metà, porti davvero a termine ciò che inizi.",
-        "storia": "Immagina un fornello con dieci pentole tutte sul fuoco basso: niente bolle davvero, qualcosa si attacca sul fondo e passi il tempo a correre con il mestolo in mano. Ridurre il numero di cantieri aperti toglie quella frenesia dispersiva. Con due o tre pentole alla volta puoi finalmente spegnere il fuoco e portare in tavola un piatto finito.",
+        "testo": "Tenere al massimo tre progetti in corso e aggiungerne uno nuovo solo quando un altro si chiude cambia il ritmo di lavoro. Invece di avanzare ovunque a metà, porti a termine ciò che inizi.",
+        "storia": "Immagina un fornello con dieci pentole tutte sul fuoco basso: niente arriva a bollire, qualcosa si attacca sul fondo e passi il tempo a correre con il mestolo in mano. Ridurre il numero di cantieri aperti toglie quella frenesia dispersiva. Con due o tre pentole alla volta puoi finalmente spegnere il fuoco e portare in tavola un piatto finito.",
         "pratica": "Scegli i tre progetti principali del momento e sposta tutti gli altri in una lista di attesa finché non ne chiudi uno."
       },
       {
@@ -277,15 +277,15 @@
         "tema": "tempo",
         "titolo": "Pagati per primo con il tempo",
         "storia": "Se provi a risparmiare denaro soltanto a fine mese con ciò che avanza, di solito sul conto non resta nulla. Con le giornate succede esattamente lo stesso: se rispondi prima alle richieste altrui aspettando un ritaglio libero per ciò che ami, quel ritaglio sparisce. Difendere subito il tuo blocco cambia l'intera settimana.",
-        "testo": "Le incombenze banali si espandono fino a occupare ogni vuoto disponibile. Dedicare le prime energie a un'attività che ha davvero valore per te evita di spendere la vita solo a reagire.",
+        "testo": "Le incombenze banali si espandono fino a occupare ogni vuoto disponibile. Dedicare le prime energie a un'attività che conta per te evita di spendere la vita solo a reagire.",
         "pratica": "Domani dedica la prima ora utile a ciò che conta prima di aprire messaggi."
       },
       {
         "tema": "abitudini",
         "titolo": "Coltiva un hobby senza scopo",
-        "storia": "Una persona adora dipingere ad acquerello la domenica finché non inizia a pensare di vendere i quadri online, crescere sui social e studiare corsi serali per ottimizzare la tecnica. Nel giro di un mese quell'oasi di pace si trasforma nell'ennesimo dovere. Tenere una passione al riparo dall'utile la mantiene viva.",
+        "storia": "Una persona adora dipingere ad acquerello la domenica finché non inizia a pensare di vendere i quadri online, crescere sui social e studiare corsi serali per ottimizzare la tecnica. Nel giro di un mese quell'oasi di pace diventa l'ennesimo dovere. Tenere una passione al riparo dall'utile la mantiene viva.",
         "testo": "Non ogni ora del giorno deve produrre un risultato, un miglioramento o un guadagno futuro. Le attività che fai soltanto per il gusto di farle restituiscono un riposo che nessun'altra pausa regala.",
-        "pratica": "Fai questa settimana qualcosa che ti piace senza misurarlo né trasformarlo in obiettivo."
+        "pratica": "Fai questa settimana qualcosa che ti piace senza misurarlo né farne un obiettivo."
       },
       {
         "tema": "lavoro",
@@ -319,15 +319,15 @@
       {
         "tema": "lavoro",
         "titolo": "Fai meno, ottieni di più",
-        "testo": "Tagliare le attività a basso rendimento libera tempo ed energia per quelle che spostano davvero l'ago. Facendo meno cose ma migliori, il risultato raramente cala: spesso cresce.",
+        "testo": "Tagliare le attività a basso rendimento libera tempo ed energia per quelle che spostano l'ago. Facendo meno cose ma migliori, il risultato raramente cala: spesso cresce.",
         "storia": "Un consulente indipendente passa giornate da dieci ore ad aggiornare tabelle che nessuno legge e a presenziare riunioni per sola abitudine. Quando taglia con decisione quei compiti di contorno e dedica il mattino a preparare due proposte solide, la stanchezza cala e il lavoro migliora. Lavorare meglio quasi mai coincide con riempire ogni vuoto.",
-        "pratica": "Elimina o delega questa settimana un compito ripetitivo che consuma molto tempo senza spostare davvero i tuoi risultati."
+        "pratica": "Elimina o delega questa settimana un compito ripetitivo che consuma molto tempo senza migliorare i tuoi risultati."
       },
       {
         "tema": "lavoro",
         "titolo": "I clienti non sono tutti uguali",
         "testo": "Pochi clienti generano gran parte del valore e pochi altri gran parte dei problemi. Riconoscere i primi e curarli meglio cambia i risultati.",
-        "storia": "Un grafico freelance si accorge che un cliente con un compenso modesto manda richieste urgenti a mezzanotte e paga sempre in ritardo, rovinandogli l'umore della settimana. Al contrario, due clienti storici lavorano con chiarezza e gli portano nuovi contatti. Riconoscere quella differenza permette di curare chi davvero sostiene l'attività.",
+        "storia": "Un grafico freelance si accorge che un cliente con un compenso modesto manda richieste urgenti a mezzanotte e paga sempre in ritardo, rovinandogli l'umore della settimana. Al contrario, due clienti storici lavorano con chiarezza e gli portano nuovi contatti. Riconoscere quella differenza permette di curare i clienti che sostengono l'attività.",
         "pratica": "Manda oggi un messaggio di cura o un piccolo extra al cliente o collega che ti dà più valore e serenità."
       },
       {
@@ -342,7 +342,7 @@
         "titolo": "Non è una regola esatta",
         "testo": "L'80/20 è un'indicazione, non una legge matematica: a volte è 70/30, a volte 90/10. Conta l'idea che i risultati non sono distribuiti in modo uniforme.",
         "storia": "Qualcuno prende il principio troppo alla lettera e cerca di dividere la lista delle cose da fare con la calcolatrice fino a ottenere proporzioni perfette. Ma la vita reale non è una formula fissa: certe volte due scelte pesano quasi tutto, altre volte è un terzo degli sforzi a fare la differenza. È una bussola, non un righello.",
-        "pratica": "Quando valuti un progetto oggi, smetti di cercare la percentuale esatta e chiediti solo quali pochi elementi contano davvero."
+        "pratica": "Quando valuti un progetto oggi, smetti di cercare la percentuale esatta e chiediti solo quali pochi elementi pesano di più."
       },
       {
         "tema": "tempo",
@@ -391,7 +391,7 @@
         "tema": "concentrazione",
         "titolo": "Le piscine infinite",
         "testo": "Social, notizie e video in streaming non finiscono mai: sono progettati per farti restare. Riconoscerli è il primo passo per scegliere quando usarli.",
-        "storia": "Gli autori chiamano social, news e streaming «piscine infinite», come quelle vasche d'albergo dove l'acqua scompare all'orizzonte senza un bordo contro cui fermarsi. Un libro finisce con l'ultimo capitolo, un episodio tv un tempo aveva i titoli di coda. Un feed che si ricarica all'infinito non ti dirà mai che è ora di posarlo.",
+        "storia": "Knapp e Zeratsky chiamano social, news e streaming «piscine infinite», come quelle vasche d'albergo dove l'acqua scompare all'orizzonte senza un bordo contro cui fermarsi. Un libro finisce con l'ultimo capitolo, un episodio tv un tempo aveva i titoli di coda. Un feed che si ricarica all'infinito non ti dirà mai che è ora di posarlo.",
         "pratica": "Imposta un timer prima di aprire un social o un sito di notizie e chiudilo appena suona, senza scorrere oltre."
       },
       {
@@ -404,8 +404,8 @@
       {
         "tema": "tempo",
         "titolo": "Metti in agenda la priorità",
-        "testo": "Se un'attività importante non ha un posto preciso sul calendario, le richieste degli altri la mangiano. Bloccare un'ora reale trasforma una buona intenzione in un impegno concreto.",
-        "storia": "Scrivere «preparare il progetto» su un biglietto giallo lascia quell'attività indifesa davanti a chiunque bussi alla porta o mandi un messaggio in chat. Trascinarla sul calendario dalle nove e mezza alle undici la trasforma in un impegno vero. Proprio come faresti per una visita medica, diventa molto più facile dire «a quell'ora sono occupato».",
+        "testo": "Se un'attività importante non ha un posto preciso sul calendario, le richieste degli altri la mangiano. Bloccare un'ora sul calendario rende una buona intenzione un impegno concreto.",
+        "storia": "Scrivere «preparare il progetto» su un biglietto giallo lascia quell'attività indifesa davanti a chiunque bussi alla porta o mandi un messaggio in chat. Trascinarla sul calendario dalle nove e mezza alle undici la rende un impegno concreto. Proprio come faresti per una visita medica, diventa molto più facile dire «a quell'ora sono occupato».",
         "pratica": "Apri adesso il calendario e blocca un'ora precisa domani per lavorare sulla tua priorità prima che lo riempiano gli altri."
       },
       {
@@ -418,22 +418,22 @@
       {
         "tema": "abitudini",
         "titolo": "Esci dal carrozzone della fretta",
-        "storia": "Due colleghi si scambiano l'agenda come un trofeo: riunioni incastrate senza pausa, email inviate a mezzanotte, telefono che vibra di continuo. Essere sommersi fa sentire importanti e operosi, ma a fine settimana nessuno dei due ricorda davvero un progresso importante. Gli autori chiamano questo riflesso automatico «il carrozzone della fretta».",
+        "storia": "Due colleghi si scambiano l'agenda come un trofeo: riunioni incastrate senza pausa, email inviate a mezzanotte, telefono che vibra di continuo. Essere sommersi fa sentire importanti e operosi, ma a fine settimana nessuno dei due ricorda un progresso concreto. Knapp e Zeratsky chiamano questo riflesso automatico «il carrozzone della fretta».",
         "testo": "Riempire ogni minuto non dimostra che stai facendo la cosa giusta: spesso nasconde il pilota automatico. Fermarti a scegliere una priorità intenzionale rompe l'illusione e ti restituisce giornate memorabili.",
         "pratica": "Oggi smetti di dire «sono pienissimo» e nomina solo la tua priorità vera."
       },
       {
         "tema": "concentrazione",
         "titolo": "Apri le email più tardi",
-        "storia": "Aprire la casella di posta appena svegli, magari ancora sotto le coperte, consegna la testa alle urgenze di chiunque prima ancora della colazione. Da quel momento la mente passa subito in modalità reazione, inseguendo richieste esterne anziché il tuo piano. Aspettare un po' trasforma il tono di tutta la mattinata.",
-        "testo": "Le prime ore della giornata sono troppo preziose per bruciarle su richieste altrui raramente davvero urgenti. Rimandare il controllo delle email protegge la concentrazione fresca per il tuo obiettivo principale.",
+        "storia": "Aprire la casella di posta appena svegli, magari ancora sotto le coperte, consegna la testa alle urgenze di chiunque prima ancora della colazione. Da quel momento la mente passa subito in modalità reazione, inseguendo richieste esterne anziché il tuo piano. Aspettare un po' cambia il tono di tutta la mattinata.",
+        "testo": "Le prime ore della giornata sono troppo preziose per bruciarle su richieste altrui che di rado sono urgenti. Rimandare il controllo delle email protegge la concentrazione fresca per il tuo obiettivo principale.",
         "pratica": "Domani mattina apri la posta soltanto dopo aver iniziato il tuo blocco prioritario."
       },
       {
         "tema": "salute",
         "titolo": "Sposta il primo caffè più avanti",
         "storia": "Bere un espresso appena scesi dal letto regala una spinta immediata, ma spesso prepara un calo improvviso di lucidità a metà pomeriggio, che invoglia a un altro caffè tardivo che disturba il sonno. Aspettare un po' dopo il risveglio per la prima tazza accompagna meglio il ritmo naturale del corpo.",
-        "testo": "La caffeina funziona meglio come aiuto mirato che come stampella automatica al risveglio. Dosarne l'orario — più tardi la mattina e mai troppo vicino alla sera — rende l'energia stabile e il riposo profondo.",
+        "testo": "La caffeina funziona meglio come aiuto mirato che come stampella automatica al risveglio. Dosarne l'orario, più tardi la mattina e mai troppo vicino alla sera, rende l'energia stabile e il riposo profondo.",
         "pratica": "Domani bevi prima un bicchiere d'acqua e rimanda il caffè di un'ora."
       }
     ],
@@ -456,13 +456,13 @@
         "titolo": "Cattura solo ciò che risuona",
         "testo": "Non salvare tutto: salva ciò che ti colpisce, ti sorprende o ti sarà utile. Meno note ma buone valgono più di un archivio enorme che non riapri.",
         "storia": "Salvare ogni articolo lungo nella cartella «da leggere» dà sul momento una sensazione di ordine, finché sei mesi dopo ti ritrovi davanti a una pila digitale che non apri mai. Conservare invece solo quella frase che ti ha fermato mentre leggevi mantiene l'archivio snello. Riaprirlo torna a essere un piacere e una fonte di idee.",
-        "pratica": "La prossima volta che leggi qualcosa di interessante, salva solo il passaggio che ti colpisce davvero invece dell'intera pagina."
+        "pratica": "La prossima volta che leggi qualcosa di interessante, salva solo il passaggio che ti colpisce invece dell'intera pagina."
       },
       {
         "tema": "organizzazione",
         "titolo": "Organizza per azione, non per argomento",
         "testo": "Il metodo PARA divide le note in Progetti (con scadenza), Aree (responsabilità continue), Risorse (temi di interesse) e Archivio. Una nota va dove ti servirà prima.",
-        "storia": "Suddividere le note come una biblioteca scolastica — psicologia, finanza, cucina — sembra elegante finché devi ristrutturare casa o chiudere un preventivo e devi frugare in cinque cartelle diverse. Quando invece le raccogli sotto un progetto attivo, trovi ogni appunto esattamente nel momento in cui ti serve per agire.",
+        "storia": "Suddividere le note come una biblioteca scolastica (psicologia, finanza, cucina) sembra elegante finché devi ristrutturare casa o chiudere un preventivo e devi frugare in cinque cartelle diverse. Quando invece le raccogli sotto un progetto attivo, trovi ogni appunto esattamente nel momento in cui ti serve per agire.",
         "pratica": "Crea una cartella per il progetto su cui lavori questa settimana e spostaci subito tutte le note che ti servono per finirlo."
       },
       {
@@ -476,20 +476,20 @@
         "tema": "organizzazione",
         "titolo": "Produci qualcosa",
         "testo": "Le note servono se diventano qualcosa: un progetto, un post, una presentazione. Usare ciò che hai raccolto è il passo che dà valore a tutto il resto.",
-        "storia": "C'è chi passa ore a etichettare citazioni, colorare cartelle e perfezionare modelli, accumulando un archivio enorme senza mai portare a termine un testo o una presentazione. Altri tengono appunti semplici ma trasformano una lista di idee in un articolo utile per i colleghi. Le note prendono vita solo quando escono dallo schermo.",
+        "storia": "C'è chi passa ore a etichettare citazioni, colorare cartelle e perfezionare modelli, accumulando un archivio enorme senza mai portare a termine un testo o una presentazione. Altri tengono appunti semplici ma ricavano da una lista di idee un articolo utile per i colleghi. Le note prendono vita solo quando escono dallo schermo.",
         "pratica": "Scegli un tuo vecchio appunto e usalo oggi per scrivere una bozza breve, un messaggio utile o una slide concreta."
       },
       {
         "tema": "organizzazione",
         "titolo": "Pezzi riutilizzabili",
         "testo": "Ogni progetto finito lascia dietro di sé mattoni riutilizzabili: una scaletta, una slide riuscita, una risposta chiara. Conservarli ti evita di ripartire sempre dal foglio bianco.",
-        "storia": "Immagina un cuoco che iniziasse a tritare aglio e preparare il brodo solo dopo che gli ospiti si sono seduti a tavola: la cena arriverebbe a notte fonda. Salvare piccoli moduli pronti — una scaletta, una slide riuscita, un'email chiara — ti permette di partire sempre con gli ingredienti già tagliati e di lavorare molto più sereno.",
+        "storia": "Immagina un cuoco che iniziasse a tritare aglio e preparare il brodo solo dopo che gli ospiti si sono seduti a tavola: la cena arriverebbe a notte fonda. Salvare piccoli moduli pronti (una scaletta, una slide riuscita, un'email chiara) ti permette di partire sempre con gli ingredienti già tagliati e di lavorare molto più sereno.",
         "pratica": "A fine giornata salva in una cartella dedicata uno schema, un testo o una slide che potrai riutilizzare nel prossimo progetto."
       },
       {
         "tema": "apprendimento",
         "titolo": "Tieni dodici domande sempre aperte",
-        "storia": "Il fisico Richard Feynman teneva sempre a mente una lista di dodici problemi aperti che lo incuriosivano profondamente. Ogni volta che leggeva un nuovo studio o ascoltava una lezione, provava a collegare quell'idea alle sue domande. Così non accumulava nozioni a caso, ma coglieva subito gli spunti davvero rilevanti.",
+        "storia": "Il fisico Richard Feynman teneva sempre a mente una lista di dodici problemi aperti che lo incuriosivano profondamente. Ogni volta che leggeva un nuovo studio o ascoltava una lezione, provava a collegare quell'idea alle sue domande. Così non accumulava nozioni a caso, ma coglieva subito gli spunti più utili.",
         "testo": "Forte adatta lo stesso trucco al secondo cervello: sapere quali domande contano oggi ti aiuta a filtrare il rumore. Le informazioni migliori non vanno cercate a tappeto, ma attirate da curiosità chiare.",
         "pratica": "Scrivi tre domande importanti che vuoi esplorare quest'anno e rileggile questa settimana."
       },
@@ -504,7 +504,7 @@
         "tema": "organizzazione",
         "titolo": "Prima raccogli in largo, poi stringi",
         "storia": "Uno scrittore prova a limare ogni aggettivo mentre sta ancora cercando l'idea del primo capitolo, e il testo si blocca alla quarta riga. Esplorare possibilità e selezionare ciò che resta sono due movimenti mentali opposti. Quando provi a farli nello stesso istante, si neutralizzano a vicenda.",
-        "testo": "Un buon flusso creativo alterna fasi di apertura, in cui raccogli e colleghi senza giudizio, e fasi di chiusura, in cui tagli senza pietà per consegnare. Separare i due momenti sblocca ogni progetto.",
+        "testo": "Un buon flusso creativo alterna fasi di apertura, in cui raccogli e colleghi senza giudizio, e fasi di chiusura, in cui tagli senza pietà per consegnare. Separare i due momenti fa avanzare ogni progetto.",
         "pratica": "Scrivi oggi una bozza libera per quindici minuti senza correggere nemmeno una frase."
       }
     ],
@@ -526,14 +526,14 @@
         "tema": "apprendimento",
         "titolo": "Prima studia come imparare",
         "testo": "Prima di iniziare, capisci com'è fatta la materia: cosa bisogna sapere, come lo imparano gli altri, quali risorse esistono. Poche ore spese così ne fanno risparmiare molte.",
-        "storia": "Prima di aprire il manuale di una materia nuova, Young dedica il tempo iniziale a disegnare una piccola mappa: chiede consigli a chi sa già farlo, sfoglia gli indici e capisce quali basi tornano ovunque. Poche ore di orientamento evitano settimane spese su capitoli secondari che non userai mai davvero nella pratica.",
-        "pratica": "Prima di studiare un argomento nuovo, dedica trenta minuti a cercare le tre competenze chiave e due risorse davvero valide."
+        "storia": "Prima di aprire il manuale di una materia nuova, Young dedica il tempo iniziale a disegnare una piccola mappa: chiede consigli a chi sa già farlo, sfoglia gli indici e capisce quali basi tornano ovunque. Poche ore di orientamento evitano settimane spese su capitoli secondari che non userai mai nella pratica.",
+        "pratica": "Prima di studiare un argomento nuovo, dedica trenta minuti a cercare le tre competenze chiave e due risorse affidabili."
       },
       {
         "tema": "apprendimento",
         "titolo": "Impara facendo la cosa vera",
         "testo": "Il modo migliore per imparare una lingua è parlarla, per imparare a vendere è vendere. Lo studio teorico aiuta, ma l'abilità si forma nella pratica reale.",
-        "storia": "Per imparare davvero nuove lingue, Scott Young e il suo amico Vat Jaiswal viaggiarono tra Spagna, Brasile, Cina e Corea del Sud con una regola severa: non parlarsi mai in inglese, nemmeno il primo giorno. Incespicare subito al bar e per strada li fece progredire molto più in fretta rispetto a mesi passati solo davanti alle flashcard.",
+        "storia": "Per imparare a parlare nuove lingue, Scott Young e il suo amico Vat Jaiswal viaggiarono tra Spagna, Brasile, Cina e Corea del Sud con una regola severa: non parlarsi mai in inglese, nemmeno il primo giorno. Incespicare subito al bar e per strada li fece progredire molto più in fretta rispetto a mesi passati solo davanti alle flashcard.",
         "pratica": "Esercitati oggi sull'abilità che stai imparando nel suo contesto reale, anche se ti senti ancora goffo o impreparato."
       },
       {
@@ -546,7 +546,7 @@
       {
         "tema": "apprendimento",
         "titolo": "Interrogati invece di rileggere",
-        "testo": "Rileggere dà l'impressione di sapere. Provare a ricordare senza guardare, anche sbagliando, fissa davvero le cose. È lo stesso principio del ripasso di questa app.",
+        "testo": "Rileggere dà l'impressione di sapere. Provare a ricordare senza guardare, anche sbagliando, fissa i concetti nella memoria. È lo stesso principio del ripasso di questa app.",
         "storia": "I ricercatori Henry Roediger e Jeffrey Karpicke chiesero ad alcuni studenti di imparare dei brevi testi: un gruppo rileggeva più volte, l'altro chiudeva il foglio e scriveva ciò che ricordava. Subito dopo chi aveva riletto si sentiva molto più sicuro. Giorni più tardi, però, chi si era messo alla prova ricordava molto meglio.",
         "pratica": "Dopo aver letto una pagina oggi, chiudi il libro e prova a spiegare ad alta voce i tre concetti principali senza guardare."
       },
@@ -567,8 +567,8 @@
       {
         "tema": "apprendimento",
         "titolo": "Ripassa a distanza di tempo",
-        "storia": "Studiare cento definizioni la sera prima dell'esame crea un'ottima illusione al mattino, seguita da un vuoto quasi completo una settimana dopo. Distanziare invece il ripasso — domani, poi tra pochi giorni, poi tra settimane — costringe la mente a ricostruire il ricordo proprio mentre sta svanendo, rendendolo molto più stabile.",
-        "testo": "L'oblio arriva in fretta se concentri tutto in un'unica maratona. Distribuire brevi richiami nel tempo trasforma nozioni fragili in conoscenze durature con molto meno sforzo complessivo.",
+        "storia": "Studiare cento definizioni la sera prima dell'esame crea un'ottima illusione al mattino, seguita da un vuoto quasi completo una settimana dopo. Distanziare invece il ripasso (domani, poi tra pochi giorni, poi tra settimane) costringe la mente a ricostruire il ricordo proprio mentre sta svanendo, rendendolo molto più stabile.",
+        "testo": "L'oblio arriva in fretta se concentri tutto in un'unica maratona. Distribuire brevi richiami nel tempo consolida nozioni fragili in conoscenze durature con molto meno sforzo complessivo.",
         "pratica": "Pianifica due brevi ripassi futuri per ciò che stai imparando oggi, senza rileggere tutto."
       },
       {
@@ -581,8 +581,8 @@
       {
         "tema": "apprendimento",
         "titolo": "Sperimenta stili diversi per padroneggiare",
-        "storia": "Vincent van Gogh non si limitò a copiare sempre lo stesso modello: passò dai toni scuri dei contadini olandesi alle stampe giapponesi fino ai colori vibranti che lo resero unico. Provare strade diverse, anche scomode, lo aiutò a scoprire davvero la propria mano. Imparare a fondo chiede lo stesso coraggio.",
-        "testo": "All'inizio conviene imitare un buon maestro; per salire davvero di livello bisogna invece sperimentare metodi, strumenti e varianti. Testare opzioni diverse trasforma una competenza scolastica in padronanza personale.",
+        "storia": "Vincent van Gogh non si limitò a copiare sempre lo stesso modello: passò dai toni scuri dei contadini olandesi alle stampe giapponesi fino ai colori vibranti che lo resero unico. Provare strade diverse, anche scomode, lo aiutò a trovare la propria mano. Imparare a fondo chiede lo stesso coraggio.",
+        "testo": "All'inizio conviene imitare un buon maestro; per salire di livello bisogna invece sperimentare metodi, strumenti e varianti. Testare opzioni diverse porta da una competenza scolastica alla padronanza personale.",
         "pratica": "Applica un'abilità che conosci usando oggi un vincolo nuovo o un metodo diverso."
       }
     ],
@@ -597,7 +597,7 @@
         "tema": "apprendimento",
         "titolo": "La pratica deliberata",
         "testo": "Ripetere una cosa per anni non basta a migliorare. Serve una pratica con obiettivi precisi, concentrazione, riscontri e uscita costante dalla zona di comfort.",
-        "storia": "Due dilettanti di golf passano lo stesso sabato mattina a tirare cento palline al campo: il primo chiacchiera e colpisce sovrappensiero, il secondo sceglie un bersaglio stretto, controlla l'angolazione del polso e corregge ogni tiro storto. Dopo dieci anni il numero di ore è uguale, ma solo il secondo ha cambiato davvero livello.",
+        "storia": "Due dilettanti di golf passano lo stesso sabato mattina a tirare cento palline al campo: il primo chiacchiera e colpisce sovrappensiero, il secondo sceglie un bersaglio stretto, controlla l'angolazione del polso e corregge ogni tiro storto. Dopo dieci anni il numero di ore è uguale, ma solo il secondo è salito di livello.",
         "pratica": "Prima del tuo prossimo allenamento o lavoro di studio, fissa un obiettivo preciso da migliorare invece di ripetere tutto in automatico."
       },
       {
@@ -659,7 +659,7 @@
       {
         "tema": "abitudini",
         "titolo": "Rafforza ciò che ti fa continuare",
-        "storia": "Dopo le prime settimane di entusiasmo, quasi ogni percorso lungo attraversa giorni piatti in cui la voglia cala di colpo. Chi regge nel tempo non si affida alla pura forza di volontà, ma riduce i motivi per mollare — proteggendo un orario fisso e il riposo — e si circonda di pari che condividono la stessa passione.",
+        "storia": "Dopo le prime settimane di entusiasmo, quasi ogni percorso lungo attraversa giorni piatti in cui la voglia cala di colpo. Chi regge nel tempo non si affida alla pura forza di volontà, ma riduce i motivi per mollare (proteggendo un orario fisso e il riposo) e si circonda di pari che condividono la stessa passione.",
         "testo": "La costanza sui mesi è una questione di ambiente, non di eroismo quotidiano. Celebrare i progressi concreti e allenarsi vicino a persone motivate rende molto più facile non fermarsi a metà strada.",
         "pratica": "Racconta il tuo obiettivo di pratica a una persona che sta migliorando nello stesso campo."
       }

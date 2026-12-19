@@ -20,6 +20,21 @@ function animaRiempimenti(box) {
     box.querySelectorAll('[data-perc]').forEach((e) => (e.style.width = e.dataset.perc + '%'));
     box.querySelectorAll('[data-offset]').forEach((e) => (e.style.strokeDashoffset = e.dataset.offset));
   }));
+  if (riduciMovimento()) return;
+  box.querySelectorAll('[data-count]').forEach((e) => {
+    const fine = Number(e.dataset.count) || 0;
+    const suff = e.dataset.suff || '';
+    if (fine <= 0) return;
+    const inizio = performance.now();
+    const passo = (t) => {
+      const k = Math.min(1, (t - inizio) / 420);
+      const val = Math.round(fine * (1 - Math.pow(1 - k, 3)));
+      e.textContent = `${val}${suff}`;
+      if (k < 1) requestAnimationFrame(passo);
+    };
+    e.textContent = `0${suff}`;
+    requestAnimationFrame(passo);
+  });
 }
 
 function tessera(s, i) {
@@ -27,7 +42,7 @@ function tessera(s, i) {
   const t = el('button', 'tessera' + (fatto ? ' fatto' : ''));
   t.style.setProperty('--i', i); t.style.setProperty('--ac', metaDi(s.libro).colori.accent);
   const c = el('div', 'tessera-cop'); c.append(copertina(s.libro, false));
-  if (fatto) c.append(el('span', 'timbro', '✓'));
+  if (fatto) c.append(el('span', 'timbro', ICONE.spunta));
   const barra = s.viste > 0 ? `<div class="barretta"><i data-perc="${perc}"></i></div>` : '';
   const num = s.viste > 0 ? `${s.viste}/${s.ids.length}` : T('idee', s.ids.length);
   t.append(c);
@@ -50,11 +65,11 @@ function disegnaHome() {
   hero.innerHTML = `
     <svg class="anello" viewBox="0 0 80 80"><circle cx="40" cy="40" r="${R}" class="fondo"/>
       <circle cx="40" cy="40" r="${R}" class="pieno${fatto ? ' fatto' : ''}" stroke-dasharray="${C}" style="stroke-dashoffset:${C}" data-offset="${C * (1 - quota)}"/></svg>
-    <div class="anello-num"><span>${fatto ? '✓' : `${Math.min(n, SCHEDE_PER_GIORNO)}<small>/${SCHEDE_PER_GIORNO}</small>`}</span></div>
+    <div class="anello-num"><span>${fatto ? ICONE.spunta : `<span data-count="${Math.min(n, SCHEDE_PER_GIORNO)}">${Math.min(n, SCHEDE_PER_GIORNO)}</span><small>/${SCHEDE_PER_GIORNO}</small>`}</span></div>
     <div class="hero-testo">
       <div class="hero-giorno">${esc(new Date().toLocaleDateString(S.lingua, { weekday: 'long', day: 'numeric', month: 'long' }))}</div>
       <b>${fatto ? T('oggiFatto') : T('oggiMancano', Math.max(0, SCHEDE_PER_GIORNO - n))}</b>
-      <span>${T('liv')} ${l} · ${esc(T('tappe')[l - 1])}${ser ? ` · ${ser}🔥` : ''}</span>
+      <span class="hero-meta">${T('liv')} ${l} · ${esc(T('tappe')[l - 1])}${ser ? ` · <span class="streak-inline">${ICONE.fiamma}${ser}</span>` : ''}</span>
     </div>`;
   const vai = el('button', 'primario hero-vai', T('leggiOra'));
   vai.onclick = () => { vibra(12); filtroCat = null; filtro = null; disegnaFiltri(); disegnaFeed(); mostra('feed'); };
@@ -63,10 +78,10 @@ function disegnaHome() {
   const perc = totali ? Math.round((viste / totali) * 100) : 0;
   box.append(el('div', 'home-numeri entra', `
     <div class="home-num-riga">
-      <span><b>${finiti}</b>/${libri.length} ${esc(T('libriFatti'))}</span>
+      <span><b data-count="${finiti}">${finiti}</b>/${libri.length} ${esc(T('libriFatti'))}</span>
       <i>·</i>
-      <span><b>${viste}</b>/${totali} ${esc(T('schedeViste'))}</span>
-      <em>${perc}%</em>
+      <span><b data-count="${viste}">${viste}</b>/${totali} ${esc(T('schedeViste'))}</span>
+      <em data-count="${perc}" data-suff="%">${perc}%</em>
     </div>
     <div class="barra"><i data-perc="${perc}" style="width:0"></i></div>`));
 
@@ -109,44 +124,68 @@ function riga(titolo, perc, lista, colori, inEvidenza = false) {
 }
 
 // ---------- scheda del libro ----------
+let chiudendoLibro = false;
+function chiudiLibro(dlg, dopo = null) {
+  if (!dlg.open || chiudendoLibro) return;
+  if (riduciMovimento()) { dlg.close(); if (dopo) dopo(); return; }
+  chiudendoLibro = true;
+  dlg.classList.add('chiude');
+  setTimeout(() => {
+    dlg.classList.remove('chiude');
+    dlg.close();
+    chiudendoLibro = false;
+    if (dopo) dopo();
+  }, 210);
+}
+
 function apriLibro(libro) {
   const m = metaDi(libro); const ids = tutte().filter((c) => c.libro === libro);
   const viste = ids.filter((c) => S.visti[c.id]).length;
-  const dlg = $('#dlg-libro'); dlg.innerHTML = '';
+  const dlg = $('#dlg-libro'); dlg.innerHTML = ''; dlg.classList.remove('chiude');
   dlg.style.setProperty('--bg', m.colori.bg); dlg.style.setProperty('--ac', m.colori.accent);
   dlg.append(el('div', 'libro-maniglia'));
   const testa = el('div', 'libro-testa');
   const cop = el('div', 'libro-cop'); cop.append(copertina(libro, false));
   testa.append(cop, el('div', 'libro-info', `<span class="libro-cat">${esc(m.categoria)}</span><h2>${esc(libro)}</h2><p>${esc(m.autore)}</p>
     <div class="barra"><i data-perc="${Math.round((viste / ids.length) * 100)}" style="width:0"></i></div><small>${T('schedeDi', viste, ids.length)}</small>`));
-  dlg.append(el('button', 'libro-chiudi', '×'), testa);
+  const chiudiBtn = el('button', 'libro-chiudi', ICONE.chiudi);
+  chiudiBtn.type = 'button'; chiudiBtn.setAttribute('aria-label', T('riduci'));
+  dlg.append(chiudiBtn, testa);
   if (m.sommario) dlg.append(el('p', 'libro-somm', esc(m.sommario)));
   const lista = el('ol', 'libro-lista');
   ids.forEach((c, i) => {
-    const li = el('li', S.visti[c.id] ? 'vista' : '', `<span>${S.visti[c.id] ? '✓' : i + 1}</span><b>${esc(c.titolo)}</b><em>›</em>`);
+    const li = el('li', S.visti[c.id] ? 'vista' : '', `<span>${S.visti[c.id] ? ICONE.spunta : i + 1}</span><b>${esc(c.titolo)}</b><em>${ICONE.chevron}</em>`);
     li.style.setProperty('--i', i);
     li.onclick = () => {
       vibra(10);
-      dlg.close();
-      filtroCat = m.categoria || null; filtro = libro;
-      disegnaFiltri(); disegnaFeed(c.id); mostra('feed');
+      chiudiLibro(dlg, () => {
+        filtroCat = m.categoria || null; filtro = libro;
+        disegnaFiltri(); disegnaFeed(c.id); mostra('feed');
+      });
     };
     lista.append(li);
   });
   dlg.append(lista);
   const leggi = el('button', 'primario libro-leggi', viste === ids.length ? T('rileggi') : viste ? T('continuaLibro') : T('leggi'));
-  leggi.onclick = () => { vibra(12); dlg.close(); filtroCat = m.categoria || null; filtro = libro; disegnaFiltri(); disegnaFeed(); mostra('feed'); };
+  leggi.onclick = () => {
+    vibra(12);
+    chiudiLibro(dlg, () => {
+      filtroCat = m.categoria || null; filtro = libro;
+      disegnaFiltri(); disegnaFeed(); mostra('feed');
+    });
+  };
   dlg.append(leggi);
-  dlg.querySelector('.libro-chiudi').onclick = () => dlg.close();
-  dlg.onclick = (e) => { if (e.target === dlg) dlg.close(); };
+  chiudiBtn.onclick = () => chiudiLibro(dlg);
+  dlg.onclick = (e) => { if (e.target === dlg) chiudiLibro(dlg); };
+  dlg.oncancel = (e) => { e.preventDefault(); chiudiLibro(dlg); };
   dlg.onclose = null;
   dlg.showModal(); animaRiempimenti(dlg);
 }
 
 // ---------- festeggiamenti ----------
 const codaFeste = []; let festaInCorso = false;
-function festa(testo, emoji, libro) {
-  codaFeste.push({ testo, emoji, libro });
+function festa(testo, icona, libro) {
+  codaFeste.push({ testo, icona, libro });
   if (!festaInCorso) prossimaFesta();
 }
 function prossimaFesta() {
@@ -154,13 +193,17 @@ function prossimaFesta() {
   festaInCorso = true;
   const box = $('#festa'); box.innerHTML = '';
   const card = el('div', 'festa-card');
-  if (f.libro) { const c = el('div', 'festa-cop'); c.append(copertina(f.libro, false)); card.append(c); }
-  else card.append(el('div', 'festa-emoji', f.emoji || '✨'));
+  if (f.libro) {
+    const c = el('div', 'festa-cop'); c.append(copertina(f.libro, false)); card.append(c);
+  } else {
+    const ic = ICONE[f.icona] || ICONE.scintilla;
+    card.append(el('div', 'festa-medaglia', ic));
+  }
   card.append(el('div', 'festa-testo', esc(f.testo)));
   box.append(card); box.classList.add('su');
   coriandoli(f.libro ? metaDi(f.libro).colori.accent : null);
   if (navigator.vibrate) navigator.vibrate(30);
-  const chiudi = () => { box.classList.remove('su'); box.onclick = null; clearTimeout(timer); setTimeout(prossimaFesta, 350); };
+  const chiudi = () => { box.classList.remove('su'); box.onclick = null; clearTimeout(timer); setTimeout(prossimaFesta, 320); };
   const timer = setTimeout(chiudi, f.libro ? 2600 : 2000);
   box.onclick = chiudi;
 }

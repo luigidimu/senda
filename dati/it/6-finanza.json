@@ -9,7 +9,7 @@
         "titolo": "Il cammino casuale",
         "testo": "Nel breve periodo le azioni si muovono in modo quasi imprevedibile, perché riflettono subito le nuove informazioni. Cercare di anticipare i prezzi significa scommettere contro il caso e pagare costi extra.",
         "storia": "Malkiel divenne celebre con una provocazione ironica: una scimmia bendata che lancia freccette sulle pagine finanziarie sceglierebbe un portafoglio valido quanto molti esperti. Ogni giorno le notizie arrivano inattese e i prezzi reagiscono all'istante. Quando un titolo sembra destinato a salire, quella scommessa è già dentro la quotazione.",
-        "pratica": "Prima di comprare un'azione perché «dovrebbe salire», scrivi quale notizia inattesa stai davvero prevedendo."
+        "pratica": "Prima di comprare un'azione perché «dovrebbe salire», scrivi quale notizia inattesa stai prevedendo."
       },
       {
         "tema": "investimenti",
@@ -29,7 +29,7 @@
         "tema": "investimenti",
         "titolo": "Diversificare riduce il rischio",
         "testo": "Distribuire i soldi su molte aziende, settori e paesi riduce l'effetto di un singolo errore. È uno dei pochi modi per abbassare il rischio senza rinunciare al rendimento atteso.",
-        "storia": "Per spiegarlo, Malkiel racconta un'isola immaginaria con due sole attività: un albergo sul mare e una fabbrica di ombrelli. Se l'estate è soleggiata, l'albergo incassa e gli ombrelli restano in magazzino; se piove sempre, succede esattamente l'opposto. Possedere quote di entrambe trasforma un meteo imprevedibile in un guadagno molto più regolare.",
+        "storia": "Per spiegarlo, Malkiel racconta un'isola immaginaria con due sole attività: un albergo sul mare e una fabbrica di ombrelli. Se l'estate è soleggiata, l'albergo incassa e gli ombrelli restano in magazzino; se piove sempre, succede esattamente l'opposto. Possedere quote di entrambe rende il guadagno molto più regolare, anche con un meteo imprevedibile.",
         "pratica": "Controlla che nessuna singola azione, settore o paese pesi troppo sul totale dei tuoi investimenti."
       },
       {
@@ -37,7 +37,7 @@
         "titolo": "L'età decide il mix",
         "testo": "Più tempo hai davanti, più puoi tenere azioni, perché hai tempo di superare i ribassi. Avvicinandoti al momento in cui ti servono i soldi, conviene aumentare la parte più stabile.",
         "storia": "Lo stesso crollo di borsa ha effetti opposti su due persone sedute nello stesso treno. Chi ha venticinque anni può continuare a comprare quote scontate e aspettare con calma che il ciclo giri. Chi tra due anni deve pagare la casa o andare in pensione non può permettersi di svendere proprio durante la tempesta.",
-        "pratica": "Scrivi tra quanti anni ti serviranno davvero i soldi investiti e adegua la quota azionaria a quell'orizzonte."
+        "pratica": "Scrivi tra quanti anni ti serviranno i soldi investiti e adegua la quota azionaria a quell'orizzonte."
       },
       {
         "tema": "investimenti",
@@ -77,7 +77,7 @@
       {
         "tema": "investimenti",
         "titolo": "Il piano di accumulo doma le emozioni",
-        "storia": "Durante mesi di borsa agitata, chi prova a indovinare il giorno migliore resta paralizzato davanti allo schermo. Chi invece ha fissato una cifra mensile automatica compra poche quote quando i prezzi corrono e di più quando calano. Senza accorgersene trasforma il nervosismo in un prezzo medio ragionevole.",
+        "storia": "Durante mesi di borsa agitata, chi prova a indovinare il giorno migliore resta paralizzato davanti allo schermo. Chi invece ha fissato una cifra mensile automatica compra poche quote quando i prezzi corrono e di più quando calano. Così, anche nelle settimane agitate, ottiene un prezzo medio ragionevole.",
         "testo": "Investire importi uguali a scadenze fisse riduce lo stress decisionale e il rischio di entrare tutto in un picco. Non elimina le perdite temporanee, ma rende molto più facile restare disciplinati.",
         "pratica": "Imposta una rata fissa sostenibile e lascia che avvenga lo stesso giorno ogni mese senza commentarla."
       },
@@ -108,7 +108,7 @@
         "titolo": "I costi si mangiano il rendimento",
         "testo": "Il rendimento che ti resta è quello del mercato meno i costi. Un punto percentuale di costi all'anno, su 30 anni, può portarsi via una parte molto grande del risultato finale.",
         "storia": "Bogle amava contrapporre la magia dell'interesse composto alla tirannia dei costi composti. A prima vista una commissione annua sembra una goccia innocua rispetto al capitale investito. Decennio dopo decennio, però, quelle gocce non si fermano mai: sottraggono denaro che avrebbe potuto crescere e moltiplicarsi per te.",
-        "pratica": "Leggi la voce di costo annuo totale di ogni tuo fondo e annota quanto paghi davvero in euro ogni anno."
+        "pratica": "Leggi la voce di costo annuo totale di ogni tuo fondo e annota quanto paghi in euro ogni anno."
       },
       {
         "tema": "investimenti",
@@ -149,8 +149,8 @@
         "tema": "investimenti",
         "titolo": "Attento agli ETF usati come scommesse",
         "storia": "Bogle paragonava un ETF ben costruito a uno strumento potente che dipende interamente da come lo impugni. Chi lo usa per comprare e tenere tutto il mercato ottiene semplicità e costi bassissimi. Chi invece compra ETF settoriali alla moda e li scambia ogni settimana rientra nella stessa trappola speculativa.",
-        "testo": "Un contenitore efficiente non rende automaticamente saggia la strategia. Lo strumento indicizzato funziona davvero quando serve a restare investiti con calma, non ad alimentare il trading frenetico sulle notizie del giorno.",
-        "pratica": "Controlla quanti movimenti fai all'anno sugli ETF: meno ne fai, più sfrutti davvero il loro vantaggio."
+        "testo": "Un contenitore efficiente non rende automaticamente saggia la strategia. Lo strumento indicizzato funziona quando serve a restare investiti con calma, non ad alimentare il trading frenetico sulle notizie del giorno.",
+        "pratica": "Controlla quanti movimenti fai all'anno sugli ETF: meno ne fai, più sfrutti il loro vantaggio."
       }
     ],
     "idLibreria": 53
@@ -199,7 +199,7 @@
         "tema": "investimenti",
         "titolo": "Non serve prevedere",
         "testo": "Graham non chiede di indovinare dove andrà il mercato, ma di valutare se un prezzo è ragionevole oggi. Il valore si può stimare; il futuro dei prezzi no.",
-        "storia": "Ogni gennaio i telegiornali finanziari si riempiono di esperti pronti a indicare con sicurezza dove chiuderà la borsa a dicembre. Spesso si contraddicono tra loro e quasi mai anticipano l'evento che poi cambia davvero l'annata. Graham aggirava il problema smettendo di fissare la sfera di cristallo e chiedendosi soltanto se il prezzo odierno fosse sensato.",
+        "storia": "Ogni gennaio i telegiornali finanziari si riempiono di esperti pronti a indicare con sicurezza dove chiuderà la borsa a dicembre. Spesso si contraddicono tra loro e quasi mai anticipano l'evento che poi cambia l'annata. Graham aggirava il problema smettendo di fissare la sfera di cristallo e chiedendosi soltanto se il prezzo odierno fosse sensato.",
         "pratica": "Salta le previsioni sul prossimo anno e concentra la lettura sui fatti che puoi verificare oggi."
       },
       {
@@ -207,7 +207,7 @@
         "titolo": "Azioni e obbligazioni: la forbice prudente",
         "storia": "Chi mette ogni euro in azioni spesso perde il sonno al primo vero crollo e finisce per vendere tutto. Chi lascia tutto in obbligazioni sicure osserva invece il potere d'acquisto ridursi lentamente negli anni. Graham cercava un equilibrio pratico che evitasse entrambi gli eccessi.",
         "testo": "Per l'investitore difensivo Graham propone una regola chiara: partire intorno al metà e metà, senza mai scendere sotto il 25% né salire oltre il 75% in azioni o obbligazioni. Questa disciplina argina euforia e paura.",
-        "pratica": "Verifica se il tuo equilibrio attuale tra azioni e obbligazioni resta entro una fascia che sopporti davvero."
+        "pratica": "Verifica se il tuo equilibrio attuale tra azioni e obbligazioni resta entro una fascia che riesci a sopportare."
       },
       {
         "tema": "investimenti",
@@ -220,7 +220,7 @@
         "tema": "investimenti",
         "titolo": "Il piano di acquisto costante",
         "storia": "Anche per l'investitore difensivo Graham elogiava un metodo quasi meccanico: mettere da parte la stessa cifra fissa ogni mese o trimestre. Quando il mercato è caro compri naturalmente meno quote; quando scende ne raccogli di più. Nessuna sfera di cristallo, nessuna corsa alle ultime notizie.",
-        "testo": "La regolarità protegge dall'errore più diffuso di entrare in massa quando l'entusiasmo è alle stelle e fermarsi quando arrivano gli sconti. È una difesa semplice che trasforma la disciplina in vantaggio.",
+        "testo": "La regolarità protegge dall'errore più diffuso di entrare in massa quando l'entusiasmo è alle stelle e fermarsi quando arrivano gli sconti. È una difesa semplice che premia la disciplina nel tempo.",
         "pratica": "Automatizza un acquisto periodico uguale e mantienilo invariato anche nei mesi in cui i giornali sono pessimisti."
       },
       {
@@ -242,7 +242,7 @@
         "titolo": "I dividendi dimostrano disciplina",
         "storia": "Un'impresa annuncia utili brillanti nei comunicati, ma non restituisce cassa ai soci e spende tutto in acquisizioni ambiziose che poi deludono. Un'altra mantiene negli anni un dividendo sostenibile e coerente. Il flusso reale di denaro costringe chi guida l'azienda a restare concreto.",
         "testo": "Graham ricordava che gli azionisti sono i veri proprietari dell'impresa. Una politica trasparente di dividendi aiuta a distinguere i profitti reali da quelli solo contabili e frena la tentazione di sprecare capitale.",
-        "pratica": "Quando valuti una singola azione, controlla se i profitti dichiarati si traducono davvero in cassa disponibile negli anni."
+        "pratica": "Quando valuti una singola azione, controlla se i profitti dichiarati si traducono in cassa disponibile negli anni."
       },
       {
         "tema": "investimenti",
@@ -263,8 +263,8 @@
         "tema": "soldi",
         "titolo": "Spendi tanto su ciò che ami",
         "testo": "Scegli con cura le poche cose che ti danno gioia vera e spendici senza rimorsi. Poi taglia senza esitazione tutto ciò che paghi solo per inerzia o abitudine.",
-        "storia": "Marco taglia ogni sfizio ma continua a pagare una palestra che non usa da mesi, sentendosi in colpa persino per un dolce. Lucia disdice subito ciò che non la entusiasma e guida un'auto modesta, ma viaggia e cena fuori serenamente. La differenza non sta nel budget, ma nelle priorità.",
-        "pratica": "Scegli due piaceri che ami davvero e cancella oggi stesso un abbonamento o spesa che non ti dà nulla."
+        "storia": "Marco taglia ogni sfizio ma continua a pagare una palestra che non usa da mesi, sentendosi in colpa persino per un dolce. Lucia disdice subito ciò che non la entusiasma e guida un'auto modesta, ma viaggia e cena fuori serenamente. La differenza sta nelle priorità.",
+        "pratica": "Scegli due piaceri che ami e cancella oggi stesso un abbonamento o spesa che non ti dà nulla."
       },
       {
         "tema": "soldi",
@@ -311,9 +311,9 @@
       {
         "tema": "soldi",
         "titolo": "Definisci la tua vita ricca",
-        "storia": "Una coppia risparmia con rigore ogni mese, ma litiga appena si parla di spendere perché non ha mai chiarito per quale scopo lo sta facendo. Quando scrive su un foglio cosa conta davvero, come viaggi sereni e libertà lavorativa, smette di inseguire modelli presi in prestito.",
+        "storia": "Una coppia risparmia con rigore ogni mese, ma litiga appena si parla di spendere perché non ha mai chiarito per quale scopo lo sta facendo. Quando mette su un foglio le proprie priorità, come viaggi sereni e libertà lavorativa, smette di inseguire modelli presi in prestito.",
         "testo": "La «vita ricca» non è uno standard uguale per tutti fatto di orologi o auto sportive. Definire cosa significa per te rende subito più facile dire sì a ciò che ami e no al resto.",
-        "pratica": "Scrivi tre cose concrete che renderebbero la tua vita davvero più ricca e allinea a quelle il tuo budget."
+        "pratica": "Scrivi tre cose concrete che renderebbero la tua vita più ricca e allinea a quelle il tuo budget."
       },
       {
         "tema": "soldi",
@@ -325,7 +325,7 @@
       {
         "tema": "soldi",
         "titolo": "Il debito si attacca con metodo",
-        "storia": "Di fronte a vecchie rate sparse e a una carta di credito quasi piena, la tentazione più forte è chiudere il cassetto e non aprire gli estratti conto. Quando invece ogni cifra viene scritta su una riga con il suo tasso d'interesse, l'ansia si trasforma in un calendario finito.",
+        "storia": "Di fronte a vecchie rate sparse e a una carta di credito quasi piena, la tentazione più forte è chiudere il cassetto e non aprire gli estratti conto. Quando invece scrivi ogni cifra su una riga con il suo tasso d'interesse, l'ansia lascia il posto a un calendario finito.",
         "testo": "I debiti di consumo costano carissimo e bloccano la libertà futura. Uscirne non richiede vergogna ma un piano chiaro: smettere di crearne di nuovi e automatizzare il rimborso finché il saldo arriva a zero.",
         "pratica": "Elenca eventuali debiti con saldo e tasso d'interesse, poi fissa una rata automatica fissa per estinguere il più oneroso."
       }
@@ -341,13 +341,13 @@
         "tema": "soldi",
         "titolo": "Tre regole",
         "testo": "Spendi meno di quanto guadagni, investi la differenza ed evita i debiti. Quasi tutto il resto sono dettagli: applicare con costanza queste tre regole costruisce la maggior parte del risultato.",
-        "storia": "Questo libro nacque da una serie di lettere che JL Collins scrisse a sua figlia Jessica, poco interessata alle sigle tecniche. Ogni volta che il discorso si complicava, lei perdeva il filo. Così l'autore distillò tutta la finanza personale in tre regole capaci di stare su un biglietto.",
+        "storia": "Tutto nacque da una serie di lettere che JL Collins scrisse a sua figlia Jessica, poco interessata alle sigle tecniche. Ogni volta che il discorso si complicava, lei perdeva il filo. Così Collins distillò tutta la finanza personale in tre regole capaci di stare su un biglietto.",
         "pratica": "Scrivi su un post-it le tre regole e verifica quale delle tre merita la tua attenzione prioritaria questo mese."
       },
       {
         "tema": "soldi",
         "titolo": "I soldi della libertà",
-        "testo": "Avere risparmi adeguati ti permette di dire no a lavori, ambienti o compromessi che ti logorano. Per Collins la vera ricchezza non è il lusso ostentato, ma l'indipendenza personale.",
+        "testo": "Avere risparmi adeguati ti permette di dire no a lavori, ambienti o compromessi che ti logorano. Per Collins la vera ricchezza è l'indipendenza personale.",
         "storia": "Durante una riunione tesa, chi dipende interamente dal prossimo stipendio annuisce anche davanti a richieste ingiuste. Chi possiede riserve solide resta calmo, ascolta e sa di potersi alzare dal tavolo con dignità. Il denaro non serve solo a comprare oggetti: compra soprattutto margine di scelta.",
         "pratica": "Calcola quanti mesi di spese essenziali coprono oggi i tuoi risparmi liquidi e fissa il prossimo traguardo."
       },
@@ -368,7 +368,7 @@
       {
         "tema": "investimenti",
         "titolo": "Non vendere nel panico",
-        "testo": "I crolli sono normali e temporanei per chi resta investito. Il danno vero lo fa chi vende spaventato e trasforma una perdita temporanea in una definitiva.",
+        "testo": "I crolli sono normali e temporanei per chi resta investito. Il danno vero lo fa chi vende spaventato e rende definitiva una perdita temporanea.",
         "storia": "Nel pieno di un crollo, le notizie parlano di fine del mondo e un vicino vende tutto giurando di rientrare «quando si sarà calmato». Il guaio è che la ripresa scatta spesso all'improvviso, mentre la paura è ancora alta. Così il vicino incassa la perdita definitiva e resta fuori proprio nei giorni migliori.",
         "pratica": "Decidi in anticipo di non vendere investimenti di lungo periodo sull'onda di una notizia allarmante del giorno."
       },
@@ -396,8 +396,8 @@
       {
         "tema": "soldi",
         "titolo": "Evita chi complica i tuoi soldi",
-        "storia": "Entri in un ufficio sperando in una mappa semplice per gestire i risparmi e ne esci con un raccoglitore fitto di prodotti opachi che faticano a spiegarsi da soli. Più il piano è complicato, più è facile pagare commissioni alte senza capire dove vadano davvero i guadagni.",
-        "testo": "Collins invita a diffidare dei consulenti che trasformano la semplicità in mistero e trattengono percentuali elevate ogni anno. Nessuno avrà mai a cuore il tuo futuro finanziario quanto te stesso.",
+        "storia": "Entri in un ufficio sperando in una mappa semplice per gestire i risparmi e ne esci con un raccoglitore fitto di prodotti opachi che faticano a spiegarsi da soli. Più il piano è complicato, più è facile pagare commissioni alte senza capire dove vadano a finire i guadagni.",
+        "testo": "Collins invita a diffidare dei consulenti che complicano cose semplici e trattengono percentuali elevate ogni anno. Nessuno avrà mai a cuore il tuo futuro finanziario quanto te stesso.",
         "pratica": "Non firmare mai uno strumento finanziario che non sapresti spiegare in due frasi semplici a un amico."
       }
     ],
@@ -426,7 +426,7 @@
         "tema": "investimenti",
         "titolo": "La storia insegna l'umiltà",
         "testo": "Ogni generazione crede di vivere un'epoca speciale. Studiare le bolle e i crolli del passato aiuta a non farsi trascinare dall'entusiasmo o dalla paura del momento.",
-        "storia": "Durante la bolla della South Sea Company nell'Inghilterra del Settecento, persino una mente straordinaria come Isaac Newton si fece trascinare. All'inizio vendette con un buon profitto, poi vedendo gli amici arricchirsi rientrò vicino al picco e perse gran parte del patrimonio. L'intelligenza non immunizza dall'euforia quando dimentichiamo le lezioni del passato.",
+        "storia": "Durante la bolla della South Sea Company nell'Inghilterra del Settecento, persino una mente lucida come Isaac Newton si fece trascinare. All'inizio vendette con un buon profitto, poi vedendo gli amici arricchirsi rientrò vicino al picco e perse gran parte del patrimonio. L'intelligenza non immunizza dall'euforia quando dimentichiamo le lezioni del passato.",
         "pratica": "Leggi la storia di una bolla finanziaria passata e annota quali frasi somigliano ai discorsi di oggi."
       },
       {
@@ -475,7 +475,7 @@
         "tema": "investimenti",
         "titolo": "Una formula semplice per stimare i rendimenti",
         "storia": "Davanti a un opuscolo che promette guadagni spettacolari per i prossimi anni, Bernstein propone di fermarsi e guardare due numeri umili e verificabili: quanto dividendo paga oggi il mercato azionario e quanto crescono storicamente quei dividendi. Sommarli basta subito a raffreddare le fantasie eccessive.",
-        "testo": "Richiamando il modello di Gordon, l'autore lega il rendimento atteso ai fondamentali reali anziché alle promesse commerciali. È una bussola semplice per capire se un'aspettativa sta coi piedi per terra.",
+        "testo": "Richiamando il modello di Gordon, Bernstein lega il rendimento atteso ai fondamentali reali anziché alle promesse commerciali. È una bussola semplice per capire se un'aspettativa sta coi piedi per terra.",
         "pratica": "Quando qualcuno promette rendimenti molto alti sul lungo periodo, verifica se sono compatibili con dividendi e crescita reali."
       }
     ],
@@ -489,7 +489,7 @@
       {
         "tema": "soldi",
         "titolo": "Attivi e passivi",
-        "testo": "Nel libro un attivo mette denaro in tasca e un passivo lo toglie. È una definizione semplificata rispetto alla contabilità, ma aiuta subito a leggere le spese con occhi più lucidi.",
+        "testo": "Per Kiyosaki un attivo mette denaro in tasca e un passivo lo toglie. È una definizione semplificata rispetto alla contabilità, ma aiuta subito a leggere le spese con occhi più lucidi.",
         "storia": "Kiyosaki confronta due padri: quello biologico, molto istruito ma sempre in affanno con le bollette, e quello di un amico, imprenditore attento alle rendite. La bussola era una domanda semplicissima: a fine mese quel bene ti porta soldi in tasca o li fa uscire?",
         "pratica": "Classifica le ultime cinque spese importanti scrivendo se generano entrate nel tempo o solo costi futuri."
       },
@@ -510,8 +510,8 @@
       {
         "tema": "soldi",
         "titolo": "L'educazione finanziaria non si fa a scuola",
-        "testo": "Secondo l'autore la scuola insegna a lavorare per i soldi ma non a far lavorare i soldi. Imparare a leggere un bilancio personale è una competenza che va cercata da soli.",
-        "storia": "Una ragazza brillante esce dall'università capace di analizzare testi complessi e risolvere equazioni difficili. Poi apre la prima busta paga, legge il piano d'ammortamento di un prestito e si rende conto che nessuno le ha mai spiegato come funzionano davvero. È una lacuna normale, ma si colma soltanto iniziando a studiare da soli.",
+        "testo": "Secondo Kiyosaki la scuola insegna a lavorare per i soldi ma non a far lavorare i soldi. Imparare a leggere un bilancio personale è una competenza che va cercata da soli.",
+        "storia": "Una ragazza brillante esce dall'università capace di analizzare testi complessi e risolvere equazioni difficili. Poi apre la prima busta paga, legge il piano d'ammortamento di un prestito e si rende conto che nessuno le ha mai spiegato come funzionano. È una lacuna normale, ma si colma soltanto iniziando a studiare da soli.",
         "pratica": "Dedica venti minuti questa settimana a leggere riga per riga una tua busta paga o un estratto conto."
       },
       {
@@ -532,7 +532,7 @@
         "tema": "soldi",
         "titolo": "Paura e avidità guidano le scelte",
         "storia": "Un lavoratore si sente intrappolato nella solita routine: teme di restare senza soldi se rischia qualcosa di diverso, ma appena arriva lo stipendio sente il desiderio di premiarsi subito comprando oggetti costosi. È questa doppia spinta emotiva a dettare quasi tutte le decisioni quotidiane sul denaro.",
-        "testo": "Nella prima lezione del libro Kiyosaki invita a osservare paura e avidità senza subirle in automatico. Capire cosa ti muove davvero è il primo passo per smettere di reagire d'impulso.",
+        "testo": "Kiyosaki invita a osservare paura e avidità senza subirle in automatico. Capire cosa ti muove è il primo passo per smettere di reagire d'impulso.",
         "pratica": "Prima di una spesa o di una scelta lavorativa dettata dall'urgenza, annota se ti sta guidando paura o avidità."
       },
       {
@@ -581,7 +581,7 @@
       {
         "tema": "investimenti",
         "titolo": "Continua a comprare",
-        "testo": "Il principio centrale del libro è continuare a investire in ogni fase del ciclo. Stare nel mercato con disciplina conta molto più che tentare di indovinare la data perfetta.",
+        "testo": "Il principio di Maggiulli è continuare a investire in ogni fase del ciclo. Stare nel mercato con disciplina conta molto più che tentare di indovinare la data perfetta.",
         "storia": "Investire con costanza assomiglia a fare la spesa ogni settimana: non smetti solo perché il cielo è nuvoloso o qualche prodotto è rincarato. Nei mesi sereni cresce ciò che già possiedi; nei mesi difficili raccogli più quote a prezzo minore. Il mercato smette così di dettarti l'umore.",
         "pratica": "Scegli una cadenza fissa compatibile con il tuo bilancio e rispettala in automatico per i prossimi dodici mesi."
       },
@@ -617,7 +617,7 @@
         "tema": "soldi",
         "titolo": "Il bene più raro resta il tempo",
         "storia": "Immagina di arrivare in età avanzata con il conto pieno ma il rimpianto di aver sacrificato anni sereni e persone care solo per aggiungere un altro zero. Puoi sempre lavorare di più o aspettare il mercato per guadagnare nuovi euro. Non esiste invece alcun modo di ricomprare un anno vissuto.",
-        "testo": "Nelle pagine finali Maggiulli ricorda che il denaro è un mezzo, mai il punteggio della vita. Oltre una certa soglia, ciò che conta davvero è trasformare i risparmi in esperienze, salute e tempo libero.",
+        "testo": "Maggiulli ricorda che il denaro è un mezzo, mai il punteggio della vita. Oltre una certa soglia, conviene usare i risparmi per esperienze, salute e tempo libero.",
         "pratica": "Identifica una spesa ragionevole che questa settimana potrebbe restituirti ore di tempo o ricordi veri con chi ami."
       }
     ],
@@ -631,7 +631,7 @@
       {
         "tema": "soldi",
         "titolo": "Paga prima te stesso",
-        "testo": "Di tutto ciò che guadagni, tieni per te almeno un decimo prima di pagare qualsiasi altra cosa. È la regola principale del libro, e funziona proprio perché è semplice.",
+        "testo": "Di tutto ciò che guadagni, tieni per te almeno un decimo prima di pagare qualsiasi altra cosa. È la regola centrale di Clason, e funziona proprio perché è semplice.",
         "storia": "Nella celebre parabola di Clason, lo scriba Arkad chiede al ricco prestatore Algamish come abbia accumulato tanta fortuna. La risposta è semplice: «Una parte di tutto ciò che guadagni ti appartiene e devi tenerla per te». Prima di pagare il fornaio, il sarto o il mercante, Arkad metteva da parte almeno una moneta d'oro su dieci.",
         "pratica": "Appena incassi un compenso o lo stipendio, separa subito almeno un decimo prima di ogni altra spesa."
       },
@@ -653,7 +653,7 @@
         "tema": "soldi",
         "titolo": "Proteggi il capitale",
         "testo": "Non affidare i risparmi a chi non conosce il campo e diffida delle promesse di guadagni facili. Perdere il capitale è peggio che guadagnare poco.",
-        "storia": "Il primo anno in cui risparmiò con disciplina, Arkad fece un errore classico: affidò i suoi risparmi a un fabbricante di mattoni diretto in viaggio per comprare gioielli rari dai Fenici. L'artigiano non si intendeva di pietre preziose, finì truffato e Arkad perse tutto. Da allora chiese consigli soltanto a chi conosceva davvero il proprio mestiere.",
+        "storia": "Il primo anno in cui risparmiò con disciplina, Arkad fece un errore classico: affidò i suoi risparmi a un fabbricante di mattoni diretto in viaggio per comprare gioielli rari dai Fenici. L'artigiano non si intendeva di pietre preziose, finì truffato e Arkad perse tutto. Da allora chiese consigli soltanto a chi conosceva a fondo il proprio mestiere.",
         "pratica": "Prima di affidare i tuoi soldi a un progetto, verifica se chi lo guida ha esperienza reale e dimostrabile in quel campo."
       },
       {
