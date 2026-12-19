@@ -1,0 +1,78 @@
+[
+ {
+  "id": "telefono",
+  "titolo": "Vendere al telefono",
+  "sottotitolo": "Domande, ascolto e obiezioni, dal primo contatto al sì",
+  "libri": [
+   "L'arte di fare domande",
+   "SPIN Selling",
+   "Supercommunicators",
+   "Le armi della persuasione",
+   "Vendere è umano",
+   "Non dividere mai la differenza"
+  ]
+ },
+ {
+  "id": "calma",
+  "titolo": "Testa tranquilla",
+  "sottotitolo": "Meno ansia per il futuro, più attenzione a oggi",
+  "libri": [
+   "Il coraggio di non piacere",
+   "Colloqui con sé stesso",
+   "L'ostacolo è la via",
+   "Perché alle zebre non viene l'ulcera?",
+   "Il potere di adesso",
+   "Quattromila settimane"
+  ]
+ },
+ {
+  "id": "soldi",
+  "titolo": "Soldi, le basi",
+  "sottotitolo": "Risparmiare, investire e non farsi fregare dall'istinto",
+  "libri": [
+   "La psicologia dei soldi",
+   "L'uomo più ricco di Babilonia",
+   "I Will Teach You to Be Rich",
+   "Il piccolo libro dell'investimento",
+   "Just Keep Buying",
+   "L'investitore intelligente"
+  ]
+ },
+ {
+  "id": "abitudini",
+  "titolo": "Abitudini che restano",
+  "sottotitolo": "Sonno, concentrazione e piccoli passi ogni giorno",
+  "libri": [
+   "Piccole abitudini per grandi cambiamenti",
+   "Tiny Habits",
+   "Perché dormiamo",
+   "Indistraibile",
+   "Una cosa sola",
+   "Deep Work. Concentrati al massimo"
+  ]
+ },
+ {
+  "id": "decidere",
+  "titolo": "Decidere meglio",
+  "sottotitolo": "Riconoscere gli errori di giudizio prima di farli",
+  "libri": [
+   "Pensieri lenti e veloci",
+   "Thinking in Bets",
+   "Decisive",
+   "Il paradosso della scelta",
+   "Superforecasting"
+  ]
+ },
+ {
+  "id": "raccontare",
+  "titolo": "Raccontare e convincere",
+  "sottotitolo": "Storie e messaggi che le persone ricordano",
+  "libri": [
+   "Idee che restano",
+   "Il principio della piramide",
+   "Storyworthy",
+   "Building a StoryBrand",
+   "Pitch Anything"
+  ]
+ }
+]

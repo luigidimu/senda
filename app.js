@@ -283,6 +283,7 @@ function carta(c, inRipasso = false) {
     <div class="azioni">
       <span class="tema ${c.origine === 'mia' ? 'mia' : ''}">${c.origine === 'mia' ? T('tuaNota') : esc(c.tema)}</span>
       <button type="button" class="ico nota-btn ${nota ? 'has-nota' : ''}" aria-label="${esc(T('appuntoBtn'))}" title="${esc(T('appuntoBtn'))}">${ICONE.nota}</button>
+      ${!inRipasso && 'speechSynthesis' in window ? `<button type="button" class="ico ascolta-btn" aria-label="${esc(T('ascolta'))}" title="${esc(T('ascolta'))}">${ICONE.audio}</button>` : ''}
       <button type="button" class="ico copia-btn" aria-label="${esc(T('condividi'))}" title="${esc(T('condividi'))}">${ICONE.condividi}</button>
       <button type="button" class="ico salva-btn"></button>
     </div>`;
@@ -291,6 +292,8 @@ function carta(c, inRipasso = false) {
   salvaBtn.onclick = (e) => { e.stopPropagation(); vibra(14); toggleSalva(c.id, salvaBtn); };
   w.querySelector('.nota-btn').onclick = (e) => { e.stopPropagation(); vibra(10); apriAppunto(c, w); };
   w.querySelector('.copia-btn').onclick = (e) => { e.stopPropagation(); condividiScheda(c); };
+  const ascBtn = w.querySelector('.ascolta-btn');
+  if (ascBtn) ascBtn.onclick = (e) => { e.stopPropagation(); vibra(10); ascoltaCarta(w, c); };
   const fonte = w.querySelector('.fonte');
   if (!inRipasso && c.origine !== 'mia') {
     fonte.classList.add('cliccabile');

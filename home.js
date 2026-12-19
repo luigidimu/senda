@@ -71,9 +71,15 @@ function disegnaHome() {
       <b>${fatto ? T('oggiFatto') : T('oggiMancano', Math.max(0, SCHEDE_PER_GIORNO - n))}</b>
       <span class="hero-meta">${T('liv')} ${l} · ${esc(T('tappe')[l - 1])}${ser ? ` · <span class="streak-inline">${ICONE.fiamma}${ser}</span>` : ''}</span>
     </div>`;
-  const vai = el('button', 'primario hero-vai', T('leggiOra'));
+  const vai = el('button', 'primario', T('leggiOra'));
   vai.onclick = () => { vibra(12); filtroCat = null; filtro = null; disegnaFiltri(); disegnaFeed(); mostra('feed'); };
-  hero.append(vai); box.append(hero);
+  // sessione da 15 minuti (strumenti.js): se è in corso, il bottone la riprende
+  const attiva = sessioneAttiva();
+  const sess = el('button', 'hero-sessione' + (attiva ? ' attiva' : ''), `${ICONE.timer}<span>${attiva ? mmss(S.sessione.restante) : T('sessioneBtn')}</span>`);
+  sess.setAttribute('aria-label', T('sessioneTitolo'));
+  sess.onclick = () => { vibra(12); avviaSessione(); };
+  const azioni = el('div', 'hero-vai'); azioni.append(vai, sess);
+  hero.append(azioni); box.append(hero);
 
   const perc = totali ? Math.round((viste / totali) * 100) : 0;
   box.append(el('div', 'home-numeri entra', `
@@ -103,6 +109,7 @@ function disegnaHome() {
     }
   }
   if (continua.length) box.append(riga(titolo, null, continua, null, true));
+  const percorsi = rigaPercorsi(); if (percorsi) box.append(percorsi);
 
   // una riga per categoria, con la percentuale completata
   const perCat = new Map();

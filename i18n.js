@@ -360,3 +360,48 @@ const TESTI_NOTE = {
   },
 };
 for (const k in TESTI_NOTE) Object.assign(TESTI[k], TESTI_NOTE[k]);
+
+// ---------- sessione da 15 minuti, ascolto, percorsi (v16) ----------
+const TESTI_V16 = {
+  it: {
+    sessioneBtn: '15 min', sessioneTitolo: 'Sessione di lettura da 15 minuti', sessioneAvviata: 'Sessione avviata: 15 minuti',
+    sessioneFatta: '15 minuti di lettura: giorno segnato', sessioneFine: 'Termina', sessionePausa: 'In pausa',
+    sessioneConferma: 'Terminare la sessione? Il tempo fatto non conta.',
+    ascolta: 'Ascolta', fermaAscolto: 'Ferma', nienteVoce: 'Il telefono non ha una voce per questa lingua',
+    percorsi: 'Percorsi', percorso: 'Percorso', percorsoLibri: (f, n) => `${f}/${n} libri`,
+    percorsoInizia: 'Inizia il percorso', percorsoContinua: 'Continua il percorso', percorsoFatto: 'Percorso completato',
+  },
+  en: {
+    sessioneBtn: '15 min', sessioneTitolo: '15-minute reading session', sessioneAvviata: 'Session started: 15 minutes',
+    sessioneFatta: '15 minutes of reading: day marked', sessioneFine: 'End', sessionePausa: 'Paused',
+    sessioneConferma: 'End the session? Time so far will not count.',
+    ascolta: 'Listen', fermaAscolto: 'Stop', nienteVoce: 'Your phone has no voice for this language',
+    percorsi: 'Paths', percorso: 'Path', percorsoLibri: (f, n) => `${f}/${n} books`,
+    percorsoInizia: 'Start the path', percorsoContinua: 'Continue the path', percorsoFatto: 'Path completed',
+  },
+  es: {
+    sessioneBtn: '15 min', sessioneTitolo: 'Sesión de lectura de 15 minutos', sessioneAvviata: 'Sesión iniciada: 15 minutos',
+    sessioneFatta: '15 minutos de lectura: día marcado', sessioneFine: 'Terminar', sessionePausa: 'En pausa',
+    sessioneConferma: '¿Terminar la sesión? El tiempo hecho no cuenta.',
+    ascolta: 'Escuchar', fermaAscolto: 'Parar', nienteVoce: 'El teléfono no tiene voz para este idioma',
+    percorsi: 'Rutas', percorso: 'Ruta', percorsoLibri: (f, n) => `${f}/${n} libros`,
+    percorsoInizia: 'Empezar la ruta', percorsoContinua: 'Seguir la ruta', percorsoFatto: 'Ruta completada',
+  },
+  pt: {
+    sessioneBtn: '15 min', sessioneTitolo: 'Sessão de leitura de 15 minutos', sessioneAvviata: 'Sessão iniciada: 15 minutos',
+    sessioneFatta: '15 minutos de leitura: dia marcado', sessioneFine: 'Encerrar', sessionePausa: 'Em pausa',
+    sessioneConferma: 'Encerrar a sessão? O tempo feito não conta.',
+    ascolta: 'Ouvir', fermaAscolto: 'Parar', nienteVoce: 'O telefone não tem voz para este idioma',
+    percorsi: 'Trilhas', percorso: 'Trilha', percorsoLibri: (f, n) => `${f}/${n} livros`,
+    percorsoInizia: 'Começar a trilha', percorsoContinua: 'Continuar a trilha', percorsoFatto: 'Trilha concluída',
+  },
+  fr: {
+    sessioneBtn: '15 min', sessioneTitolo: 'Session de lecture de 15 minutes', sessioneAvviata: 'Session lancée : 15 minutes',
+    sessioneFatta: '15 minutes de lecture : jour validé', sessioneFine: 'Terminer', sessionePausa: 'En pause',
+    sessioneConferma: 'Terminer la session ? Le temps passé ne compte pas.',
+    ascolta: 'Écouter', fermaAscolto: 'Arrêter', nienteVoce: 'Le téléphone n’a pas de voix pour cette langue',
+    percorsi: 'Parcours', percorso: 'Parcours', percorsoLibri: (f, n) => `${f}/${n} livres`,
+    percorsoInizia: 'Commencer le parcours', percorsoContinua: 'Continuer le parcours', percorsoFatto: 'Parcours terminé',
+  },
+};
+for (const k in TESTI_V16) Object.assign(TESTI[k], TESTI_V16[k]);
