@@ -202,7 +202,7 @@ function prossimaFesta() {
   card.append(el('div', 'festa-testo', esc(f.testo)));
   box.append(card); box.classList.add('su');
   coriandoli(f.libro ? metaDi(f.libro).colori.accent : null);
-  if (navigator.vibrate) navigator.vibrate(30);
+  vibra(30);
   const chiudi = () => { box.classList.remove('su'); box.onclick = null; clearTimeout(timer); setTimeout(prossimaFesta, 320); };
   const timer = setTimeout(chiudi, f.libro ? 2600 : 2000);
   box.onclick = chiudi;

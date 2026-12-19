@@ -126,6 +126,7 @@ function segnaVista(id) {
   S.visti[id] = d;
   S.lettura[d] = S.lettura[d] || { n: 0, man: false };
   S.lettura[d].n++;
+  homeDirty = true; // oltre le 15 viste al giorno non arrivano punti, quindi la Home va segnata qui
   aggiornaBarraFeed();
   premia('vista', id);
   if (S.lettura[d].n === SCHEDE_PER_GIORNO) { aggiornaGiorno(); disegnaSettimana(); festa(T('giornoFatto'), 'libro'); }
@@ -280,26 +281,32 @@ function carta(c, inRipasso = false) {
   }
   w.querySelector('.mini-cop').replaceWith(copertina(c.libro, true));
   if (!inRipasso) {
-    let ultimoTap = 0;
+    // doppio tocco = salva (mai toglie, come il "mi piace"). Sul telefono arrivano sia i touchend sia il dblclick:
+    // il secondo viene ignorato per non aprire due volte la finestra.
+    let ultimoTap = 0, ultimoSalvaTap = 0;
     const corpo = w.querySelector('.carta-corpo');
-    corpo.addEventListener('touchend', () => {
-      const ora = Date.now();
-      if (ora - ultimoTap < 310 && ora - ultimoTap > 40) {
-        const pulse = el('div', 'cuore-tap', svgSegnalibro(true));
-        w.append(pulse); setTimeout(() => pulse.remove(), 700);
-        vibra(15);
-        toggleSalva(c.id, salvaBtn);
-      }
-      ultimoTap = ora;
-    }, { passive: true });
-    corpo.addEventListener('dblclick', () => {
+    const salvaConTap = () => {
+      const ora = Date.now(); if (ora - ultimoSalvaTap < 600) return; ultimoSalvaTap = ora;
       const pulse = el('div', 'cuore-tap', svgSegnalibro(true));
       w.append(pulse); setTimeout(() => pulse.remove(), 700);
       vibra(15);
-      toggleSalva(c.id, salvaBtn);
-    });
+      if (!S.salvati[c.id]) toggleSalva(c.id, salvaBtn);
+    };
+    corpo.addEventListener('touchend', () => {
+      const ora = Date.now();
+      if (ora - ultimoTap < 310 && ora - ultimoTap > 40) salvaConTap();
+      ultimoTap = ora;
+    }, { passive: true });
+    corpo.addEventListener('dblclick', salvaConTap);
+    // se il testo non sta nella carta (telefoni bassi), sfuma il fondo finché non si scorre fino in fondo
+    corpo.addEventListener('scroll', () => segnaAltroTesto(corpo), { passive: true });
   }
   return w;
+}
+
+function segnaAltroTesto(corpo) {
+  if (!corpo) return;
+  corpo.classList.toggle('continua', corpo.scrollHeight - corpo.clientHeight - corpo.scrollTop > 4);
 }
 
 let osservatore, feedRaf = 0;
@@ -331,7 +338,10 @@ function disegnaFeed(vaiAId = null) {
   aggiornaBarraFeed();
   osservatore?.disconnect();
   osservatore = new IntersectionObserver((voci) => {
-    for (const v of voci) if (v.isIntersecting) { v.target.classList.add('dentro'); segnaVista(v.target.dataset.id); }
+    for (const v of voci) if (v.isIntersecting) {
+      v.target.classList.add('dentro'); segnaVista(v.target.dataset.id);
+      const corpo = v.target.querySelector('.carta-corpo'); setTimeout(() => segnaAltroTesto(corpo), 350); // dopo l'entrata animata
+    }
   }, { root: feed, threshold: 0.7 });
   let fatte = 0;
   const fine = el('div', 'fine', `<div>${lista.length ? T('fineFeed', lista.length) : T('vuotoLingua')}</div>`);

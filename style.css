@@ -161,6 +161,7 @@ main {
 }
 .carta-corpo { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; scrollbar-width: none; padding-right: 1px; }
 .carta-corpo::-webkit-scrollbar { display: none; }
+.carta-corpo.continua { -webkit-mask-image: linear-gradient(#000 calc(100% - 46px), transparent); mask-image: linear-gradient(#000 calc(100% - 46px), transparent); }
 .carta .fonte { font-size: 11.5px; color: var(--grigio); display: flex; gap: 9px; align-items: center; line-height: 1.28; flex: none; }
 .carta .fonte.cliccabile { cursor: pointer; padding: 3px 5px; margin: -3px -5px; border-radius: 10px; transition: background .16s ease, transform .14s var(--ease-out); }
 .carta .fonte.cliccabile:hover { background: rgba(255, 255, 255, .04); }

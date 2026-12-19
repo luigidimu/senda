@@ -20,8 +20,9 @@ function serie() {
   for (let i = 0; i < 800; i++) {
     if (giornoFatto(k)) n++;
     else {
+      // il riposo vale solo se la serie continua il giorno prima
       const w = chiaveSettimana(k);
-      if (riposi[w] || n === 0) break;
+      if (riposi[w] || n === 0 || !giornoFatto(giornoPrima(k))) break;
       riposi[w] = true;
       if (w === chiaveSettimana(oggi())) riposoQuesta = true;
     }
@@ -130,7 +131,7 @@ function disegnaSentiero() {
       <div class="liv-xp">${xp} ${T('punti')}</div></div>
     <div class="barra"><i style="width:${perc}%"></i></div>
     <p class="nota">${prossima ? T('mancano', prossima - xp, T('tappe')[l]) : T('vetta')}</p>
-    <div class="serie"><b>${n}</b> ${S.lingua === 'it' && n === 1 ? 'giorno di lettura di fila' : T('giorniFila')} · ×${moltiplicatore(n).toFixed(1)} ${riposoQuesta ? '· ' + T('riposoUsato') : ''}</div>
+    <div class="serie"><b>${n}</b> ${T('giorniFila', n)} · ×${moltiplicatore(n).toFixed(1)} ${riposoQuesta ? '· ' + T('riposoUsato') : ''}</div>
     <p class="nota">${T('comePunti')}</p>`;
   box.append(top);
   const traccia = top.querySelector('.traccia-fatta');
