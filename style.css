@@ -50,25 +50,25 @@
 
 /* ===== TOKEN ===== */
 :root {
-  /* PALETTE «Vino e lime» (20/12/2026), sezione aurea: base 352°, accento +137,5° = 129,5° (dati/palette-aurea.py).
-     Tutti i colori dell'app passano da qui. Per cambiarla basta questo blocco
+  /* PALETTE «Grafite e giallo» (21/12/2026), sezione aurea: fondo e accento 237,5°, principale 237,5° − 137,5° = 100° (dati/palette-aurea.py, palette-v15.json).
+     Sostituisce «Vino e lime», che a Luigi sapeva di femminile. Tutti i colori dell'app passano da qui. Per cambiarla basta questo blocco
      (più icone, manifest.json e theme-color in index.html; app.js e home.js leggono queste variabili). */
-  --navy: #2c1720;      /* fondo */
-  --navy-2: #351d28;    /* superficie */
-  --navy-3: #402430;    /* superficie rialzata, bordi */
-  --cupo: #1f0b15;      /* incavi più scuri del fondo */
-  --velo: #14050c;      /* sotto i dialoghi */
-  --esterno: #1f0b15;   /* ai lati su desktop */
-  --rilievo: #4f2a3b;   /* luce nell'angolo dell'eroe */
-  --monte: #5a3646; --cresta: #4b2d3a;
-  --crema: #fae7ee;     /* testo */
-  --testo-forte: #fff3f8; --testo-2: #f5e2e9; --testo-3: #e8d0d9; --testo-4: #d9bbc7;
-  --oro: #e76fa9;       /* principale */
-  --oro-chiaro: #feb7d5;
-  --accento: #9fd758;
-  --accento-chiaro: #ccefa9;
-  --azzurro: #c1dba7;
-  --grigio: #caa7b5;
+  --navy: #191f23;      /* fondo */
+  --navy-2: #20272b;    /* superficie */
+  --navy-3: #272f35;    /* superficie rialzata, bordi */
+  --cupo: #0e1418;      /* incavi più scuri del fondo */
+  --velo: #070b0e;      /* sotto i dialoghi */
+  --esterno: #0e1418;   /* ai lati su desktop */
+  --rilievo: #2e3940;   /* luce nell'angolo dell'eroe */
+  --monte: #3a454b; --cresta: #30393f;
+  --crema: #e9edf0;     /* testo */
+  --testo-forte: #f5f7f9; --testo-2: #e4e8eb; --testo-3: #d3d8dc; --testo-4: #bec5ca;
+  --oro: #f2d935;       /* principale */
+  --oro-chiaro: #fff19d;
+  --accento: #4cb6f2;
+  --accento-chiaro: #bee4fe;
+  --azzurro: #9fd2f4;
+  --grigio: #a7b4bd;
   --rosa: var(--accento);
   --pericolo: #ee7b66;
   --tab-h: 64px;

@@ -1,0 +1,83 @@
+{
+ "A": {
+  "nome": "Acciaio e rosso corsa",
+  "h_fondo": 245,
+  "h_principale": 22.5,
+  "vars": {
+   "--velo": "#070b0e",
+   "--cupo": "#0e1318",
+   "--esterno": "#0e1318",
+   "--navy": "#1a1f24",
+   "--navy-2": "#20262c",
+   "--navy-3": "#282f35",
+   "--rilievo": "#2f3941",
+   "--cresta": "#31393f",
+   "--monte": "#3b444c",
+   "--oro": "#f1434d",
+   "--oro-chiaro": "#fec0bc",
+   "--accento": "#9cd1ff",
+   "--accento-chiaro": "#daeeff",
+   "--crema": "#e9edf0",
+   "--testo-forte": "#f5f7f9",
+   "--testo-2": "#e5e8ec",
+   "--testo-3": "#d3d8dd",
+   "--testo-4": "#bfc5cb",
+   "--azzurro": "#b0cfe9",
+   "--grigio": "#a9b4be"
+  }
+ },
+ "B": {
+  "nome": "Grafite e giallo",
+  "h_fondo": 237.5,
+  "h_principale": 100.0,
+  "vars": {
+   "--velo": "#070b0e",
+   "--cupo": "#0e1418",
+   "--esterno": "#0e1418",
+   "--navy": "#191f23",
+   "--navy-2": "#20272b",
+   "--navy-3": "#272f35",
+   "--rilievo": "#2e3940",
+   "--cresta": "#30393f",
+   "--monte": "#3a454b",
+   "--oro": "#f2d935",
+   "--oro-chiaro": "#fff19d",
+   "--accento": "#4cb6f2",
+   "--accento-chiaro": "#bee4fe",
+   "--crema": "#e9edf0",
+   "--testo-forte": "#f5f7f9",
+   "--testo-2": "#e4e8eb",
+   "--testo-3": "#d3d8dc",
+   "--testo-4": "#bec5ca",
+   "--azzurro": "#9fd2f4",
+   "--grigio": "#a7b4bd"
+  }
+ },
+ "C": {
+  "nome": "Indaco e smeraldo",
+  "h_fondo": 282.5,
+  "h_principale": 145.0,
+  "vars": {
+   "--velo": "#0a0a0e",
+   "--cupo": "#121218",
+   "--esterno": "#121218",
+   "--navy": "#1d1e24",
+   "--navy-2": "#24252c",
+   "--navy-3": "#2d2d35",
+   "--rilievo": "#363742",
+   "--cresta": "#363740",
+   "--monte": "#41424c",
+   "--oro": "#61cc69",
+   "--oro-chiaro": "#b5f4b6",
+   "--accento": "#b3b6ff",
+   "--accento-chiaro": "#e1e3ff",
+   "--crema": "#ececf1",
+   "--testo-forte": "#f6f6f9",
+   "--testo-2": "#e7e7ec",
+   "--testo-3": "#d6d7dd",
+   "--testo-4": "#c3c3cb",
+   "--azzurro": "#c4c6f2",
+   "--grigio": "#b0b1bf"
+  }
+ }
+}

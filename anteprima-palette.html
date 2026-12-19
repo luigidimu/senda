@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><title>Palette v15</title>
+<style>
+  body { margin: 0; background: #0d0f11; color: #e9edf0; font: 14px system-ui, sans-serif; padding: 16px; }
+  .riga { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 22px; }
+  .riga h2 { writing-mode: vertical-rl; transform: rotate(180deg); margin: 0; font-size: 15px; letter-spacing: .08em; }
+  .tel { width: 225px; height: 487px; overflow: hidden; border-radius: 18px; border: 1px solid #333; flex: none; }
+  .tel iframe { width: 375px; height: 812px; border: 0; transform: scale(.6); transform-origin: 0 0; }
+  .camp { display: grid; gap: 6px; font-size: 12px; }
+  .camp span { display: inline-block; width: 46px; height: 22px; border-radius: 6px; vertical-align: middle; margin-right: 6px; }
+</style></head><body>
+<div id="out"></div>
+<script>
+(async () => {
+  const P = await fetch('dati/palette-v15.json', { cache: 'no-store' }).then(r => r.json());
+  const out = document.getElementById('out');
+  for (const [k, p] of Object.entries(P)) {
+    const riga = document.createElement('div'); riga.className = 'riga';
+    riga.innerHTML = `<h2>${k} · ${p.nome}</h2>`;
+    for (const vista of ['home', 'storia', 'lezione']) {
+      const t = document.createElement('div'); t.className = 'tel';
+      const f = document.createElement('iframe'); f.src = 'index.html';
+      f.onload = async () => {
+        const d = f.contentDocument; const st = d.createElement('style');
+        st.textContent = ':root{' + Object.entries(p.vars).map(([a, b]) => `${a}:${b}`).join(';') + '}';
+        d.head.append(st);
+        await new Promise(r => setTimeout(r, 900));
+        if (vista !== 'home') {
+          [...d.querySelectorAll('nav button')].find(b => b.textContent.includes('Feed'))?.click();
+          await new Promise(r => setTimeout(r, 700));
+          d.querySelectorAll('.scheda').forEach(s => s.classList.add('dentro'));
+          if (vista === 'lezione') d.querySelector('.scheda .carta')?.classList.add('girata');
+        }
+      };
+      t.append(f); riga.append(t);
+    }
+    const c = document.createElement('div'); c.className = 'camp';
+    c.innerHTML = ['--navy', '--navy-2', '--oro', '--accento', '--azzurro', '--crema'].map(v => `<div><span style="background:${p.vars[v]}"></span>${v} ${p.vars[v]}</div>`).join('');
+    riga.append(c); out.append(riga);
+  }
+})();
+</script>
+</body></html>

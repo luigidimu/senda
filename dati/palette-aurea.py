@@ -32,3 +32,28 @@ OPZ={'A':('Vino e lime',352),'B':('Ossido e giada',32),'C':('Oliva e cobalto',11
 out={k:{'nome':n,'h':h,'acc_h':round((h+GA)%360,1),'vars':palette(h)} for k,(n,h) in OPZ.items()}
 json.dump(out,open(__file__.replace('aurea.py','palette.json'),'w'),indent=1)
 for k,v in out.items(): print(k,v['nome'],v['h'],'→',v['acc_h'],{x:v['vars'][x] for x in ('--navy','--navy-2','--oro','--accento','--crema','--grigio')})
+
+# --- v15 (21/12/2026): "Vino e lime" sa di femminile. Coppia sull'angolo aureo, lontana dalla zona rosa (330°-30° in OKLCH):
+# fondo e accento sulla tinta hb (fondo quasi grafite), principale su hp = hb ± 137.5.
+def palette2(hb, hp, Lp, cp, La, ca, cfondo=0.012):
+    c0=cfondo
+    return {
+     '--velo':oklch_hex(Lv['velo'],c0*.8,hb),'--cupo':oklch_hex(Lv['cupo'],c0,hb),'--esterno':oklch_hex(Lv['cupo'],c0,hb),
+     '--navy':oklch_hex(Lv['fondo'],c0,hb),'--navy-2':oklch_hex(Lv['sup'],c0*1.1,hb),'--navy-3':oklch_hex(Lv['ril'],c0*1.25,hb),
+     '--rilievo':oklch_hex(Lv['cresta'],c0*1.6,hb),'--cresta':oklch_hex(Lv['cresta'],c0*1.3,hb),'--monte':oklch_hex(Lv['monte'],c0*1.5,hb),
+     '--oro':oklch_hex(Lp,cp,hp),'--oro-chiaro':oklch_hex(min(.95,Lp+(1-Lp)/PHI),cp/PHI,hp),
+     '--accento':oklch_hex(La,ca,hb),'--accento-chiaro':oklch_hex(min(.95,La+(1-La)/PHI),ca/PHI,hb),
+     '--crema':oklch_hex(Lv['ink'],c0*.5,hb),'--testo-forte':oklch_hex(0.975,c0*.3,hb),'--testo-2':oklch_hex(0.93,c0*.5,hb),
+     '--testo-3':oklch_hex(0.88,c0*.7,hb),'--testo-4':oklch_hex(0.82,c0*.9,hb),'--azzurro':oklch_hex(0.84,ca*.55,hb),
+     '--grigio':oklch_hex(Lv['grigio'],c0*1.6,hb),
+    }
+OPZ2={  # nome, tinta fondo/accento, verso dell'angolo aureo, luminosità e croma di principale e accento
+ 'A':('Acciaio e rosso corsa',245,1,0.64,0.21,0.84,0.09),
+ 'B':('Grafite e giallo',237.5,-1,0.88,0.17,0.74,0.13),
+ 'C':('Indaco e smeraldo',282.5,-1,0.76,0.17,0.80,0.11),
+}
+out2={}
+for k,(n,hb,verso,Lp,cp,La,ca) in OPZ2.items():
+    hp=(hb+verso*GA)%360; out2[k]={'nome':n,'h_fondo':hb,'h_principale':round(hp,1),'vars':palette2(hb,hp,Lp,cp,La,ca)}
+json.dump(out2,open(__file__.replace('aurea.py','v15.json'),'w'),indent=1)
+for k,v in out2.items(): print(k,v['nome'],v['h_fondo'],'±137.5 =',v['h_principale'],{x:v['vars'][x] for x in ('--navy','--navy-2','--oro','--accento','--azzurro','--crema','--grigio')})
