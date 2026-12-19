@@ -21,6 +21,8 @@ for b in lib['books']:
 
 for cartella in sorted(glob.glob(os.path.join(QUI, '*', ''))):
     lingua = os.path.basename(os.path.dirname(cartella))
+    if len(lingua) != 2:  # solo cartelle lingua (it, en...); dati/testi/ contiene le bozze in testo
+        continue
     usati, out = set(), []
     for f in sorted(glob.glob(os.path.join(cartella, '*.json'))):
         for l in json.load(open(f, encoding='utf-8')):

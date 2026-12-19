@@ -1,0 +1,572 @@
+[
+ {
+  "idLibreria": 101,
+  "categoria": "Business",
+  "libro": "Da zero a uno",
+  "autore": "Peter Thiel, Blake Masters",
+  "schede": [
+   {
+    "tema": "idee",
+    "titolo": "La domanda di Thiel",
+    "storia": "Ai colloqui di lavoro Peter Thiel fa una domanda: quale verità importante pensi che pochi condividano con te? È difficile rispondere, perché richiede di andare contro l'opinione comune. Secondo lui ogni azienda di valore nasce da una risposta a questa domanda.",
+    "testo": "Le grandi aziende nascono da un'idea vera che quasi nessuno ha ancora visto. Copiare quello che fanno tutti porta da uno a molti, mentre il valore nuovo nasce da zero a uno.",
+    "pratica": "Scrivi una cosa che credi vera nel tuo settore e che la maggior parte dei colleghi nega."
+   },
+   {
+    "tema": "concorrenza",
+    "titolo": "La concorrenza è per chi perde",
+    "storia": "I ristoranti di una via affollata si fanno la guerra sui prezzi e guadagnano poco. Google, nella ricerca online, non ha avuto per anni un rivale vero e ha potuto investire con calma. Thiel sostiene che la concorrenza perfetta distrugge i profitti.",
+    "testo": "Un'azienda che non ha rivali diretti può pensare al lungo periodo. Conviene cercare un problema che nessun altro sa risolvere invece di lottare in un mercato affollato.",
+    "pratica": "Elenca cosa sai fare in modo così diverso dagli altri che un cliente non può confrontarti."
+   },
+   {
+    "tema": "mercato",
+    "titolo": "Parti piccolo",
+    "storia": "Amazon cominciò vendendo solo libri, PayPal puntò prima sui venditori più attivi di eBay, Facebook partì da un solo campus universitario. In un mercato piccolo potevano diventare i primi in fretta, poi allargarsi.",
+    "testo": "È più facile dominare un mercato piccolo che inseguire subito quello grande. Da una posizione forte in una nicchia si cresce verso i mercati vicini.",
+    "pratica": "Scegli il gruppo più piccolo di clienti che potresti servire meglio di chiunque altro."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "La legge della potenza",
+    "storia": "Nel fondo di investimento di cui Thiel era socio, una sola partecipazione, quella in Facebook, rese più di tutte le altre messe insieme. Nelle startup i risultati non si distribuiscono in modo uniforme: pochi casi producono quasi tutto il valore.",
+    "testo": "In molti campi pochi eventi pesano più di tutto il resto. Conviene capire quali sono e concentrare lì energie e risorse.",
+    "pratica": "Guarda i tuoi risultati dell'ultimo anno e cerca quei due o tre che hanno contato più di tutto."
+   },
+   {
+    "tema": "segreti",
+    "titolo": "I segreti",
+    "storia": "Thiel distingue tre tipi di cose: quelle facili che tutti sanno, quelle impossibili e quelle difficili ma possibili, che chiama segreti. Airbnb scoprì che tanti avrebbero affittato una stanza di casa a sconosciuti, cosa che a molti sembrava assurda.",
+    "testo": "Esistono ancora verità da scoprire nei mercati e nella natura. Chi smette di cercarle lascia il campo agli altri.",
+    "pratica": "Chiediti quale bisogno dei tuoi clienti nessuno prende ancora sul serio."
+   },
+   {
+    "tema": "vantaggio",
+    "titolo": "L'ultimo arrivato",
+    "storia": "Si parla spesso del vantaggio di arrivare primi. Thiel nota che conta di più essere l'ultimo a fare un grande passo avanti in un mercato, quello che poi resta in testa per anni. Microsoft non inventò il sistema operativo, ma lo dominò per decenni.",
+    "testo": "Arrivare primi serve a poco se poi qualcuno fa meglio e resta. Conta costruire un vantaggio che duri nel tempo.",
+    "pratica": "Pensa a cosa renderà il tuo lavoro difficile da sostituire fra cinque anni."
+   },
+   {
+    "tema": "futuro",
+    "titolo": "Ottimismo concreto",
+    "storia": "Thiel descrive due modi di guardare al futuro. C'è chi pensa che andrà bene ma non sa come, e quindi tiene aperte tutte le opzioni. C'è chi ha un piano preciso e lo segue. Secondo lui le grandi costruzioni, dai ponti ai programmi spaziali, vengono dai secondi.",
+    "testo": "Credere in un futuro migliore serve a poco senza un piano specifico per costruirlo. Tenere tutto aperto per paura di sbagliare porta a non decidere.",
+    "pratica": "Scegli un obiettivo a cinque anni e scrivi il primo passo concreto da fare questo mese."
+   }
+  ]
+ },
+ {
+  "idLibreria": 102,
+  "categoria": "Business",
+  "libro": "Partire leggeri",
+  "autore": "Eric Ries",
+  "schede": [
+   {
+    "tema": "prodotto",
+    "titolo": "IMVU",
+    "storia": "Eric Ries e i suoi soci passarono mesi a costruire un componente per collegare il loro programma di chat alle chat già esistenti. Lo consideravano indispensabile. Quando lo misero davanti agli utenti, scoprirono che nessuno lo voleva: preferivano farsi amici nuovi.",
+    "testo": "Lavorare a lungo in segreto su un prodotto rischia di sprecare tutto. Prima lo si mostra ai clienti, prima si scopre cosa vogliono davvero.",
+    "pratica": "Mostra oggi a un possibile cliente la versione grezza della tua idea."
+   },
+   {
+    "tema": "prodotto",
+    "titolo": "Costruisci, misura, impara",
+    "storia": "Ries propone un ciclo da ripetere più veloce possibile: si costruisce qualcosa di piccolo, si misura come reagiscono le persone, si impara cosa cambiare. Ogni giro dovrebbe durare giorni o settimane, non anni.",
+    "testo": "Una startup è una macchina per imparare in condizioni di grande incertezza. Vince chi completa più cicli di prova e correzione.",
+    "pratica": "Scegli un'ipotesi sul tuo lavoro e progetta una prova che si possa fare in una settimana."
+   },
+   {
+    "tema": "mvp",
+    "titolo": "Le scarpe di Zappos",
+    "storia": "Nick Swinmurn voleva capire se la gente avrebbe comprato scarpe online. Invece di costruire un magazzino, fotografò le scarpe nei negozi della sua zona e le mise su un sito. Quando arrivava un ordine, andava a comprarle e le spediva. Così scoprì che la domanda c'era.",
+    "testo": "Un prodotto minimo serve a verificare un'ipotesi con il minimo sforzo. Spesso basta un lavoro fatto a mano prima di automatizzare.",
+    "pratica": "Trova un modo di offrire il tuo servizio a mano a tre persone prima di investire."
+   },
+   {
+    "tema": "mvp",
+    "titolo": "Il video di Dropbox",
+    "storia": "Prima di finire il prodotto, Drew Houston pubblicò un video di pochi minuti che mostrava come avrebbe funzionato Dropbox, pieno di battute per gli appassionati di tecnologia. La lista d'attesa passò in una notte da 5.000 a 75.000 iscritti.",
+    "testo": "A volte una dimostrazione basta per misurare l'interesse. Il prodotto completo può arrivare dopo, quando si sa che c'è domanda.",
+    "pratica": "Descrivi la tua idea in una pagina o in un video breve e conta quanti chiedono di saperne di più."
+   },
+   {
+    "tema": "misure",
+    "titolo": "Le metriche di vanità",
+    "storia": "Il numero totale di iscritti a un servizio cresce sempre e fa piacere guardarlo. Dice poco su cosa funziona. Ries consiglia di guardare gruppi di clienti entrati nello stesso periodo e confrontare quanti tornano o pagano dopo ogni cambiamento.",
+    "testo": "I numeri che salgono sempre ingannano. Servono misure che cambiano davvero quando cambia il prodotto.",
+    "pratica": "Sostituisci un numero totale che controlli con il tasso di clienti che tornano."
+   },
+   {
+    "tema": "strategia",
+    "titolo": "Cambiare rotta",
+    "storia": "Quando gli esperimenti dicono che una strada non porta lontano, Ries consiglia una svolta: si tiene ciò che si è imparato e si cambia un elemento della strategia, come il cliente, il prezzo o il canale. Molte aziende famose sono nate da una svolta.",
+    "testo": "Cambiare direzione in base ai dati fa parte del metodo. Insistere per orgoglio su un piano che non funziona brucia tempo e soldi.",
+    "pratica": "Fissa una data in cui valuterai i risultati e deciderai se continuare o cambiare."
+   },
+   {
+    "tema": "problemi",
+    "titolo": "I cinque perché",
+    "storia": "Un cliente riceve un prodotto difettoso. Perché? Un controllo è saltato. Perché? Il collega era nuovo. Perché? Nessuno lo aveva formato. Ries usa questa catena di domande, nata alla Toyota, per arrivare alla causa umana e organizzativa di un problema.",
+    "testo": "Chiedere perché cinque volte porta oltre la causa apparente. Si interviene in proporzione al problema, partendo dalla radice.",
+    "pratica": "Al prossimo errore che ti capita, chiediti perché cinque volte di fila e scrivi le risposte."
+   }
+  ]
+ },
+ {
+  "idLibreria": 103,
+  "categoria": "Business",
+  "libro": "The Hard Thing About Hard Things",
+  "autore": "Ben Horowitz",
+  "schede": [
+   {
+    "tema": "crisi",
+    "titolo": "La lotta",
+    "storia": "Horowitz chiama la lotta i momenti in cui ti chiedi perché hai fondato l'azienda, quando tutti ti chiedono perché non molli e non hai una risposta. Racconta di quando Loudcloud rischiava di chiudere dopo il crollo delle dot-com e lui non dormiva più.",
+    "testo": "Ogni impresa attraversa periodi in cui niente sembra funzionare. Riconoscere quei momenti come normali aiuta a non prendere decisioni disperate.",
+    "pratica": "Quando sei in difficoltà, scrivi le opzioni reali che hai, anche quelle brutte."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Nessuna pallottola d'argento",
+    "storia": "Opsware perdeva contro un concorrente con un prodotto migliore. I dirigenti cercavano un trucco: un'acquisizione, un accordo, una strategia furba. Horowitz disse che non c'erano pallottole d'argento, solo pallottole di piombo: dovevano costruire un prodotto migliore. Lo fecero.",
+    "testo": "Quando un problema è serio, di solito la soluzione è lavorare di più sul prodotto. Inseguire scorciatoie fa perdere tempo.",
+    "pratica": "Davanti al tuo problema principale, chiediti qual è la soluzione faticosa che stai evitando."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Dire le cose come stanno",
+    "storia": "Nei momenti difficili molti capi nascondono le cattive notizie ai dipendenti per non spaventarli. Horowitz fa il contrario: dice la verità, perché le persone capiscono comunque che qualcosa non va. Nascondere i problemi fa perdere la fiducia proprio quando serve di più.",
+    "testo": "Essere trasparenti sulle difficoltà mette più teste al lavoro sul problema. Un capo che fa finta di niente resta solo.",
+    "pratica": "Se il tuo gruppo sta attraversando un problema, spiegalo apertamente e chiedi idee."
+   },
+   {
+    "tema": "licenziamenti",
+    "titolo": "Licenziare bene",
+    "storia": "Quando Horowitz dovette licenziare, decise che i manager avrebbero comunicato la notizia di persona alle proprie persone, guardandole in faccia. Spiegò tutto all'azienda il giorno stesso. Chi restava osservava come venivano trattati quelli che andavano via.",
+    "testo": "Le decisioni dure non si delegano e non si rimandano. Il modo in cui si fanno decide quanta fiducia resta nell'azienda.",
+    "pratica": "Se devi dare una notizia difficile, dilla tu, di persona, senza rimandare."
+   },
+   {
+    "tema": "leadership",
+    "titolo": "Tempo di pace e tempo di guerra",
+    "storia": "In tempo di pace un'azienda ha un vantaggio sui rivali e può ampliare il mercato con calma. In tempo di guerra rischia di morire. Horowitz racconta come cambiò stile: meno consenso, più decisioni rapide, regole rigide su ciò che contava.",
+    "testo": "Lo stesso capo deve cambiare stile a seconda del momento. Le regole che funzionano quando tutto va bene possono essere dannose in una crisi.",
+    "pratica": "Chiediti se il tuo lavoro oggi è in tempo di pace o di guerra e se ti stai comportando di conseguenza."
+   },
+   {
+    "tema": "persone",
+    "titolo": "Persone, prodotti, profitti",
+    "storia": "Horowitz ripete una frase che aveva sentito in azienda: prenditi cura delle persone, dei prodotti e dei profitti, in quest'ordine. Un buon posto di lavoro, scrive, è uno in cui le persone possono concentrarsi sul lavoro senza preoccuparsi della politica interna.",
+    "testo": "Le persone vengono prima perché fanno i prodotti, che portano i profitti. Trascurare questo ordine nei momenti buoni lo fa pagare in quelli cattivi.",
+    "pratica": "Chiedi a un collaboratore cosa gli impedisce di fare bene il suo lavoro."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Vendere a EDS",
+    "storia": "Opsware dipendeva da un solo grande cliente, EDS, che pesava quasi tutto il fatturato. Quando EDS minacciò di andarsene, Horowitz trattò per giorni senza dormire, vendette a EDS la parte di servizi e trasformò l'azienda in una società di software. Anni dopo Opsware fu venduta a HP.",
+    "testo": "Dipendere da un solo cliente è un rischio enorme. A volte salvare un'azienda richiede di cambiarne completamente il modello.",
+    "pratica": "Calcola quanto del tuo reddito dipende dal tuo cliente o datore di lavoro più grande."
+   }
+  ]
+ },
+ {
+  "idLibreria": 104,
+  "categoria": "Business",
+  "libro": "The Mom Test",
+  "autore": "Rob Fitzpatrick",
+  "schede": [
+   {
+    "tema": "interviste",
+    "titolo": "Il test della mamma",
+    "storia": "Se chiedi a tua madre se comprerebbe la tua app di ricette per iPad, ti dirà di sì per farti piacere. Se le chiedi quando è stata l'ultima volta che ha cercato una ricetta e come l'ha fatto, scopri che usa un libro di cucina e non sente il bisogno di altro.",
+    "testo": "Le domande sulla tua idea producono bugie gentili. Le domande sulla vita reale della persona producono fatti.",
+    "pratica": "Riscrivi una domanda che faresti a un cliente in modo che parli di ciò che ha fatto, non della tua idea."
+   },
+   {
+    "tema": "interviste",
+    "titolo": "Il passato, non il futuro",
+    "storia": "«Useresti un servizio così?» porta a risposte ottimiste. «Quanto hai speso l'anno scorso per risolvere questo problema?» porta a un numero. Fitzpatrick insiste: le promesse sul futuro valgono poco, i comportamenti passati dicono la verità.",
+    "testo": "Si impara chiedendo fatti specifici accaduti, non opinioni o previsioni. Chi non ha mai cercato una soluzione difficilmente pagherà per la tua.",
+    "pratica": "Nel prossimo colloquio con un cliente chiedi l'ultima volta in cui ha avuto il problema."
+   },
+   {
+    "tema": "ascolto",
+    "titolo": "Parla meno",
+    "storia": "Durante un'intervista viene voglia di spiegare la propria idea con entusiasmo. Da quel momento l'altra persona risponde per gentilezza. Fitzpatrick consiglia di tacere e lasciare che il cliente racconti, anche se ci sono silenzi imbarazzanti.",
+    "testo": "Chi parla molto della propria idea smette di raccogliere informazioni. Il tempo della conversazione dovrebbe stare quasi tutto dalla parte del cliente.",
+    "pratica": "Nella prossima conversazione importante conta quanto parli tu e quanto parla l'altro."
+   },
+   {
+    "tema": "segnali",
+    "titolo": "I complimenti non valgono",
+    "storia": "«Che bella idea!» fa piacere ma non dice nulla. Fitzpatrick paragona i complimenti all'oro degli sciocchi: luccicano e non valgono niente. Quando qualcuno fa un complimento, conviene riportare la conversazione sui suoi problemi concreti.",
+    "testo": "I complimenti sono il segnale più ingannevole. Contano i fatti, i problemi raccontati e quello che la persona è disposta a dare.",
+    "pratica": "Quando ricevi un complimento su un'idea, chiedi: come risolvi oggi questo problema?"
+   },
+   {
+    "tema": "impegno",
+    "titolo": "Impegno concreto",
+    "storia": "Un incontro finisce bene quando il cliente dà qualcosa: tempo per un secondo incontro, un contatto da presentare, un anticipo o un ordine. Se se ne va con un generico «fammi sapere», nota Fitzpatrick, non hai imparato niente di utile.",
+    "testo": "Il vero interesse si misura da cosa le persone rischiano: tempo, reputazione o soldi. Senza un passo concreto, l'incontro è solo cortesia.",
+    "pratica": "Alla fine di ogni incontro proponi un passo successivo preciso con una data."
+   },
+   {
+    "tema": "clienti",
+    "titolo": "Scegli il cliente giusto",
+    "storia": "Intervistare persone a caso dà risposte contraddittorie. Fitzpatrick suggerisce di restringere: non le mamme in generale, ma le mamme che lavorano e cucinano ogni sera per una famiglia numerosa. Con un gruppo preciso le risposte diventano coerenti.",
+    "testo": "Se le conversazioni danno segnali confusi, il gruppo di clienti è troppo ampio. Un segmento ristretto si capisce e si raggiunge meglio.",
+    "pratica": "Descrivi il tuo cliente ideale in modo così preciso che potresti trovarne cinque domani."
+   },
+   {
+    "tema": "interviste",
+    "titolo": "Conversazioni informali",
+    "storia": "Fitzpatrick sconsiglia di presentarsi con un questionario formale. Funziona meglio una chiacchierata a un evento o davanti a un caffè, dove la persona parla liberamente della sua giornata e dei suoi problemi. Le domande migliori nascono dalla conversazione.",
+    "testo": "Le conversazioni informali tirano fuori più verità delle interviste ufficiali. Si scopre di più quando l'altro non sente di dover dare la risposta giusta.",
+    "pratica": "Approfitta di un caffè con un cliente per chiedere quale parte del suo lavoro gli pesa di più."
+   }
+  ]
+ },
+ {
+  "idLibreria": 105,
+  "categoria": "Business",
+  "libro": "Strategia Oceano Blu",
+  "autore": "W. Chan Kim, Renée Mauborgne",
+  "schede": [
+   {
+    "tema": "strategia",
+    "titolo": "Il Cirque du Soleil",
+    "storia": "Negli anni Ottanta i circhi erano in crisi: costi alti per animali e star, pubblico in calo. Il Cirque du Soleil eliminò animali e grandi nomi, aggiunse trama, musica e danza come a teatro. Attirò adulti disposti a pagare biglietti molto più cari.",
+    "testo": "Si può uscire da un mercato in declino creandone uno nuovo. Il Cirque non batté gli altri circhi: smise di gareggiare con loro.",
+    "pratica": "Pensa a cosa potresti togliere dalla tua offerta e cosa aggiungere di mai visto nel tuo settore."
+   },
+   {
+    "tema": "strategia",
+    "titolo": "Oceano rosso e oceano blu",
+    "storia": "Gli oceani rossi sono i mercati esistenti, dove le aziende si contendono gli stessi clienti fino a tingere l'acqua di sangue. Gli oceani blu sono spazi nuovi, dove la domanda si crea invece di rubarla. Kim e Mauborgne hanno studiato decine di casi in più settori.",
+    "testo": "Combattere per quote di mercato esistenti riduce i margini. Creare domanda nuova rende la concorrenza meno importante.",
+    "pratica": "Chiediti chi potrebbe usare il tuo servizio ma oggi non lo considera."
+   },
+   {
+    "tema": "strumenti",
+    "titolo": "Eliminare, ridurre, aumentare, creare",
+    "storia": "Il libro propone una griglia con quattro domande: quali fattori dati per scontati nel settore puoi eliminare? Quali ridurre? Quali aumentare oltre lo standard? Quali creare da zero? Il Cirque eliminò gli animali, ridusse il pericolo, aumentò l'atmosfera e creò la trama.",
+    "testo": "La griglia obbliga a ripensare tutta l'offerta invece di migliorarla un po' ovunque. Togliere qualcosa libera risorse per ciò che il cliente apprezza davvero.",
+    "pratica": "Compila le quattro domande per il tuo lavoro, con almeno una voce ciascuna."
+   },
+   {
+    "tema": "clienti",
+    "titolo": "I non clienti",
+    "storia": "La maggior parte delle aziende studia i clienti che ha. Gli autori consigliano di studiare chi non compra: chi lo fa controvoglia, chi ha deciso di non farlo, chi non ci ha mai pensato. Lì si nascondono i mercati più grandi.",
+    "testo": "I non clienti spiegano cosa rende il settore poco attraente. Capire i loro motivi apre strade che i concorrenti ignorano.",
+    "pratica": "Chiedi a una persona che non usa il tuo servizio perché non lo fa."
+   },
+   {
+    "tema": "semplicità",
+    "titolo": "Yellow Tail",
+    "storia": "Negli Stati Uniti il vino era complicato: etichette tecniche, annate, gusti difficili. Casella Wines lanciò Yellow Tail, un vino semplice e morbido con un canguro in etichetta, senza gergo. Conquistò chi beveva birra e cocktail e aveva paura di sbagliare con il vino.",
+    "testo": "Spesso un mercato si allarga togliendo complessità. Molti clienti vogliono una scelta facile più di un prodotto da esperti.",
+    "pratica": "Trova il passaggio più complicato per chi compra da te e semplificalo."
+   },
+   {
+    "tema": "valore",
+    "titolo": "Innovazione di valore",
+    "storia": "Molte aziende scelgono tra più valore a prezzo alto o meno valore a prezzo basso. L'oceano blu cerca entrambe le cose insieme: tagliando ciò che non serve, si riducono i costi e si alza il valore per il cliente. È ciò che gli autori chiamano innovazione di valore.",
+    "testo": "Le idee migliori aumentano il valore per il cliente e abbassano i costi nello stesso momento. Si ottiene quando si smette di copiare gli standard del settore.",
+    "pratica": "Individua un costo del tuo lavoro che i clienti non notano e uno sforzo che apprezzerebbero."
+   },
+   {
+    "tema": "strumenti",
+    "titolo": "Il quadro strategico",
+    "storia": "Il libro mette in un grafico i fattori su cui un settore compete, come prezzo, velocità, assistenza, e disegna la linea di ogni azienda. Quasi sempre le linee si somigliano. Un oceano blu ha una curva diversa, che si capisce a colpo d'occhio.",
+    "testo": "Se la tua offerta somiglia a quella degli altri su ogni fattore, il cliente sceglierà sul prezzo. Una curva diversa rende l'offerta riconoscibile.",
+    "pratica": "Disegna i cinque fattori su cui ti confrontano i clienti e segna dove sei diverso."
+   }
+  ]
+ },
+ {
+  "idLibreria": 106,
+  "categoria": "Business",
+  "libro": "Il dilemma dell'innovatore",
+  "autore": "Clayton M. Christensen",
+  "schede": [
+   {
+    "tema": "innovazione",
+    "titolo": "I dischi rigidi",
+    "storia": "Christensen studiò il settore dei dischi rigidi. A ogni nuova generazione più piccola, da 14 a 8 pollici, poi a 5,25 e a 3,5, quasi tutti i leader furono sostituiti da nuovi arrivati. Non erano gestiti male: ascoltavano i clienti migliori, che all'inizio non volevano i dischi piccoli.",
+    "testo": "Ascoltare i clienti principali può portare un'azienda ben gestita a perdere la tecnologia del futuro. I mercati nuovi iniziano spesso dove i clienti di oggi non guardano.",
+    "pratica": "Chiediti quale novità del tuo settore i tuoi clienti migliori oggi trovano inutile."
+   },
+   {
+    "tema": "innovazione",
+    "titolo": "Innovazione che migliora e innovazione che rompe",
+    "storia": "Un'innovazione di miglioramento rende un prodotto esistente più potente per i clienti attuali. Un'innovazione dirompente parte peggiore ma più semplice, economica o piccola, e serve clienti trascurati. Col tempo migliora e raggiunge il mercato principale.",
+    "testo": "Le aziende affermate sono brave nelle innovazioni di miglioramento. Le innovazioni dirompenti le sorprendono perché all'inizio sembrano poco interessanti.",
+    "pratica": "Pensa a un prodotto più semplice e più economico del tuo che potrebbe bastare a molti clienti."
+   },
+   {
+    "tema": "concorrenza",
+    "titolo": "Le acciaierie piccole",
+    "storia": "Le piccole acciaierie elettriche, come Nucor, partirono producendo tondino per cemento, il prodotto meno redditizio. Le grandi acciaierie furono contente di cederlo. Poi le piccole salirono verso prodotti migliori, un gradino alla volta, fino a contendere i mercati più ricchi.",
+    "testo": "Lasciare ai nuovi arrivati la fascia bassa del mercato sembra prudente. Spesso è il punto da cui partono per conquistare il resto.",
+    "pratica": "Guarda quale parte del tuo lavoro consideri poco importante e chi potrebbe prendersela."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "I mercati piccoli non bastano",
+    "storia": "Un'azienda che fattura miliardi deve trovare ogni anno nuovi ricavi enormi per crescere. Un mercato emergente da pochi milioni non le basta, quindi lo ignora. Christensen spiega che è proprio questa logica sensata a far perdere le occasioni.",
+    "testo": "Le grandi organizzazioni sottovalutano i mercati piccoli perché non spostano i loro numeri. Chi è piccolo può entrare senza disturbo.",
+    "pratica": "Se sei piccolo, cerca un mercato troppo piccolo per interessare i grandi."
+   },
+   {
+    "tema": "organizzazione",
+    "titolo": "Un gruppo separato",
+    "storia": "Christensen racconta che le aziende riuscite a cavalcare una tecnologia dirompente le hanno affidate a una divisione separata, abbastanza piccola da entusiasmarsi per ordini piccoli. Dentro la struttura principale quei progetti perdevano sempre la gara per le risorse.",
+    "testo": "Le novità dirompenti hanno bisogno di un gruppo con costi, clienti e obiettivi propri. Dentro l'organizzazione principale vengono soffocate.",
+    "pratica": "Se vuoi provare qualcosa di nuovo, dagli tempo, budget e misure separati dal resto."
+   },
+   {
+    "tema": "tecnologia",
+    "titolo": "Più di quanto serve",
+    "storia": "I computer, a un certo punto, sono diventati più potenti di quanto serve alla maggior parte delle persone. Da lì i clienti hanno cominciato a scegliere per prezzo, comodità e semplicità. Christensen chiama questo momento il superamento delle esigenze del mercato.",
+    "testo": "Quando un prodotto supera ciò che i clienti sanno usare, il terreno di gara cambia. Contano prezzo, praticità e affidabilità.",
+    "pratica": "Chiediti se i tuoi clienti pagano per funzioni che non usano."
+   },
+   {
+    "tema": "gestione",
+    "titolo": "Buona gestione, cattivo risultato",
+    "storia": "Le aziende studiate da Christensen avevano manager capaci, che seguivano i principi insegnati nelle scuole: investire dove i margini sono alti e ascoltare i clienti. Proprio quelle buone pratiche le portarono a rinunciare alle tecnologie che poi le avrebbero sostituite.",
+    "testo": "Il dilemma è che le scelte giuste nel breve periodo possono essere sbagliate nel lungo. Riconoscerlo permette di proteggere qualche scommessa diversa.",
+    "pratica": "Dedica una piccola parte del tuo tempo a un'attività che oggi non rende ma potrebbe servire domani."
+   }
+  ]
+ },
+ {
+  "idLibreria": 107,
+  "categoria": "Business",
+  "libro": "The E-Myth Revisited",
+  "autore": "Michael E. Gerber",
+  "schede": [
+   {
+    "tema": "impresa",
+    "titolo": "La crisi del tecnico",
+    "storia": "Sarah era bravissima a fare torte e aprì una pasticceria. Dopo poco lavorava giorno e notte, tra conti, ordini e personale, e odiava le torte. Gerber la chiama crisi imprenditoriale: un tecnico pensa che saper fare un lavoro basti per guidare un'impresa che fa quel lavoro.",
+    "testo": "Saper fare un mestiere e saper guidare un'attività sono due competenze diverse. Molte imprese falliscono perché chi le apre conosce solo la prima.",
+    "pratica": "Elenca le attività della tua settimana e separa quelle tecniche da quelle per far crescere il lavoro."
+   },
+   {
+    "tema": "ruoli",
+    "titolo": "Tre personaggi",
+    "storia": "Gerber descrive tre personaggi in chi apre un'attività: l'imprenditore che sogna il futuro, il manager che vuole ordine e il tecnico che vuole fare il lavoro. Di solito vince il tecnico, e l'impresa resta legata alle mani del proprietario.",
+    "testo": "Un'attività sana ha bisogno di tutti e tre: visione, organizzazione e mestiere. Se ne manca uno, il lavoro va avanti ma non cresce.",
+    "pratica": "Chiediti quale dei tre personaggi trascuri di più e dedicagli un'ora questa settimana."
+   },
+   {
+    "tema": "sistemi",
+    "titolo": "Lavorare sull'impresa",
+    "storia": "Gerber consiglia di lavorare sull'impresa e non solo nell'impresa. Significa fermarsi a progettare come funziona: chi fa cosa, in che modo, con quali controlli. Chi passa tutto il tempo a servire clienti non trova mai il momento per farlo.",
+    "testo": "Un'attività migliora quando il titolare la tratta come un prodotto da progettare. Il tempo speso a costruire metodi si ripaga ogni giorno.",
+    "pratica": "Blocca un'ora a settimana per migliorare un processo invece di fare lavoro operativo."
+   },
+   {
+    "tema": "sistemi",
+    "titolo": "Il prototipo in franchising",
+    "storia": "Ray Kroc capì che McDonald's poteva funzionare ovunque solo se ogni passaggio era scritto e ripetibile, dalla cottura delle patatine alla pulizia. Gerber invita a costruire qualunque impresa come se dovesse essere replicata cento volte da persone normali.",
+    "testo": "Un'attività che funziona solo con il fondatore presente è un lavoro, non un'impresa. Procedure chiare permettono ad altri di ottenere lo stesso risultato.",
+    "pratica": "Scrivi la procedura del compito che fai più spesso, in modo che un altro possa seguirla."
+   },
+   {
+    "tema": "clienti",
+    "titolo": "L'albergo che ricordava",
+    "storia": "Gerber racconta di un albergo dove al suo arrivo trovò il caffè preferito già pronto e la stanza preparata come piaceva a lui, anche se era tornato con personale diverso. Dietro c'era un sistema: ogni preferenza annotata e un metodo seguito da tutti.",
+    "testo": "L'esperienza del cliente che sembra magia viene spesso da un sistema semplice. Annotare e ripetere rende la qualità indipendente dalla singola persona.",
+    "pratica": "Annota una preferenza di ogni cliente e usala la prossima volta che lo senti."
+   },
+   {
+    "tema": "obiettivi",
+    "titolo": "L'obiettivo principale",
+    "storia": "Prima di progettare un'impresa, Gerber chiede di definire che vita vuoi tu. Quanto vuoi lavorare, dove vuoi vivere, quanto vuoi guadagnare. L'attività deve servire quella vita, non divorarla.",
+    "testo": "Un'impresa senza un obiettivo personale chiaro finisce per decidere al posto tuo come vivi. Prima si sceglie la vita, poi si disegna il lavoro.",
+    "pratica": "Scrivi come vorresti fosse una tua settimana tipo fra cinque anni."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "Infanzia, adolescenza, maturità",
+    "storia": "Ogni impresa, secondo Gerber, passa da un'infanzia in cui il titolare fa tutto a un'adolescenza in cui assume aiuti e perde il controllo. Molte tornano indietro a dimensioni piccole perché il titolare non riesce a delegare. Pochi arrivano alla maturità, progettata fin dall'inizio.",
+    "testo": "Crescere richiede di cambiare il modo di lavorare, non solo di lavorare di più. Prepararsi in anticipo evita di tornare a fare tutto da soli.",
+    "pratica": "Individua un compito che fai tu solo per abitudine e prepara qualcuno a farlo."
+   }
+  ]
+ },
+ {
+  "idLibreria": 108,
+  "categoria": "Business",
+  "libro": "$100M Offers",
+  "autore": "Alex Hormozi",
+  "schede": [
+   {
+    "tema": "offerta",
+    "titolo": "L'equazione del valore",
+    "storia": "Hormozi scrive il valore percepito come un rapporto. Sopra ci sono il risultato desiderato e la probabilità di ottenerlo. Sotto ci sono il tempo di attesa e lo sforzo richiesto. Un'offerta vale di più se promette un risultato grande e probabile, in poco tempo e con poca fatica.",
+    "testo": "Per aumentare il valore di un'offerta si può agire su quattro leve, e spesso le più facili sono ridurre attesa e sforzo per il cliente.",
+    "pratica": "Prendi la tua offerta principale e scrivi come accorciare l'attesa del primo risultato."
+   },
+   {
+    "tema": "mercato",
+    "titolo": "Prima il mercato",
+    "storia": "Hormozi mette in fila tre cose: il mercato, l'offerta e la capacità di persuadere. Con un gruppo di persone che ha fame del tuo prodotto, anche un'offerta media funziona. Con un mercato sbagliato, nemmeno l'offerta migliore vende.",
+    "testo": "Scegliere clienti con un problema urgente, soldi per risolverlo e facili da raggiungere conta più della bravura nel vendere.",
+    "pratica": "Valuta i tuoi clienti su tre punti: quanto è urgente il problema, quanto possono spendere, quanto è facile trovarli."
+   },
+   {
+    "tema": "prezzo",
+    "titolo": "Una categoria a sé",
+    "storia": "Se la tua offerta somiglia a quella degli altri, il cliente confronta solo il prezzo. Hormozi consiglia di costruire qualcosa di così diverso che il confronto diventa impossibile. Nelle sue palestre non vendeva abbonamenti, ma programmi a risultato con supporto e garanzie.",
+    "testo": "Quando un'offerta è unica, il prezzo smette di essere il criterio principale. Una merce comune si vende solo facendo sconti.",
+    "pratica": "Scrivi cosa offri che un concorrente non potrebbe copiare in una settimana."
+   },
+   {
+    "tema": "problemi",
+    "titolo": "Elenca gli ostacoli",
+    "storia": "Hormozi suggerisce di scrivere tutti gli ostacoli che il cliente incontra prima, durante e dopo l'acquisto: non avere tempo, non sapere da dove iniziare, temere di sbagliare. Per ogni ostacolo si crea una soluzione. L'insieme di queste soluzioni diventa l'offerta.",
+    "testo": "Un'offerta forte risponde in anticipo ai problemi del cliente. Più dubbi risolvi prima che li esprima, più è facile che dica di sì.",
+    "pratica": "Elenca cinque ostacoli che i tuoi clienti incontrano e scrivi una soluzione per ciascuno."
+   },
+   {
+    "tema": "rischio",
+    "titolo": "La garanzia",
+    "storia": "Il cliente teme di pagare e non ottenere nulla. Hormozi usa garanzie forti: soldi restituiti se non arrivi al risultato facendo la tua parte. Ha notato che le vendite aumentano più delle richieste di rimborso.",
+    "testo": "Togliere il rischio a chi compra rende la scelta più facile. Una garanzia ben scritta mostra fiducia nel proprio lavoro.",
+    "pratica": "Pensa a quale paura blocca i tuoi clienti e a quale impegno potresti prendere per toglierla."
+   },
+   {
+    "tema": "urgenza",
+    "titolo": "Scarsità e urgenza",
+    "storia": "Un corso con posti limitati o un'offerta che scade venerdì spingono a decidere. Hormozi insiste che devono essere vere: se i posti sono davvero pochi o il prezzo sale davvero, la gente lo capisce e si fida.",
+    "testo": "Le persone rimandano le decisioni finché non c'è un motivo per farle adesso. Limiti reali di posti o di tempo aiutano a scegliere.",
+    "pratica": "Se la tua offerta ha un limite reale, dillo chiaramente con una data."
+   },
+   {
+    "tema": "marketing",
+    "titolo": "Il nome dell'offerta",
+    "storia": "Lo stesso programma per dimagrire si vende meglio come «Sfida 6 settimane per gli sposi di giugno» che come «Programma di allenamento». Hormozi consiglia nomi che dicono per chi è, quale risultato, in quanto tempo.",
+    "testo": "Un nome preciso fa capire subito al cliente giusto che l'offerta parla a lui. I nomi generici si perdono tra gli altri.",
+    "pratica": "Riscrivi il nome di un tuo servizio indicando per chi è e quale risultato porta."
+   }
+  ]
+ },
+ {
+  "idLibreria": 109,
+  "categoria": "Business",
+  "libro": "Rework",
+  "autore": "Jason Fried, David Heinemeier Hansson",
+  "schede": [
+   {
+    "tema": "lavoro",
+    "titolo": "Pianificare è indovinare",
+    "storia": "Fried e Hansson scrivono che i piani a lungo termine sono previsioni travestite da certezze. Nessuno sa come sarà il mercato fra cinque anni. Loro decidono cosa fare nelle prossime settimane e lo fanno, guardando cosa succede.",
+    "testo": "I piani lunghi creano l'illusione del controllo e rendono difficile cambiare strada. Meglio decisioni brevi prese con le informazioni di oggi.",
+    "pratica": "Sostituisci un piano lungo con l'elenco delle cose da fare nelle prossime due settimane."
+   },
+   {
+    "tema": "riunioni",
+    "titolo": "Le riunioni sono tossiche",
+    "storia": "Una riunione di un'ora con dieci persone costa dieci ore di lavoro. Spesso parla di argomenti vaghi e finisce con un'altra riunione. Gli autori propongono regole semplici: un timer, poche persone, un problema preciso, una decisione alla fine.",
+    "testo": "Le riunioni interrompono il lavoro e costano molto più di quanto sembra. Se servono, devono essere brevi e chiuse con una decisione.",
+    "pratica": "Prima di convocare una riunione, calcola quante ore di lavoro costa in totale."
+   },
+   {
+    "tema": "prodotto",
+    "titolo": "Gratta il tuo prurito",
+    "storia": "Basecamp nacque perché i fondatori avevano bisogno di gestire i progetti con i clienti della loro agenzia e non trovavano nulla di semplice. Costruirono lo strumento per sé. Così sapevano subito se funzionava, perché erano i primi utenti.",
+    "testo": "Risolvere un problema che hai tu ti dà un vantaggio: capisci cosa serve e lo verifichi ogni giorno. Molti buoni prodotti nascono così.",
+    "pratica": "Pensa a un fastidio che ti capita ogni settimana e a come risolverlo."
+   },
+   {
+    "tema": "prodotto",
+    "titolo": "Metà prodotto, non un prodotto fatto a metà",
+    "storia": "Con poco tempo e pochi soldi la tentazione è fare tutto un po' male. Fried e Hansson consigliano di tagliare: fare la metà delle funzioni, ma bene. Si toglie tutto ciò che non è essenziale e si cura il resto.",
+    "testo": "Un prodotto con poche funzioni curate vale più di uno pieno di funzioni fatte male. Tagliare è parte del lavoro.",
+    "pratica": "Nel tuo progetto attuale scegli cosa togliere per finire bene il resto."
+   },
+   {
+    "tema": "lancio",
+    "titolo": "Lancia adesso",
+    "storia": "Molti aspettano che tutto sia perfetto prima di uscire. Gli autori consigliano di lanciare appena il nucleo funziona, perché solo il contatto con le persone dice cosa migliorare. Una cosa ferma in un cassetto non insegna nulla.",
+    "testo": "Il momento giusto per lanciare arriva prima di quanto si pensa. I dettagli si sistemano dopo, con le reazioni vere.",
+    "pratica": "Scegli una cosa che stai perfezionando da troppo tempo e pubblicala questa settimana."
+   },
+   {
+    "tema": "tempo",
+    "titolo": "Le interruzioni",
+    "storia": "Un programmatore impiega molto tempo a concentrarsi su un problema. Una notifica, una domanda veloce o una telefonata lo riportano all'inizio. Nella loro azienda gli autori proteggono lunghi periodi senza disturbo e preferiscono messaggi a cui rispondere quando si può.",
+    "testo": "Il lavoro difficile richiede ore senza interruzioni. Ogni distrazione costa più del tempo che dura.",
+    "pratica": "Blocca due ore oggi senza notifiche né telefono per il lavoro più importante."
+   },
+   {
+    "tema": "ritmo",
+    "titolo": "Contro lo stakanovismo",
+    "storia": "In molti uffici chi resta fino a tardi viene considerato un eroe. Fried e Hansson pensano il contrario: chi lavora troppo è stanco, sbaglia di più e crea problemi che poi qualcuno deve risolvere. Nella loro azienda le giornate normali sono di otto ore.",
+    "testo": "Le ore lunghe non sono un segno di impegno. Si lavora meglio riposati, con poche priorità chiare.",
+    "pratica": "Fissa un orario di fine lavoro per domani e rispettalo."
+   }
+  ]
+ },
+ {
+  "idLibreria": 110,
+  "categoria": "Business",
+  "libro": "The Personal MBA",
+  "autore": "Josh Kaufman",
+  "schede": [
+   {
+    "tema": "business",
+    "titolo": "Le cinque parti di un'impresa",
+    "storia": "Kaufman lesse centinaia di libri di economia invece di iscriversi a un master costoso. Ne trasse una sintesi: ogni impresa crea qualcosa di valore, lo fa conoscere, lo vende, lo consegna e incassa abbastanza da continuare. Se una delle cinque parti manca, l'impresa non sta in piedi.",
+    "testo": "Ogni attività si può leggere attraverso cinque funzioni: creare valore, marketing, vendita, consegna e finanza. Capire quale è la più debole indica dove lavorare.",
+    "pratica": "Valuta da 1 a 5 ciascuna delle cinque parti nel tuo lavoro e scegli la più bassa."
+   },
+   {
+    "tema": "mercato",
+    "titolo": "La legge del mercato",
+    "storia": "Un'idea può essere brillante, ma se nessuno vuole quello che offri l'attività non parte. Kaufman la chiama legge ferrea del mercato: prima si verifica che esista un numero sufficiente di persone disposte a pagare.",
+    "testo": "Nessuna abilità salva un'offerta che nessuno desidera. Verificare la domanda viene prima di tutto il resto.",
+    "pratica": "Trova tre persone disposte a pagare per la tua idea prima di investirci altro tempo."
+   },
+   {
+    "tema": "valore",
+    "titolo": "Le forme di valore",
+    "storia": "Si può offrire un prodotto, un servizio, un abbonamento, una rivendita, un noleggio, un'intermediazione. Kaufman elenca le forme in cui un'impresa può creare valore e mostra che la stessa competenza può essere venduta in modi molto diversi.",
+    "testo": "Cambiare la forma dell'offerta, ad esempio da servizio una tantum ad abbonamento, può cambiare tutta l'economia di un'attività.",
+    "pratica": "Pensa a come la tua competenza potrebbe diventare un'offerta ricorrente."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "Ridurre il rischio",
+    "storia": "Chi compra ha paura di sbagliare. Kaufman elenca modi per ridurre quella paura: garanzie, periodi di prova, testimonianze, campioni gratuiti. Più è alto il prezzo, più conta togliere rischi a chi deve decidere.",
+    "testo": "La vendita si sblocca quando il cliente si sente al sicuro. Spesso conta più eliminare un dubbio che spiegare un vantaggio in più.",
+    "pratica": "Chiedi a un cliente recente quale dubbio aveva prima di comprare da te."
+   },
+   {
+    "tema": "prezzo",
+    "titolo": "Quattro modi di dare un prezzo",
+    "storia": "Kaufman descrive quattro modi di stimare quanto vale un'offerta: quanto costerebbe al cliente sostituirla, quanto costano cose simili sul mercato, quanto rendono i guadagni futuri che produce, e quanto vale per il cliente il risultato. L'ultimo di solito permette i prezzi più alti.",
+    "testo": "Il prezzo giusto dipende da quanto vale il risultato per il cliente, più che da quanto costa a te. Saperlo calcolare cambia i margini.",
+    "pratica": "Stima quanto vale in euro per il tuo cliente il risultato che gli porti."
+   },
+   {
+    "tema": "tempo",
+    "titolo": "La legge di Parkinson",
+    "storia": "Un compito da fare in una settimana dura una settimana. Lo stesso compito con una scadenza di due giorni viene fatto in due giorni. Kaufman cita la legge di Parkinson: il lavoro si espande fino a occupare il tempo disponibile.",
+    "testo": "Le scadenze brevi e realistiche aiutano a lavorare meglio. Il tempo in più spesso si riempie di ritocchi inutili.",
+    "pratica": "Dimezza la scadenza di un compito non urgente e vedi cosa succede."
+   },
+   {
+    "tema": "sistemi",
+    "titolo": "Ridurre i passaggi",
+    "storia": "Ogni passaggio in più in un processo è una possibilità di errore e un ritardo. Kaufman consiglia di guardare il percorso dall'ordine alla consegna e togliere i passaggi che non aggiungono valore per il cliente.",
+    "testo": "I processi semplici sono più veloci e sbagliano meno. Spesso migliorare significa togliere un passaggio.",
+    "pratica": "Disegna il percorso di un tuo servizio dall'inizio alla fine e cancella un passaggio inutile."
+   }
+  ]
+ }
+]

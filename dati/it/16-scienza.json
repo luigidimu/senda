@@ -1,0 +1,572 @@
+[
+ {
+  "idLibreria": 151,
+  "categoria": "Scienza",
+  "libro": "Breve storia di (quasi) tutto",
+  "autore": "Bill Bryson",
+  "schede": [
+   {
+    "tema": "curiosità",
+    "titolo": "Come fanno a saperlo?",
+    "storia": "Da bambino Bill Bryson guardava in un libro di scuola un disegno della Terra tagliata a metà, con il nucleo e gli strati. Si chiedeva come facessero gli scienziati a saperlo, visto che nessuno ci era mai stato. Il libro non lo spiegava. Da adulto decise di scoprirlo.",
+    "testo": "La scienza diventa interessante quando si racconta come si è arrivati a sapere le cose. Le domande dei bambini sono spesso le migliori.",
+    "pratica": "Scegli una cosa che dai per scontata, come l'età della Terra, e cerca come è stata scoperta."
+   },
+   {
+    "tema": "età",
+    "titolo": "Il piombo di Clair Patterson",
+    "storia": "Negli anni Quaranta il chimico Clair Patterson cercava di misurare l'età della Terra contando il piombo nelle rocce più antiche. I suoi campioni erano sempre contaminati: il piombo era ovunque, anche nell'aria. Nel 1953 arrivò alla stima di 4,55 miliardi di anni. Poi passò anni a combattere la benzina con il piombo.",
+    "testo": "Una ricerca può portare a scoperte inattese e a battaglie per la salute pubblica. Patterson contribuì a eliminare il piombo dalla benzina.",
+    "pratica": "Pensa a un problema che hai incontrato per caso nel tuo lavoro e che meriterebbe attenzione."
+   },
+   {
+    "tema": "misure",
+    "titolo": "Pesare la Terra",
+    "storia": "Alla fine del Settecento Henry Cavendish, uno scienziato timidissimo, misurò la forza di gravità tra sfere di piombo con uno strumento progettato da John Michell. Chiuso in una stanza, osservava i movimenti con un cannocchiale da fuori. Da quei dati si ricavò la massa della Terra.",
+    "testo": "Con strumenti semplici e grande pazienza si possono misurare cose enormi. La precisione conta più della grandezza dell'apparato.",
+    "pratica": "Prova a stimare una quantità grande, come i litri d'acqua che usi in un anno, partendo da piccoli dati."
+   },
+   {
+    "tema": "fossili",
+    "titolo": "Mary Anning",
+    "storia": "Nei primi anni dell'Ottocento Mary Anning, figlia di un falegname povero, cercava fossili sulle scogliere di Lyme Regis, in Inghilterra. Trovò scheletri di ittiosauri e plesiosauri che cambiarono le idee sugli animali estinti. Gli scienziati dell'epoca, tutti uomini, spesso non citavano il suo nome.",
+    "testo": "Molti contributi alla scienza sono venuti da persone escluse dalle istituzioni. Il merito non sempre viene riconosciuto.",
+    "pratica": "Cerca la storia di una scienziata del passato poco conosciuta."
+   },
+   {
+    "tema": "errori",
+    "titolo": "Thomas Midgley",
+    "storia": "L'ingegnere americano Thomas Midgley inventò due cose: la benzina al piombo e i clorofluorocarburi usati nei frigoriferi. La prima avvelenò l'aria, i secondi danneggiarono lo strato di ozono. Bryson lo descrive come un uomo che ebbe un istinto quasi perfetto per le invenzioni dannose.",
+    "testo": "Le invenzioni utili possono avere effetti gravi che si scoprono solo dopo decenni. Conviene chiedersi cosa potrebbe andare storto.",
+    "pratica": "Prima di adottare una soluzione nuova nel tuo lavoro, chiediti quali effetti collaterali potrebbe avere."
+   },
+   {
+    "tema": "vita",
+    "titolo": "Gli abitanti invisibili",
+    "storia": "Bryson racconta che nel nostro corpo vivono miliardi di batteri, e che sulla pelle, nei letti e nell'aria ne siamo circondati. La maggior parte non è pericolosa, anzi ci aiuta. La vita sulla Terra è stata per quasi tutto il tempo una vita di microbi.",
+    "testo": "I microbi sono i veri dominatori del pianeta. Senza di loro la vita come la conosciamo non esisterebbe.",
+    "pratica": "La prossima volta che usi il disinfettante, chiediti se serve davvero o basta il sapone."
+   },
+   {
+    "tema": "fortuna",
+    "titolo": "La catena degli antenati",
+    "storia": "Per esserci tu, scrive Bryson, ogni tuo antenato ha dovuto sopravvivere abbastanza a lungo da avere figli, per miliardi di anni, attraverso glaciazioni, epidemie e predatori. Basta un anello mancante e non saresti qui.",
+    "testo": "La nostra esistenza è il risultato di una catena di eventi improbabili. Pensarci dà valore al semplice fatto di essere vivi.",
+    "pratica": "Prenditi un minuto per pensare a tutto ciò che è dovuto succedere perché tu esistessi."
+   }
+  ]
+ },
+ {
+  "idLibreria": 152,
+  "categoria": "Scienza",
+  "libro": "Sette brevi lezioni di fisica",
+  "autore": "Carlo Rovelli",
+  "schede": [
+   {
+    "tema": "relatività",
+    "titolo": "Un anno a Pavia",
+    "storia": "Carlo Rovelli racconta che da ragazzo Albert Einstein passò un anno in Italia, a Pavia, dove la famiglia si era trasferita. Aveva lasciato il liceo in Germania e passava il tempo a leggere e vagare. Pochi anni dopo pubblicò le idee che avrebbero cambiato la fisica.",
+    "testo": "Anche il tempo libero, senza un programma preciso, può preparare le grandi idee. La mente lavora anche quando sembra ferma.",
+    "pratica": "Concediti mezza giornata senza obiettivi, solo per leggere e pensare."
+   },
+   {
+    "tema": "relatività",
+    "titolo": "Lo spazio che si curva",
+    "storia": "Per Newton lo spazio era un contenitore vuoto. Einstein capì che lo spazio e il tempo si piegano in presenza di massa, come un telo elastico sotto una palla pesante. La Terra gira intorno al Sole perché segue la curvatura dello spazio intorno a lui.",
+    "testo": "La gravità non è una forza misteriosa a distanza: è la forma dello spazio. Una delle teorie più belle della fisica.",
+    "pratica": "Cerca un'immagine della curvatura dello spazio tempo e prova a spiegarla a qualcuno."
+   },
+   {
+    "tema": "quanti",
+    "titolo": "Heisenberg a Helgoland",
+    "storia": "Nel 1925 il giovane Werner Heisenberg, tormentato da una forte allergia, si ritirò sull'isola di Helgoland, nel Mare del Nord. Lì ebbe l'intuizione decisiva: le particelle non hanno una posizione precisa finché non interagiscono con qualcosa. Nacque la meccanica quantistica.",
+    "testo": "Il mondo dei quanti è fatto di eventi e interazioni, non di oggetti con proprietà fisse. È lontano dalla nostra intuizione.",
+    "pratica": "Leggi una spiegazione semplice del principio di indeterminazione e prova a riassumerla."
+   },
+   {
+    "tema": "universo",
+    "titolo": "L'architettura del cosmo",
+    "storia": "In pochi secoli l'idea dell'universo è cambiata molte volte: la Terra piatta, poi una sfera al centro, poi il Sole al centro, poi una galassia tra miliardi. Rovelli racconta questa storia come un continuo allargamento dello sguardo.",
+    "testo": "Ogni grande scoperta ha ridotto il nostro posto al centro dell'universo e allargato ciò che sappiamo. La conoscenza cresce allargando la prospettiva.",
+    "pratica": "In una notte serena, cerca la Via Lattea e pensa a quante stelle contiene."
+   },
+   {
+    "tema": "particelle",
+    "titolo": "Le particelle",
+    "storia": "Tutto ciò che vediamo è fatto di poche particelle elementari: quark, elettroni, fotoni e poche altre. Rovelli ammette che il modello standard che le descrive non è elegante, ma funziona benissimo e ha previsto con precisione molte scoperte.",
+    "testo": "Il mondo, sotto le apparenze, è fatto di pochi ingredienti. Una teoria imperfetta può essere molto utile.",
+    "pratica": "Pensa a uno strumento imperfetto che usi ogni giorno e che funziona bene lo stesso."
+   },
+   {
+    "tema": "tempo",
+    "titolo": "Il calore e il tempo",
+    "storia": "Rovelli spiega che la differenza tra passato e futuro è legata al calore: il calore passa sempre dai corpi caldi a quelli freddi, mai il contrario. Una tazza di caffè si raffredda, ma non si riscalda da sola. Il tempo che scorre in una direzione nasce da qui.",
+    "testo": "La direzione del tempo è collegata al disordine che cresce. Alcune delle domande più semplici sono ancora aperte.",
+    "pratica": "Osserva il caffè che si raffredda e pensa che stai guardando il tempo che passa."
+   },
+   {
+    "tema": "noi",
+    "titolo": "Noi siamo natura",
+    "storia": "Nell'ultima lezione Rovelli si chiede che posto abbiamo noi in questo universo. Risponde che non siamo osservatori esterni: siamo fatti degli stessi atomi delle stelle e degli alberi. La nostra curiosità è parte della natura che studiamo.",
+    "testo": "Gli esseri umani sono parte del mondo che cercano di capire. La conoscenza è un modo in cui la natura guarda sé stessa.",
+    "pratica": "Fai una passeggiata in un parco e osserva le cose come parte dello stesso mondo di cui sei fatto."
+   }
+  ]
+ },
+ {
+  "idLibreria": 153,
+  "categoria": "Scienza",
+  "libro": "Il gene egoista",
+  "autore": "Richard Dawkins",
+  "schede": [
+   {
+    "tema": "geni",
+    "titolo": "Macchine di sopravvivenza",
+    "storia": "Dawkins propone di guardare l'evoluzione dal punto di vista dei geni. I geni si copiano da una generazione all'altra, i corpi muoiono. In questa prospettiva un animale è una macchina costruita dai geni per sopravvivere e replicarsi.",
+    "testo": "L'evoluzione si capisce meglio pensando ai geni che si replicano. I corpi sono veicoli temporanei.",
+    "pratica": "Pensa a un comportamento umano comune e chiediti in che modo avrebbe aiutato i geni a diffondersi."
+   },
+   {
+    "tema": "parentela",
+    "titolo": "Due fratelli o otto cugini",
+    "storia": "Al biologo J.B.S. Haldane è attribuita una battuta: darei la vita per due fratelli o per otto cugini. Un fratello condivide in media metà dei geni, un cugino un ottavo. Dawkins usa questo calcolo per spiegare perché gli animali aiutano i parenti.",
+    "testo": "L'altruismo verso i parenti ha senso dal punto di vista dei geni. Aiutare chi ci somiglia aiuta copie dei nostri geni.",
+    "pratica": "Pensa ai gesti di aiuto che fai in famiglia e a quelli che fai con estranei."
+   },
+   {
+    "tema": "api",
+    "titolo": "Le api operaie",
+    "storia": "Le api operaie non hanno figli e lavorano tutta la vita per l'alveare e la regina. A prima vista sembra il contrario dell'egoismo. Dawkins mostra che, per il modo in cui si riproducono, le operaie sono molto imparentate tra loro, e aiutare la regina diffonde i loro geni.",
+    "testo": "Comportamenti che sembrano sacrifici possono avere una logica genetica. Il gene egoista può produrre individui altruisti.",
+    "pratica": "Osserva un esempio di cooperazione in natura e cerca come si spiega."
+   },
+   {
+    "tema": "cooperazione",
+    "titolo": "Il torneo di Axelrod",
+    "storia": "Il politologo Robert Axelrod organizzò un torneo tra programmi al computer che giocavano al dilemma del prigioniero. Vinse la strategia più semplice: collabora alla prima mossa, poi fai ciò che ha fatto l'altro. Dawkins dedica a questo risultato un capitolo intitolato I buoni arrivano primi.",
+    "testo": "Nelle relazioni che si ripetono, collaborare e rispondere con equità conviene. La gentilezza può essere una strategia vincente.",
+    "pratica": "Con un collega difficile, comincia collaborando e poi rispondi in base a come si comporta."
+   },
+   {
+    "tema": "meme",
+    "titolo": "I meme",
+    "storia": "Nel 1976, in questo libro, Dawkins inventò la parola meme. Indicava un'unità di cultura che passa da una mente all'altra: una melodia, una frase, una moda. Come i geni, i meme si copiano, cambiano e competono per diffondersi.",
+    "testo": "Anche le idee seguono una forma di evoluzione. Si diffondono quelle che si copiano meglio, non sempre quelle più vere.",
+    "pratica": "Pensa a una frase o un'idea che hai ripetuto di recente e chiediti da dove l'hai presa."
+   },
+   {
+    "tema": "strategie",
+    "titolo": "Falchi e colombe",
+    "storia": "Dawkins racconta un modello del biologo John Maynard Smith: in una popolazione ci sono falchi, che combattono sempre, e colombe, che si ritirano. Se ci sono troppi falchi, conviene essere colomba, e viceversa. Si arriva a un equilibrio stabile.",
+    "testo": "In natura le strategie si bilanciano a vicenda. Ciò che conviene dipende da cosa fanno gli altri.",
+    "pratica": "Nel tuo ambiente di lavoro, chiediti se conviene di più essere aggressivi o pacifici e perché."
+   },
+   {
+    "tema": "inganno",
+    "titolo": "Il cuculo",
+    "storia": "Il cuculo depone le uova nel nido di altri uccelli. Il pulcino, appena nato, butta fuori dal nido le uova dei genitori adottivi. Poi apre il becco così grande e rosso che i genitori non resistono e lo nutrono anche quando è più grosso di loro.",
+    "testo": "In natura esistono strategie di sfruttamento molto efficaci. I segnali più forti possono ingannare istinti antichi.",
+    "pratica": "Pensa a un segnale che ti spinge a comprare o reagire d'istinto e chiediti se ti sta ingannando."
+   }
+  ]
+ },
+ {
+  "idLibreria": 154,
+  "categoria": "Scienza",
+  "libro": "Algoritmi per vivere",
+  "autore": "Brian Christian, Tom Griffiths",
+  "schede": [
+   {
+    "tema": "scelte",
+    "titolo": "La regola del 37 per cento",
+    "storia": "Cerchi casa in una città dove gli appartamenti vanno via in fretta: devi decidere subito se prendere quello che vedi o continuare a cercare. La matematica dà una risposta: guarda il primo 37 per cento delle opzioni senza scegliere, poi prendi la prima che è migliore di tutte quelle viste.",
+    "testo": "Per molte scelte in sequenza esiste un punto ottimale in cui smettere di cercare. Guardare troppo poco o troppo a lungo porta a scelte peggiori.",
+    "pratica": "Se devi scegliere tra opzioni in sequenza, fissa in anticipo quante guardarne solo per farti un'idea."
+   },
+   {
+    "tema": "esplorare",
+    "titolo": "Esplorare o sfruttare",
+    "storia": "Al ristorante scegli il piatto che ami o provi qualcosa di nuovo? Gli autori spiegano che dipende da quanto tempo hai davanti. Se sei appena arrivato in una città conviene esplorare, se parti domani conviene tornare nel posto preferito.",
+    "testo": "Esplorare conviene quando si ha tempo per godere delle scoperte. Più il tempo è breve, più conviene ciò che si conosce già.",
+    "pratica": "Se sei all'inizio di una nuova esperienza, prova una cosa nuova ogni settimana."
+   },
+   {
+    "tema": "età",
+    "titolo": "Gli anziani e gli amici",
+    "storia": "La psicologa Laura Carstensen ha osservato che con l'età le persone riducono la cerchia di amici e passano più tempo con pochi intimi. Non è tristezza: secondo gli autori è una scelta razionale, perché con meno tempo davanti conviene sfruttare le relazioni migliori.",
+    "testo": "Il cambiamento delle preferenze con l'età segue una logica. Con il tempo limitato si scelgono le relazioni più preziose.",
+    "pratica": "Dedica più tempo questa settimana alle due o tre persone che contano di più per te."
+   },
+   {
+    "tema": "memoria",
+    "titolo": "La pila sulla scrivania",
+    "storia": "Una pila disordinata di fogli sulla scrivania sembra un caos. Gli autori spiegano che, se ogni volta rimetti in cima il foglio appena usato, la pila funziona come la memoria di un computer: le cose usate di recente sono le più facili da trovare.",
+    "testo": "Tenere vicino ciò che si è usato da poco è una strategia efficiente. Non sempre l'ordine perfetto è il migliore.",
+    "pratica": "Metti in cima o a portata di mano gli strumenti che hai usato di recente, invece di riordinare tutto."
+   },
+   {
+    "tema": "tempo",
+    "titolo": "Il bug su Marte",
+    "storia": "Nel 1997 il rover Pathfinder, appena atterrato su Marte, cominciò a riavviarsi da solo. Un compito poco importante teneva occupata una risorsa necessaria a uno importante, che restava bloccato. Gli ingegneri risolsero il problema da Terra, cambiando le regole di priorità.",
+    "testo": "Se un compito minore blocca quello principale, tutto si ferma. Le priorità vanno gestite anche nelle dipendenze tra i compiti.",
+    "pratica": "Cerca nella tua giornata un compito piccolo che sta bloccando qualcosa di più importante e chiudilo subito."
+   },
+   {
+    "tema": "previsioni",
+    "titolo": "Il muro di Berlino",
+    "storia": "Nel 1969 l'astrofisico Richard Gott visitò il muro di Berlino, costruito otto anni prima. Ragionò che probabilmente non lo stava vedendo né all'inizio né alla fine della sua vita. Stimò che sarebbe durato ancora tra poco meno di tre e ventiquattro anni. Il muro cadde vent'anni dopo.",
+    "testo": "Anche con pochissime informazioni si può fare una stima ragionevole. Il tempo già passato dà un'idea di quanto potrebbe durare ancora.",
+    "pratica": "Usa quanto dura da oggi un'abitudine o un'azienda per stimare quanto potrebbe durare ancora."
+   },
+   {
+    "tema": "pensiero",
+    "titolo": "Pensare troppo",
+    "storia": "Un modello che tiene conto di troppi dettagli si adatta perfettamente al passato e sbaglia il futuro. Gli autori lo chiamano sovradattamento. Succede anche alle persone: chi analizza ogni piccolo segnale prende decisioni peggiori di chi guarda pochi fattori importanti.",
+    "testo": "Più informazioni non sempre portano a decisioni migliori. Con molta incertezza conviene usare regole semplici.",
+    "pratica": "Per la tua prossima decisione elenca solo i tre fattori che contano davvero."
+   }
+  ]
+ },
+ {
+  "idLibreria": 155,
+  "categoria": "Scienza",
+  "libro": "L'inizio dell'infinito",
+  "autore": "David Deutsch",
+  "schede": [
+   {
+    "tema": "spiegazioni",
+    "titolo": "Le stagioni di Persefone",
+    "storia": "Gli antichi greci spiegavano l'inverno con il mito di Persefone, che ogni anno deve tornare negli inferi e lascia la madre Demetra in lutto. Il mito si potrebbe cambiare a piacere senza perdere nulla. La spiegazione moderna, l'inclinazione dell'asse terrestre, invece non si può modificare senza renderla falsa.",
+    "testo": "Una buona spiegazione è difficile da modificare: ogni dettaglio ha una funzione. Le spiegazioni facili da cambiare spiegano poco.",
+    "pratica": "Davanti a una spiegazione, chiediti se potresti cambiarne i dettagli senza che smetta di funzionare."
+   },
+   {
+    "tema": "problemi",
+    "titolo": "I problemi si risolvono",
+    "storia": "Deutsch scrive due frasi che riassumono il libro: i problemi sono inevitabili, i problemi sono risolvibili. Ogni conoscenza nuova crea nuove domande, ma ogni problema che non viola le leggi della fisica può essere risolto con la conoscenza giusta.",
+    "testo": "Il progresso non elimina i problemi, li sostituisce con problemi migliori. La conoscenza è lo strumento per affrontarli.",
+    "pratica": "Scrivi un problema che hai e la conoscenza che ti manca per risolverlo."
+   },
+   {
+    "tema": "critica",
+    "titolo": "La tradizione della critica",
+    "storia": "Per millenni le società hanno cercato di conservare le loro idee proteggendole dalla critica. Deutsch indica l'Illuminismo come il momento in cui si è diffusa una tradizione diversa: mettere alla prova le idee e cambiarle quando si scoprono errori.",
+    "testo": "Il progresso nasce dove si accetta di criticare le idee. Le società che proteggono le tradizioni dalla critica restano ferme.",
+    "pratica": "Chiedi a qualcuno di criticare una tua idea e ascolta senza difenderla."
+   },
+   {
+    "tema": "ottimismo",
+    "titolo": "Ottimismo",
+    "storia": "Deutsch definisce l'ottimismo in modo preciso: tutti i mali sono causati da conoscenza insufficiente. Le malattie, la povertà e i disastri non sono inevitabili. Si possono affrontare imparando a capire come funzionano.",
+    "testo": "Molti problemi che sembrano destino sono questioni di conoscenza. L'ottimismo è credere che si possa imparare a risolverli.",
+    "pratica": "Davanti a un problema che sembra senza soluzione, chiediti cosa servirebbe sapere per risolverlo."
+   },
+   {
+    "tema": "società",
+    "titolo": "Atene e Sparta",
+    "storia": "Deutsch confronta Atene, che per un breve periodo coltivò la discussione, la filosofia e le arti, con Sparta, che preservava le stesse regole da generazioni. Atene produsse un'esplosione di idee, Sparta rimase uguale a sé stessa. Il periodo di Atene durò poco.",
+    "testo": "Le società che accettano il cambiamento creano conoscenza nuova. I momenti di apertura sono rari e fragili.",
+    "pratica": "Pensa a un ambiente in cui hai potuto proporre idee liberamente e a cosa lo rendeva possibile."
+   },
+   {
+    "tema": "ambiente",
+    "titolo": "La Terra non è un'astronave",
+    "storia": "Si dice spesso che la Terra è un'astronave che ci tiene in vita. Deutsch non è d'accordo: senza vestiti, case e agricoltura, la maggior parte dei luoghi della Terra ci ucciderebbe in fretta. È la conoscenza umana che rende il pianeta abitabile per noi.",
+    "testo": "Gli esseri umani sopravvivono grazie alla conoscenza che hanno accumulato. Il pianeta da solo non basterebbe.",
+    "pratica": "Pensa a quanti strumenti e conoscenze ti servono ogni giorno per vivere dove vivi."
+   },
+   {
+    "tema": "conoscenza",
+    "titolo": "La portata delle spiegazioni",
+    "storia": "La teoria della gravità di Newton nacque per spiegare il moto dei pianeti e delle mele. Si rivelò valida anche per comete, maree e satelliti mai immaginati. Deutsch chiama questa proprietà portata: le buone spiegazioni valgono ben oltre i problemi da cui nascono.",
+    "testo": "Una spiegazione profonda si applica a casi molto lontani dalla sua origine. È il segno della conoscenza vera.",
+    "pratica": "Prendi una regola che hai imparato nel tuo lavoro e prova ad applicarla a un campo diverso."
+   }
+  ]
+ },
+ {
+  "idLibreria": 156,
+  "categoria": "Scienza",
+  "libro": "Vita 3.0",
+  "autore": "Max Tegmark",
+  "schede": [
+   {
+    "tema": "futuro",
+    "titolo": "La squadra Omega",
+    "storia": "Il libro si apre con una storia immaginaria: un gruppo di ricercatori, il team Omega, costruisce in segreto un'intelligenza artificiale chiamata Prometheus. Prima la usa per fare soldi online, poi per produrre film e notizie, infine per influenzare la politica mondiale.",
+    "testo": "Un'intelligenza artificiale molto potente potrebbe dare un vantaggio enorme a chi la controlla. Conviene pensarci prima che accada.",
+    "pratica": "Immagina come cambierebbe il tuo lavoro se una macchina sapesse fare tutto quello che fai tu."
+   },
+   {
+    "tema": "vita",
+    "titolo": "Vita 1.0, 2.0 e 3.0",
+    "storia": "Tegmark divide la vita in tre fasi. La vita 1.0, come i batteri, non può cambiare né il corpo né il comportamento durante la sua esistenza. La vita 2.0, come noi, può imparare e cambiare il proprio software, cioè le idee. La vita 3.0 potrebbe riprogettare anche il proprio corpo.",
+    "testo": "L'intelligenza artificiale potrebbe essere la prima forma di vita capace di cambiare sia mente sia struttura. È un passaggio senza precedenti.",
+    "pratica": "Pensa a cosa hai imparato quest'anno che ha cambiato il tuo modo di agire."
+   },
+   {
+    "tema": "rischi",
+    "titolo": "Competenza, non cattiveria",
+    "storia": "Tegmark scrive che il rischio dell'intelligenza artificiale non è che diventi cattiva come nei film. È che diventi molto competente con obiettivi diversi dai nostri. Noi non odiamo le formiche, ma se dobbiamo costruire una diga non ci fermiamo per un formicaio.",
+    "testo": "Il pericolo è un obiettivo sbagliato perseguito con grande efficacia. Allineare gli obiettivi delle macchine ai nostri è il problema principale.",
+    "pratica": "Quando usi uno strumento automatico, controlla se l'obiettivo che gli dai è davvero quello che vuoi."
+   },
+   {
+    "tema": "obiettivi",
+    "titolo": "Re Mida",
+    "storia": "Re Mida chiese che tutto ciò che toccava diventasse oro. Lo ottenne, e morì di fame perché anche il cibo diventava oro. Tegmark usa questo mito per spiegare quanto sia difficile dire esattamente cosa vogliamo a una macchina che eseguirà alla lettera.",
+    "testo": "Una richiesta esaudita alla lettera può tradire ciò che volevamo davvero. Le istruzioni vanno pensate con cura.",
+    "pratica": "Quando delegi un compito a qualcuno, spiega anche lo scopo oltre all'istruzione."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Lavori per il futuro",
+    "storia": "Tegmark dà ai giovani un consiglio pratico: scegliere professioni che richiedono creatività, rapporti con le persone e capacità di muoversi in situazioni imprevedibili. Sono i compiti che le macchine faticano di più a imparare.",
+    "testo": "I lavori più resistenti all'automazione sono quelli che uniscono creatività e relazioni umane. Conviene investire in queste capacità.",
+    "pratica": "Scegli una competenza relazionale o creativa del tuo lavoro e allenala questo mese."
+   },
+   {
+    "tema": "dibattito",
+    "titolo": "La conferenza di Asilomar",
+    "storia": "Nel 2017 Tegmark, con il Future of Life Institute che aveva fondato, riunì ad Asilomar, in California, ricercatori e imprenditori dell'intelligenza artificiale. Ne uscirono 23 principi per uno sviluppo sicuro e benefico, firmati da migliaia di esperti.",
+    "testo": "Discutere i rischi di una tecnologia prima che arrivi è più efficace che inseguirli dopo. La sicurezza va costruita insieme.",
+    "pratica": "Leggi i principi di Asilomar e scegline uno che ti sembra importante."
+   },
+   {
+    "tema": "coscienza",
+    "titolo": "La coscienza",
+    "storia": "Tegmark si chiede se una macchina potrà mai provare qualcosa, se ci sarà qualcuno dentro. È una domanda che per lui riguarda anche il senso: un universo pieno di macchine intelligenti ma senza esperienze sarebbe, scrive, un universo vuoto.",
+    "testo": "L'intelligenza e la coscienza sono cose diverse. Capire la coscienza è importante per decidere che futuro vogliamo.",
+    "pratica": "Pensa a cosa rende speciale l'esperienza di vivere, oltre a ciò che sai fare."
+   }
+  ]
+ },
+ {
+  "idLibreria": 157,
+  "categoria": "Scienza",
+  "libro": "Co-Intelligence",
+  "autore": "Ethan Mollick",
+  "schede": [
+   {
+    "tema": "regole",
+    "titolo": "Invita l'intelligenza artificiale al tavolo",
+    "storia": "Ethan Mollick, professore alla Wharton, propone quattro regole. La prima è usare l'intelligenza artificiale in tutto ciò che si fa, almeno per provare, salvo dove non è etico o legale. Solo usandola si scopre dove aiuta e dove no.",
+    "testo": "Il modo migliore per capire l'intelligenza artificiale è usarla su compiti reali. Le opinioni astratte valgono poco.",
+    "pratica": "Scegli un compito ripetitivo di oggi e prova a farlo con l'aiuto di un assistente di intelligenza artificiale."
+   },
+   {
+    "tema": "frontiera",
+    "titolo": "La frontiera frastagliata",
+    "storia": "Mollick e altri ricercatori studiarono 758 consulenti di Boston Consulting Group. Con GPT-4 completarono più compiti, più in fretta e con qualità migliore. In un compito scelto apposta fuori dalle capacità della macchina, però, chi la usava sbagliò più spesso degli altri.",
+    "testo": "L'intelligenza artificiale è bravissima in alcuni compiti e scarsa in altri vicini, con un confine irregolare. Bisogna imparare dove passa.",
+    "pratica": "Annota i compiti in cui l'intelligenza artificiale ti ha aiutato e quelli in cui ha sbagliato."
+   },
+   {
+    "tema": "controllo",
+    "titolo": "L'essere umano nel circuito",
+    "storia": "La seconda regola di Mollick è restare l'essere umano nel circuito. L'intelligenza artificiale può inventare fatti con grande sicurezza. Chi la usa deve controllare, correggere e assumersi la responsabilità del risultato finale.",
+    "testo": "L'intelligenza artificiale va usata con giudizio umano. La responsabilità di ciò che si consegna resta di chi lo firma.",
+    "pratica": "Prima di usare un testo scritto con l'intelligenza artificiale, verifica ogni dato e ogni nome."
+   },
+   {
+    "tema": "ruoli",
+    "titolo": "Dagli un ruolo",
+    "storia": "La terza regola è trattare l'intelligenza artificiale come una persona, dicendole che tipo di persona deve essere. Chiedere «scrivi un'email» dà risultati generici. Chiedere «sei un consulente esperto che scrive a un cliente preoccupato» dà risposte più utili.",
+    "testo": "Dare contesto e ruolo migliora molto le risposte. L'intelligenza artificiale lavora meglio quando sa chi deve essere e per chi.",
+    "pratica": "Nella prossima richiesta a un assistente, specifica il ruolo, il destinatario e lo scopo."
+   },
+   {
+    "tema": "futuro",
+    "titolo": "La peggiore che userai",
+    "storia": "La quarta regola di Mollick: dai per scontato che quella che usi oggi sia la peggiore intelligenza artificiale che userai mai. I modelli migliorano rapidamente, e ciò che oggi non sanno fare potrebbero farlo tra pochi mesi.",
+    "testo": "Valutare l'intelligenza artificiale solo per ciò che sa fare oggi porta a sottovalutarla. Conviene prepararsi a capacità crescenti.",
+    "pratica": "Riprova ogni qualche mese un compito in cui l'intelligenza artificiale aveva fallito."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Centauri e cyborg",
+    "storia": "Mollick descrive due modi di lavorare con l'intelligenza artificiale. I centauri dividono i compiti: alcuni li fa la persona, altri la macchina. I cyborg intrecciano il lavoro di continuo, frase per frase, idea per idea. Entrambi possono funzionare.",
+    "testo": "Collaborare con l'intelligenza artificiale richiede di decidere come dividere il lavoro. Non esiste un solo modo giusto.",
+    "pratica": "Prova per una settimana a dividere un progetto in parti tue e parti affidate alla macchina."
+   },
+   {
+    "tema": "idee",
+    "titolo": "Generare idee",
+    "storia": "In uno studio citato da Mollick, le idee di nuovi prodotti generate da GPT-4 vennero valutate meglio, in media, di quelle degli studenti della Wharton. L'intelligenza artificiale è molto brava a produrre tante idee in poco tempo.",
+    "testo": "Per la fase creativa, l'intelligenza artificiale può dare molte opzioni da cui partire. Scegliere e sviluppare resta un lavoro umano.",
+    "pratica": "Chiedi a un assistente venti idee su un problema e scegli le due migliori da sviluppare tu."
+   }
+  ]
+ },
+ {
+  "idLibreria": 158,
+  "categoria": "Scienza",
+  "libro": "L'onda che verrà",
+  "autore": "Mustafa Suleyman, Michael Bhaskar",
+  "schede": [
+   {
+    "tema": "tecnologia",
+    "titolo": "La mossa 37",
+    "storia": "Nel 2016 AlphaGo, il programma di DeepMind, affrontò il campione Lee Sedol a Go. Nella seconda partita fece la mossa 37, che gli esperti giudicarono un errore. Era invece una mossa geniale che nessun umano avrebbe giocato. Mustafa Suleyman, cofondatore di DeepMind, ricorda quel momento.",
+    "testo": "L'intelligenza artificiale può trovare soluzioni che gli esseri umani non vedono. Il suo potere supera ciò che ci aspettiamo.",
+    "pratica": "Guarda una partita o una situazione da un punto di vista diverso da quello abituale."
+   },
+   {
+    "tema": "contenimento",
+    "titolo": "Il problema del contenimento",
+    "storia": "Suleyman racconta che quasi tutte le tecnologie potenti, dal fuoco alla stampa, si sono diffuse rapidamente in tutto il mondo, senza che nessuno riuscisse a fermarle. Il problema centrale del nostro tempo, scrive, è riuscire a contenere l'intelligenza artificiale e la biologia sintetica.",
+    "testo": "Le tecnologie potenti tendono a diffondersi ovunque. Controllarle richiede accordi, regole e strumenti nuovi.",
+    "pratica": "Pensa a una tecnologia recente che usi e a chi ne controlla davvero l'uso."
+   },
+   {
+    "tema": "storia",
+    "titolo": "La stampa",
+    "storia": "Dopo l'invenzione di Gutenberg, verso la metà del Quattrocento, la stampa si diffuse in pochi decenni in tutta Europa. In un secolo furono stampati milioni di libri. Nessun re o papa riuscì a fermarla. Suleyman la cita come esempio di ondata tecnologica.",
+    "testo": "Le grandi ondate tecnologiche cambiano la società più in fretta di quanto le istituzioni riescano a reagire.",
+    "pratica": "Pensa a come la stampa cambiò la vita delle persone e a cosa potrebbe cambiare oggi con l'intelligenza artificiale."
+   },
+   {
+    "tema": "biologia",
+    "titolo": "La biologia sintetica",
+    "storia": "Suleyman spiega che il costo per leggere e scrivere il DNA è crollato in pochi anni. Strumenti come CRISPR permettono di modificare i geni con una precisione impensabile prima. Le stesse tecniche che curano malattie potrebbero, in mani sbagliate, crearne di nuove.",
+    "testo": "La biologia sta diventando una tecnologia accessibile. Porta grandi speranze e rischi seri.",
+    "pratica": "Informati su una cura recente basata sulla modifica dei geni e su come funziona."
+   },
+   {
+    "tema": "paura",
+    "titolo": "L'avversione al pessimismo",
+    "storia": "Suleyman racconta che quando parlava dei rischi delle nuove tecnologie a riunioni di esperti, molti cambiavano argomento. Lo chiama avversione al pessimismo: la tendenza a ignorare scenari spiacevoli perché sono difficili da affrontare.",
+    "testo": "Evitare di pensare ai rischi non li fa sparire. Affrontarli presto aiuta a prepararsi.",
+    "pratica": "Scrivi il rischio peggiore legato al tuo lavoro e un'azione per ridurlo."
+   },
+   {
+    "tema": "strada",
+    "titolo": "Lo stretto sentiero",
+    "storia": "Suleyman descrive due pericoli opposti: se le nuove tecnologie restano senza controllo, rischiamo catastrofi; se lo stato le controlla in modo totale, rischiamo una sorveglianza oppressiva. Tra questi due estremi c'è un sentiero stretto da percorrere.",
+    "testo": "Il futuro della tecnologia richiede equilibrio tra libertà e controllo. Entrambi gli estremi sono pericolosi.",
+    "pratica": "In una discussione sulle tecnologie, chiedi quali rischi ci sono sia nel troppo controllo sia nel troppo poco."
+   },
+   {
+    "tema": "azione",
+    "titolo": "Dieci passi",
+    "storia": "Alla fine del libro Suleyman propone dieci passi per contenere le tecnologie: dalla ricerca sulla sicurezza ai controlli sui chip, dalla responsabilità delle aziende agli accordi internazionali. Nessuno basta da solo, ma insieme possono rallentare i rischi.",
+    "testo": "Contenere una tecnologia richiede molte misure insieme. Non esiste una soluzione unica.",
+    "pratica": "Scegli uno dei passi proposti e informati su chi oggi ci sta lavorando."
+   }
+  ]
+ },
+ {
+  "idLibreria": 159,
+  "categoria": "Scienza",
+  "libro": "Scala",
+  "autore": "Geoffrey West",
+  "schede": [
+   {
+    "tema": "scala",
+    "titolo": "Il topo e l'elefante",
+    "storia": "Un elefante pesa circa diecimila volte più di un topo, ma consuma solo circa mille volte più energia. Geoffrey West, fisico, spiega che negli animali il consumo di energia cresce meno della massa, seguendo una regola matematica precisa, la potenza tre quarti.",
+    "testo": "In natura le dimensioni cambiano le regole. Più un organismo è grande, più usa l'energia in modo efficiente.",
+    "pratica": "Pensa a un'attività che fai e chiediti cosa succederebbe se fosse dieci volte più grande."
+   },
+   {
+    "tema": "vita",
+    "titolo": "Un miliardo e mezzo di battiti",
+    "storia": "Un topo ha il cuore che batte velocissimo e vive due o tre anni. Un elefante ha il cuore lento e vive decenni. West nota che, nonostante le differenze, quasi tutti i mammiferi hanno nella vita un numero simile di battiti, circa un miliardo e mezzo.",
+    "testo": "Il ritmo della vita cambia con le dimensioni, ma alcune quantità restano sorprendentemente costanti. La natura segue schemi comuni.",
+    "pratica": "Misura i tuoi battiti a riposo e calcola quanti ne fai in un giorno."
+   },
+   {
+    "tema": "città",
+    "titolo": "Le città crescono meglio",
+    "storia": "West ha studiato centinaia di città. Quando una città raddoppia, servono meno del doppio di strade, tubi e cavi, circa l'85 per cento in più. Salari, brevetti e anche crimini, invece, crescono più del doppio, circa il 115 per cento.",
+    "testo": "Le città grandi sono più efficienti nelle infrastrutture e producono più idee per abitante. Ma amplificano anche i problemi.",
+    "pratica": "Pensa a cosa ti offre la tua città che un paese piccolo non potrebbe."
+   },
+   {
+    "tema": "rischi",
+    "titolo": "L'elefante e l'LSD",
+    "storia": "Nel 1962 alcuni ricercatori diedero dell'LSD a un elefante, Tusko, calcolando la dose in proporzione al peso a partire da quella usata per i gatti. L'elefante morì poco dopo. West racconta il caso per mostrare che non si può ingrandire tutto in modo lineare.",
+    "testo": "Ciò che funziona a piccola scala non funziona sempre a grande scala. Le proporzioni semplici ingannano.",
+    "pratica": "Prima di raddoppiare un progetto riuscito, chiediti cosa potrebbe non funzionare alla nuova scala."
+   },
+   {
+    "tema": "giganti",
+    "titolo": "Perché non esistono i giganti",
+    "storia": "Galileo si chiese perché non esistano giganti alti come torri. Il peso di un corpo cresce con il volume, mentre la forza delle ossa cresce con la superficie. Ingrandendo un uomo molte volte, le gambe si spezzerebbero sotto il suo peso.",
+    "testo": "Le dimensioni impongono limiti fisici. Ogni struttura ha una grandezza oltre la quale non regge.",
+    "pratica": "Pensa a un'organizzazione che conosci e chiediti se è diventata troppo grande per funzionare bene."
+   },
+   {
+    "tema": "aziende",
+    "titolo": "Le aziende muoiono, le città no",
+    "storia": "West nota che le aziende, come gli organismi, nascono, crescono, rallentano e muoiono. Poche durano più di qualche decennio. Le città invece sopravvivono a guerre, incendi e crisi. La differenza sta nella varietà: le città accolgono di tutto, le aziende si specializzano.",
+    "testo": "La diversità rende le città resistenti. Le organizzazioni che si chiudono su un solo prodotto invecchiano più in fretta.",
+    "pratica": "Chiediti se nel tuo lavoro stai coltivando una sola competenza o diverse."
+   },
+   {
+    "tema": "ritmo",
+    "titolo": "La vita accelera",
+    "storia": "Nelle grandi città la gente cammina più in fretta, parla più in fretta e cambia lavoro più spesso. West spiega che per sostenere la crescita le città devono innovare sempre più velocemente. È come correre su un tapis roulant che accelera.",
+    "testo": "La crescita urbana richiede innovazioni sempre più rapide. Questo ritmo porta benefici e stanchezza.",
+    "pratica": "Nota se nella tua vita il ritmo è aumentato e decidi dove rallentare."
+   }
+  ]
+ },
+ {
+  "idLibreria": 160,
+  "categoria": "Scienza",
+  "libro": "L'informazione",
+  "autore": "James Gleick",
+  "schede": [
+   {
+    "tema": "messaggi",
+    "titolo": "I tamburi parlanti",
+    "storia": "In alcune regioni dell'Africa i tamburi trasmettevano messaggi da villaggio a villaggio, imitando i toni della lingua. Per evitare confusioni, i suonatori aggiungevano frasi lunghe: per dire luna, suonavano qualcosa come la luna che guarda giù sulla terra. La ridondanza rendeva il messaggio chiaro.",
+    "testo": "Per comunicare in modo affidabile serve un po' di ripetizione. Le parole in più aiutano a evitare equivoci.",
+    "pratica": "Nelle istruzioni importanti, ripeti il punto chiave con parole diverse."
+   },
+   {
+    "tema": "informazione",
+    "titolo": "Claude Shannon",
+    "storia": "Nel 1948 Claude Shannon, ingegnere dei Bell Labs, pubblicò un articolo sulla teoria matematica della comunicazione. Introdusse il bit come unità di informazione e mostrò come trasmettere messaggi in modo affidabile anche su canali disturbati. Su quelle idee si basa il mondo digitale.",
+    "testo": "L'informazione si può misurare. Questa scoperta ha reso possibili telefoni, computer e internet.",
+    "pratica": "Chiediti quanta informazione utile contiene davvero l'ultimo messaggio lungo che hai scritto."
+   },
+   {
+    "tema": "telegrafo",
+    "titolo": "Il primo telegramma",
+    "storia": "Nel 1844 Samuel Morse inviò da Washington a Baltimora il primo messaggio telegrafico su una linea lunga, una frase della Bibbia: «What hath God wrought», cioè guarda cosa ha fatto Dio. In pochi anni i cavi attraversarono continenti e oceani. Le notizie che prima viaggiavano a cavallo arrivavano in pochi minuti.",
+    "testo": "Ogni nuova tecnologia di comunicazione ha accelerato il mondo. Il telegrafo fu il primo grande passo.",
+    "pratica": "Pensa a quanto tempo impiegava una notizia ad arrivare ai tuoi nonni e quanto ci mette oggi."
+   },
+   {
+    "tema": "calcolo",
+    "titolo": "Babbage e Lovelace",
+    "storia": "Nell'Ottocento Charles Babbage progettò macchine per fare calcoli, mai completate. Ada Lovelace, figlia del poeta Byron, scrisse note in cui immaginava che quelle macchine potessero manipolare simboli, comporre musica, andare oltre i numeri. Molti la considerano la prima programmatrice.",
+    "testo": "Alcune idee anticipano di un secolo la tecnologia che le realizzerà. La visione può arrivare prima degli strumenti.",
+    "pratica": "Scrivi un'idea che ti sembra impossibile oggi e che forse un giorno sarà normale."
+   },
+   {
+    "tema": "parole",
+    "titolo": "Il primo dizionario",
+    "storia": "Nel 1604 Robert Cawdrey pubblicò quello che è considerato il primo dizionario della lingua inglese, con circa 2.500 parole difficili. Prima nessuno pensava che servisse mettere in ordine le parole. Gleick racconta come i dizionari abbiano cambiato il modo di pensare la lingua.",
+    "testo": "Organizzare l'informazione la rende più utile. I dizionari hanno trasformato le parole in qualcosa da consultare.",
+    "pratica": "Cerca l'origine di una parola che usi ogni giorno."
+   },
+   {
+    "tema": "troppa",
+    "titolo": "Il diluvio di informazioni",
+    "storia": "Gleick nota che ogni nuova tecnologia, dalla stampa a internet, ha prodotto una sensazione di troppa informazione. Già nel Seicento alcuni studiosi si lamentavano di non riuscire a leggere tutti i libri pubblicati. Oggi il problema è trovare ciò che conta nel rumore.",
+    "testo": "L'abbondanza di informazioni rende più prezioso saper scegliere. Filtrare è diventato più importante che raccogliere.",
+    "pratica": "Elimina oggi una fonte di notizie o una newsletter che non leggi davvero."
+   },
+   {
+    "tema": "ordine",
+    "titolo": "Il diavoletto di Maxwell",
+    "storia": "Il fisico James Clerk Maxwell immaginò un diavoletto capace di separare le molecole veloci da quelle lente, creando ordine senza fatica. Più tardi si capì che anche il diavoletto, per farlo, ha bisogno di informazioni, e raccoglierle ha un costo.",
+    "testo": "Informazione e energia sono collegate. Mettere ordine richiede sempre uno sforzo e delle informazioni.",
+    "pratica": "Pensa a quanto ti costa, in tempo, tenere in ordine i tuoi file e chiediti se ne vale la pena."
+   }
+  ]
+ }
+]

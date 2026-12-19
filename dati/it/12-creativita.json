@@ -1,0 +1,572 @@
+[
+ {
+  "idLibreria": 111,
+  "categoria": "Creatività",
+  "libro": "La caffettiera del masochista",
+  "autore": "Donald A. Norman",
+  "schede": [
+   {
+    "tema": "design",
+    "titolo": "Le porte di Norman",
+    "storia": "Una porta di vetro con una maniglia uguale su entrambi i lati: si spinge o si tira? Molti sbagliano e si sentono stupidi. Norman spiega che la colpa è del progettista. Una porta ben fatta dice da sola come usarla, con una piastra dove spingere e una maniglia dove tirare.",
+    "testo": "Quando un oggetto ci confonde, quasi sempre il problema è il design. Un buon progetto rende ovvio l'uso giusto senza istruzioni.",
+    "pratica": "Guarda un oggetto o un modulo che crea dubbi a chi lo usa e chiediti cosa lo renderebbe ovvio."
+   },
+   {
+    "tema": "design",
+    "titolo": "Segnali",
+    "storia": "Un pulsante disegnato in rilievo invita a premerlo. Una scritta «Spingere» rimedia a una porta fatta male. Norman distingue le possibilità d'uso di un oggetto dai segnali che le rendono visibili: se il segnale manca, le persone non scoprono cosa possono fare.",
+    "testo": "Un oggetto deve mostrare cosa si può fare con lui. Le funzioni nascoste, per quanto utili, per chi lo usa non esistono.",
+    "pratica": "Controlla se nel tuo lavoro c'è una funzione utile che nessuno usa perché non si vede."
+   },
+   {
+    "tema": "design",
+    "titolo": "Il fornello sbagliato",
+    "storia": "Su molti piani cottura quattro fuochi disposti in quadrato sono comandati da quattro manopole in fila. Ogni volta bisogna leggere i simboli per capire quale manopola accende quale fuoco. Se le manopole fossero disposte come i fuochi, l'errore sparirebbe.",
+    "testo": "La corrispondenza tra comandi e risultati dovrebbe essere naturale. Quando la posizione dice già la funzione, non serve pensare.",
+    "pratica": "Nei tuoi documenti o strumenti, metti i comandi vicino a ciò che modificano."
+   },
+   {
+    "tema": "design",
+    "titolo": "Il termostato",
+    "storia": "Una stanza è fredda e qualcuno alza il termostato al massimo, convinto che scaldi più in fretta. In realtà il riscaldamento lavora sempre alla stessa velocità, si spegne solo più tardi. Norman usa questo esempio per mostrare come un modello mentale sbagliato porti a errori.",
+    "testo": "Le persone usano gli oggetti in base a come pensano che funzionino. Un buon design aiuta a farsi un'idea corretta.",
+    "pratica": "Quando spieghi un servizio a un cliente, chiedigli di raccontarti come pensa che funzioni."
+   },
+   {
+    "tema": "errori",
+    "titolo": "L'errore umano",
+    "storia": "Dopo incidenti gravi, come quello alla centrale di Three Mile Island nel 1979, le indagini spesso concludevano che gli operatori avevano sbagliato. Norman, chiamato a studiarlo, notò che i quadri di controllo erano fatti in modo da rendere quell'errore facile.",
+    "testo": "Dare la colpa a chi sbaglia non risolve il problema se il sistema invita all'errore. Bisogna progettare in modo che sbagliare sia difficile e correggere sia facile.",
+    "pratica": "Pensa a un errore che si ripete nel tuo lavoro e cambia il processo invece di richiamare chi lo fa."
+   },
+   {
+    "tema": "design",
+    "titolo": "Riscontri immediati",
+    "storia": "Premi il pulsante dell'ascensore e non si accende. Lo premi di nuovo, poi ancora. Senza una risposta visibile non sai se il comando è arrivato. Norman insiste sul riscontro: ogni azione deve dare subito un segnale che è stata ricevuta.",
+    "testo": "Le persone hanno bisogno di sapere che un'azione ha funzionato. Un riscontro immediato evita ripetizioni, ansia ed errori.",
+    "pratica": "Quando ricevi una richiesta importante, conferma subito di averla presa in carico."
+   },
+   {
+    "tema": "design",
+    "titolo": "I vincoli",
+    "storia": "Norman diede ad alcune persone i pezzi di una piccola moto Lego senza istruzioni. Quasi tutti la montarono giusta al primo tentativo. Forme, colori e posizioni lasciavano pochissime alternative: i vincoli guidavano le mani.",
+    "testo": "Limitare le scelte possibili aiuta a fare la cosa giusta. Un buon progetto usa forma e posizione per escludere gli errori.",
+    "pratica": "In un modulo o una procedura, togli le opzioni che portano solo a sbagliare."
+   }
+  ]
+ },
+ {
+  "idLibreria": 112,
+  "categoria": "Creatività",
+  "libro": "Ruba come un artista",
+  "autore": "Austin Kleon",
+  "schede": [
+   {
+    "tema": "creatività",
+    "titolo": "Niente è originale",
+    "storia": "Kleon parte da un'idea semplice: ogni nuova opera è un remix di quelle precedenti. I Beatles copiavano i dischi americani, gli scrittori imitano gli autori che amano. Ciò che conta è da chi rubi e cosa ne fai.",
+    "testo": "Liberarsi dal mito dell'originalità assoluta aiuta a cominciare. Si impara copiando bene e mescolando tante influenze diverse.",
+    "pratica": "Scegli tre persone che ammiri nel tuo campo e studia una cosa precisa di ciascuna."
+   },
+   {
+    "tema": "creatività",
+    "titolo": "L'albero genealogico",
+    "storia": "Kleon suggerisce di scegliere un pensatore che ami e studiare tutto di lui. Poi trovare le persone che lui amava, e quelle che amavano loro. Si costruisce così un albero genealogico di influenze di cui ci si sente parte.",
+    "testo": "Risalire alle fonti di chi ammiri ti dà radici e idee che altri non hanno. La propria voce nasce dentro una tradizione.",
+    "pratica": "Scopri da chi ha imparato il tuo autore preferito e leggi qualcosa di quella persona."
+   },
+   {
+    "tema": "creatività",
+    "titolo": "Scrivi il libro che vuoi leggere",
+    "storia": "Il consiglio di scrivere ciò che conosci spesso blocca. Kleon propone un'alternativa: fai il lavoro che vorresti vedere e che nessuno fa. Pensa al tuo eroe preferito e immagina cosa farebbe se fosse ancora vivo.",
+    "testo": "La spinta migliore viene dal desiderio di qualcosa che manca. Creare ciò che vorresti trovare rende il lavoro personale.",
+    "pratica": "Scrivi l'idea di un progetto che vorresti vedere esistere e che nessuno ha ancora fatto."
+   },
+   {
+    "tema": "metodo",
+    "titolo": "Usa le mani",
+    "storia": "Kleon tiene due scrivanie: una analogica, con carta, penne e forbici, e una digitale. Sulla prima le idee nascono, sulla seconda si rifiniscono. Il computer, scrive, è ottimo per modificare ma frena quando si cerca qualcosa di nuovo.",
+    "testo": "Lavorare con le mani, lontano dallo schermo, sblocca un modo di pensare più libero. Le idee spesso arrivano facendo, non guardando.",
+    "pratica": "Per la prossima idea parti da un foglio e una penna prima di aprire il computer."
+   },
+   {
+    "tema": "progetti",
+    "titolo": "I progetti secondari",
+    "storia": "Molte idee importanti nascono da progetti fatti per gioco, accanto al lavoro principale. Kleon consiglia di tenerne sempre qualcuno aperto: quando ti annoi del progetto principale, passi a un altro e il cervello continua a lavorare.",
+    "testo": "I progetti secondari danno libertà e spesso si rivelano i più fecondi. Anche la procrastinazione produttiva ha un valore.",
+    "pratica": "Tieni aperto un piccolo progetto personale da curare quando quello principale ti blocca."
+   },
+   {
+    "tema": "disciplina",
+    "titolo": "Sii noioso",
+    "storia": "Kleon cita un consiglio attribuito a Flaubert: sii ordinato e regolare nella vita, così potrai essere audace nel lavoro. Per lui la creatività richiede abitudini tranquille, poco debito, un lavoro che paghi le bollette e una routine quotidiana.",
+    "testo": "La vita creativa si regge su abitudini stabili. L'energia spesa nel caos della vita privata manca al lavoro.",
+    "pratica": "Fissa un orario fisso ogni giorno, anche breve, per il tuo lavoro creativo."
+   },
+   {
+    "tema": "limiti",
+    "titolo": "I limiti aiutano",
+    "storia": "Il dottor Seuss scrisse Il Gatto e il Cappello Matto usando solo 236 parole diverse, per una sfida con l'editore. Kleon cita esempi come questo per dire che i vincoli spingono a inventare. Avere tutto il tempo e le risorse del mondo spesso blocca.",
+    "testo": "Un limite chiaro di tempo, spazio o materiali obbliga a scelte creative. Togliere opzioni aiuta a cominciare.",
+    "pratica": "Dai a un tuo progetto un vincolo preciso, come una scadenza breve o un numero massimo di parole."
+   }
+  ]
+ },
+ {
+  "idLibreria": 113,
+  "categoria": "Creatività",
+  "libro": "L'atto creativo",
+  "autore": "Rick Rubin",
+  "schede": [
+   {
+    "tema": "attenzione",
+    "titolo": "Tutti sono creatori",
+    "storia": "Rick Rubin ha prodotto dischi per Johnny Cash, Beastie Boys, Red Hot Chili Peppers e Adele. Non sa suonare bene uno strumento e non conosce la tecnica del mixaggio. Il suo talento è accorgersi di cosa funziona e sapere cosa gli piace.",
+    "testo": "La creatività parte dall'attenzione e dal gusto, più che dalla tecnica. Chiunque presti attenzione al mondo può creare.",
+    "pratica": "Annota oggi tre cose che ti hanno colpito e chiediti perché."
+   },
+   {
+    "tema": "attenzione",
+    "titolo": "Accorgersi",
+    "storia": "Rubin suggerisce di camminare per la propria strada come se fosse la prima volta, guardando colori, suoni e forme. L'abitudine ci rende ciechi a quello che vediamo ogni giorno. Il lavoro dell'artista comincia dal notare.",
+    "testo": "Le idee arrivano a chi è attento. Allenare lo sguardo su ciò che si dà per scontato apre strade nuove.",
+    "pratica": "Fai un tragitto abituale senza telefono e prova a notare cinque dettagli nuovi."
+   },
+   {
+    "tema": "semi",
+    "titolo": "Raccogli i semi",
+    "storia": "Rubin chiama semi le idee piccole: una frase, un accordo, un'immagine. All'inizio non si sa quale crescerà. Consiglia di raccoglierne tanti senza giudicarli e di aspettare che alcuni chiedano attenzione.",
+    "testo": "Nella prima fase conviene raccogliere senza scegliere troppo presto. La selezione viene dopo, quando si vede cosa ha energia.",
+    "pratica": "Tieni una nota dove scrivi ogni idea senza giudicarla, e rileggila a fine settimana."
+   },
+   {
+    "tema": "sperimentare",
+    "titolo": "Sperimentare senza regole",
+    "storia": "In studio Rubin chiede spesso ai musicisti di provare l'opposto di ciò che farebbero: più piano, più lento, senza il ritornello. Molte versioni non funzionano, ma alcune aprono strade impensate. La fase di prova serve proprio a questo.",
+    "testo": "Durante la sperimentazione le regole vanno messe da parte. Si torna a valutare solo quando si ha qualcosa davanti.",
+    "pratica": "Rifai una cosa che fai sempre nello stesso modo provando il contrario."
+   },
+   {
+    "tema": "fine",
+    "titolo": "Finire l'opera",
+    "storia": "Molti artisti continuano a ritoccare un disco per anni. Rubin ricorda che un'opera finita, anche imperfetta, permette di passare alla successiva. Un lavoro che resta aperto blocca la crescita, perché tiene l'artista fermo su chi era quando l'ha iniziato.",
+    "testo": "Completare è una parte del processo creativo. Rilasciare il lavoro libera energia per il prossimo.",
+    "pratica": "Scegli un progetto quasi finito e stabilisci una data in cui lo consideri chiuso."
+   },
+   {
+    "tema": "ascolto",
+    "titolo": "Ascoltare davvero",
+    "storia": "Quando un gruppo gli fa ascoltare una canzone, Rubin chiude gli occhi e ascolta senza pensare alla risposta da dare. Cerca la reazione del corpo: un brivido, la voglia di muovere la testa. Dice che le reazioni immediate sono più sincere delle opinioni.",
+    "testo": "Ascoltare senza preparare la propria risposta permette di sentire cosa funziona davvero. Il giudizio arriva dopo.",
+    "pratica": "Nella prossima conversazione importante ascolta fino alla fine prima di pensare a cosa rispondere."
+   },
+   {
+    "tema": "opere",
+    "titolo": "Fare per sé",
+    "storia": "Rubin scrive che il pubblico arriva per ultimo. Un artista che crea pensando a cosa piacerà finisce per copiare ciò che è già piaciuto. Le opere che toccano molte persone nascono spesso da chi ha fatto ciò che piaceva a lui.",
+    "testo": "Creare per compiacere porta a lavori prevedibili. Seguire il proprio gusto è più rischioso, ma produce cose riconoscibili.",
+    "pratica": "Nel prossimo lavoro creativo fai una scelta perché piace a te, anche se non sai se piacerà agli altri."
+   }
+  ]
+ },
+ {
+  "idLibreria": 114,
+  "categoria": "Creatività",
+  "libro": "Creatività e azienda",
+  "autore": "Ed Catmull, Amy Wallace",
+  "schede": [
+   {
+    "tema": "critica",
+    "titolo": "I film all'inizio sono brutti",
+    "storia": "Catmull racconta che quasi tutti i film Pixar, nelle prime versioni, erano brutti: storie confuse, personaggi antipatici. Toy Story all'inizio aveva un Woody meschino che nessuno amava. Il lavoro sta nel trasformare quella prima versione in qualcosa di bello.",
+    "testo": "Le idee nuove nascono fragili e imperfette. Bisogna proteggerle mentre migliorano invece di giudicarle per la prima forma.",
+    "pratica": "Guarda la prima bozza di un tuo lavoro come un punto di partenza, non come un verdetto."
+   },
+   {
+    "tema": "critica",
+    "titolo": "Il Braintrust",
+    "storia": "Ogni pochi mesi il regista di un film Pixar mostra la versione in corso a un gruppo di registi e sceneggiatori. Il gruppo dice con franchezza cosa non funziona, ma non ha potere di decidere. Il regista ascolta e sceglie cosa cambiare.",
+    "testo": "Il feedback sincero funziona se chi critica non può imporre la soluzione. Così la discussione resta sul film e non sul potere.",
+    "pratica": "Mostra un lavoro in corso a persone di cui ti fidi e chiedi solo cosa non funziona."
+   },
+   {
+    "tema": "errori",
+    "titolo": "Toy Story 2 cancellato",
+    "storia": "Durante la lavorazione di Toy Story 2 un comando sbagliato cominciò a cancellare i file del film. Anche il backup non funzionava. Il film fu salvato perché una supervisora tecnica, in maternità, aveva una copia sul computer di casa. Catmull usa la storia per parlare di sistemi fragili.",
+    "testo": "Anche le organizzazioni migliori hanno punti deboli nascosti. Conviene chiedersi dove un singolo errore potrebbe distruggere tutto.",
+    "pratica": "Controlla oggi di avere una copia di sicurezza del tuo lavoro più importante."
+   },
+   {
+    "tema": "qualità",
+    "titolo": "Rifare Toy Story 2",
+    "storia": "Toy Story 2 era nato come film minore, per il mercato dei video. La versione in lavorazione non convinceva. A pochi mesi dall'uscita Pixar decise di rifare gran parte della storia. Fu durissimo, ma il film uscì al cinema e piacque.",
+    "testo": "A volte la qualità richiede di ricominciare anche quando il tempo stringe. Accettare un lavoro mediocre per comodità ha un prezzo nel lungo periodo.",
+    "pratica": "Chiediti se c'è un tuo lavoro che sai mediocre e che vale la pena rifare."
+   },
+   {
+    "tema": "paura",
+    "titolo": "Mostrare il lavoro incompiuto",
+    "storia": "Nelle riunioni quotidiane della Pixar gli animatori mostrano scene non finite davanti ai colleghi. All'inizio molti si vergognavano. Col tempo impararono che ricevere consigli presto evita di sbagliare a lungo da soli.",
+    "testo": "Mostrare il lavoro a metà fa paura, ma accorcia i tempi e migliora il risultato. Tenerlo nascosto fino alla fine rende gli errori più costosi.",
+    "pratica": "Fai vedere a un collega un lavoro che non hai finito e chiedi un parere."
+   },
+   {
+    "tema": "organizzazione",
+    "titolo": "Chiunque può fermare la linea",
+    "storia": "Catmull si ispirò alla Toyota, dove ogni operaio poteva fermare la catena di montaggio se vedeva un problema. Alla Pixar volle lo stesso: chiunque, anche l'ultimo arrivato, doveva poter segnalare un difetto senza paura.",
+    "testo": "Le persone vicine al problema lo vedono per prime. Dar loro il potere e la sicurezza di dirlo evita errori più grandi.",
+    "pratica": "Chiedi a chi lavora con te di segnalarti subito qualsiasi problema veda, anche piccolo."
+   },
+   {
+    "tema": "novità",
+    "titolo": "Proteggere il nuovo",
+    "storia": "Catmull scrive che le idee nuove sono come un brutto bambino: strane, fragili, facili da criticare. L'organizzazione, che ama ciò che funziona già, tende a soffocarle. Il compito di chi guida è proteggerle finché crescono.",
+    "testo": "Il nuovo ha bisogno di tempo e difesa. Giudicarlo con i criteri delle cose già mature lo uccide.",
+    "pratica": "Dai a un'idea nuova qualche settimana di protezione prima di valutarla seriamente."
+   }
+  ]
+ },
+ {
+  "idLibreria": 115,
+  "categoria": "Creatività",
+  "libro": "La guerra dell'arte",
+  "autore": "Steven Pressfield",
+  "schede": [
+   {
+    "tema": "resistenza",
+    "titolo": "La Resistenza",
+    "storia": "Pressfield chiama Resistenza la forza invisibile che ci fa rimandare il libro, la dieta, il progetto importante. Non si presenta come paura: si presenta come una scusa ragionevole, una faccenda urgente, la stanchezza. Colpisce ogni attività che ci farebbe crescere.",
+    "testo": "Più un lavoro conta, più forte è la spinta a rimandarlo. Riconoscere la Resistenza aiuta a non credere alle sue scuse.",
+    "pratica": "Annota la scusa che ti sei dato oggi per rimandare il lavoro più importante."
+   },
+   {
+    "tema": "paura",
+    "titolo": "La paura come bussola",
+    "storia": "Pressfield scrive che la paura indica la direzione giusta: più un progetto ci spaventa, più probabilmente è quello che dobbiamo fare. Nessuno ha paura di cose che non gli importano.",
+    "testo": "La paura di affrontare un lavoro è spesso un segnale della sua importanza. Si va avanti anche con la paura addosso.",
+    "pratica": "Scegli il progetto che ti spaventa di più e fanne un piccolo passo oggi."
+   },
+   {
+    "tema": "disciplina",
+    "titolo": "Diventa professionista",
+    "storia": "L'amatore lavora quando è ispirato. Il professionista lavora ogni giorno alla stessa ora, che abbia voglia o no. Pressfield ricorda la battuta di uno scrittore che diceva di scrivere solo quando era ispirato, e di esserlo ogni mattina alle nove.",
+    "testo": "Il talento conta meno della costanza. Presentarsi ogni giorno è il modo più affidabile per battere la Resistenza.",
+    "pratica": "Fissa un orario per il tuo lavoro creativo e presentati anche quando non ne hai voglia."
+   },
+   {
+    "tema": "disciplina",
+    "titolo": "Prima dei risultati",
+    "storia": "Un professionista, scrive Pressfield, non si fa abbattere da un rifiuto e non si esalta per un successo. Fa il lavoro e lascia andare il risultato. Lui stesso scrisse per anni senza pubblicare nulla di importante.",
+    "testo": "Concentrarsi sul lavoro quotidiano invece che sui risultati protegge dalla delusione. I risultati non dipendono solo da noi, il lavoro sì.",
+    "pratica": "Misura questa settimana i giorni in cui hai lavorato al progetto, non i risultati."
+   },
+   {
+    "tema": "fine",
+    "titolo": "Vicino al traguardo",
+    "storia": "La Resistenza è più forte quando manca poco alla fine, perché finire significa esporsi al giudizio. Molti abbandonano un romanzo all'ultimo capitolo o un esame all'ultima materia. Pressfield invita a prepararsi a questo momento.",
+    "testo": "Il rischio di mollare è massimo vicino al traguardo. Sapere che arriverà aiuta a resistere quando arriva.",
+    "pratica": "Se sei vicino alla fine di un progetto, fissa una data di consegna e dilla a qualcuno."
+   },
+   {
+    "tema": "ispirazione",
+    "titolo": "La musa arriva lavorando",
+    "storia": "Pressfield racconta che quando si siede a scrivere ogni giorno, prima o poi succede qualcosa: le idee arrivano, i personaggi prendono vita. Lo chiama l'aiuto della musa. Ma arriva solo a chi si è già messo al lavoro.",
+    "testo": "L'ispirazione segue l'azione. Chi aspetta di sentirsi ispirato per cominciare aspetta spesso per sempre.",
+    "pratica": "Inizia il tuo lavoro oggi anche senza idee chiare e lavora venti minuti."
+   },
+   {
+    "tema": "scuse",
+    "titolo": "La razionalizzazione",
+    "storia": "Pressfield elenca le scuse della Resistenza: ho bisogno di prepararmi meglio, ho una famiglia, non è il momento. Alcune sono vere, ed è per questo che funzionano. Lui consiglia di distinguere i motivi reali da quelli che servono solo a non cominciare.",
+    "testo": "Le scuse più pericolose sono quelle sensate. Chiedersi se una ragione blocca davvero o fa solo comodo aiuta a ripartire.",
+    "pratica": "Scrivi le ragioni per cui non hai ancora iniziato un progetto e segna quali sono solo comode."
+   }
+  ]
+ },
+ {
+  "idLibreria": 116,
+  "categoria": "Creatività",
+  "libro": "Sei cappelli per pensare",
+  "autore": "Edward de Bono",
+  "schede": [
+   {
+    "tema": "pensiero",
+    "titolo": "Pensare in parallelo",
+    "storia": "In una riunione tipica uno propone, un altro attacca, un terzo difende. Ognuno guarda il problema da un lato diverso e si discute a vuoto. De Bono propone di guardare tutti dallo stesso lato nello stesso momento, cambiando lato insieme.",
+    "testo": "Il pensiero in parallelo evita lo scontro tra punti di vista e fa esaminare tutti gli aspetti. Ogni cappello è un modo di pensare da usare per un tempo.",
+    "pratica": "Alla prossima discussione proponi di esaminare prima i fatti, poi i rischi, poi i vantaggi, tutti insieme."
+   },
+   {
+    "tema": "fatti",
+    "titolo": "Il cappello bianco",
+    "storia": "Con il cappello bianco si parla solo di fatti e numeri: cosa sappiamo, cosa non sappiamo, quali informazioni ci servono. Le opinioni restano fuori. De Bono lo paragona a un computer che fornisce dati senza interpretarli.",
+    "testo": "Separare i fatti dalle interpretazioni chiarisce di cosa si sta parlando. Spesso si scopre che mancano informazioni importanti.",
+    "pratica": "Prima di una decisione scrivi su un foglio solo i fatti certi e le informazioni mancanti."
+   },
+   {
+    "tema": "emozioni",
+    "titolo": "Il cappello rosso",
+    "storia": "Il cappello rosso permette di dire cosa si prova senza doverlo giustificare: «Questa proposta non mi convince» o «Ho un buon presentimento». In molte riunioni le emozioni restano nascoste e influenzano le scelte in silenzio.",
+    "testo": "Dare uno spazio dichiarato alle emozioni le rende visibili e discutibili. Sentimenti e intuizioni sono informazioni.",
+    "pratica": "Chiedi al tuo gruppo cosa sente a pelle su una proposta, senza chiedere motivi."
+   },
+   {
+    "tema": "rischi",
+    "titolo": "Il cappello nero",
+    "storia": "Il cappello nero cerca cosa può andare storto: rischi, debolezze, motivi per cui un piano fallirà. È il più usato in assoluto, nota de Bono, e spesso troppo. Va usato, ma in un momento preciso e senza lasciare che domini tutta la discussione.",
+    "testo": "La prudenza serve, ma se arriva subito spegne ogni idea. Ha più valore dopo aver esplorato le possibilità.",
+    "pratica": "Rimanda la critica a una proposta fino a quando non hai elencato anche i suoi pregi."
+   },
+   {
+    "tema": "vantaggi",
+    "titolo": "Il cappello giallo",
+    "storia": "Con il cappello giallo si cercano i vantaggi e le ragioni per cui un'idea potrebbe funzionare. Richiede uno sforzo, perché siamo più bravi a vedere i difetti. De Bono chiede di argomentare l'ottimismo con motivi concreti.",
+    "testo": "Cercare apposta i lati positivi evita di scartare buone idee troppo in fretta. Anche l'ottimismo va motivato.",
+    "pratica": "Per un'idea che ti sembra debole, scrivi tre motivi per cui potrebbe funzionare."
+   },
+   {
+    "tema": "idee",
+    "titolo": "Il cappello verde",
+    "storia": "Il cappello verde è il momento delle idee nuove: alternative, varianti, proposte anche strane. Nessuno giudica. De Bono suggerisce tecniche come partire da una parola a caso e collegarla al problema per uscire dai percorsi abituali.",
+    "testo": "Le idee nuove hanno bisogno di un momento protetto dal giudizio. La quantità viene prima della qualità.",
+    "pratica": "Davanti a un problema scrivi dieci soluzioni in dieci minuti, anche assurde."
+   },
+   {
+    "tema": "processo",
+    "titolo": "Il cappello blu",
+    "storia": "Il cappello blu non riguarda il problema ma il modo di pensarci: chi lo indossa decide l'ordine dei cappelli, tiene il tempo e riassume le conclusioni. De Bono racconta di aziende che con questo metodo hanno accorciato riunioni lunghissime.",
+    "testo": "Qualcuno deve guidare il processo, non solo il contenuto. Una discussione con una struttura chiara arriva prima a una decisione.",
+    "pratica": "All'inizio della prossima riunione decidi l'ordine dei temi e chi tiene il tempo."
+   }
+  ]
+ },
+ {
+  "idLibreria": 117,
+  "categoria": "Creatività",
+  "libro": "Designing Your Life",
+  "autore": "Bill Burnett, Dave Evans",
+  "schede": [
+   {
+    "tema": "vita",
+    "titolo": "Progetta, non pianificare",
+    "storia": "Bill Burnett e Dave Evans tengono a Stanford un corso molto seguito per applicare il design thinking alla propria vita. I designer non trovano la soluzione perfetta pensando: costruiscono prototipi, li provano e migliorano. Gli autori propongono di fare lo stesso con lavoro e scelte personali.",
+    "testo": "Non serve sapere in anticipo la strada giusta. Si scopre provando piccole versioni delle possibilità.",
+    "pratica": "Pensa a un cambiamento che vorresti e trova un modo di provarlo per una settimana."
+   },
+   {
+    "tema": "problemi",
+    "titolo": "Problemi di gravità",
+    "storia": "Un poeta si lamenta che i poeti guadagnano poco. Gli autori lo chiamano problema di gravità: non si può cambiare, come la gravità. Si può accettarlo e cercare strade intorno, ad esempio un lavoro che lasci tempo per scrivere.",
+    "testo": "Alcuni problemi sono condizioni del mondo e non si risolvono. Riconoscerli permette di smettere di combatterli e di agire su ciò che si può cambiare.",
+    "pratica": "Distingui, tra le cose che ti preoccupano, quelle che puoi cambiare da quelle che sono gravità."
+   },
+   {
+    "tema": "energia",
+    "titolo": "Il diario del buon tempo",
+    "storia": "Per qualche settimana si annotano le attività della giornata, segnando quanto ci si sentiva coinvolti e se l'energia saliva o scendeva. Dopo un po' emergono schemi chiari: alcune attività accendono, altre svuotano.",
+    "testo": "Osservare la propria energia aiuta a capire quale lavoro fa per noi. I dati sulla propria giornata valgono più delle idee astratte.",
+    "pratica": "Per una settimana segna a fine giornata le attività che ti hanno dato e tolto energia."
+   },
+   {
+    "tema": "futuro",
+    "titolo": "Tre vite possibili",
+    "storia": "Gli autori chiedono di scrivere tre piani diversi per i prossimi cinque anni: la vita attuale sviluppata, quella che faresti se il tuo lavoro sparisse, e quella che faresti se soldi e giudizio degli altri non contassero. Tutti e tre sono possibili.",
+    "testo": "Immaginare più strade toglie la pressione di trovare l'unica giusta. Spesso si scoprono elementi che si possono già provare.",
+    "pratica": "Scrivi tre versioni diverse della tua vita fra cinque anni, una pagina ciascuna."
+   },
+   {
+    "tema": "prototipi",
+    "titolo": "Conversazioni prototipo",
+    "storia": "Prima di cambiare lavoro, si parla con qualcuno che lo fa già. Gli si chiede come passa le giornate, cosa gli piace, cosa lo stanca. Gli autori lo chiamano conversazione prototipo: costa poco e mostra la realtà di una strada.",
+    "testo": "Parlare con chi vive già una scelta evita errori costosi. Le informazioni migliori vengono dall'esperienza degli altri.",
+    "pratica": "Contatta una persona che fa un lavoro che ti incuriosisce e chiedile mezz'ora."
+   },
+   {
+    "tema": "valori",
+    "titolo": "La bussola",
+    "storia": "Gli autori chiedono di scrivere due brevi testi: cosa pensi che sia il lavoro e a cosa serve, e cosa pensi che dia senso alla vita. Poi si confrontano. Quando i due testi sono coerenti, le scelte diventano più chiare.",
+    "testo": "Conoscere la propria idea di lavoro e di vita dà una bussola per decidere. Le scelte difficili si fanno guardando quella bussola.",
+    "pratica": "Scrivi in duecento parole cosa pensi che sia il lavoro, e in altre duecento cosa dà senso alla tua vita."
+   },
+   {
+    "tema": "scelte",
+    "titolo": "Scegliere e andare avanti",
+    "storia": "Dopo una scelta importante molti continuano a pensare alle alternative scartate. Gli autori consigliano di chiudere davvero le altre porte e dedicarsi alla scelta fatta. Rimuginare, scrivono, rovina anche le buone decisioni.",
+    "testo": "Una scelta rende di più quando ci si impegna senza guardarsi continuamente indietro. Le alternative restano sempre più belle nella fantasia.",
+    "pratica": "Pensa a una decisione recente e smetti di confrontarla con le opzioni che hai scartato."
+   }
+  ]
+ },
+ {
+  "idLibreria": 118,
+  "categoria": "Creatività",
+  "libro": "Big Magic",
+  "autore": "Elizabeth Gilbert",
+  "schede": [
+   {
+    "tema": "idee",
+    "titolo": "Le idee cercano qualcuno",
+    "storia": "Elizabeth Gilbert lavorò per mesi a un romanzo sull'Amazzonia, poi lo lasciò. Qualche tempo dopo l'amica scrittrice Ann Patchett le raccontò il suo nuovo libro: aveva una trama molto simile. Gilbert si convinse che le idee girano finché non trovano qualcuno disposto a realizzarle.",
+    "testo": "Le idee non aspettano per sempre. Se non le segui, rischiano di andare da qualcun altro.",
+    "pratica": "Riprendi un'idea che hai lasciato in sospeso e dedicale un'ora questa settimana."
+   },
+   {
+    "tema": "paura",
+    "titolo": "La paura in macchina",
+    "storia": "Gilbert immagina un viaggio in auto in cui la paura viene sempre con lei. Le dice: puoi sederti dietro, puoi parlare, ma non puoi guidare né scegliere la musica. Non ha mai provato a eliminarla, ha solo smesso di farla decidere.",
+    "testo": "La paura accompagna ogni lavoro creativo. Non serve vincerla, basta non lasciarle le decisioni.",
+    "pratica": "Quando la paura ti blocca, scrivi cosa ti dice e poi decidi lo stesso il prossimo passo."
+   },
+   {
+    "tema": "curiosità",
+    "titolo": "Segui la curiosità",
+    "storia": "Molti consigli dicono di seguire la passione. Gilbert nota che la passione non sempre si sa dove sia. La curiosità è più piccola e più facile: basta seguire ciò che ti incuriosisce un po', come un colibrì che passa da un fiore all'altro.",
+    "testo": "Quando non sai cosa ti appassiona, segui le piccole curiosità. Spesso portano a qualcosa di importante.",
+    "pratica": "Scegli un argomento che ti incuriosisce oggi e dedicagli venti minuti di ricerca."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Non chiedere all'arte di pagarti",
+    "storia": "Anche dopo i primi libri pubblicati, Gilbert continuò per anni a fare altri lavori: cameriera, barista, redattrice. Non voleva che la scrittura dovesse mantenerla, per non caricarla di ansia. Il successo arrivò con Mangia prega ama, molto più tardi.",
+    "testo": "Pretendere che la creatività paghi subito le bollette la rende pesante. Un lavoro stabile può proteggere ciò che ami fare.",
+    "pratica": "Chiediti se il tuo progetto creativo ha bisogno di diventare subito una fonte di reddito."
+   },
+   {
+    "tema": "permesso",
+    "titolo": "Il permesso",
+    "storia": "Gilbert scrive che non serve un titolo, un diploma o l'approvazione di qualcuno per creare. Sei qui, quindi hai il diritto di esprimerti. Molti aspettano un permesso che nessuno darà mai.",
+    "testo": "Il permesso di creare non arriva dall'esterno. Lo si prende da soli, iniziando.",
+    "pratica": "Comincia oggi un piccolo lavoro creativo senza chiedere il parere di nessuno."
+   },
+   {
+    "tema": "perfezionismo",
+    "titolo": "Fatto è meglio di perfetto",
+    "storia": "Gilbert cita un detto che le piace: fatto è meglio di buono. Racconta di aver concluso libri che sapeva imperfetti, perché finire le insegnava più che ritoccare all'infinito. Il perfezionismo, scrive, è paura vestita bene.",
+    "testo": "Finire un lavoro imperfetto fa crescere più che tenerlo aperto. Il perfezionismo è spesso un modo elegante di non esporsi.",
+    "pratica": "Consegna oggi un lavoro che stai ritoccando da troppo e accetta i suoi difetti."
+   },
+   {
+    "tema": "leggerezza",
+    "titolo": "Con leggerezza",
+    "storia": "Gilbert invita a prendere la creatività sul serio ma non troppo. Un romanzo non è un intervento chirurgico: se va male, nessuno muore. Avvicinarsi al lavoro con gioco e leggerezza rende più facile rischiare.",
+    "testo": "Trattare la creatività come un gioco serio abbassa la pressione e aumenta il coraggio. Le cose fatte con leggerezza spesso riescono meglio.",
+    "pratica": "Tratta il tuo prossimo progetto come un esperimento divertente e non come una prova d'esame."
+   }
+  ]
+ },
+ {
+  "idLibreria": 119,
+  "categoria": "Creatività",
+  "libro": "Don't Make Me Think",
+  "autore": "Steve Krug",
+  "schede": [
+   {
+    "tema": "usabilità",
+    "titolo": "Non farmi pensare",
+    "storia": "La prima legge di Krug è semplice: chi apre una pagina deve capire subito cos'è e cosa fare, senza fermarsi a pensare. Ogni domanda che si pone, come «Questo è cliccabile?» o «Dove trovo i prezzi?», aggiunge fatica e fa perdere persone.",
+    "testo": "Una pagina o un'app funzionano quando si capiscono al primo sguardo. Ogni dubbio è un ostacolo tra l'utente e quello che cerca.",
+    "pratica": "Fai vedere una tua pagina a qualcuno per cinque secondi e chiedigli cosa fa."
+   },
+   {
+    "tema": "usabilità",
+    "titolo": "Non leggiamo, scorriamo",
+    "storia": "Krug osservò come le persone usano davvero i siti. Non leggono le pagine: le guardano velocemente cercando una parola che somiglia a ciò che vogliono, e cliccano la prima cosa che sembra andare bene. Pensano ai cartelloni pubblicitari più che ai libri.",
+    "testo": "Le pagine vanno progettate per chi scorre in fretta: titoli chiari, poche parole, gerarchia evidente. Chi legge tutto è un'eccezione.",
+    "pratica": "Rileggi un tuo documento solo guardando titoli e grassetti e controlla se si capisce lo stesso."
+   },
+   {
+    "tema": "usabilità",
+    "titolo": "La prima scelta che va bene",
+    "storia": "Davanti a una pagina le persone non cercano l'opzione migliore. Scelgono la prima che sembra ragionevole e, se sbagliano, tornano indietro. Krug spiega che è un comportamento razionale: indovinare costa meno che analizzare.",
+    "testo": "Le persone si accontentano della prima opzione plausibile. Un buon design fa in modo che la prima scelta sia quella giusta.",
+    "pratica": "Nelle tue comunicazioni metti l'azione principale per prima e rendila la più visibile."
+   },
+   {
+    "tema": "scrittura",
+    "titolo": "Togli metà delle parole",
+    "storia": "Krug ha una regola per i testi delle pagine: elimina metà delle parole, poi elimina metà di quelle rimaste. I testi di benvenuto e le istruzioni lunghe vengono saltati. Tagliare rende visibile ciò che conta.",
+    "testo": "Le parole inutili nascondono quelle utili. Testi brevi vengono letti, testi lunghi vengono saltati.",
+    "pratica": "Prendi una tua email lunga e riscrivila con la metà delle parole."
+   },
+   {
+    "tema": "test",
+    "titolo": "Il test con tre persone",
+    "storia": "Krug consiglia di fare test di usabilità semplici: una mattina al mese, tre persone qualsiasi, ognuna prova a usare il sito mentre dice ad alta voce cosa pensa. Chi l'ha costruito osserva in silenzio. I problemi più gravi emergono subito.",
+    "testo": "Non servono laboratori costosi per scoprire i problemi principali. Guardare poche persone reali usare il prodotto insegna moltissimo.",
+    "pratica": "Chiedi a un amico di usare un tuo strumento mentre racconta ad alta voce cosa pensa."
+   },
+   {
+    "tema": "navigazione",
+    "titolo": "Il test del bagagliaio",
+    "storia": "Krug immagina di essere chiusi nel bagagliaio di un'auto e lasciati in una pagina qualsiasi di un sito. Appena aperto, devi capire subito: che sito è, in che pagina sono, in che sezione, dove posso andare. Una buona navigazione risponde a tutto questo.",
+    "testo": "Ogni pagina deve dire dove ci si trova e come muoversi. Non si può contare sul fatto che l'utente arrivi dalla pagina iniziale.",
+    "pratica": "Apri una pagina interna di un tuo sito o documento e verifica se si capisce dove sei."
+   },
+   {
+    "tema": "usabilità",
+    "titolo": "Buona volontà",
+    "storia": "Krug paragona la pazienza dell'utente a un serbatoio. Ogni difficoltà, come un modulo che chiede troppi dati o un numero di telefono nascosto, la consuma. Ogni gesto di attenzione, come una risposta chiara alle domande frequenti, la ricarica.",
+    "testo": "Gli utenti partono con una certa buona volontà, che si consuma a ogni ostacolo. Rispettare il loro tempo la conserva.",
+    "pratica": "Togli dal tuo modulo o dalla tua procedura un dato che chiedi senza vero bisogno."
+   }
+  ]
+ },
+ {
+  "idLibreria": 120,
+  "categoria": "Creatività",
+  "libro": "Come risolvere i problemi di matematica",
+  "autore": "George Pólya",
+  "schede": [
+   {
+    "tema": "metodo",
+    "titolo": "Quattro fasi",
+    "storia": "Pólya, matematico ungherese, nel 1945 descrisse un metodo che usava con gli studenti: capire il problema, trovare un piano, eseguirlo, poi rivedere la soluzione. Sembra ovvio, ma quasi tutti saltano la prima e l'ultima fase.",
+    "testo": "Risolvere bene un problema richiede di capirlo prima di agire e di riguardarlo dopo. Saltare queste fasi produce soluzioni sbagliate o non apprese.",
+    "pratica": "Al prossimo problema scrivi in una frase cosa si chiede, prima di cercare la risposta."
+   },
+   {
+    "tema": "comprensione",
+    "titolo": "Capire il problema",
+    "storia": "Uno studente si lancia nei calcoli e dopo mezz'ora scopre di aver risolto la domanda sbagliata. Pólya suggerisce domande semplici: qual è l'incognita? Quali sono i dati? Quali condizioni devono valere? Disegnare una figura aiuta.",
+    "testo": "Gran parte degli errori nasce dal non aver capito cosa si chiede. Riformulare il problema con parole proprie lo rende più chiaro.",
+    "pratica": "Riscrivi un problema che hai davanti con parole tue e disegnalo se possibile."
+   },
+   {
+    "tema": "analogia",
+    "titolo": "Un problema simile",
+    "storia": "Una delle domande preferite di Pólya è: conosci un problema simile? Se hai già risolto qualcosa di somigliante, puoi usarne il metodo. Molti problemi nuovi sono variazioni di problemi vecchi.",
+    "testo": "Collegare un problema nuovo a uno già risolto è uno dei modi più efficaci per trovare un piano. L'esperienza conta più dell'intuizione.",
+    "pratica": "Davanti a una difficoltà chiediti quando hai risolto qualcosa di simile e come."
+   },
+   {
+    "tema": "strategia",
+    "titolo": "Lavorare all'indietro",
+    "storia": "Per raggiungere un obiettivo si può partire dalla fine. Pólya suggerisce di chiedersi: cosa mi servirebbe subito prima della soluzione? E prima ancora? Così si costruisce un percorso a ritroso fino ai dati che si hanno.",
+    "testo": "Partire dal risultato e risalire ai passaggi intermedi rende chiari i problemi complicati. Funziona anche per obiettivi pratici.",
+    "pratica": "Prendi un tuo obiettivo e scrivi i passaggi a ritroso, da quello finale a quello di oggi."
+   },
+   {
+    "tema": "semplificare",
+    "titolo": "Un problema più facile",
+    "storia": "Se un problema è troppo difficile, Pólya consiglia di risolverne prima una versione più semplice: un caso particolare, meno variabili, numeri più piccoli. La soluzione del caso semplice spesso mostra la strada per quello generale.",
+    "testo": "Ridurre la difficoltà per gradi aiuta a vedere la struttura del problema. Un caso semplice risolto dà un punto di partenza.",
+    "pratica": "Se sei bloccato, risolvi prima una versione più piccola del tuo problema."
+   },
+   {
+    "tema": "esecuzione",
+    "titolo": "Controllare ogni passo",
+    "storia": "Durante l'esecuzione del piano, Pólya chiede di verificare ogni passaggio: puoi vedere chiaramente che è corretto? Puoi dimostrarlo? Un errore all'inizio di un calcolo lungo rovina tutto quello che viene dopo.",
+    "testo": "Controllare mentre si procede costa meno che rifare tutto alla fine. Un piano buono si rovina con un'esecuzione distratta.",
+    "pratica": "Nel prossimo lavoro lungo fermati a metà e verifica i passaggi fatti finora."
+   },
+   {
+    "tema": "revisione",
+    "titolo": "Guardare indietro",
+    "storia": "Dopo aver trovato la soluzione, quasi tutti chiudono il quaderno. Pólya insiste: rivedi il risultato, verifica se ha senso, chiediti se potevi trovarlo in un altro modo e se il metodo serve per altri problemi. È lì che si impara davvero.",
+    "testo": "La revisione trasforma una soluzione in una competenza. Chi la salta risolve un problema, chi la fa impara a risolverne tanti.",
+    "pratica": "Dopo aver risolto un problema oggi, scrivi cosa hai imparato che potresti riusare."
+   }
+  ]
+ }
+]

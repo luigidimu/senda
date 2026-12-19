@@ -1,0 +1,572 @@
+[
+ {
+  "idLibreria": 161,
+  "categoria": "Scrittura e memoria",
+  "libro": "Come leggere un libro",
+  "autore": "Mortimer J. Adler, Charles Van Doren",
+  "schede": [
+   {
+    "tema": "lettura",
+    "titolo": "La lettera d'amore",
+    "storia": "Adler nota che c'è una situazione in cui tutti leggono bene: quando ricevono una lettera d'amore. Si legge ogni parola, si cerca il significato tra le righe, si rilegge più volte. Così, scrive, andrebbe letto ogni libro che vale la pena leggere.",
+    "testo": "Leggere bene significa leggere con attenzione attiva. Lo stesso testo dà molto di più a chi lo legge con impegno.",
+    "pratica": "Scegli un capitolo importante e leggilo come se fosse una lettera scritta per te."
+   },
+   {
+    "tema": "livelli",
+    "titolo": "Quattro livelli di lettura",
+    "storia": "Adler e Van Doren descrivono quattro livelli. La lettura elementare, per capire le frasi. La lettura ispettiva, per farsi un'idea in poco tempo. La lettura analitica, per capire a fondo un libro. La lettura sintopica, per confrontare più libri sullo stesso tema.",
+    "testo": "Non tutti i libri vanno letti allo stesso modo. Scegliere il livello giusto fa risparmiare tempo e capire di più.",
+    "pratica": "Prima di iniziare un libro, decidi a quale livello vuoi leggerlo."
+   },
+   {
+    "tema": "ispettiva",
+    "titolo": "La lettura ispettiva",
+    "storia": "Prima di leggere un libro dall'inizio alla fine, Adler consiglia di guardare il titolo, la prefazione, l'indice, la quarta di copertina e qualche pagina qua e là. In mezz'ora si capisce di cosa parla e se vale la pena leggerlo tutto.",
+    "testo": "Una lettura veloce e strategica fa capire se un libro merita tempo. Evita di sprecare settimane su libri sbagliati.",
+    "pratica": "Prima di comprare il prossimo libro, leggi indice e introduzione per dieci minuti."
+   },
+   {
+    "tema": "domande",
+    "titolo": "Quattro domande",
+    "storia": "Adler suggerisce di farsi quattro domande su ogni libro. Di cosa parla nel complesso? Cosa dice nel dettaglio e come? È vero, in tutto o in parte? E allora, cosa importa a me? Chi legge con queste domande in testa ricorda molto di più.",
+    "testo": "Leggere in modo attivo significa interrogare il testo. Le domande giuste trasformano la lettura in apprendimento.",
+    "pratica": "Alla fine di un capitolo rispondi per iscritto alle quattro domande di Adler."
+   },
+   {
+    "tema": "sintesi",
+    "titolo": "Il libro in una frase",
+    "storia": "Nella lettura analitica Adler chiede di riuscire a dire in una o due frasi di cosa parla tutto il libro. Poi di descrivere le parti principali e come si collegano. Se non ci riesci, non hai ancora capito il libro.",
+    "testo": "Saper riassumere un libro in poche frasi è la prova di averlo capito. Le sintesi obbligano a vedere la struttura.",
+    "pratica": "Riassumi in due frasi l'ultimo libro che hai letto."
+   },
+   {
+    "tema": "critica",
+    "titolo": "Prima capire, poi giudicare",
+    "storia": "Adler insiste: prima di criticare un libro devi poter dire onestamente di averlo capito. Molti lettori giudicano un autore dopo poche pagine, senza aver capito cosa voleva dire. Solo dopo aver capito si può dire sono d'accordo o non lo sono.",
+    "testo": "Giudicare senza aver capito è inutile. La critica vale quando nasce da una comprensione vera.",
+    "pratica": "Prima di dare un giudizio su un'idea, prova a spiegarla con parole tue."
+   },
+   {
+    "tema": "annotare",
+    "titolo": "Scrivere nei libri",
+    "storia": "In un saggio del 1940 Adler sosteneva che sottolineare e scrivere a margine di un libro è un atto d'amore, non un danno. Chi annota dialoga con l'autore, segna i punti importanti e ricorda meglio. Un libro pulito, scriveva, spesso è un libro non letto.",
+    "testo": "Annotare mentre si legge rende la lettura attiva. Le note aiutano a ricordare e a ritrovare le idee.",
+    "pratica": "Nel prossimo libro scrivi a margine almeno una domanda o un commento per capitolo."
+   }
+  ]
+ },
+ {
+  "idLibreria": 162,
+  "categoria": "Scrittura e memoria",
+  "libro": "On Writing",
+  "autore": "Stephen King",
+  "schede": [
+   {
+    "tema": "inizi",
+    "titolo": "Carrie nel cestino",
+    "storia": "Stephen King lavorava in una lavanderia e insegnava in una scuola, e scriveva di sera in una roulotte. Cominciò un racconto su una ragazza con poteri telecinetici, ma non gli piaceva e buttò le prime pagine nel cestino. Sua moglie Tabitha le recuperò, le lesse e gli disse di andare avanti. Nacque Carrie.",
+    "testo": "Spesso non siamo buoni giudici del nostro lavoro. Una persona di fiducia può vedere il valore che noi non vediamo.",
+    "pratica": "Mostra a qualcuno di cui ti fidi un lavoro che stai per abbandonare."
+   },
+   {
+    "tema": "strumenti",
+    "titolo": "La cassetta degli attrezzi",
+    "storia": "King ricorda lo zio Oren, che portava una pesante cassetta degli attrezzi anche per un lavoro piccolo, perché non sapeva cosa gli sarebbe servito. Per uno scrittore, scrive King, la cassetta contiene vocabolario, grammatica e stile, e va riempita prima di cominciare.",
+    "testo": "Per scrivere bene servono strumenti di base solidi. Più ne hai, più sei pronto per qualsiasi situazione.",
+    "pratica": "Rileggi una regola di grammatica su cui hai dubbi e usala correttamente oggi."
+   },
+   {
+    "tema": "stile",
+    "titolo": "Gli avverbi",
+    "storia": "King scrive che la strada per l'inferno è lastricata di avverbi. Quando scriviamo che qualcuno chiuse la porta con forza, stiamo dicendo al lettore cosa pensare. Meglio descrivere la scena in modo che il lettore capisca da solo che la porta è stata sbattuta.",
+    "testo": "Gli avverbi spesso nascondono verbi deboli o paura di non essere capiti. Una frase precisa non ne ha bisogno.",
+    "pratica": "Rileggi un tuo testo e togli la metà degli avverbi in -mente."
+   },
+   {
+    "tema": "pratica",
+    "titolo": "Leggere tanto, scrivere tanto",
+    "storia": "King dice che se non hai tempo per leggere non hai il tempo, né gli strumenti, per scrivere. Lui legge decine di libri all'anno, ovunque: in coda, in palestra, durante i pasti. Scrive ogni giorno, anche durante le feste.",
+    "testo": "Non ci sono scorciatoie: per scrivere bene bisogna leggere e scrivere molto. La pratica costante conta più del talento.",
+    "pratica": "Porta sempre un libro con te e leggi nei momenti di attesa."
+   },
+   {
+    "tema": "metodo",
+    "titolo": "La porta chiusa e la porta aperta",
+    "storia": "King scrive la prima stesura con la porta chiusa: da solo, senza mostrare nulla a nessuno, per non perdere lo slancio. La seconda la scrive con la porta aperta: pensa ai lettori, ascolta i pareri, corregge. Sono due lavori diversi.",
+    "testo": "La prima stesura serve a scoprire la storia, la seconda a renderla chiara agli altri. Mescolare le due fasi blocca.",
+    "pratica": "Nella prossima bozza scrivi senza rileggere, poi correggi in un secondo momento."
+   },
+   {
+    "tema": "revisione",
+    "titolo": "Meno dieci per cento",
+    "storia": "Da ragazzo King ricevette molte lettere di rifiuto dalle riviste. Una conteneva un consiglio scritto a mano: seconda stesura uguale alla prima meno il dieci per cento. King lo segue ancora. Tagliare rende la storia più veloce.",
+    "testo": "Quasi ogni testo migliora se lo si accorcia. Togliere ciò che non serve rende chiaro il resto.",
+    "pratica": "Prendi un tuo testo e taglia il dieci per cento delle parole."
+   },
+   {
+    "tema": "coraggio",
+    "titolo": "Scrivere dopo l'incidente",
+    "storia": "Nel 1999, mentre camminava vicino a casa, King fu investito da un furgone e rischiò di morire. Durante la lunga e dolorosa riabilitazione tornò a scrivere, poche righe al giorno, e finì questo libro. Scrivere, racconta, lo aiutò a guarire.",
+    "testo": "Il lavoro creativo può aiutare a superare momenti difficili. Anche poche righe al giorno contano.",
+    "pratica": "Nei giorni difficili scrivi anche solo tre righe su come stai."
+   }
+  ]
+ },
+ {
+  "idLibreria": 163,
+  "categoria": "Scrittura e memoria",
+  "libro": "Storyworthy",
+  "autore": "Matthew Dicks",
+  "schede": [
+   {
+    "tema": "storie",
+    "titolo": "I compiti per la vita",
+    "storia": "Matthew Dicks ha vinto decine di gare di racconto della Moth, a New York. Il suo metodo parte da un esercizio: ogni sera scrivere in una tabella, in una frase, il momento più degno di essere raccontato della giornata. Dopo qualche mese ci si accorge di avere una miniera di storie.",
+    "testo": "Le storie migliori sono nelle nostre giornate, ma le dimentichiamo. Annotarle ogni giorno allena a vederle.",
+    "pratica": "Stasera scrivi in una frase il momento più significativo della tua giornata."
+   },
+   {
+    "tema": "cambiamento",
+    "titolo": "I cinque secondi",
+    "storia": "Per Dicks ogni buona storia racconta un cambiamento: chi eri prima e chi sei dopo. Il cuore della storia è un momento di pochi secondi in cui qualcosa si trasforma: una scoperta, una decisione, una rivelazione. Tutto il resto serve a preparare quel momento.",
+    "testo": "Una storia funziona quando mostra una trasformazione. Senza cambiamento è solo un elenco di fatti.",
+    "pratica": "Prima di raccontare un episodio, chiediti cosa è cambiato in te."
+   },
+   {
+    "tema": "struttura",
+    "titolo": "Partire dalla fine",
+    "storia": "Dicks consiglia di sapere sempre dove finisce la storia prima di cominciarla. Poi di iniziare dal punto più lontano possibile da quella fine. Se la storia parla di come hai imparato a fidarti, comincia da un momento in cui non ti fidavi di nessuno.",
+    "testo": "L'inizio di una storia deve essere l'opposto della fine. Il contrasto rende il cambiamento evidente.",
+    "pratica": "Racconta un tuo successo partendo dal momento in cui ti sentivi più lontano da esso."
+   },
+   {
+    "tema": "vita",
+    "titolo": "La rapina",
+    "storia": "Da giovane Dicks lavorava in un McDonald's e una sera fu rapinato sotto la minaccia di una pistola. Per anni quella notte lo ha perseguitato. Quando ha imparato a raccontarla, ha trovato il momento in cui tutto è cambiato e la storia ha cominciato a toccare il pubblico.",
+    "testo": "Le esperienze dolorose possono diventare storie potenti quando se ne capisce il significato. Raccontarle aiuta anche chi le racconta.",
+    "pratica": "Pensa a un momento difficile della tua vita e chiediti cosa ti ha insegnato."
+   },
+   {
+    "tema": "scena",
+    "titolo": "Portare il pubblico nella scena",
+    "storia": "Dicks suggerisce di raccontare come se fosse un film: in che luogo sei, cosa vedi, cosa fai. Invece di dire «ero preoccupato», racconta che eri seduto in macchina nel parcheggio da venti minuti, senza riuscire a scendere. Il pubblico deve vedere la scena.",
+    "testo": "I dettagli concreti fanno vivere una storia. Le emozioni si mostrano con le azioni, non si dichiarano.",
+    "pratica": "Nel prossimo racconto a voce sostituisci un'emozione detta con un gesto che la mostra."
+   },
+   {
+    "tema": "tensione",
+    "titolo": "La posta in gioco",
+    "storia": "Ogni storia, scrive Dicks, deve far capire presto cosa si rischia. Il pubblico deve chiedersi: ce la farà? Cosa succederà? Se non c'è niente in gioco, anche un racconto ben scritto annoia.",
+    "testo": "La tensione tiene viva l'attenzione. Far capire subito cosa si rischia spinge ad ascoltare fino alla fine.",
+    "pratica": "All'inizio della tua prossima storia, di' cosa stavi rischiando."
+   },
+   {
+    "tema": "ritmo",
+    "titolo": "Rallentare nel momento giusto",
+    "storia": "Dicks paragona la storia a una clessidra: si va veloci all'inizio, poi si rallenta moltissimo nel momento chiave, raccontandolo quasi secondo per secondo. Il pubblico trattiene il respiro proprio quando il ritmo si fa lento.",
+    "testo": "Il ritmo di una storia dirige l'attenzione. Rallentare nel momento più importante lo rende memorabile.",
+    "pratica": "Quando racconti il punto chiave di una storia, aggiungi dettagli e rallenta."
+   }
+  ]
+ },
+ {
+  "idLibreria": 164,
+  "categoria": "Scrittura e memoria",
+  "libro": "L'eroe dai mille volti",
+  "autore": "Joseph Campbell",
+  "schede": [
+   {
+    "tema": "mito",
+    "titolo": "Il viaggio dell'eroe",
+    "storia": "Joseph Campbell studiò miti di tutto il mondo: greci, indiani, africani, nativi americani. Nel 1949 descrisse uno schema comune: un eroe lascia il suo mondo, affronta prove in un luogo sconosciuto e torna trasformato, portando un dono per la sua comunità.",
+    "testo": "Molte storie di culture lontane seguono lo stesso percorso. Il viaggio dell'eroe parla di trasformazione.",
+    "pratica": "Pensa a un film che ami e ritrova le tre fasi: partenza, prove, ritorno."
+   },
+   {
+    "tema": "chiamata",
+    "titolo": "La chiamata",
+    "storia": "L'avventura comincia con una chiamata: un messaggio, un incontro, una perdita. L'eroe è invitato a lasciare la vita conosciuta. Spesso all'inizio rifiuta, per paura o per dovere. Campbell nota che il rifiuto è parte della storia.",
+    "testo": "Il cambiamento spesso arriva come un invito che spaventa. Esitare è normale, ma ignorarlo per sempre blocca.",
+    "pratica": "Pensa a una chiamata che hai ricevuto e che stai rimandando."
+   },
+   {
+    "tema": "guida",
+    "titolo": "Il mentore",
+    "storia": "Quando l'eroe accetta l'avventura, compare spesso un aiuto: una vecchia saggia, un mago, un animale parlante. Dà consigli o un oggetto magico. Campbell lo chiama aiuto soprannaturale. Nelle storie moderne è il maestro, l'allenatore, l'amico più esperto.",
+    "testo": "Nei momenti di passaggio conviene cercare una guida. Nessun eroe affronta il viaggio completamente da solo.",
+    "pratica": "Individua una persona che potrebbe farti da guida in un passaggio importante e chiedile un consiglio."
+   },
+   {
+    "tema": "soglia",
+    "titolo": "La soglia",
+    "storia": "Per entrare nel mondo sconosciuto l'eroe deve superare una soglia, spesso custodita da un guardiano. È il momento in cui non si può più tornare indietro. Campbell racconta anche il ventre della balena, come Giona inghiottito: l'eroe sembra scomparire per rinascere.",
+    "testo": "Ogni trasformazione ha un punto di non ritorno. Superarlo fa paura, ma è lì che comincia il cambiamento.",
+    "pratica": "Pensa al passo concreto che segnerebbe l'inizio di un cambiamento che desideri."
+   },
+   {
+    "tema": "prove",
+    "titolo": "Le prove",
+    "storia": "Nel mondo nuovo l'eroe incontra prove sempre più difficili: mostri, tentazioni, nemici. Alcune le fallisce. La prova più grande lo mette davanti alla sua paura più profonda. Superarla lo cambia.",
+    "testo": "La crescita passa attraverso ostacoli crescenti. Ogni prova prepara a quella successiva.",
+    "pratica": "Scrivi le difficoltà che hai superato quest'anno e cosa ti hanno insegnato."
+   },
+   {
+    "tema": "ritorno",
+    "titolo": "Il ritorno con il dono",
+    "storia": "Dopo la vittoria l'eroe torna a casa portando un dono: il fuoco, la conoscenza, una cura. Campbell scrive che il ritorno può essere la parte più difficile, perché il mondo di prima non capisce ciò che l'eroe ha vissuto.",
+    "testo": "Una trasformazione ha senso quando porta qualcosa agli altri. Condividere ciò che si è imparato completa il viaggio.",
+    "pratica": "Condividi con qualcuno una lezione importante che hai imparato da un'esperienza difficile."
+   },
+   {
+    "tema": "cinema",
+    "titolo": "Guerre stellari",
+    "storia": "George Lucas lesse Campbell mentre scriveva Guerre stellari. Luke Skywalker vive in una fattoria, riceve la chiamata da un messaggio della principessa, incontra il mentore Obi-Wan, supera la soglia e affronta le prove. Lucas disse poi che il libro lo aveva aiutato molto.",
+    "testo": "Lo schema di Campbell è diventato uno strumento per scrittori e registi. Le storie antiche danno forma a quelle moderne.",
+    "pratica": "Riguarda una scena di un film famoso e cerca quale tappa del viaggio rappresenta."
+   }
+  ]
+ },
+ {
+  "idLibreria": 165,
+  "categoria": "Scrittura e memoria",
+  "libro": "Story",
+  "autore": "Robert McKee",
+  "schede": [
+   {
+    "tema": "principi",
+    "titolo": "Principi, non regole",
+    "storia": "Robert McKee insegna sceneggiatura da decenni in seminari frequentati da scrittori e registi. Ripete che la storia segue principi, non regole. Una regola dice cosa fare, un principio spiega perché una cosa funziona. Chi conosce i principi può infrangere le regole.",
+    "testo": "Capire perché una storia funziona è più utile di una formula. I principi permettono di essere originali.",
+    "pratica": "Pensa a una storia che ami e chiediti perché funziona, non solo cosa succede."
+   },
+   {
+    "tema": "inizio",
+    "titolo": "L'incidente scatenante",
+    "storia": "Ogni storia comincia con un evento che rompe l'equilibrio del protagonista: una lettera, un incontro, un crimine. McKee lo chiama incidente scatenante. Da quel momento il protagonista vuole rimettere le cose a posto, e la storia è il suo tentativo.",
+    "testo": "Una storia parte quando l'equilibrio si rompe. Il desiderio di ristabilirlo muove tutto il resto.",
+    "pratica": "Racconta un periodo della tua vita partendo dall'evento che lo ha cambiato."
+   },
+   {
+    "tema": "aspettative",
+    "titolo": "Il divario",
+    "storia": "Il protagonista fa un'azione aspettandosi un certo risultato. Ma il mondo risponde in modo diverso: si apre un divario tra ciò che si aspettava e ciò che accade. McKee scrive che questo divario è il motore di ogni scena.",
+    "testo": "Le storie avanzano quando le aspettative vengono tradite. La sorpresa crea interesse.",
+    "pratica": "Nel tuo prossimo racconto metti un momento in cui le cose non vanno come previsto."
+   },
+   {
+    "tema": "carattere",
+    "titolo": "Le scelte sotto pressione",
+    "storia": "Un personaggio può dire di essere coraggioso, ma lo scopriamo solo quando deve scegliere sotto pressione. McKee scrive che il vero carattere si rivela nelle scelte fatte quando c'è qualcosa in gioco. Più alta è la posta, più la scelta è rivelatrice.",
+    "testo": "Le persone si conoscono da ciò che scelgono nei momenti difficili. Le dichiarazioni contano poco.",
+    "pratica": "Pensa a una scelta difficile che hai fatto e a cosa dice di te."
+   },
+   {
+    "tema": "scene",
+    "titolo": "Ogni scena gira",
+    "storia": "Per McKee ogni scena deve cambiare qualcosa: si passa dalla speranza alla paura, dall'amore al rifiuto, dalla sicurezza al pericolo. Se una scena finisce con gli stessi valori con cui è cominciata, non serve e va tagliata.",
+    "testo": "Una scena funziona quando cambia la situazione. Le parti in cui non succede nulla rallentano la storia.",
+    "pratica": "Rileggi un tuo testo e cerca i paragrafi che non cambiano nulla."
+   },
+   {
+    "tema": "dialoghi",
+    "titolo": "Il sottotesto",
+    "storia": "Nei buoni dialoghi i personaggi raramente dicono esattamente ciò che provano. Una coppia che litiga sui piatti da lavare sta parlando di altro. McKee chiama sottotesto ciò che sta sotto le parole, e avverte che i dialoghi troppo espliciti suonano falsi.",
+    "testo": "Ciò che non viene detto conta quanto le parole. Le persone vere parlano spesso in modo indiretto.",
+    "pratica": "Ascolta una conversazione e cerca cosa le persone intendono davvero."
+   },
+   {
+    "tema": "finale",
+    "titolo": "Il climax",
+    "storia": "Il climax è il momento in cui il protagonista affronta l'ostacolo più grande e compie la scelta definitiva. McKee scrive che un buon finale deve essere inevitabile e sorprendente insieme: il pubblico non se lo aspetta, ma dopo pensa che non poteva finire diversamente.",
+    "testo": "I finali migliori uniscono sorpresa e coerenza. Devono derivare da tutto ciò che è venuto prima.",
+    "pratica": "Pensa al finale di un film che ti ha colpito e cerca gli indizi che lo preparavano."
+   }
+  ]
+ },
+ {
+  "idLibreria": 166,
+  "categoria": "Scrittura e memoria",
+  "libro": "The Elements of Style",
+  "autore": "William Strunk Jr., E. B. White",
+  "schede": [
+   {
+    "tema": "concisione",
+    "titolo": "Ometti le parole inutili",
+    "storia": "Nel 1919 E. B. White, futuro autore de La tela di Carlotta, seguì alla Cornell il corso del professor William Strunk. Strunk ripeteva la regola numero diciassette sporgendosi dalla cattedra: ometti le parole inutili. La diceva tre volte di fila, come se non bastasse una.",
+    "testo": "Ogni parola deve avere una funzione. Un testo senza parole inutili è più chiaro e più forte.",
+    "pratica": "Rileggi l'ultima email che hai scritto e togli tutte le parole che non servono."
+   },
+   {
+    "tema": "verbi",
+    "titolo": "La forma attiva",
+    "storia": "Una frase come «la lettera è stata inviata dall'ufficio» è più lenta di «l'ufficio ha inviato la lettera». Strunk consiglia di usare la forma attiva, che dice subito chi fa cosa. La forma passiva va bene solo quando chi agisce non è importante.",
+    "testo": "La forma attiva rende le frasi più dirette e vivaci. Il lettore capisce subito chi compie l'azione.",
+    "pratica": "Cerca in un tuo testo tre frasi passive e trasformale in attive."
+   },
+   {
+    "tema": "positivo",
+    "titolo": "La forma positiva",
+    "storia": "Strunk suggerisce di dire ciò che è, invece di ciò che non è. «Non era molto puntuale» diventa «arrivava spesso in ritardo». «Non si ricordava» diventa «dimenticava». Le frasi positive sono più precise e più facili da ricordare.",
+    "testo": "Esprimere le cose in forma positiva rende il testo più chiaro. Le negazioni costringono il lettore a uno sforzo in più.",
+    "pratica": "Riscrivi tre frasi negative di un tuo testo in forma positiva."
+   },
+   {
+    "tema": "concretezza",
+    "titolo": "Concreto e specifico",
+    "storia": "Strunk preferisce «pioveva da tre giorni» a «il periodo fu caratterizzato da condizioni meteorologiche sfavorevoli». Le parole concrete e specifiche creano immagini, quelle astratte scivolano via. I grandi scrittori, nota, usano dettagli precisi.",
+    "testo": "Il linguaggio concreto attira e convince. Le parole vaghe allontanano il lettore.",
+    "pratica": "Sostituisci una frase astratta di un tuo testo con un esempio concreto."
+   },
+   {
+    "tema": "ordine",
+    "titolo": "Le parole vicine",
+    "storia": "Strunk consiglia di tenere vicine le parole che vanno insieme. Una frase come «ha visto un uomo con un cannocchiale sulla collina» può voler dire cose diverse a seconda di dove si mette ogni pezzo. L'ordine delle parole decide il significato.",
+    "testo": "La posizione delle parole conta. Tenere vicino ciò che è collegato evita equivoci.",
+    "pratica": "Rileggi una frase lunga e controlla che ogni parte stia vicina a ciò a cui si riferisce."
+   },
+   {
+    "tema": "enfasi",
+    "titolo": "La fine della frase",
+    "storia": "La posizione più forte in una frase, scrive Strunk, è la fine. Lì va messa la parola o l'idea che si vuole far ricordare. Una frase che finisce con un dettaglio secondario perde forza.",
+    "testo": "Mettere l'informazione più importante alla fine della frase la rende memorabile.",
+    "pratica": "Nella tua prossima presentazione chiudi ogni frase importante con la parola chiave."
+   },
+   {
+    "tema": "semplicità",
+    "titolo": "Non scrivere troppo",
+    "storia": "Nella parte aggiunta da White, il consiglio è di non esagerare con lo stile: niente parole elaborate dove ne basta una semplice, niente decorazioni per sembrare colti. Lo stile migliore, scrive, è quello che non si nota.",
+    "testo": "La semplicità è il segno di chi scrive bene. Lo stile ricercato spesso nasconde un pensiero confuso.",
+    "pratica": "Scegli la parola più semplice ogni volta che ne hai due con lo stesso significato."
+   }
+  ]
+ },
+ {
+  "idLibreria": 167,
+  "categoria": "Scrittura e memoria",
+  "libro": "L'arte di ricordare tutto",
+  "autore": "Joshua Foer",
+  "schede": [
+   {
+    "tema": "memoria",
+    "titolo": "Dal giornalista al campione",
+    "storia": "Nel 2005 il giornalista Joshua Foer andò a seguire il campionato americano di memoria per scriverne un articolo. Incontrò memorizzatori che dicevano di avere una memoria normale, allenata con tecniche antiche. Decise di provare. L'anno dopo vinse lui il campionato.",
+    "testo": "La memoria straordinaria si può allenare con tecniche precise. Non serve un talento speciale.",
+    "pratica": "Scegli una lista che devi ricordare e prova una tecnica di memoria invece di ripeterla."
+   },
+   {
+    "tema": "luoghi",
+    "titolo": "Il palazzo della memoria",
+    "storia": "Secondo la tradizione, il poeta greco Simonide uscì un momento da un banchetto e la sala crollò. I corpi erano irriconoscibili. Simonide ricordò dove era seduto ciascuno e riuscì a identificarli. Da qui nacque la tecnica di associare ciò che si vuole ricordare a luoghi familiari.",
+    "testo": "La memoria spaziale è molto forte. Collocare le informazioni in un percorso conosciuto aiuta a ricordarle.",
+    "pratica": "Memorizza la lista della spesa immaginando ogni oggetto in una stanza diversa di casa tua."
+   },
+   {
+    "tema": "immagini",
+    "titolo": "Immagini strane",
+    "storia": "Per ricordare una parola, i memorizzatori la trasformano in un'immagine vivida, strana o buffa. Per ricordare il formaggio non immagini un pezzo di formaggio, ma una gigantesca forma che rotola giù dalle scale di casa. Più l'immagine è bizzarra, più resta.",
+    "testo": "Il cervello ricorda meglio ciò che è insolito ed emotivo. Trasformare i dati in immagini vivaci li rende memorabili.",
+    "pratica": "Per ricordare un nome nuovo, associalo a un'immagine buffa legata al suono."
+   },
+   {
+    "tema": "nomi",
+    "titolo": "Baker e baker",
+    "storia": "Due persone vedono la foto di un uomo. A una dicono che di cognome fa Baker, all'altra che di mestiere fa il panettiere, baker in inglese. Il giorno dopo il mestiere si ricorda molto meglio del cognome. Il mestiere evoca immagini, il cognome è solo un suono.",
+    "testo": "Le informazioni collegate ad altre informazioni si ricordano meglio. I dati isolati si dimenticano.",
+    "pratica": "Quando conosci qualcuno, collega il suo nome a qualcosa che sai già."
+   },
+   {
+    "tema": "pratica",
+    "titolo": "Il plateau",
+    "storia": "Quando impariamo a scrivere a macchina, all'inizio miglioriamo in fretta, poi ci fermiamo a una velocità che basta. Foer lo chiama il plateau del va bene così. Per superarlo serve una pratica deliberata: andare un po' oltre il proprio limite, sbagliare e correggersi.",
+    "testo": "Si smette di migliorare quando si fa tutto in automatico. La pratica deliberata spinge oltre il livello in cui ci si è fermati.",
+    "pratica": "In un'abilità che usi ogni giorno, prova per dieci minuti a fare più in fretta del solito, accettando qualche errore."
+   },
+   {
+    "tema": "esperti",
+    "titolo": "I sessatori di pulcini",
+    "storia": "In alcuni allevamenti ci sono esperti che distinguono a colpo d'occhio i pulcini maschi dalle femmine, una cosa quasi impossibile per un principiante. Non sanno spiegare come fanno. Lo imparano guardando migliaia di pulcini con un maestro che dice giusto o sbagliato.",
+    "testo": "Molta competenza nasce da tanto esercizio con riscontro immediato. Gli esperti spesso non sanno spiegare ciò che sanno.",
+    "pratica": "Chiedi a un esperto di correggerti mentre fai un compito, invece di leggere come si fa."
+   },
+   {
+    "tema": "ricordi",
+    "titolo": "Una vita da ricordare",
+    "storia": "Foer nota che con l'età il tempo sembra accelerare perché le giornate si somigliano e il cervello le comprime in pochi ricordi. Le esperienze nuove allungano la percezione del tempo. Ricordare di più, scrive, significa vivere più a lungo.",
+    "testo": "La varietà delle esperienze crea più ricordi e rende la vita più ricca. La routine accorcia il tempo vissuto.",
+    "pratica": "Fai questa settimana una cosa che non hai mai fatto."
+   }
+  ]
+ },
+ {
+  "idLibreria": 168,
+  "categoria": "Scrittura e memoria",
+  "libro": "Make It Stick",
+  "autore": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel",
+  "schede": [
+   {
+    "tema": "apprendimento",
+    "titolo": "Rileggere inganna",
+    "storia": "Molti studenti preparano un esame rileggendo e sottolineando gli appunti. Gli autori, psicologi cognitivi, mostrano che questa tecnica dà un'illusione di conoscenza: il testo sembra familiare, ma non si ricorda davvero. Il giorno dell'esame si scopre di non saperlo.",
+    "testo": "Familiarità non vuol dire padronanza. Rileggere è una delle tecniche di studio meno efficaci.",
+    "pratica": "Invece di rileggere, chiudi il libro e scrivi ciò che ricordi."
+   },
+   {
+    "tema": "recupero",
+    "titolo": "Interrogarsi",
+    "storia": "Negli esperimenti descritti nel libro, gli studenti che si interrogavano su ciò che avevano studiato ricordavano molto di più di quelli che rileggevano lo stesso materiale. Lo sforzo di recuperare un'informazione dalla memoria la rafforza.",
+    "testo": "Mettersi alla prova è il modo migliore per imparare. Ogni recupero rende il ricordo più stabile.",
+    "pratica": "Prepara cinque domande su un argomento che studi e rispondi senza guardare."
+   },
+   {
+    "tema": "tempo",
+    "titolo": "Distanziare lo studio",
+    "storia": "Studiare tutto la sera prima funziona per il giorno dopo, ma si dimentica presto. Gli autori mostrano che distribuire lo studio nel tempo, ripassando dopo qualche giorno quando si comincia a dimenticare, porta ricordi molto più duraturi.",
+    "testo": "Lo studio distanziato è più efficace di quello concentrato. Un po' di dimenticanza tra un ripasso e l'altro aiuta.",
+    "pratica": "Ripassa ciò che hai imparato oggi tra tre giorni e poi tra una settimana."
+   },
+   {
+    "tema": "mescolare",
+    "titolo": "I sacchetti di fagioli",
+    "storia": "In un esperimento alcuni bambini si allenarono a lanciare sacchetti di fagioli in un cesto a un metro di distanza. Altri si allenarono a distanze miste, un po' più vicine e un po' più lontane. Al test finale, alla distanza di un metro, vinsero quelli che si erano allenati mescolando.",
+    "testo": "Alternare esercizi diversi è più difficile ma insegna di più. La varietà allena a capire le differenze.",
+    "pratica": "Quando ti eserciti, alterna problemi di tipi diversi invece di farne tanti dello stesso tipo."
+   },
+   {
+    "tema": "difficoltà",
+    "titolo": "Le difficoltà desiderabili",
+    "storia": "Gli autori chiamano difficoltà desiderabili gli ostacoli che rendono lo studio più faticoso ma più efficace: interrogarsi, distanziare, mescolare. Gli studenti spesso le evitano perché sembrano rallentare. In realtà rafforzano l'apprendimento.",
+    "testo": "Se studiare sembra facile, probabilmente si sta imparando poco. Lo sforzo giusto aiuta la memoria.",
+    "pratica": "Scegli un metodo di studio che ti sembra più faticoso e provalo per una settimana."
+   },
+   {
+    "tema": "provare",
+    "titolo": "Provare prima della risposta",
+    "storia": "Provare a risolvere un problema prima di aver ricevuto la spiegazione aiuta a imparare meglio, anche se si sbaglia. Gli autori spiegano che lo sforzo prepara la mente ad accogliere la soluzione. Gli errori fatti provando si correggono e si ricordano.",
+    "testo": "Cercare una risposta da soli, anche sbagliata, rende più efficace la spiegazione successiva. L'errore fa parte dell'apprendimento.",
+    "pratica": "Prima di leggere la soluzione di un problema, prova per cinque minuti a risolverlo da solo."
+   },
+   {
+    "tema": "collegare",
+    "titolo": "Collegare a ciò che sai",
+    "storia": "Gli autori consigliano di spiegare con parole proprie ciò che si impara e di collegarlo a cose già note. Una studentessa che impara la fisica del calore pensa a come si scalda una pentola in cucina. Più collegamenti si creano, più l'informazione resta.",
+    "testo": "Collegare le cose nuove a quelle che si conoscono rende l'apprendimento più profondo. Le idee isolate si perdono.",
+    "pratica": "Spiega ciò che hai imparato oggi usando un esempio della tua vita quotidiana."
+   }
+  ]
+ },
+ {
+  "idLibreria": 169,
+  "categoria": "Scrittura e memoria",
+  "libro": "How to Take Smart Notes",
+  "autore": "Sönke Ahrens",
+  "schede": [
+   {
+    "tema": "schede",
+    "titolo": "Lo schedario di Luhmann",
+    "storia": "Il sociologo tedesco Niklas Luhmann tenne per decenni uno schedario con circa 90.000 schede scritte a mano, collegate tra loro con numeri. Pubblicò circa 60 libri e centinaia di articoli. Diceva di fare solo ciò che gli veniva facile: il sistema faceva gran parte del lavoro.",
+    "testo": "Un buon sistema di note moltiplica il lavoro intellettuale. Le idee collegate producono nuove idee.",
+    "pratica": "Inizia oggi a raccogliere le idee importanti in un unico posto, che sia carta o un'app."
+   },
+   {
+    "tema": "note",
+    "titolo": "Tre tipi di note",
+    "storia": "Ahrens distingue tre tipi di note. Quelle volanti, scritte al volo e da rivedere presto. Quelle di lettura, brevi riassunti di ciò che si legge, con parole proprie. E quelle permanenti, idee complete scritte per essere capite anche tra anni e collegate alle altre.",
+    "testo": "Non tutte le note hanno lo stesso valore. Trasformare appunti veloci in note permanenti è il passaggio chiave.",
+    "pratica": "Rileggi gli appunti di oggi e trasforma il più importante in una nota completa."
+   },
+   {
+    "tema": "parole",
+    "titolo": "Con parole tue",
+    "storia": "Copiare una frase da un libro è facile, ma non si capisce davvero. Ahrens consiglia di scrivere ogni nota con parole proprie, come se la spiegassi a qualcuno. Se non ci riesci, non hai ancora capito l'idea.",
+    "testo": "Riformulare le idee obbliga a capirle. Le note copiate restano informazioni estranee.",
+    "pratica": "Riscrivi con parole tue una frase che hai sottolineato in un libro."
+   },
+   {
+    "tema": "collegamenti",
+    "titolo": "Collegare le note",
+    "storia": "Ogni nuova nota nel sistema di Luhmann veniva collegata a quelle già esistenti: questa idea contraddice quella, questa la completa, questa è un esempio. Col tempo lo schedario diventava una rete di pensieri che lo sorprendeva.",
+    "testo": "Il valore delle note cresce con i collegamenti. Una rete di idee fa nascere pensieri nuovi.",
+    "pratica": "Quando scrivi una nota, collegala ad almeno un'altra nota che hai già."
+   },
+   {
+    "tema": "scrittura",
+    "titolo": "Mai davanti al foglio bianco",
+    "storia": "Molti studenti cominciano una tesi davanti a una pagina vuota e si bloccano. Ahrens propone il contrario: se hai raccolto note per mesi, quando scrivi hai già il materiale. Basta ordinarle e collegarle. La scrittura comincia molto prima della scrittura.",
+    "testo": "Lavorare sulle note ogni giorno prepara i testi futuri. Il foglio bianco fa paura solo a chi non ha raccolto nulla.",
+    "pratica": "Prima di scrivere un testo, raccogli dieci note sull'argomento e mettile in ordine."
+   },
+   {
+    "tema": "progetti",
+    "titolo": "Un progetto di trent'anni",
+    "storia": "Quando Luhmann divenne professore all'Università di Bielefeld, nel 1969, gli chiesero di indicare il suo progetto di ricerca. Rispose: teoria della società, durata trent'anni, costi nessuno. Quasi trent'anni dopo pubblicò l'opera che lo completava.",
+    "testo": "Un sistema di lavoro costante permette progetti molto lunghi. La pazienza unita al metodo produce risultati enormi.",
+    "pratica": "Scegli un tema che ti interessa a lungo termine e dedica cinque minuti al giorno a raccogliere idee."
+   },
+   {
+    "tema": "interessi",
+    "titolo": "Seguire l'interesse",
+    "storia": "Ahrens nota che chi usa uno schedario non deve decidere tutto in anticipo. Gli argomenti emergono dal basso: dove si accumulano più note, lì c'è un interesse vero. Il sistema mostra cosa ci appassiona.",
+    "testo": "Lasciare che i temi emergano dalle note è più efficace che sceglierli a tavolino. Gli interessi reali si rivelano col tempo.",
+    "pratica": "Guarda le note che hai preso negli ultimi mesi e cerca il tema che ricorre di più."
+   }
+  ]
+ },
+ {
+  "idLibreria": 170,
+  "categoria": "Scrittura e memoria",
+  "libro": "La scienza dello storytelling",
+  "autore": "Will Storr",
+  "schede": [
+   {
+    "tema": "cervello",
+    "titolo": "Il cervello narratore",
+    "storia": "Will Storr spiega che il cervello non vede il mondo come una telecamera. Costruisce un modello, una specie di storia, e la aggiorna di continuo. Noi viviamo dentro quel racconto, convinti che sia la realtà.",
+    "testo": "Il cervello è un narratore. Capire come costruisce le sue storie aiuta a scrivere storie che funzionano.",
+    "pratica": "Pensa a un ricordo e chiediti quali parti potresti aver aggiunto o cambiato."
+   },
+   {
+    "tema": "cambiamento",
+    "titolo": "Il cambiamento inatteso",
+    "storia": "Il cervello si accorge soprattutto dei cambiamenti: un rumore improvviso, una persona che entra, un dettaglio fuori posto. Storr scrive che le storie cominciano allo stesso modo: qualcosa cambia in modo inatteso e il protagonista deve reagire.",
+    "testo": "Un cambiamento improvviso cattura l'attenzione. Le storie partono da lì per coinvolgere il lettore.",
+    "pratica": "Apri il tuo prossimo racconto con un cambiamento inatteso."
+   },
+   {
+    "tema": "difetto",
+    "titolo": "Il difetto del protagonista",
+    "storia": "Ebenezer Scrooge, nel Canto di Natale di Dickens, crede che il denaro sia l'unica cosa che conta. Gli spiriti lo costringono a vedere cosa gli è costata questa convinzione. Storr spiega che i grandi personaggi hanno una convinzione sbagliata su sé stessi o sul mondo, e la storia li obbliga a cambiarla.",
+    "testo": "Le storie più forti mostrano un personaggio che deve cambiare un'idea profonda. Il conflitto vero è interiore.",
+    "pratica": "Pensa a una convinzione che hai cambiato nella vita e a cosa ti ha costretto a farlo."
+   },
+   {
+    "tema": "curiosità",
+    "titolo": "Il vuoto da riempire",
+    "storia": "Lo psicologo George Loewenstein ha studiato la curiosità come un vuoto di informazione: quando sappiamo un po' ma non tutto, sentiamo il bisogno di colmare il vuoto. Storr nota che le storie aprono domande e rimandano le risposte.",
+    "testo": "La curiosità nasce da una domanda aperta. Le storie che funzionano creano vuoti e li riempiono con calma.",
+    "pratica": "Nel tuo prossimo messaggio importante apri con una domanda a cui rispondi solo alla fine."
+   },
+   {
+    "tema": "status",
+    "titolo": "Giochi di status",
+    "storia": "Gli esseri umani sono attentissimi allo status: chi sale, chi scende, chi viene umiliato, chi ottiene rispetto. Storr scrive che le storie ci prendono anche per questo: seguiamo con passione le ascese e le cadute dei personaggi.",
+    "testo": "Lo status è uno dei motori nascosti delle relazioni e delle storie. Le cadute e i riscatti coinvolgono il pubblico.",
+    "pratica": "Guarda un film o una serie e nota i momenti in cui cambia lo status dei personaggi."
+   },
+   {
+    "tema": "dettagli",
+    "titolo": "I dettagli specifici",
+    "storia": "Una storia che dice «era una casa triste» resta vaga. Una che descrive le tende ingiallite e l'orologio fermo alle cinque fa vedere la tristezza. Storr spiega che il cervello costruisce scene con i dettagli concreti e si emoziona con quelle.",
+    "testo": "I dettagli specifici permettono al lettore di vedere la scena. Le descrizioni generiche non coinvolgono.",
+    "pratica": "Descrivi un luogo che ami usando tre dettagli concreti."
+   },
+   {
+    "tema": "menti",
+    "titolo": "Leggere la mente degli altri",
+    "storia": "Passiamo molto tempo a indovinare cosa pensano gli altri: dal tono di voce, da uno sguardo, da una pausa. Storr spiega che le storie allenano questa capacità, perché ci fanno entrare nella testa di persone diverse da noi.",
+    "testo": "Leggere storie allena l'empatia. Ci fa capire come pensano persone lontane dalla nostra vita.",
+    "pratica": "Leggi un racconto scritto da una persona molto diversa da te."
+   }
+  ]
+ }
+]

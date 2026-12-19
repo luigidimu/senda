@@ -72,6 +72,78 @@
       "bg": "#1A4B5C",
       "accent": "#D9A441",
       "text": "#F5F3EC"
+    },
+    {
+      "slug": "10-leadership",
+      "folder": "10-leadership",
+      "name": "Leadership",
+      "bg": "#6e3334",
+      "accent": "#60ca90",
+      "text": "#fcf0f0"
+    },
+    {
+      "slug": "11-business",
+      "folder": "11-business",
+      "name": "Business",
+      "bg": "#125535",
+      "accent": "#b7a0fb",
+      "text": "#edf6f0"
+    },
+    {
+      "slug": "12-creativita",
+      "folder": "12-creativita",
+      "name": "Creatività",
+      "bg": "#4b3d70",
+      "accent": "#e3a348",
+      "text": "#f4f2fb"
+    },
+    {
+      "slug": "13-salute",
+      "folder": "13-salute",
+      "name": "Salute",
+      "bg": "#633f01",
+      "accent": "#0ec7de",
+      "text": "#f9f2eb"
+    },
+    {
+      "slug": "14-filosofia",
+      "folder": "14-filosofia",
+      "name": "Filosofia",
+      "bg": "#01515c",
+      "accent": "#ed8ec0",
+      "text": "#ebf6f8"
+    },
+    {
+      "slug": "15-storia",
+      "folder": "15-storia",
+      "name": "Storia e mondo",
+      "bg": "#683350",
+      "accent": "#9ebf5f",
+      "text": "#faf0f5"
+    },
+    {
+      "slug": "16-scienza",
+      "folder": "16-scienza",
+      "name": "Scienza",
+      "bg": "#3d4f15",
+      "accent": "#87b0ff",
+      "text": "#f1f5ec"
+    },
+    {
+      "slug": "17-scrittura",
+      "folder": "17-scrittura",
+      "name": "Scrittura e memoria",
+      "bg": "#2e4675",
+      "accent": "#f69370",
+      "text": "#eff4fc"
+    },
+    {
+      "slug": "18-biografie",
+      "folder": "18-biografie",
+      "name": "Biografie",
+      "bg": "#6d3622",
+      "accent": "#31ccb0",
+      "text": "#fbf1ed"
     }
   ],
   "books": [
@@ -974,6 +1046,906 @@
       "starterPack": false,
       "hasCover": true,
       "coverPath": "covers/09-pensiero-critico/il-mondo-infestato-dai-demoni.webp"
+    },
+    {
+      "id": 91,
+      "category": "10-leadership",
+      "title": "Extreme Ownership",
+      "author": "Jocko Willink, Leif Babin",
+      "summary": "Due ufficiali dei Navy SEAL spiegano come guidare una squadra prendendosi la colpa di tutto ciò che va storto.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/10-leadership/extreme-ownership.webp"
+    },
+    {
+      "id": 92,
+      "category": "10-leadership",
+      "title": "Partire dal perché",
+      "author": "Simon Sinek",
+      "summary": "Le persone seguono chi sa dire perché fa una cosa, prima ancora di cosa vende o di come la fa.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/10-leadership/partire-dal-perche.webp"
+    },
+    {
+      "id": 93,
+      "category": "10-leadership",
+      "title": "The Culture Code",
+      "author": "Daniel Coyle",
+      "summary": "Cosa fanno i gruppi che lavorano meglio: si sentono al sicuro, ammettono i limiti e sanno dove vanno.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/10-leadership/the-culture-code.webp"
+    },
+    {
+      "id": 94,
+      "category": "10-leadership",
+      "title": "Le 5 disfunzioni di un team",
+      "author": "Patrick Lencioni",
+      "summary": "Una favola aziendale sui cinque blocchi che fermano un team, dalla mancanza di fiducia all'indifferenza per i risultati.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/10-leadership/le-5-disfunzioni-di-un-team.webp"
+    },
+    {
+      "id": 95,
+      "category": "10-leadership",
+      "title": "High Output Management",
+      "author": "Andrew S. Grove",
+      "summary": "L'ex CEO di Intel spiega il lavoro del manager: leva, riunioni, delega e obiettivi misurabili.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/10-leadership/high-output-management.webp"
+    },
+    {
+      "id": 96,
+      "category": "10-leadership",
+      "title": "Turn the Ship Around!",
+      "author": "L. David Marquet",
+      "summary": "Un comandante di sottomarino smette di dare ordini e lascia decidere l'equipaggio. La nave diventa la migliore della flotta.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/10-leadership/turn-the-ship-around.webp"
+    },
+    {
+      "id": 97,
+      "category": "10-leadership",
+      "title": "The Making of a Manager",
+      "author": "Julie Zhuo",
+      "summary": "Il primo anno da capo raccontato da chi lo ha fatto a 25 anni: colloqui individuali, feedback, assunzioni.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/10-leadership/the-making-of-a-manager.webp"
+    },
+    {
+      "id": 98,
+      "category": "10-leadership",
+      "title": "Team of Teams",
+      "author": "Stanley McChrystal",
+      "summary": "Come un comando militare rigido ha imparato a muoversi veloce come una rete di piccole squadre.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/10-leadership/team-of-teams.webp"
+    },
+    {
+      "id": 99,
+      "category": "10-leadership",
+      "title": "L'unica regola è che non ci sono regole",
+      "author": "Reed Hastings, Erin Meyer",
+      "summary": "Il modo di lavorare di Netflix: persone bravissime, franchezza e libertà in cambio di responsabilità.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/10-leadership/l-unica-regola.webp"
+    },
+    {
+      "id": 100,
+      "category": "10-leadership",
+      "title": "Multipliers",
+      "author": "Liz Wiseman",
+      "summary": "Alcuni capi fanno rendere al massimo le persone che hanno intorno, altri senza volerlo le spengono.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/10-leadership/multipliers.webp"
+    },
+    {
+      "id": 101,
+      "category": "11-business",
+      "title": "Da zero a uno",
+      "author": "Peter Thiel, Blake Masters",
+      "summary": "Creare qualcosa di nuovo rende più che combattere in un mercato dove fanno tutti la stessa cosa.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/11-business/da-zero-a-uno.webp"
+    },
+    {
+      "id": 102,
+      "category": "11-business",
+      "title": "Partire leggeri",
+      "author": "Eric Ries",
+      "summary": "Il metodo lean startup: prodotto minimo, esperimenti misurati e correzioni rapide prima di spendere troppo.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/11-business/partire-leggeri.webp"
+    },
+    {
+      "id": 103,
+      "category": "11-business",
+      "title": "The Hard Thing About Hard Things",
+      "author": "Ben Horowitz",
+      "summary": "Le decisioni difficili di chi guida un'azienda in crisi, raccontate senza ricette facili.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/11-business/the-hard-thing-about-hard-things.webp"
+    },
+    {
+      "id": 104,
+      "category": "11-business",
+      "title": "The Mom Test",
+      "author": "Rob Fitzpatrick",
+      "summary": "Come parlare con i clienti senza ricevere complimenti di cortesia e capire se il problema esiste davvero.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/11-business/the-mom-test.webp"
+    },
+    {
+      "id": 105,
+      "category": "11-business",
+      "title": "Strategia Oceano Blu",
+      "author": "W. Chan Kim, Renée Mauborgne",
+      "summary": "Invece di rubare clienti ai concorrenti, si inventa uno spazio di mercato dove la concorrenza non conta.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/11-business/strategia-oceano-blu.webp"
+    },
+    {
+      "id": 106,
+      "category": "11-business",
+      "title": "Il dilemma dell'innovatore",
+      "author": "Clayton M. Christensen",
+      "summary": "Perché aziende ben gestite vengono superate da prodotti più semplici ed economici che all'inizio ignoravano.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/11-business/il-dilemma-dell-innovatore.webp"
+    },
+    {
+      "id": 107,
+      "category": "11-business",
+      "title": "The E-Myth Revisited",
+      "author": "Michael E. Gerber",
+      "summary": "Chi apre un'attività spesso si compra un lavoro. Per avere un'impresa servono sistemi che funzionino senza di te.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/11-business/the-e-myth-revisited.webp"
+    },
+    {
+      "id": 108,
+      "category": "11-business",
+      "title": "$100M Offers",
+      "author": "Alex Hormozi",
+      "summary": "Come costruire un'offerta che il cliente trova difficile rifiutare: più valore percepito, meno rischio, meno attesa.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/11-business/100m-offers.webp"
+    },
+    {
+      "id": 109,
+      "category": "11-business",
+      "title": "Rework",
+      "author": "Jason Fried, David Heinemeier Hansson",
+      "summary": "I fondatori di Basecamp contro riunioni, piani lunghi e crescita a tutti i costi.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/11-business/rework.webp"
+    },
+    {
+      "id": 110,
+      "category": "11-business",
+      "title": "The Personal MBA",
+      "author": "Josh Kaufman",
+      "summary": "I concetti base del business (valore, marketing, vendita, finanza, sistemi) senza passare da un master.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/11-business/the-personal-mba.webp"
+    },
+    {
+      "id": 111,
+      "category": "12-creativita",
+      "title": "La caffettiera del masochista",
+      "author": "Donald A. Norman",
+      "summary": "Perché tante porte, fornelli e interfacce ci confondono, e come si progetta un oggetto che si usa senza istruzioni.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/12-creativita/la-caffettiera-del-masochista.webp"
+    },
+    {
+      "id": 112,
+      "category": "12-creativita",
+      "title": "Ruba come un artista",
+      "author": "Austin Kleon",
+      "summary": "Dieci consigli brevi per essere creativi copiando bene, mescolando le influenze e facendo uscire il lavoro.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/12-creativita/ruba-come-un-artista.webp"
+    },
+    {
+      "id": 113,
+      "category": "12-creativita",
+      "title": "L'atto creativo",
+      "author": "Rick Rubin",
+      "summary": "Il produttore musicale racconta come si fa attenzione, si sperimenta e si porta a termine un'opera.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/12-creativita/l-atto-creativo.webp"
+    },
+    {
+      "id": 114,
+      "category": "12-creativita",
+      "title": "Creatività e azienda",
+      "author": "Ed Catmull, Amy Wallace",
+      "summary": "Come Pixar protegge le idee fragili, critica i film con franchezza e tiene alta la qualità.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/12-creativita/creativita-e-azienda.webp"
+    },
+    {
+      "id": 115,
+      "category": "12-creativita",
+      "title": "La guerra dell'arte",
+      "author": "Steven Pressfield",
+      "summary": "La Resistenza è la forza che ci fa rimandare il lavoro che conta. Si batte presentandosi ogni giorno, da professionisti.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/12-creativita/la-guerra-dell-arte.webp"
+    },
+    {
+      "id": 116,
+      "category": "12-creativita",
+      "title": "Sei cappelli per pensare",
+      "author": "Edward de Bono",
+      "summary": "Sei modi di pensare da usare uno alla volta, così una riunione esamina un problema senza trasformarsi in una lite.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/12-creativita/sei-cappelli-per-pensare.webp"
+    },
+    {
+      "id": 117,
+      "category": "12-creativita",
+      "title": "Designing Your Life",
+      "author": "Bill Burnett, Dave Evans",
+      "summary": "Il metodo del design thinking di Stanford applicato al lavoro e alle scelte di vita: prototipi invece di piani perfetti.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/12-creativita/designing-your-life.webp"
+    },
+    {
+      "id": 118,
+      "category": "12-creativita",
+      "title": "Big Magic",
+      "author": "Elizabeth Gilbert",
+      "summary": "Vivere con curiosità e creare anche con la paura addosso, senza aspettare il permesso o la garanzia di successo.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/12-creativita/big-magic.webp"
+    },
+    {
+      "id": 119,
+      "category": "12-creativita",
+      "title": "Don't Make Me Think",
+      "author": "Steve Krug",
+      "summary": "Il manuale più letto sull'usabilità: una pagina deve farsi capire al primo sguardo.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/12-creativita/dont-make-me-think.webp"
+    },
+    {
+      "id": 120,
+      "category": "12-creativita",
+      "title": "Come risolvere i problemi di matematica",
+      "author": "George Pólya",
+      "summary": "Un metodo in quattro fasi per affrontare un problema difficile, utile anche fuori dalla matematica.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/12-creativita/come-risolvere-i-problemi.webp"
+    },
+    {
+      "id": 121,
+      "category": "13-salute",
+      "title": "Outlive",
+      "author": "Peter Attia, Bill Gifford",
+      "summary": "Un medico spiega come rimandare le malattie dell'età con allenamento, sonno, alimentazione e controlli fatti per tempo.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/13-salute/outlive.webp"
+    },
+    {
+      "id": 122,
+      "category": "13-salute",
+      "title": "L'arte di respirare",
+      "author": "James Nestor",
+      "summary": "Come respiriamo cambia sonno, resistenza e stato d'animo. Il naso conta più di quanto pensiamo.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/13-salute/l-arte-di-respirare.webp"
+    },
+    {
+      "id": 123,
+      "category": "13-salute",
+      "title": "Spark",
+      "author": "John J. Ratey",
+      "summary": "L'esercizio fisico come farmaco per il cervello: attenzione, umore e ansia migliorano quando ci muoviamo.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/13-salute/spark.webp"
+    },
+    {
+      "id": 124,
+      "category": "13-salute",
+      "title": "Perché alle zebre non viene l'ulcera?",
+      "author": "Robert M. Sapolsky",
+      "summary": "Lo stress serve contro un leone e fa danni quando dura mesi. Un biologo spiega perché e cosa aiuta.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/13-salute/perche-alle-zebre-non-viene-l-ulcera.webp"
+    },
+    {
+      "id": 125,
+      "category": "13-salute",
+      "title": "Il codice circadiano",
+      "author": "Satchin Panda",
+      "summary": "Luce, orari dei pasti e sonno regolano l'orologio interno. Rispettarlo migliora energia e recupero.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/13-salute/il-codice-circadiano.webp"
+    },
+    {
+      "id": 126,
+      "category": "13-salute",
+      "title": "Cibo ultraprocessato",
+      "author": "Chris van Tulleken",
+      "summary": "Un medico mangia cibo ultraprocessato per un mese e racconta come questi prodotti cambiano fame e salute.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/13-salute/cibo-ultraprocessato.webp"
+    },
+    {
+      "id": 127,
+      "category": "13-salute",
+      "title": "In difesa del cibo",
+      "author": "Michael Pollan",
+      "summary": "Mangia cibo vero, non troppo, soprattutto vegetali. Regole semplici contro le mode della nutrizione.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/13-salute/in-difesa-del-cibo.webp"
+    },
+    {
+      "id": 128,
+      "category": "13-salute",
+      "title": "L'intestino felice",
+      "author": "Giulia Enders",
+      "summary": "Una giovane medica racconta digestione, batteri intestinali e legami tra pancia e cervello con leggerezza.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/13-salute/l-intestino-felice.webp"
+    },
+    {
+      "id": 129,
+      "category": "13-salute",
+      "title": "Endure",
+      "author": "Alex Hutchinson",
+      "summary": "Dove sta il limite della fatica? Spesso nel cervello prima che nei muscoli, e si può spostare.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/13-salute/endure.webp"
+    },
+    {
+      "id": 130,
+      "category": "13-salute",
+      "title": "Built to Move",
+      "author": "Kelly Starrett, Juliet Starrett",
+      "summary": "Dieci abitudini quotidiane di movimento: sedersi a terra, camminare, respirare e dormire per un corpo che dura.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/13-salute/built-to-move.webp"
+    },
+    {
+      "id": 131,
+      "category": "14-filosofia",
+      "title": "Manuale",
+      "author": "Epitteto",
+      "summary": "Il testo più breve dello stoicismo: distinguere ciò che dipende da noi da ciò che non dipende da noi.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/14-filosofia/manuale-epitteto.webp"
+    },
+    {
+      "id": 132,
+      "category": "14-filosofia",
+      "title": "Etica Nicomachea",
+      "author": "Aristotele",
+      "summary": "La vita buona come pratica: le virtù si imparano facendole, cercando il giusto mezzo tra due eccessi.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/14-filosofia/etica-nicomachea.webp"
+    },
+    {
+      "id": 133,
+      "category": "14-filosofia",
+      "title": "Saggi",
+      "author": "Michel de Montaigne",
+      "summary": "Un uomo del Cinquecento osserva sé stesso con ironia e scopre quanto siamo incostanti e simili.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/14-filosofia/saggi-montaigne.webp"
+    },
+    {
+      "id": 134,
+      "category": "14-filosofia",
+      "title": "Guida alla buona vita",
+      "author": "William B. Irvine",
+      "summary": "Lo stoicismo tradotto in esercizi per oggi, come immaginare di perdere ciò che abbiamo.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/14-filosofia/guida-alla-buona-vita.webp"
+    },
+    {
+      "id": 135,
+      "category": "14-filosofia",
+      "title": "Il potere di adesso",
+      "author": "Eckhart Tolle",
+      "summary": "Gran parte dell'ansia vive nel passato o nel futuro. Tornare al presente spegne il rumore della mente.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/14-filosofia/il-potere-di-adesso.webp"
+    },
+    {
+      "id": 136,
+      "category": "14-filosofia",
+      "title": "Tao Te Ching",
+      "author": "Lao Tzu",
+      "summary": "Ottantuno brevi capitoli sulla forza di ciò che cede, sull'essenziale e sull'agire senza forzare.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/14-filosofia/tao-te-ching.webp"
+    },
+    {
+      "id": 137,
+      "category": "14-filosofia",
+      "title": "Lettera sulla felicità",
+      "author": "Epicuro",
+      "summary": "Una lettera breve per vivere sereni: pochi desideri necessari, amici, e nessuna paura della morte.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/14-filosofia/lettera-sulla-felicita.webp"
+    },
+    {
+      "id": 138,
+      "category": "14-filosofia",
+      "title": "Walden, ovvero Vita nei boschi",
+      "author": "Henry David Thoreau",
+      "summary": "Due anni in una capanna vicino a un lago per capire di quanto poco si ha davvero bisogno.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/14-filosofia/walden.webp"
+    },
+    {
+      "id": 139,
+      "category": "14-filosofia",
+      "title": "La saggezza dell'insicurezza",
+      "author": "Alan Watts",
+      "summary": "Inseguire la sicurezza ci rende ansiosi. Accettare che tutto cambia ci restituisce il presente.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/14-filosofia/la-saggezza-dell-insicurezza.webp"
+    },
+    {
+      "id": 140,
+      "category": "14-filosofia",
+      "title": "Le consolazioni della filosofia",
+      "author": "Alain de Botton",
+      "summary": "Sei filosofi, da Socrate a Nietzsche, letti come rimedi per impopolarità, povertà, frustrazione e dolore.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/14-filosofia/le-consolazioni-della-filosofia.webp"
+    },
+    {
+      "id": 141,
+      "category": "15-storia",
+      "title": "Sapiens. Da animali a dèi",
+      "author": "Yuval Noah Harari",
+      "summary": "Come una specie di scimmie è arrivata a dominare il pianeta grazie a storie condivise: denaro, imperi, religioni.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/15-storia/sapiens.webp"
+    },
+    {
+      "id": 142,
+      "category": "15-storia",
+      "title": "Armi, acciaio e malattie",
+      "author": "Jared Diamond",
+      "summary": "Perché alcuni popoli hanno conquistato altri: geografia, piante, animali e germi più che talento.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/15-storia/armi-acciaio-e-malattie.webp"
+    },
+    {
+      "id": 143,
+      "category": "15-storia",
+      "title": "Le 10 mappe che spiegano il mondo",
+      "author": "Tim Marshall",
+      "summary": "Montagne, fiumi e mari spiegano molte scelte di Russia, Cina, Stati Uniti e degli altri.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/15-storia/le-10-mappe.webp"
+    },
+    {
+      "id": 144,
+      "category": "15-storia",
+      "title": "Perché le nazioni falliscono",
+      "author": "Daron Acemoglu, James A. Robinson",
+      "summary": "Ricchezza e povertà dei Paesi dipendono soprattutto dalle istituzioni: inclusive o estrattive.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/15-storia/perche-le-nazioni-falliscono.webp"
+    },
+    {
+      "id": 145,
+      "category": "15-storia",
+      "title": "Lezioni dalla storia",
+      "author": "Will Durant, Ariel Durant",
+      "summary": "Due storici riassumono in poche pagine gli schemi che tornano in economia, politica e società.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/15-storia/lezioni-dalla-storia.webp"
+    },
+    {
+      "id": 146,
+      "category": "15-storia",
+      "title": "Principi per affrontare il nuovo ordine mondiale",
+      "author": "Ray Dalio",
+      "summary": "I grandi cicli di debito, ricchezza e potere che hanno fatto salire e scendere imperi e valute.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/15-storia/nuovo-ordine-mondiale.webp"
+    },
+    {
+      "id": 147,
+      "category": "15-storia",
+      "title": "La via della seta",
+      "author": "Peter Frankopan",
+      "summary": "La storia del mondo vista dal centro dell'Asia, dove per secoli si sono incrociati commerci, religioni e imperi.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/15-storia/la-via-della-seta.webp"
+    },
+    {
+      "id": 148,
+      "category": "15-storia",
+      "title": "Chip War",
+      "author": "Chris Miller",
+      "summary": "La corsa ai semiconduttori, da Silicon Valley a Taiwan, e perché oggi decide equilibri economici e militari.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/15-storia/chip-war.webp"
+    },
+    {
+      "id": 149,
+      "category": "15-storia",
+      "title": "Come funziona davvero il mondo",
+      "author": "Vaclav Smil",
+      "summary": "Energia, cibo, acciaio, cemento, plastica e ammoniaca: i numeri materiali su cui poggia la vita moderna.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/15-storia/come-funziona-davvero-il-mondo.webp"
+    },
+    {
+      "id": 150,
+      "category": "15-storia",
+      "title": "Il secolo breve",
+      "author": "Eric J. Hobsbawm",
+      "summary": "Il Novecento dal 1914 al 1991: guerre mondiali, età dell'oro e crollo del blocco sovietico.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/15-storia/il-secolo-breve.webp"
+    },
+    {
+      "id": 151,
+      "category": "16-scienza",
+      "title": "Breve storia di (quasi) tutto",
+      "author": "Bill Bryson",
+      "summary": "Dalla nascita dell'universo alle cellule, la scienza raccontata attraverso le persone strane che l'hanno fatta.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/16-scienza/breve-storia-di-quasi-tutto.webp"
+    },
+    {
+      "id": 152,
+      "category": "16-scienza",
+      "title": "Sette brevi lezioni di fisica",
+      "author": "Carlo Rovelli",
+      "summary": "Relatività, quanti, buchi neri e tempo spiegati in sette capitoli che si leggono in un pomeriggio.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/16-scienza/sette-brevi-lezioni-di-fisica.webp"
+    },
+    {
+      "id": 153,
+      "category": "16-scienza",
+      "title": "Il gene egoista",
+      "author": "Richard Dawkins",
+      "summary": "L'evoluzione vista dai geni: perché da replicatori egoisti possono nascere cooperazione e altruismo.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/16-scienza/il-gene-egoista.webp"
+    },
+    {
+      "id": 154,
+      "category": "16-scienza",
+      "title": "Algoritmi per vivere",
+      "author": "Brian Christian, Tom Griffiths",
+      "summary": "Problemi dell'informatica applicati alla vita: quando smettere di cercare, come ordinare, cosa dimenticare.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/16-scienza/algoritmi-per-vivere.webp"
+    },
+    {
+      "id": 155,
+      "category": "16-scienza",
+      "title": "L'inizio dell'infinito",
+      "author": "David Deutsch",
+      "summary": "Il progresso nasce da spiegazioni sempre migliori, e i problemi si possono risolvere.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/16-scienza/l-inizio-dell-infinito.webp"
+    },
+    {
+      "id": 156,
+      "category": "16-scienza",
+      "title": "Vita 3.0",
+      "author": "Max Tegmark",
+      "summary": "Gli scenari possibili dell'intelligenza artificiale, dal lavoro alle armi, e le domande da farsi adesso.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/16-scienza/vita-3-0.webp"
+    },
+    {
+      "id": 157,
+      "category": "16-scienza",
+      "title": "Co-Intelligence",
+      "author": "Ethan Mollick",
+      "summary": "Un professore di Wharton spiega come lavorare e studiare con l'intelligenza artificiale accanto.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/16-scienza/co-intelligence.webp"
+    },
+    {
+      "id": 158,
+      "category": "16-scienza",
+      "title": "L'onda che verrà",
+      "author": "Mustafa Suleyman, Michael Bhaskar",
+      "summary": "Intelligenza artificiale e biotecnologie arrivano insieme. Il cofondatore di DeepMind spiega come contenerle.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/16-scienza/l-onda-che-verra.webp"
+    },
+    {
+      "id": 159,
+      "category": "16-scienza",
+      "title": "Scala",
+      "author": "Geoffrey West",
+      "summary": "Le leggi matematiche che regolano crescita e limiti di animali, città e aziende.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/16-scienza/scala.webp"
+    },
+    {
+      "id": 160,
+      "category": "16-scienza",
+      "title": "L'informazione",
+      "author": "James Gleick",
+      "summary": "Dai tamburi africani al bit, la storia di come abbiamo imparato a misurare e trasmettere l'informazione.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/16-scienza/l-informazione.webp"
+    },
+    {
+      "id": 161,
+      "category": "17-scrittura",
+      "title": "Come leggere un libro",
+      "author": "Mortimer J. Adler, Charles Van Doren",
+      "summary": "I quattro livelli della lettura attiva per capire davvero un saggio difficile.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/17-scrittura/come-leggere-un-libro.webp"
+    },
+    {
+      "id": 162,
+      "category": "17-scrittura",
+      "title": "On Writing",
+      "author": "Stephen King",
+      "summary": "Metà autobiografia e metà manuale: lessico, ritmo, revisione e la disciplina di scrivere ogni giorno.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/17-scrittura/on-writing.webp"
+    },
+    {
+      "id": 163,
+      "category": "17-scrittura",
+      "title": "Storyworthy",
+      "author": "Matthew Dicks",
+      "summary": "Un campione di racconti dal vivo insegna a trovare nella propria vita storie di cinque minuti che tengono incollati.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/17-scrittura/storyworthy.webp"
+    },
+    {
+      "id": 164,
+      "category": "17-scrittura",
+      "title": "L'eroe dai mille volti",
+      "author": "Joseph Campbell",
+      "summary": "Il viaggio dell'eroe: lo schema che ritorna nei miti di tutto il mondo e in tanti film.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/17-scrittura/l-eroe-dai-mille-volti.webp"
+    },
+    {
+      "id": 165,
+      "category": "17-scrittura",
+      "title": "Story",
+      "author": "Robert McKee",
+      "summary": "Il manuale di riferimento per sceneggiatori su struttura, conflitto, sottotesto e personaggi.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/17-scrittura/story.webp"
+    },
+    {
+      "id": 166,
+      "category": "17-scrittura",
+      "title": "The Elements of Style",
+      "author": "William Strunk Jr., E. B. White",
+      "summary": "Il libretto americano sulla scrittura chiara: frasi attive, parole concrete e niente parole inutili.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/17-scrittura/the-elements-of-style.webp"
+    },
+    {
+      "id": 167,
+      "category": "17-scrittura",
+      "title": "L'arte di ricordare tutto",
+      "author": "Joshua Foer",
+      "summary": "Un giornalista si allena con le tecniche della memoria e in un anno vince il campionato americano.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/17-scrittura/l-arte-di-ricordare-tutto.webp"
+    },
+    {
+      "id": 168,
+      "category": "17-scrittura",
+      "title": "Make It Stick",
+      "author": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel",
+      "summary": "Cosa dice la scienza su come si impara: interrogarsi, distanziare il ripasso, mescolare gli argomenti.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/17-scrittura/make-it-stick.webp"
+    },
+    {
+      "id": 169,
+      "category": "17-scrittura",
+      "title": "How to Take Smart Notes",
+      "author": "Sönke Ahrens",
+      "summary": "Il metodo Zettelkasten: appunti brevi e collegati che col tempo producono idee e testi.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/17-scrittura/how-to-take-smart-notes.webp"
+    },
+    {
+      "id": 170,
+      "category": "17-scrittura",
+      "title": "La scienza dello storytelling",
+      "author": "Will Storr",
+      "summary": "Il cervello costruisce il mondo come una storia. Per questo ci catturano personaggi imperfetti che cambiano.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/17-scrittura/la-scienza-dello-storytelling.webp"
+    },
+    {
+      "id": 171,
+      "category": "18-biografie",
+      "title": "L'arte della vittoria",
+      "author": "Phil Knight",
+      "summary": "Il fondatore di Nike racconta i primi vent'anni: debiti, fornitori inaffidabili, amici e una corsa continua.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/18-biografie/l-arte-della-vittoria.webp"
+    },
+    {
+      "id": 172,
+      "category": "18-biografie",
+      "title": "Autobiografia",
+      "author": "Benjamin Franklin",
+      "summary": "Tipografo, inventore e politico: il suo metodo per migliorarsi una virtù alla volta.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/18-biografie/autobiografia-franklin.webp"
+    },
+    {
+      "id": 173,
+      "category": "18-biografie",
+      "title": "Steve Jobs",
+      "author": "Walter Isaacson",
+      "summary": "La vita di Jobs dalle sue interviste e da quelle a chi lo conosceva: genio del prodotto, carattere difficile.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/18-biografie/steve-jobs.webp"
+    },
+    {
+      "id": 174,
+      "category": "18-biografie",
+      "title": "Open. La mia storia",
+      "author": "Andre Agassi",
+      "summary": "Il campione che odiava il tennis racconta pressione, crolli e come ha ritrovato un motivo per giocare.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/18-biografie/open.webp"
+    },
+    {
+      "id": 175,
+      "category": "18-biografie",
+      "title": "Can't Hurt Me",
+      "author": "David Goggins",
+      "summary": "Da ragazzo maltrattato e sovrappeso a Navy SEAL e ultramaratoneta: come ha spostato i propri limiti.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/18-biografie/cant-hurt-me.webp"
+    },
+    {
+      "id": 176,
+      "category": "18-biografie",
+      "title": "L'educazione",
+      "author": "Tara Westover",
+      "summary": "Cresciuta senza scuola in una famiglia di sopravvivenzialisti in Idaho, arriva al dottorato a Cambridge.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/18-biografie/l-educazione.webp"
+    },
+    {
+      "id": 177,
+      "category": "18-biografie",
+      "title": "Lungo cammino verso la libertà",
+      "author": "Nelson Mandela",
+      "summary": "Dall'infanzia nel Transkei a 27 anni di carcere fino alla presidenza del Sudafrica.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/18-biografie/lungo-cammino-verso-la-liberta.webp"
+    },
+    {
+      "id": 178,
+      "category": "18-biografie",
+      "title": "Sta scherzando, Mr. Feynman!",
+      "author": "Richard P. Feynman",
+      "summary": "Le avventure di un fisico premio Nobel che apriva casseforti, suonava i bonghi e voleva capire tutto da sé.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/18-biografie/sta-scherzando-mr-feynman.webp"
+    },
+    {
+      "id": 179,
+      "category": "18-biografie",
+      "title": "Titan",
+      "author": "Ron Chernow",
+      "summary": "La vita di John D. Rockefeller: metodo, risparmio, monopolio del petrolio e filantropia.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/18-biografie/titan.webp"
+    },
+    {
+      "id": 180,
+      "category": "18-biografie",
+      "title": "Greenlights",
+      "author": "Matthew McConaughey",
+      "summary": "Le memorie dell'attore, tra diari, regole di famiglia e semafori verdi trovati dopo quelli rossi.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/18-biografie/greenlights.webp"
     }
   ]
 }

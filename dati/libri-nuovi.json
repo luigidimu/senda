@@ -1,0 +1,110 @@
+[
+ [
+  ["Extreme Ownership", "Jocko Willink, Leif Babin", "Due ufficiali dei Navy SEAL spiegano come guidare una squadra prendendosi la colpa di tutto ciò che va storto."],
+  ["Partire dal perché", "Simon Sinek", "Le persone seguono chi sa dire perché fa una cosa, prima ancora di cosa vende o di come la fa."],
+  ["The Culture Code", "Daniel Coyle", "Cosa fanno i gruppi che lavorano meglio: si sentono al sicuro, ammettono i limiti e sanno dove vanno."],
+  ["Le 5 disfunzioni di un team", "Patrick Lencioni", "Una favola aziendale sui cinque blocchi che fermano un team, dalla mancanza di fiducia all'indifferenza per i risultati."],
+  ["High Output Management", "Andrew S. Grove", "L'ex CEO di Intel spiega il lavoro del manager: leva, riunioni, delega e obiettivi misurabili."],
+  ["Turn the Ship Around!", "L. David Marquet", "Un comandante di sottomarino smette di dare ordini e lascia decidere l'equipaggio. La nave diventa la migliore della flotta."],
+  ["The Making of a Manager", "Julie Zhuo", "Il primo anno da capo raccontato da chi lo ha fatto a 25 anni: colloqui individuali, feedback, assunzioni."],
+  ["Team of Teams", "Stanley McChrystal", "Come un comando militare rigido ha imparato a muoversi veloce come una rete di piccole squadre."],
+  ["L'unica regola è che non ci sono regole", "Reed Hastings, Erin Meyer", "Il modo di lavorare di Netflix: persone bravissime, franchezza e libertà in cambio di responsabilità."],
+  ["Multipliers", "Liz Wiseman", "Alcuni capi fanno rendere al massimo le persone che hanno intorno, altri senza volerlo le spengono."]
+ ],
+ [
+  ["Da zero a uno", "Peter Thiel, Blake Masters", "Creare qualcosa di nuovo rende più che combattere in un mercato dove fanno tutti la stessa cosa."],
+  ["Partire leggeri", "Eric Ries", "Il metodo lean startup: prodotto minimo, esperimenti misurati e correzioni rapide prima di spendere troppo."],
+  ["The Hard Thing About Hard Things", "Ben Horowitz", "Le decisioni difficili di chi guida un'azienda in crisi, raccontate senza ricette facili."],
+  ["The Mom Test", "Rob Fitzpatrick", "Come parlare con i clienti senza ricevere complimenti di cortesia e capire se il problema esiste davvero."],
+  ["Strategia Oceano Blu", "W. Chan Kim, Renée Mauborgne", "Invece di rubare clienti ai concorrenti, si inventa uno spazio di mercato dove la concorrenza non conta."],
+  ["Il dilemma dell'innovatore", "Clayton M. Christensen", "Perché aziende ben gestite vengono superate da prodotti più semplici ed economici che all'inizio ignoravano."],
+  ["The E-Myth Revisited", "Michael E. Gerber", "Chi apre un'attività spesso si compra un lavoro. Per avere un'impresa servono sistemi che funzionino senza di te."],
+  ["$100M Offers", "Alex Hormozi", "Come costruire un'offerta che il cliente trova difficile rifiutare: più valore percepito, meno rischio, meno attesa."],
+  ["Rework", "Jason Fried, David Heinemeier Hansson", "I fondatori di Basecamp contro riunioni, piani lunghi e crescita a tutti i costi."],
+  ["The Personal MBA", "Josh Kaufman", "I concetti base del business (valore, marketing, vendita, finanza, sistemi) senza passare da un master."]
+ ],
+ [
+  ["La caffettiera del masochista", "Donald A. Norman", "Perché tante porte, fornelli e interfacce ci confondono, e come si progetta un oggetto che si usa senza istruzioni."],
+  ["Ruba come un artista", "Austin Kleon", "Dieci consigli brevi per essere creativi copiando bene, mescolando le influenze e facendo uscire il lavoro."],
+  ["L'atto creativo", "Rick Rubin", "Il produttore musicale racconta come si fa attenzione, si sperimenta e si porta a termine un'opera."],
+  ["Creatività e azienda", "Ed Catmull, Amy Wallace", "Come Pixar protegge le idee fragili, critica i film con franchezza e tiene alta la qualità."],
+  ["La guerra dell'arte", "Steven Pressfield", "La Resistenza è la forza che ci fa rimandare il lavoro che conta. Si batte presentandosi ogni giorno, da professionisti."],
+  ["Sei cappelli per pensare", "Edward de Bono", "Sei modi di pensare da usare uno alla volta, così una riunione esamina un problema senza trasformarsi in una lite."],
+  ["Designing Your Life", "Bill Burnett, Dave Evans", "Il metodo del design thinking di Stanford applicato al lavoro e alle scelte di vita: prototipi invece di piani perfetti."],
+  ["Big Magic", "Elizabeth Gilbert", "Vivere con curiosità e creare anche con la paura addosso, senza aspettare il permesso o la garanzia di successo."],
+  ["Don't Make Me Think", "Steve Krug", "Il manuale più letto sull'usabilità: una pagina deve farsi capire al primo sguardo."],
+  ["Come risolvere i problemi di matematica", "George Pólya", "Un metodo in quattro fasi per affrontare un problema difficile, utile anche fuori dalla matematica."]
+ ],
+ [
+  ["Outlive", "Peter Attia, Bill Gifford", "Un medico spiega come rimandare le malattie dell'età con allenamento, sonno, alimentazione e controlli fatti per tempo."],
+  ["L'arte di respirare", "James Nestor", "Come respiriamo cambia sonno, resistenza e stato d'animo. Il naso conta più di quanto pensiamo."],
+  ["Spark", "John J. Ratey", "L'esercizio fisico come farmaco per il cervello: attenzione, umore e ansia migliorano quando ci muoviamo."],
+  ["Perché alle zebre non viene l'ulcera?", "Robert M. Sapolsky", "Lo stress serve contro un leone e fa danni quando dura mesi. Un biologo spiega perché e cosa aiuta."],
+  ["Il codice circadiano", "Satchin Panda", "Luce, orari dei pasti e sonno regolano l'orologio interno. Rispettarlo migliora energia e recupero."],
+  ["Cibo ultraprocessato", "Chris van Tulleken", "Un medico mangia cibo ultraprocessato per un mese e racconta come questi prodotti cambiano fame e salute."],
+  ["In difesa del cibo", "Michael Pollan", "Mangia cibo vero, non troppo, soprattutto vegetali. Regole semplici contro le mode della nutrizione."],
+  ["L'intestino felice", "Giulia Enders", "Una giovane medica racconta digestione, batteri intestinali e legami tra pancia e cervello con leggerezza."],
+  ["Endure", "Alex Hutchinson", "Dove sta il limite della fatica? Spesso nel cervello prima che nei muscoli, e si può spostare."],
+  ["Built to Move", "Kelly Starrett, Juliet Starrett", "Dieci abitudini quotidiane di movimento: sedersi a terra, camminare, respirare e dormire per un corpo che dura."]
+ ],
+ [
+  ["Manuale", "Epitteto", "Il testo più breve dello stoicismo: distinguere ciò che dipende da noi da ciò che non dipende da noi."],
+  ["Etica Nicomachea", "Aristotele", "La vita buona come pratica: le virtù si imparano facendole, cercando il giusto mezzo tra due eccessi."],
+  ["Saggi", "Michel de Montaigne", "Un uomo del Cinquecento osserva sé stesso con ironia e scopre quanto siamo incostanti e simili."],
+  ["Guida alla buona vita", "William B. Irvine", "Lo stoicismo tradotto in esercizi per oggi, come immaginare di perdere ciò che abbiamo."],
+  ["Il potere di adesso", "Eckhart Tolle", "Gran parte dell'ansia vive nel passato o nel futuro. Tornare al presente spegne il rumore della mente."],
+  ["Tao Te Ching", "Lao Tzu", "Ottantuno brevi capitoli sulla forza di ciò che cede, sull'essenziale e sull'agire senza forzare."],
+  ["Lettera sulla felicità", "Epicuro", "Una lettera breve per vivere sereni: pochi desideri necessari, amici, e nessuna paura della morte."],
+  ["Walden, ovvero Vita nei boschi", "Henry David Thoreau", "Due anni in una capanna vicino a un lago per capire di quanto poco si ha davvero bisogno."],
+  ["La saggezza dell'insicurezza", "Alan Watts", "Inseguire la sicurezza ci rende ansiosi. Accettare che tutto cambia ci restituisce il presente."],
+  ["Le consolazioni della filosofia", "Alain de Botton", "Sei filosofi, da Socrate a Nietzsche, letti come rimedi per impopolarità, povertà, frustrazione e dolore."]
+ ],
+ [
+  ["Sapiens. Da animali a dèi", "Yuval Noah Harari", "Come una specie di scimmie è arrivata a dominare il pianeta grazie a storie condivise: denaro, imperi, religioni."],
+  ["Armi, acciaio e malattie", "Jared Diamond", "Perché alcuni popoli hanno conquistato altri: geografia, piante, animali e germi più che talento."],
+  ["Le 10 mappe che spiegano il mondo", "Tim Marshall", "Montagne, fiumi e mari spiegano molte scelte di Russia, Cina, Stati Uniti e degli altri."],
+  ["Perché le nazioni falliscono", "Daron Acemoglu, James A. Robinson", "Ricchezza e povertà dei Paesi dipendono soprattutto dalle istituzioni: inclusive o estrattive."],
+  ["Lezioni dalla storia", "Will Durant, Ariel Durant", "Due storici riassumono in poche pagine gli schemi che tornano in economia, politica e società."],
+  ["Principi per affrontare il nuovo ordine mondiale", "Ray Dalio", "I grandi cicli di debito, ricchezza e potere che hanno fatto salire e scendere imperi e valute."],
+  ["La via della seta", "Peter Frankopan", "La storia del mondo vista dal centro dell'Asia, dove per secoli si sono incrociati commerci, religioni e imperi."],
+  ["Chip War", "Chris Miller", "La corsa ai semiconduttori, da Silicon Valley a Taiwan, e perché oggi decide equilibri economici e militari."],
+  ["Come funziona davvero il mondo", "Vaclav Smil", "Energia, cibo, acciaio, cemento, plastica e ammoniaca: i numeri materiali su cui poggia la vita moderna."],
+  ["Il secolo breve", "Eric J. Hobsbawm", "Il Novecento dal 1914 al 1991: guerre mondiali, età dell'oro e crollo del blocco sovietico."]
+ ],
+ [
+  ["Breve storia di (quasi) tutto", "Bill Bryson", "Dalla nascita dell'universo alle cellule, la scienza raccontata attraverso le persone strane che l'hanno fatta."],
+  ["Sette brevi lezioni di fisica", "Carlo Rovelli", "Relatività, quanti, buchi neri e tempo spiegati in sette capitoli che si leggono in un pomeriggio."],
+  ["Il gene egoista", "Richard Dawkins", "L'evoluzione vista dai geni: perché da replicatori egoisti possono nascere cooperazione e altruismo."],
+  ["Algoritmi per vivere", "Brian Christian, Tom Griffiths", "Problemi dell'informatica applicati alla vita: quando smettere di cercare, come ordinare, cosa dimenticare."],
+  ["L'inizio dell'infinito", "David Deutsch", "Il progresso nasce da spiegazioni sempre migliori, e i problemi si possono risolvere."],
+  ["Vita 3.0", "Max Tegmark", "Gli scenari possibili dell'intelligenza artificiale, dal lavoro alle armi, e le domande da farsi adesso."],
+  ["Co-Intelligence", "Ethan Mollick", "Un professore di Wharton spiega come lavorare e studiare con l'intelligenza artificiale accanto."],
+  ["L'onda che verrà", "Mustafa Suleyman, Michael Bhaskar", "Intelligenza artificiale e biotecnologie arrivano insieme. Il cofondatore di DeepMind spiega come contenerle."],
+  ["Scala", "Geoffrey West", "Le leggi matematiche che regolano crescita e limiti di animali, città e aziende."],
+  ["L'informazione", "James Gleick", "Dai tamburi africani al bit, la storia di come abbiamo imparato a misurare e trasmettere l'informazione."]
+ ],
+ [
+  ["Come leggere un libro", "Mortimer J. Adler, Charles Van Doren", "I quattro livelli della lettura attiva per capire davvero un saggio difficile."],
+  ["On Writing", "Stephen King", "Metà autobiografia e metà manuale: lessico, ritmo, revisione e la disciplina di scrivere ogni giorno."],
+  ["Storyworthy", "Matthew Dicks", "Un campione di racconti dal vivo insegna a trovare nella propria vita storie di cinque minuti che tengono incollati."],
+  ["L'eroe dai mille volti", "Joseph Campbell", "Il viaggio dell'eroe: lo schema che ritorna nei miti di tutto il mondo e in tanti film."],
+  ["Story", "Robert McKee", "Il manuale di riferimento per sceneggiatori su struttura, conflitto, sottotesto e personaggi."],
+  ["The Elements of Style", "William Strunk Jr., E. B. White", "Il libretto americano sulla scrittura chiara: frasi attive, parole concrete e niente parole inutili."],
+  ["L'arte di ricordare tutto", "Joshua Foer", "Un giornalista si allena con le tecniche della memoria e in un anno vince il campionato americano."],
+  ["Make It Stick", "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel", "Cosa dice la scienza su come si impara: interrogarsi, distanziare il ripasso, mescolare gli argomenti."],
+  ["How to Take Smart Notes", "Sönke Ahrens", "Il metodo Zettelkasten: appunti brevi e collegati che col tempo producono idee e testi."],
+  ["La scienza dello storytelling", "Will Storr", "Il cervello costruisce il mondo come una storia. Per questo ci catturano personaggi imperfetti che cambiano."]
+ ],
+ [
+  ["L'arte della vittoria", "Phil Knight", "Il fondatore di Nike racconta i primi vent'anni: debiti, fornitori inaffidabili, amici e una corsa continua."],
+  ["Autobiografia", "Benjamin Franklin", "Tipografo, inventore e politico: il suo metodo per migliorarsi una virtù alla volta."],
+  ["Steve Jobs", "Walter Isaacson", "La vita di Jobs dalle sue interviste e da quelle a chi lo conosceva: genio del prodotto, carattere difficile."],
+  ["Open. La mia storia", "Andre Agassi", "Il campione che odiava il tennis racconta pressione, crolli e come ha ritrovato un motivo per giocare."],
+  ["Can't Hurt Me", "David Goggins", "Da ragazzo maltrattato e sovrappeso a Navy SEAL e ultramaratoneta: come ha spostato i propri limiti."],
+  ["L'educazione", "Tara Westover", "Cresciuta senza scuola in una famiglia di sopravvivenzialisti in Idaho, arriva al dottorato a Cambridge."],
+  ["Lungo cammino verso la libertà", "Nelson Mandela", "Dall'infanzia nel Transkei a 27 anni di carcere fino alla presidenza del Sudafrica."],
+  ["Sta scherzando, Mr. Feynman!", "Richard P. Feynman", "Le avventure di un fisico premio Nobel che apriva casseforti, suonava i bonghi e voleva capire tutto da sé."],
+  ["Titan", "Ron Chernow", "La vita di John D. Rockefeller: metodo, risparmio, monopolio del petrolio e filantropia."],
+  ["Greenlights", "Matthew McConaughey", "Le memorie dell'attore, tra diari, regole di famiglia e semafori verdi trovati dopo quelli rossi."]
+ ]
+]
