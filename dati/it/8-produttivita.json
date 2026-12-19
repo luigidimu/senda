@@ -1,11 +1,452 @@
 [
-  {"categoria": "Produttività", "libro": "Deep Work", "autore": "Cal Newport", "schede": [{"tema": "concentrazione", "titolo": "Lavoro profondo e lavoro superficiale", "testo": "Il lavoro profondo richiede concentrazione senza distrazioni e produce valore difficile da copiare. Quello superficiale (email, riunioni, chat) è necessario ma facile da sostituire. Il primo è sempre più raro e prezioso."}, {"tema": "concentrazione", "titolo": "Il residuo di attenzione", "testo": "Quando passi da un'attività all'altra, una parte della mente resta sulla precedente. Anche un'occhiata veloce alla posta abbassa la qualità di ciò che fai dopo."}, {"tema": "concentrazione", "titolo": "Scegli il tuo modo di concentrarti", "testo": "C'è chi si isola per mesi, chi alterna giorni profondi a giorni normali, chi riserva ogni giorno le stesse ore e chi sfrutta i momenti liberi. Conta trovare un ritmo e rispettarlo."}, {"tema": "concentrazione", "titolo": "Allenati alla noia", "testo": "Se prendi il telefono a ogni attesa, il cervello disimpara a stare concentrato. Restare qualche minuto annoiati, in fila o in metro, allena l'attenzione."}, {"tema": "lavoro", "titolo": "Dai un compito a ogni minuto", "testo": "Newport suggerisce di pianificare la giornata in blocchi, sapendo che il piano cambierà. L'obiettivo non è la rigidità, ma decidere con intenzione cosa fare del tempo."}, {"tema": "lavoro", "titolo": "Il rituale di chiusura", "testo": "A fine giornata controlla cosa resta da fare, scrivilo e dichiara chiuso il lavoro. Il cervello smette di rimuginare e la sera torna a essere riposo."}], "idLibreria": 71},
-  {"categoria": "Produttività", "libro": "Detto, fatto! (Getting Things Done)", "autore": "David Allen", "schede": [{"tema": "organizzazione", "titolo": "La mente serve per pensare, non per ricordare", "testo": "Ogni cosa da fare che tieni a mente consuma attenzione e crea ansia. Scriverla in un sistema di cui ti fidi libera la testa per pensare."}, {"tema": "organizzazione", "titolo": "Cattura tutto", "testo": "Annota ogni impegno, idea o cosa in sospeso in un unico posto, appena ti viene in mente. Non decidere ancora cosa farne: raccogli e basta."}, {"tema": "organizzazione", "titolo": "Qual è la prossima azione?", "testo": "\"Preparare la proposta\" non si fa. \"Chiamare Marco per chiedere i dati\" sì. Per ogni impegno, decidi la prossima azione fisica concreta."}, {"tema": "organizzazione", "titolo": "La regola dei due minuti", "testo": "Se una cosa richiede meno di due minuti, falla subito. Organizzarla ti costerebbe più tempo che farla."}, {"tema": "organizzazione", "titolo": "Cinque fasi", "testo": "Il metodo ha cinque passi: raccogliere, chiarire cosa vuol dire ogni cosa, organizzarla nelle liste giuste, rivederla e infine fare. Saltarne uno fa perdere fiducia nel sistema."}, {"tema": "organizzazione", "titolo": "La revisione settimanale", "testo": "Una volta a settimana svuota le note, aggiorna le liste e guarda i progetti aperti. È il momento che tiene vivo il sistema: senza, le liste diventano vecchie e smetti di usarle."}], "idLibreria": 72},
-  {"categoria": "Produttività", "libro": "Essentialism", "autore": "Greg McKeown", "schede": [{"tema": "lavoro", "titolo": "Meno, ma meglio", "testo": "Fare un po' di tutto porta a fare progressi minimi in molte direzioni. Concentrare l'energia su poche cose importanti porta progressi veri in quelle che contano."}, {"tema": "lavoro", "titolo": "Ogni sì è una rinuncia", "testo": "Non puoi avere tutto: ogni scelta comporta rinunciare a qualcos'altro. Se non scegli tu le priorità, qualcun altro le sceglierà per te."}, {"tema": "lavoro", "titolo": "La regola del 90%", "testo": "Valuta un'opportunità da 0 a 100. Se non arriva almeno a 90, consideralo un no. Così lasci spazio alle cose davvero importanti quando arrivano."}, {"tema": "relazioni", "titolo": "Dire no con eleganza", "testo": "Si può rifiutare con gentilezza: \"Mi piacerebbe, ma ora non riesco a farlo bene\". Le persone rispettano chi sa dire di no più di quanto pensiamo."}, {"tema": "lavoro", "titolo": "Lascia un margine", "testo": "Le cose richiedono quasi sempre più tempo del previsto. Aggiungere un margine del 50% ai tempi stimati evita la corsa continua e i ritardi a catena."}, {"tema": "lavoro", "titolo": "Rendi automatico l'essenziale", "testo": "Trasforma le attività importanti in routine, così non devi decidere ogni volta. La routine rende facile ciò che altrimenti richiederebbe forza di volontà."}], "idLibreria": 73},
-  {"categoria": "Produttività", "libro": "Quattromila settimane", "autore": "Oliver Burkeman", "schede": [{"tema": "tempo", "titolo": "Circa quattromila settimane", "testo": "Una vita di circa 80 anni dura più o meno quattromila settimane. Ricordarlo non è triste: aiuta a scegliere con più cura cosa fare del tempo."}, {"tema": "tempo", "titolo": "Non finirai mai tutto", "testo": "Le cose da fare saranno sempre più del tempo disponibile. Più diventi efficiente, più arrivano richieste. Accettarlo toglie molta ansia."}, {"tema": "tempo", "titolo": "Scegli cosa trascurare", "testo": "Visto che non puoi fare tutto, la domanda giusta è cosa lasciare indietro. Decidere consapevolmente cosa trascurare è meglio che trascurare a caso."}, {"tema": "tempo", "titolo": "Pochi progetti alla volta", "testo": "Burkeman suggerisce di tenere al massimo tre progetti in corso e di aggiungerne uno solo quando un altro è finito. Così le cose si concludono davvero."}, {"tema": "tempo", "titolo": "Il valore della pazienza", "testo": "Le cose importanti richiedono tempo e non si possono accelerare. Accettare di avanzare lentamente è spesso il modo più rapido di arrivare."}, {"tema": "relazioni", "titolo": "Il tempo condiviso", "testo": "Il tempo vale di più quando è sincronizzato con quello degli altri: una cena, una partita, un rito. Avere più libertà ma da soli può rendere meno felici."}], "idLibreria": 74},
-  {"categoria": "Produttività", "libro": "Il principio 80/20", "autore": "Richard Koch", "schede": [{"tema": "lavoro", "titolo": "Pochi fattori fanno quasi tutto", "testo": "In molti campi una minoranza delle cause produce la maggior parte dei risultati: pochi clienti fanno gran parte del fatturato, pochi errori causano gran parte dei problemi."}, {"tema": "lavoro", "titolo": "Trova il tuo 20%", "testo": "Guarda quali attività, clienti o abitudini producono la maggior parte dei risultati. Spesso sono meno di quanto pensi. Dedica a loro più tempo."}, {"tema": "lavoro", "titolo": "Fai meno, ottieni di più", "testo": "Tagliare le attività a basso rendimento libera tempo per quelle ad alto rendimento. Il risultato non cala, spesso aumenta."}, {"tema": "lavoro", "titolo": "I clienti non sono tutti uguali", "testo": "Pochi clienti generano gran parte del valore e pochi altri gran parte dei problemi. Riconoscere i primi e curarli meglio cambia i risultati."}, {"tema": "relazioni", "titolo": "Anche nelle relazioni", "testo": "Poche persone ci danno gran parte del sostegno e della gioia. Koch suggerisce di investire su queste relazioni più che su una rete ampia e superficiale."}, {"tema": "lavoro", "titolo": "Non è una regola esatta", "testo": "L'80/20 è un'indicazione, non una legge matematica: a volte è 70/30, a volte 90/10. Conta l'idea che i risultati non sono distribuiti in modo uniforme."}], "idLibreria": 75},
-  {"categoria": "Produttività", "libro": "Make Time", "autore": "Jake Knapp, John Zeratsky", "schede": [{"tema": "tempo", "titolo": "Un punto forte al giorno", "testo": "Ogni mattina scegli una sola attività a cui dare priorità: urgente, che ti dà soddisfazione o che ti rende felice. È il momento della giornata che proteggi."}, {"tema": "concentrazione", "titolo": "Laser: proteggi l'attenzione", "testo": "Togli dal telefono le app che ti risucchiano senza fine, disattiva le notifiche, esci dalla posta quando non serve. Più attrito metti alle distrazioni, più facile è concentrarsi."}, {"tema": "concentrazione", "titolo": "Le piscine infinite", "testo": "Social, notizie e video in streaming non finiscono mai: sono progettati per farti restare. Riconoscerli è il primo passo per scegliere quando usarli."}, {"tema": "salute", "titolo": "Energia: muoviti e mangia bene", "testo": "Senza energia anche il tempo libero non basta. Piccole abitudini come camminare ogni giorno, mangiare cibo vero e dormire bene sostengono la concentrazione."}, {"tema": "tempo", "titolo": "Metti in agenda la priorità", "testo": "Se l'attività importante non ha un orario, la giornata la mangia. Bloccare un'ora in agenda la rende reale."}, {"tema": "abitudini", "titolo": "Rifletti ogni sera", "testo": "A fine giornata annota cosa ha funzionato e cosa no. È un esperimento continuo: tieni le tattiche che funzionano per te e scarta le altre."}], "idLibreria": 76},
-  {"categoria": "Produttività", "libro": "Crea il tuo secondo cervello", "autore": "Tiago Forte", "schede": [{"tema": "organizzazione", "titolo": "Un secondo cervello digitale", "testo": "La mente non è fatta per conservare tutto ciò che leggiamo e pensiamo. Un sistema digitale di note fidato ricorda per te, così la testa resta libera di creare."}, {"tema": "organizzazione", "titolo": "Cattura solo ciò che risuona", "testo": "Non salvare tutto: salva ciò che ti colpisce, ti sorprende o ti sarà utile. Meno note ma buone valgono più di un archivio enorme che non riapri."}, {"tema": "organizzazione", "titolo": "Organizza per azione, non per argomento", "testo": "Il metodo PARA divide le note in Progetti (con scadenza), Aree (responsabilità continue), Risorse (temi di interesse) e Archivio. Una nota va dove ti servirà prima."}, {"tema": "organizzazione", "titolo": "Distilla a strati", "testo": "Ogni volta che rileggi una nota, evidenzia la parte più importante, poi la più importante di quella. Così la volta dopo trovi l'essenza in pochi secondi."}, {"tema": "organizzazione", "titolo": "Produci qualcosa", "testo": "Le note servono se diventano qualcosa: un progetto, un post, una presentazione. Usare ciò che hai raccolto è il passo che dà valore a tutto il resto."}, {"tema": "organizzazione", "titolo": "Pezzi riutilizzabili", "testo": "Ogni lavoro produce pezzi riutilizzabili: una slide, una bozza, una lista. Conservarli ti permette di non ripartire mai da zero."}], "idLibreria": 77},
-  {"categoria": "Produttività", "libro": "Ultralearning", "autore": "Scott H. Young", "schede": [{"tema": "apprendimento", "titolo": "Imparare come progetto", "testo": "Young ha studiato da solo, in circa un anno, i contenuti di quattro anni di informatica del MIT usando i materiali gratuiti online. Imparare in modo intenso e organizzato è possibile per chiunque."}, {"tema": "apprendimento", "titolo": "Prima studia come imparare", "testo": "Prima di iniziare, capisci com'è fatta la materia: cosa bisogna sapere, come lo imparano gli altri, quali risorse esistono. Poche ore spese così ne fanno risparmiare molte."}, {"tema": "apprendimento", "titolo": "Impara facendo la cosa vera", "testo": "Il modo migliore per imparare una lingua è parlarla, per imparare a vendere è vendere. Lo studio teorico aiuta, ma l'abilità si forma nella pratica reale."}, {"tema": "apprendimento", "titolo": "Allena il punto debole", "testo": "Isola la parte più difficile di un'abilità e allenala da sola, come un tennista che ripete solo il rovescio. Poi rimettila nel tutto."}, {"tema": "apprendimento", "titolo": "Interrogati invece di rileggere", "testo": "Rileggere dà l'impressione di sapere. Provare a ricordare senza guardare, anche sbagliando, fissa davvero le cose. È lo stesso principio del ripasso di questa app."}, {"tema": "apprendimento", "titolo": "Cerca il riscontro", "testo": "Un riscontro chiaro e veloce, anche se scomodo, mostra cosa correggere. Chi impara velocemente cerca i propri errori invece di evitarli."}], "idLibreria": 78},
-  {"categoria": "Produttività", "libro": "Peak", "autore": "Anders Ericsson, Robert Pool", "schede": [{"tema": "apprendimento", "titolo": "La pratica deliberata", "testo": "Ripetere una cosa per anni non basta a migliorare. Serve una pratica con obiettivi precisi, concentrazione, riscontri e uscita costante dalla zona di comfort."}, {"tema": "apprendimento", "titolo": "Dopo un po' ci si ferma", "testo": "Quando un'abilità diventa automatica, smettiamo di migliorare, anche continuando a usarla. Per questo molti professionisti con tanti anni di esperienza non sono più bravi di quelli con pochi."}, {"tema": "apprendimento", "titolo": "Le rappresentazioni mentali", "testo": "Gli esperti vedono schemi che gli altri non vedono: uno scacchista riconosce posizioni, un medico combinazioni di sintomi. La pratica serve a costruire questi schemi."}, {"tema": "apprendimento", "titolo": "Le 10.000 ore, fraintese", "testo": "Ericsson ha studiato i violinisti che arrivavano all'eccellenza, ma il numero delle 10.000 ore è diventato una regola che non ha mai proposto. Conta il tipo di pratica, non solo la quantità."}, {"tema": "apprendimento", "titolo": "Il talento conta meno di quanto pensiamo", "testo": "Molte abilità che sembrano doni innati, come l'orecchio assoluto, si sviluppano con l'allenamento giusto al momento giusto. Il talento spesso è il risultato, non il punto di partenza."}, {"tema": "apprendimento", "titolo": "Trova un buon maestro", "testo": "Un insegnante esperto sa quali esercizi fare e vede gli errori che tu non vedi. È uno dei modi più rapidi per migliorare."}], "idLibreria": 80}
+  {
+    "categoria": "Produttività",
+    "libro": "Deep Work",
+    "autore": "Cal Newport",
+    "schede": [
+      {
+        "tema": "concentrazione",
+        "titolo": "Lavoro profondo e lavoro superficiale",
+        "testo": "Il lavoro profondo richiede concentrazione senza distrazioni e produce valore difficile da copiare. Quello superficiale (email, riunioni, chat) è necessario ma facile da sostituire. Il primo è sempre più raro e prezioso.",
+        "storia": "Per scrivere le sue opere più complesse, Carl Jung si fece costruire una torre di pietra isolata a Bollingen, senza elettricità né telefoni. Al mattino si chiudeva nello studio privato a riflettere senza interruzioni, tenendo gli impegni clinici separati. È quella frattura netta tra rumore e silenzio che fa nascere idee rare e durature.",
+        "pratica": "Domani mattina blocca novanta minuti senza email né chat per lavorare all'unica attività che richiede davvero la tua mente."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Il residuo di attenzione",
+        "testo": "Quando passi da un'attività all'altra, una parte della mente resta sulla precedente. Anche un'occhiata veloce alla posta abbassa la qualità di ciò che fai dopo.",
+        "storia": "In un esperimento ormai classico, la docente Sophie Leroy chiese ai partecipanti di passare da un compito lasciato a metà a un secondo lavoro. Chi aveva ancora la prima attività in sospeso rendeva molto peggio nella nuova, perché una scia mentale rimaneva agganciata indietro. Bastano un paio di secondi sull'email per sporcare mezz'ora di concentrazione.",
+        "pratica": "Prima di aprire una nuova scheda o leggere la posta, porta a termine il blocco di lavoro che hai già iniziato."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Scegli il tuo modo di concentrarti",
+        "testo": "C'è chi si isola per mesi, chi alterna giorni profondi a giorni normali, chi riserva ogni giorno le stesse ore e chi sfrutta i momenti liberi. Conta trovare un ritmo e rispettarlo.",
+        "storia": "L'informatico Donald Knuth disattivò la propria email per dedicarsi interamente ai suoi libri, mentre il biografo Walter Isaacson scriveva negli spazi liberi tra un impegno e l'altro. Chi invece difende ogni mattina le stesse due ore o alterna settimane di ritiro a settimane normali ottiene risultati simili. Il metodo migliore è quello che regge nella tua vita reale.",
+        "pratica": "Scegli stasera il ritmo più realistico per questa settimana e scrivi sul calendario quando lavorerai senza interruzioni."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Allenati alla noia",
+        "testo": "Se prendi il telefono a ogni attesa, il cervello disimpara a stare concentrato. Restare qualche minuto annoiati, in fila o in metro, allena l'attenzione.",
+        "storia": "Aspetti in fila alle poste da appena venti secondi e la mano scende già in tasca a cercare lo schermo. Se provi a lasciarlo dov'è e a guardare la stanza, all'inizio senti un piccolo prurito nervoso. Dopo qualche minuto la frenesia si calma e la mente recupera la pazienza di restare ferma.",
+        "pratica": "La prossima volta che aspetti in fila o in ascensore, lascia il telefono in tasca e osserva semplicemente ciò che hai intorno."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Dai un compito a ogni minuto",
+        "testo": "Newport suggerisce di pianificare la giornata in blocchi, sapendo che il piano cambierà. L'obiettivo non è la rigidità, ma decidere con intenzione cosa fare del tempo.",
+        "storia": "Sedersi alla scrivania pensando «adesso vedo cosa fare» trasforma la mattina in una sequenza di chat, piccoli favori e progetti iniziati a metà. Quando invece disegni i blocchi della giornata su un foglio, anche se una chiamata urgente ti costringe a rifare la tabella, sei comunque tu a decidere dove finisce il tempo.",
+        "pratica": "All'inizio della giornata assegna ogni ora a un blocco preciso su carta e aggiorna il piano se arriva un imprevisto."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Il rituale di chiusura",
+        "testo": "A fine giornata controlla cosa resta da fare, scrivilo e dichiara chiuso il lavoro. Il cervello smette di rimuginare e la sera torna a essere riposo.",
+        "storia": "A fine pomeriggio Cal Newport scorre la posta un'ultima volta, sposta le attività rimaste nell'agenda del giorno dopo e chiude tutto ripetendo a voce alta una frase breve che segna la fine. È un gesto quasi teatrale, eppure rassicura la mente che nulla andrà perso. Così la sera si cena davvero, senza scrivere risposte immaginarie.",
+        "pratica": "Alle sei chiudi il computer dopo aver annotato le priorità di domani e non riaprire le email fino al mattino."
+      }
+    ],
+    "idLibreria": 71
+  },
+  {
+    "categoria": "Produttività",
+    "libro": "Detto, fatto! (Getting Things Done)",
+    "autore": "David Allen",
+    "schede": [
+      {
+        "tema": "organizzazione",
+        "titolo": "La mente serve per pensare, non per ricordare",
+        "testo": "Ogni cosa da fare che tieni a mente consuma attenzione e crea ansia. Scriverla in un sistema di cui ti fidi libera la testa per pensare.",
+        "storia": "Durante una riunione cerchi di ascoltare un collega, ma in sottofondo la testa continua a ripetere: «ricordati la fattura, compra il caffè, chiama il dentista». La metà della tua attenzione svanisce in quel brusio di fondo. Appena scrivi quelle tre voci su un quaderno, la stanza torna nitida e il pensiero ricomincia a scorrere.",
+        "pratica": "Prendi un foglio adesso e svuotaci tutto ciò che ti ronza in testa, dagli impegni di lavoro alle piccole commissioni."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Cattura tutto",
+        "testo": "Annota ogni impegno, idea o cosa in sospeso in un unico posto, appena ti viene in mente. Non decidere ancora cosa farne: raccogli e basta.",
+        "storia": "A colazione ti torna in mente una garanzia in scadenza, sul bus ti viene un'idea per un regalo e al lavoro ti chiedono un allegato. Se annoti ogni cosa in posti diversi — chat, post-it, email a te stesso — finisci per non fidarti di nessuno. Raccogliere tutto in un unico contenitore ti risparmia la fatica di ricordare dove hai scritto cosa.",
+        "pratica": "Scegli oggi un solo quaderno o una sola app dove annotare al volo ogni impegno, senza ancora metterti a ordinarlo."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Qual è la prossima azione?",
+        "testo": "\"Preparare la proposta\" non si fa. \"Chiamare Marco per chiedere i dati\" sì. Per ogni impegno, decidi la prossima azione fisica concreta.",
+        "storia": "La voce «sistemare l'auto» resta sulla lista per tre settimane perché suona vaga e pesante, quindi la salti ogni volta che la leggi. Basta riscriverla come «cercare il numero del gommista e chiamarlo» perché la nebbia si diradi. Un passo piccolo e fisico sblocca anche i progetti che rimandi da mesi.",
+        "pratica": "Riscrivi la voce più vaga della tua lista indicando la prima azione fisica concreta che puoi fare subito."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "La regola dei due minuti",
+        "testo": "Se una cosa richiede meno di due minuti, falla subito. Organizzarla ti costerebbe più tempo che farla.",
+        "storia": "Un collega ti scrive per chiederti un PDF che hai già salvato sul desktop. Spostare l'email in una cartella «da fare», aggiungerla alla lista e rileggerla domani ti farà sprecare molta più energia dell'invio diretto. Allegare il file e premere invia ti libera la coda e la mente in novanta secondi.",
+        "pratica": "Quando apri la posta oggi, evadi subito ogni messaggio o compito che richiede meno di due minuti invece di rimandarlo."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Cinque fasi",
+        "testo": "Il metodo ha cinque passi: raccogliere, chiarire cosa vuol dire ogni cosa, organizzarla nelle liste giuste, rivederla e infine fare. Saltarne uno fa perdere fiducia nel sistema.",
+        "storia": "Capita spesso di scaricare un'app impeccabile, riempirla di quaranta compiti con grande entusiasmo e abbandonarla un mese dopo. Quando salti il passaggio in cui chiarisci cosa significa ogni riga o dimentichi di rileggere le liste, il sistema si riempie di roba vecchia. Così la mente torna a gestire tutto a memoria.",
+        "pratica": "Controlla quale delle cinque fasi salti più spesso e dedicaci dieci minuti oggi per rimettere in moto le tue liste."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "La revisione settimanale",
+        "testo": "Una volta a settimana svuota le note, aggiorna le liste e guarda i progetti aperti. È il momento che tiene vivo il sistema: senza, le liste diventano vecchie e smetti di usarle.",
+        "storia": "Il venerdì pomeriggio la scrivania racconta la settimana intera: appunti sparsi di martedì, email lasciate aperte, promesse fatte al volo nel corridoio. Concedersi un'ora tranquilla con un caffè per svuotare tutto, chiudere le voci finite e guardare i progetti aperti cambia volto al lunedì. La settimana nuova parte con calma anziché in rincorsa.",
+        "pratica": "Metti in agenda un appuntamento fisso di trenta minuti ogni venerdì per svuotare le note e aggiornare i tuoi progetti."
+      }
+    ],
+    "idLibreria": 72
+  },
+  {
+    "categoria": "Produttività",
+    "libro": "Essentialism",
+    "autore": "Greg McKeown",
+    "schede": [
+      {
+        "tema": "lavoro",
+        "titolo": "Meno, ma meglio",
+        "testo": "Fare un po' di tutto porta a fare progressi minimi in molte direzioni. Concentrare l'energia su poche cose importanti porta progressi veri in quelle che contano.",
+        "storia": "Il designer Dieter Rams, celebre per gli oggetti Braun dal profilo essenziale, riassumeva il suo lavoro con un motto che ha ispirato direttamente questo libro: «meno, ma meglio». Togliendo ogni tasto inutile e ogni decorazione superflua, i suoi apparecchi risultavano subito più chiari e duraturi. Lo stesso vale per un'agenda troppo piena.",
+        "pratica": "Guarda gli impegni di oggi e taglia l'attività meno utile per dare più respiro a quella che conta davvero."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Ogni sì è una rinuncia",
+        "testo": "Non puoi avere tutto: ogni scelta comporta rinunciare a qualcos'altro. Se non scegli tu le priorità, qualcun altro le sceglierà per te.",
+        "storia": "Il giorno dopo la nascita di sua figlia, Greg McKeown si lasciò convincere a partecipare comunque a una riunione di lavoro importante per non deludere un cliente. Tornato a casa provò un forte rimorso: quel sì educato gli era costato un pomeriggio irripetibile accanto alla moglie e alla neonata. Ogni decisione apre una porta ma ne chiude sempre un'altra.",
+        "pratica": "Prima di accettare una nuova richiesta oggi, chiediti ad alta voce a cosa dovrai dire no per mantenere quel sì."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "La regola del 90%",
+        "testo": "Valuta un'opportunità da 0 a 100. Se non arriva almeno a 90, consideralo un no. Così lasci spazio alle cose davvero importanti quando arrivano.",
+        "storia": "Un conoscente ti propone di lanciare insieme un progetto secondario che sulla carta ti convince intorno al settanta su cento. Di norma accetteresti lo stesso, finendo per riempire le serate di lavoro tiepido. Classificare quella proposta come un no pulito lascia libera la scrivania per l'occasione davvero entusiasmante che deve ancora arrivare.",
+        "pratica": "Dai un voto da zero a cento alla prossima proposta che ricevi e rifiutala con calma se resta sotto il novanta."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Dire no con eleganza",
+        "testo": "Si può rifiutare con gentilezza: \"Mi piacerebbe, ma ora non riesco a farlo bene\". Le persone rispettano chi sa dire di no più di quanto pensiamo.",
+        "storia": "Quando un collega ti chiede «riesci a rivedere queste slide entro domani?», rispondere con un vago «vediamo, forse ce la faccio» genera ansia e lascia l'altro appeso. Dire invece «mi dispiace, oggi sono pieno e non potrei dargli l'attenzione che merita» chiarisce subito il confine. Chi rifiuta con rispetto di solito ottiene più fiducia di chi promette sempre.",
+        "pratica": "La prossima volta che non hai spazio per un favore, rifiuta subito con cortesia senza inventare scuse lunghe o vaghe."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Lascia un margine",
+        "testo": "Le cose richiedono quasi sempre più tempo del previsto. Aggiungere un margine del 50% ai tempi stimati evita la corsa continua e i ritardi a catena.",
+        "storia": "Programmi di chiudere una relazione alle quattro, uscire alle quattro e cinque e arrivare a cena in perfetto orario. Basta una telefonata imprevista o un semaforo bloccato per far crollare l'intero pomeriggio in corse e scuse affannate. Aggiungere un cuscinetto generoso trasforma gli intoppi normali in dettagli facili da assorbire.",
+        "pratica": "Oggi prendi il tempo che stimi per un compito o uno spostamento e aggiungici subito metà dello stesso tempo come margine."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Rendi automatico l'essenziale",
+        "testo": "Trasforma le attività importanti in routine, così non devi decidere ogni volta. La routine rende facile ciò che altrimenti richiederebbe forza di volontà.",
+        "storia": "Durante una finale olimpica, gli occhialini di Michael Phelps si riempirono d'acqua costringendolo a nuotare quasi al buio. Invece di farsi prendere dal panico, continuò a contare le bracciate seguendo la routine ripetuta migliaia di volte in allenamento col suo coach Bob Bowman. Quando una scelta importante diventa gesto automatico, regge anche sotto pressione.",
+        "pratica": "Trasforma una piccola azione che ti fa bene in un appuntamento fisso legato a un'abitudine che fai già ogni mattina."
+      }
+    ],
+    "idLibreria": 73
+  },
+  {
+    "categoria": "Produttività",
+    "libro": "Quattromila settimane",
+    "autore": "Oliver Burkeman",
+    "schede": [
+      {
+        "tema": "tempo",
+        "titolo": "Circa quattromila settimane",
+        "testo": "Una vita di circa 80 anni dura più o meno quattromila settimane. Ricordarlo non è triste: aiuta a scegliere con più cura cosa fare del tempo.",
+        "storia": "Se disegni ottanta righe da cinquantadue piccoli quadrati su un foglio, tutta la durata media di una vita entra in un'unica pagina che puoi tenere tra le mani. Guardare quel reticolo semplice non mette malinconia, anzi schiarisce la vista. Una domenica pomeriggio qualunque smette di sembrare scontata e invita a spenderla meglio.",
+        "pratica": "Scegli una cosa piccola ma vera che vuoi fare questa settimana, prima che scivoli via tra gli impegni ordinari."
+      },
+      {
+        "tema": "tempo",
+        "titolo": "Non finirai mai tutto",
+        "testo": "Le cose da fare saranno sempre più del tempo disponibile. Più diventi efficiente, più arrivano richieste. Accettarlo toglie molta ansia.",
+        "storia": "Burkeman paragona la casella email a una buca che provi a svuotare con una pala sempre più veloce: più sbrighi in fretta i messaggi, più risposte ti tornano indietro nel giro di un'ora. L'illusione che domani arriverà un giorno vuoto e silenzioso ti fa correre inutilmente. Quando accetti il limite, scende subito il ritmo del respiro.",
+        "pratica": "Chiudi la giornata accettando che la lista resti incompleta e scegli solo la prima voce da aprire domani mattina."
+      },
+      {
+        "tema": "tempo",
+        "titolo": "Scegli cosa trascurare",
+        "testo": "Visto che non puoi fare tutto, la domanda giusta è cosa lasciare indietro. Decidere consapevolmente cosa trascurare è meglio che trascurare a caso.",
+        "storia": "Una persona guarda la chitarra impolverata in salotto e ogni sera si sente in colpa per non averla toccata, oltre a restare indietro con messaggi e serie. Un'altra decide con serenità che quest'anno non la studierà e non risponderà subito alle chat di gruppo. Scegliere cosa lasciare fuori trasforma il senso di colpa in libertà.",
+        "pratica": "Scrivi due cose a cui hai deciso di rinunciare consapevolmente questo mese, così puoi smettere di sentirti in colpa."
+      },
+      {
+        "tema": "tempo",
+        "titolo": "Pochi progetti alla volta",
+        "testo": "Burkeman suggerisce di tenere al massimo tre progetti in corso e di aggiungerne uno solo quando un altro è finito. Così le cose si concludono davvero.",
+        "storia": "Immagina un fornello con dieci pentole tutte sul fuoco basso: niente bolle davvero, qualcosa si attacca sul fondo e passi il tempo a correre con il mestolo in mano. Ridurre il numero di cantieri aperti toglie quella frenesia dispersiva. Con due o tre pentole alla volta puoi finalmente spegnere il fuoco e portare in tavola un piatto finito.",
+        "pratica": "Scegli i tre progetti principali del momento e sposta tutti gli altri in una lista di attesa finché non ne chiudi uno."
+      },
+      {
+        "tema": "tempo",
+        "titolo": "Il valore della pazienza",
+        "testo": "Le cose importanti richiedono tempo e non si possono accelerare. Accettare di avanzare lentamente è spesso il modo più rapido di arrivare.",
+        "storia": "La storica dell'arte Jennifer Roberts assegna ai suoi studenti di Harvard un compito spiazzante: andare al museo e osservare un solo dipinto per tre ore di fila senza toccare il telefono. La prima parte sembra interminabile e fastidiosa. Poi, scemata l'impazienza, affiorano dettagli e relazioni che uno sguardo frettoloso non avrebbe mai colto.",
+        "pratica": "Dedica oggi trenta minuti continui a un'attività lenta o impegnativa senza guardare l'orologio per controllarne il progresso."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Il tempo condiviso",
+        "testo": "Il tempo vale di più quando è sincronizzato con quello degli altri: una cena, una partita, un rito. Avere più libertà ma da soli può rendere meno felici.",
+        "storia": "Chi lavora in autonomia sogna spesso di avere l'agenda completamente vuota per fare ciò che vuole quando vuole. Eppure molti scoprono che un martedì pomeriggio libero ma solitario pesa più di una cena rumorosa il venerdì sera. Il valore del tempo cresce quando si intreccia con quello delle persone a cui vogliamo bene.",
+        "pratica": "Scrivi oggi a un amico o familiare per fissare una cena o una passeggiata insieme già in questa settimana."
+      }
+    ],
+    "idLibreria": 74
+  },
+  {
+    "categoria": "Produttività",
+    "libro": "Il principio 80/20",
+    "autore": "Richard Koch",
+    "schede": [
+      {
+        "tema": "lavoro",
+        "titolo": "Pochi fattori fanno quasi tutto",
+        "testo": "In molti campi una minoranza delle cause produce la maggior parte dei risultati: pochi clienti fanno gran parte del fatturato, pochi errori causano gran parte dei problemi.",
+        "storia": "Curando il proprio orto, l'economista italiano Vilfredo Pareto notò che una piccola parte dei baccelli produceva quasi tutti i piselli del raccolto. Incuriosito, controllò la distribuzione della terra in Italia e ritrovò lo stesso squilibrio netto. Da quell'osservazione nacque l'idea che poche cause generino gran parte degli effetti.",
+        "pratica": "Stasera ripensa alla tua giornata e individua la singola scelta che ha prodotto la parte maggiore del risultato ottenuto."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Trova il tuo 20%",
+        "testo": "Guarda quali attività, clienti o abitudini producono la maggior parte dei risultati. Spesso sono meno di quanto pensi. Dedica a loro più tempo.",
+        "storia": "Apri l'armadio o guarda gli utensili da cucina: senza nemmeno accorgertene indossi sempre quei pochi maglioni e cucini con le stesse due padelle, mentre il resto prende polvere. Osservando la settimana lavorativa con la stessa sincerità, emergono subito quelle poche ore e abitudini che portano avanti quasi tutto.",
+        "pratica": "Cerchia nella tua agenda settimanale le due attività che generano più risultati e raddoppia il tempo che dedichi loro."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Fai meno, ottieni di più",
+        "testo": "Tagliare le attività a basso rendimento libera tempo per quelle ad alto rendimento. Il risultato non cala, spesso aumenta.",
+        "storia": "Un consulente indipendente passa giornate da dieci ore ad aggiornare tabelle che nessuno legge e a presenziare riunioni per sola abitudine. Quando taglia con decisione quei compiti di contorno e dedica il mattino a preparare due proposte solide, la stanchezza cala e il lavoro migliora. Lavorare meglio quasi mai coincide con riempire ogni vuoto.",
+        "pratica": "Elimina o delega questa settimana un compito ripetitivo che consuma molto tempo senza spostare davvero i tuoi risultati."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "I clienti non sono tutti uguali",
+        "testo": "Pochi clienti generano gran parte del valore e pochi altri gran parte dei problemi. Riconoscere i primi e curarli meglio cambia i risultati.",
+        "storia": "Un grafico freelance si accorge che un cliente con un compenso modesto manda richieste urgenti a mezzanotte e paga sempre in ritardo, rovinandogli l'umore della settimana. Al contrario, due clienti storici lavorano con chiarezza e gli portano nuovi contatti. Riconoscere quella differenza permette di curare chi davvero sostiene l'attività.",
+        "pratica": "Manda oggi un messaggio di cura o un piccolo extra al cliente o collega che ti dà più valore e serenità."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Anche nelle relazioni",
+        "testo": "Poche persone ci danno gran parte del sostegno e della gioia. Koch suggerisce di investire su queste relazioni più che su una rete ampia e superficiale.",
+        "storia": "Scorrendo la rubrica del telefono con centinaia di nomi, faresti fatica a indicarne più di una manciata che chiameresti senza esitare in un momento difficile. Alcune persone ti ricaricano dopo un solo caffè, altre ti lasciano svuotato per tutto il pomeriggio. Proteggere quelle poche presenze autentiche conta molto più di allargare la rete.",
+        "pratica": "Chiama o manda un messaggio sincero a una delle tre persone che ti fanno stare meglio quando passi tempo insieme."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Non è una regola esatta",
+        "testo": "L'80/20 è un'indicazione, non una legge matematica: a volte è 70/30, a volte 90/10. Conta l'idea che i risultati non sono distribuiti in modo uniforme.",
+        "storia": "Qualcuno prende il principio troppo alla lettera e cerca di dividere la lista delle cose da fare con la calcolatrice fino a ottenere proporzioni perfette. Ma la vita reale non è una formula fissa: certe volte due scelte pesano quasi tutto, altre volte è un terzo degli sforzi a fare la differenza. È una bussola, non un righello.",
+        "pratica": "Quando valuti un progetto oggi, smetti di cercare la percentuale esatta e chiediti solo quali pochi elementi contano davvero."
+      }
+    ],
+    "idLibreria": 75
+  },
+  {
+    "categoria": "Produttività",
+    "libro": "Make Time",
+    "autore": "Jake Knapp, John Zeratsky",
+    "schede": [
+      {
+        "tema": "tempo",
+        "titolo": "Un punto forte al giorno",
+        "testo": "Ogni mattina scegli una sola attività a cui dare priorità: urgente, che ti dà soddisfazione o che ti rende felice. È il momento della giornata che proteggi.",
+        "storia": "Lavorando ai Design Sprint di Google Ventures, Jake Knapp e John Zeratsky videro che i team riuscivano a chiudere in pochi giorni ciò che prima richiedeva mesi, semplicemente puntando su un obiettivo chiaro al giorno. Per ritrovare quella spinta anche fuori dal laboratorio, iniziarono a scegliere ogni mattina un unico momento da difendere.",
+        "pratica": "Stamattina scrivi su un post-it l'unica cosa che, se portata a termine, ti farà sentire soddisfatto a fine giornata."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Laser: proteggi l'attenzione",
+        "testo": "Togli dal telefono le app che ti risucchiano senza fine, disattiva le notifiche, esci dalla posta quando non serve. Più attrito metti alle distrazioni, più facile è concentrarsi.",
+        "storia": "Per smettere di controllare compulsivamente il telefono, Knapp e Zeratsky cancellarono email, social e notizie dal cellulare e uscirono dagli account sul browser. Ogni tentativo distratto imponeva di ricordare e digitare una password intera. Quel piccolo attrito fu sufficiente a spezzare il riflesso automatico del pollice.",
+        "pratica": "Disattiva subito le notifiche di un'app che ti distrae e spostala fuori dalla schermata principale del telefono."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Le piscine infinite",
+        "testo": "Social, notizie e video in streaming non finiscono mai: sono progettati per farti restare. Riconoscerli è il primo passo per scegliere quando usarli.",
+        "storia": "Gli autori chiamano social, news e streaming «piscine infinite», come quelle vasche d'albergo dove l'acqua scompare all'orizzonte senza un bordo contro cui fermarsi. Un libro finisce con l'ultimo capitolo, un episodio tv un tempo aveva i titoli di coda. Un feed che si ricarica all'infinito non ti dirà mai che è ora di posarlo.",
+        "pratica": "Imposta un timer prima di aprire un social o un sito di notizie e chiudilo appena suona, senza scorrere oltre."
+      },
+      {
+        "tema": "salute",
+        "titolo": "Energia: muoviti e mangia bene",
+        "testo": "Senza energia anche il tempo libero non basta. Piccole abitudini come camminare ogni giorno, mangiare cibo vero e dormire bene sostengono la concentrazione.",
+        "storia": "Dopo un pranzo pesante e una bevanda zuccherata torni alla scrivania e lotti con le palpebre mentre il pomeriggio scivola via senza lasciare segni. Uscire invece per una camminata veloce di venti minuti all'aria aperta, magari dopo un pasto più leggero, rimette in moto la testa molto meglio di un terzo caffè preso di fretta.",
+        "pratica": "Dopo pranzo oggi fai una passeggiata di quindici minuti senza telefono prima di tornare seduto alla scrivania."
+      },
+      {
+        "tema": "tempo",
+        "titolo": "Metti in agenda la priorità",
+        "testo": "Se l'attività importante non ha un orario, la giornata la mangia. Bloccare un'ora in agenda la rende reale.",
+        "storia": "Scrivere «preparare il progetto» su un biglietto giallo lascia quell'attività indifesa davanti a chiunque bussi alla porta o mandi un messaggio in chat. Trascinarla sul calendario dalle nove e mezza alle undici la trasforma in un impegno vero. Proprio come faresti per una visita medica, diventa molto più facile dire «a quell'ora sono occupato».",
+        "pratica": "Apri adesso il calendario e blocca un'ora precisa domani per lavorare sulla tua priorità prima che lo riempiano gli altri."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Rifletti ogni sera",
+        "testo": "A fine giornata annota cosa ha funzionato e cosa no. È un esperimento continuo: tieni le tattiche che funzionano per te e scarta le altre.",
+        "storia": "Invece di giudicarsi con severità quando una giornata va storta, Knapp e Zeratsky la trattano come un piccolo esperimento quotidiano. A sera annotano in tre righe se sono riusciti a difendere la priorità, cosa li ha frenati e un dettaglio diverso da provare domani. Un errore diventa così solo un dato utile per aggiustare il tiro.",
+        "pratica": "Prima di dormire annota in due righe cosa ha funzionato oggi e quale piccola modifica proverai domani mattina."
+      }
+    ],
+    "idLibreria": 76
+  },
+  {
+    "categoria": "Produttività",
+    "libro": "Crea il tuo secondo cervello",
+    "autore": "Tiago Forte",
+    "schede": [
+      {
+        "tema": "organizzazione",
+        "titolo": "Un secondo cervello digitale",
+        "testo": "La mente non è fatta per conservare tutto ciò che leggiamo e pensiamo. Un sistema digitale di note fidato ricorda per te, così la testa resta libera di creare.",
+        "storia": "Tiago Forte iniziò a costruire il proprio sistema di note mentre affrontava un disturbo alla gola che nessun medico riusciva a chiarire in fretta. Tra referti, sintomi e consigli sparsi era impossibile tenere tutto a mente. Raccogliere ogni dettaglio in un archivio digitale gli permise di notare gli schemi nascosti e tornare padrone della situazione.",
+        "pratica": "Scegli un'unica app di note fidata dove salvare d'ora in poi idee, link utili e informazioni importanti da ritrovare subito."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Cattura solo ciò che risuona",
+        "testo": "Non salvare tutto: salva ciò che ti colpisce, ti sorprende o ti sarà utile. Meno note ma buone valgono più di un archivio enorme che non riapri.",
+        "storia": "Salvare ogni articolo lungo nella cartella «da leggere» dà sul momento una sensazione di ordine, finché sei mesi dopo ti ritrovi davanti a una pila digitale che non apri mai. Conservare invece solo quella frase che ti ha fermato mentre leggevi mantiene l'archivio snello. Riaprirlo torna a essere un piacere e una fonte di idee.",
+        "pratica": "La prossima volta che leggi qualcosa di interessante, salva solo il passaggio che ti colpisce davvero invece dell'intera pagina."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Organizza per azione, non per argomento",
+        "testo": "Il metodo PARA divide le note in Progetti (con scadenza), Aree (responsabilità continue), Risorse (temi di interesse) e Archivio. Una nota va dove ti servirà prima.",
+        "storia": "Suddividere le note come una biblioteca scolastica — psicologia, finanza, cucina — sembra elegante finché devi ristrutturare casa o chiudere un preventivo e devi frugare in cinque cartelle diverse. Quando invece le raccogli sotto un progetto attivo, trovi ogni appunto esattamente nel momento in cui ti serve per agire.",
+        "pratica": "Crea una cartella per il progetto su cui lavori questa settimana e spostaci subito tutte le note che ti servono per finirlo."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Distilla a strati",
+        "testo": "Ogni volta che rileggi una nota, evidenzia la parte più importante, poi la più importante di quella. Così la volta dopo trovi l'essenza in pochi secondi.",
+        "storia": "Forte paragona questo metodo alla mappa di un viaggiatore: non serve studiare ogni filo d'erba del percorso se devi orientarti in fretta. La prima volta che rileggi un appunto metti in grassetto solo i passaggi migliori; la volta dopo evidenzi le poche parole decisive. Così mesi dopo afferri il cuore della nota in pochi secondi.",
+        "pratica": "Apri una nota lunga che usi spesso e metti in grassetto soltanto le tre frasi che non vuoi assolutamente perdere."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Produci qualcosa",
+        "testo": "Le note servono se diventano qualcosa: un progetto, un post, una presentazione. Usare ciò che hai raccolto è il passo che dà valore a tutto il resto.",
+        "storia": "C'è chi passa ore a etichettare citazioni, colorare cartelle e perfezionare modelli, accumulando un archivio enorme senza mai portare a termine un testo o una presentazione. Altri tengono appunti semplici ma trasformano una lista di idee in un articolo utile per i colleghi. Le note prendono vita solo quando escono dallo schermo.",
+        "pratica": "Scegli un tuo vecchio appunto e usalo oggi per scrivere una bozza breve, un messaggio utile o una slide concreta."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Pezzi riutilizzabili",
+        "testo": "Ogni lavoro produce pezzi riutilizzabili: una slide, una bozza, una lista. Conservarli ti permette di non ripartire mai da zero.",
+        "storia": "Immagina un cuoco che iniziasse a tritare aglio e preparare il brodo solo dopo che gli ospiti si sono seduti a tavola: la cena arriverebbe a notte fonda. Salvare piccoli moduli pronti — una scaletta, una slide riuscita, un'email chiara — ti permette di partire sempre con gli ingredienti già tagliati e di lavorare molto più sereno.",
+        "pratica": "A fine giornata salva in una cartella dedicata uno schema, un testo o una slide che potrai riutilizzare nel prossimo progetto."
+      }
+    ],
+    "idLibreria": 77
+  },
+  {
+    "categoria": "Produttività",
+    "libro": "Ultralearning",
+    "autore": "Scott H. Young",
+    "schede": [
+      {
+        "tema": "apprendimento",
+        "titolo": "Imparare come progetto",
+        "testo": "Young ha studiato da solo, in circa un anno, i contenuti di quattro anni di informatica del MIT usando i materiali gratuiti online. Imparare in modo intenso e organizzato è possibile per chiunque.",
+        "storia": "Senza iscriversi all'università, Scott Young decise di studiare i programmi dei corsi di informatica del MIT scaricando online dispense, lezioni ed esami gratuiti. Con un piano rigido e uno studio quotidiano intenso, portò a termine l'intero percorso da casa sua in circa dodici mesi. Quando tratti lo studio come un progetto vero, i tempi si accorciano.",
+        "pratica": "Definisci una data di inizio e una di fine per la prossima competenza che vuoi imparare, fissando le ore settimanali dedicate."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Prima studia come imparare",
+        "testo": "Prima di iniziare, capisci com'è fatta la materia: cosa bisogna sapere, come lo imparano gli altri, quali risorse esistono. Poche ore spese così ne fanno risparmiare molte.",
+        "storia": "Prima di aprire il manuale di una materia nuova, Young dedica il tempo iniziale a disegnare una piccola mappa: chiede consigli a chi sa già farlo, sfoglia gli indici e capisce quali basi tornano ovunque. Poche ore di orientamento evitano settimane spese su capitoli secondari che non userai mai davvero nella pratica.",
+        "pratica": "Prima di studiare un argomento nuovo, dedica trenta minuti a cercare le tre competenze chiave e due risorse davvero valide."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Impara facendo la cosa vera",
+        "testo": "Il modo migliore per imparare una lingua è parlarla, per imparare a vendere è vendere. Lo studio teorico aiuta, ma l'abilità si forma nella pratica reale.",
+        "storia": "Per imparare davvero nuove lingue, Scott Young e il suo amico Vat Jaiswal viaggiarono tra Spagna, Brasile, Cina e Corea del Sud con una regola severa: non parlarsi mai in inglese, nemmeno il primo giorno. Incespicare subito al bar e per strada li fece progredire molto più in fretta rispetto a mesi passati solo davanti alle flashcard.",
+        "pratica": "Esercitati oggi sull'abilità che stai imparando nel suo contesto reale, anche se ti senti ancora goffo o impreparato."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Allena il punto debole",
+        "testo": "Isola la parte più difficile di un'abilità e allenala da sola, come un tennista che ripete solo il rovescio. Poi rimettila nel tutto.",
+        "storia": "Per migliorare il proprio stile di scrittura, Benjamin Franklin prendeva brevi appunti su saggi che ammirava, aspettava qualche giorno e provava a riscriverli da zero. Poi confrontava riga per riga il suo testo con l'originale per cogliere ogni sbavatura di ritmo o lessico. Isolare il punto debole lo fa crescere in fretta.",
+        "pratica": "Individua il passaggio che sbagli più spesso in ciò che studi e allenalo da solo per quindici minuti consecutivi."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Interrogati invece di rileggere",
+        "testo": "Rileggere dà l'impressione di sapere. Provare a ricordare senza guardare, anche sbagliando, fissa davvero le cose. È lo stesso principio del ripasso di questa app.",
+        "storia": "I ricercatori Henry Roediger e Jeffrey Karpicke chiesero ad alcuni studenti di imparare dei brevi testi: un gruppo rileggeva più volte, l'altro chiudeva il foglio e scriveva ciò che ricordava. Subito dopo chi aveva riletto si sentiva molto più sicuro. Giorni più tardi, però, chi si era messo alla prova ricordava molto meglio.",
+        "pratica": "Dopo aver letto una pagina oggi, chiudi il libro e prova a spiegare ad alta voce i tre concetti principali senza guardare."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Cerca il riscontro",
+        "testo": "Un riscontro chiaro e veloce, anche se scomodo, mostra cosa correggere. Chi impara velocemente cerca i propri errori invece di evitarli.",
+        "storia": "Chi canta registrando soltanto i brani in cui si sente sicuro può andare avanti per anni convinto di non avere difetti. Chiedere invece a un maestro schietto di fermarti appena la nota cala pizzica per cinque minuti, ma corregge un vizio che altrimenti metterebbe radici. La critica chiara fa risparmiare anni di errori.",
+        "pratica": "Mostra oggi una bozza o un esercizio a qualcuno più esperto e chiedigli qual è la prima cosa concreta da correggere."
+      }
+    ],
+    "idLibreria": 78
+  },
+  {
+    "categoria": "Produttività",
+    "libro": "Peak",
+    "autore": "Anders Ericsson, Robert Pool",
+    "schede": [
+      {
+        "tema": "apprendimento",
+        "titolo": "La pratica deliberata",
+        "testo": "Ripetere una cosa per anni non basta a migliorare. Serve una pratica con obiettivi precisi, concentrazione, riscontri e uscita costante dalla zona di comfort.",
+        "storia": "Due dilettanti di golf passano lo stesso sabato mattina a tirare cento palline al campo: il primo chiacchiera e colpisce sovrappensiero, il secondo sceglie un bersaglio stretto, controlla l'angolazione del polso e corregge ogni tiro storto. Dopo dieci anni il numero di ore è uguale, ma solo il secondo ha cambiato davvero livello.",
+        "pratica": "Prima del tuo prossimo allenamento o lavoro di studio, fissa un obiettivo preciso da migliorare invece di ripetere tutto in automatico."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Dopo un po' ci si ferma",
+        "testo": "Quando un'abilità diventa automatica, smettiamo di migliorare, anche continuando a usarla. Per questo molti professionisti con tanti anni di esperienza non sono più bravi di quelli con pochi.",
+        "storia": "Quasi tutti guidiamo l'auto o scriviamo alla tastiera da molti anni, eppure raramente diventiamo più bravi dopo i primi mesi di pratica. Appena il gesto diventa automatico smettiamo di osservarlo con cura e ci adagiamo sul risultato sufficiente. Per questo vent'anni di esperienza a volte equivalgono a ripetere lo stesso anno venti volte.",
+        "pratica": "Scegli un'abilità che fai già col pilota automatico e introduci oggi una piccola sfida nuova per rimetterla in moto."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Le rappresentazioni mentali",
+        "testo": "Gli esperti vedono schemi che gli altri non vedono: uno scacchista riconosce posizioni, un medico combinazioni di sintomi. La pratica serve a costruire questi schemi.",
+        "storia": "Lo psicologo olandese Adriaan de Groot mostrò a grandi maestri e principianti una scacchiera di una partita reale per pochi secondi: i maestri ricostruirono quasi tutto alla perfezione. Quando però i pezzi vennero messi a caso sulla tavola, i maestri andarono come i principianti. Non avevano una memoria fotografica, ma schemi mentali già pronti.",
+        "pratica": "Studia oggi un esempio ottimo del tuo settore provando a capire lo schema nascosto dietro le singole scelte dell'esperto."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Le 10.000 ore, fraintese",
+        "testo": "Ericsson ha studiato i violinisti che arrivavano all'eccellenza, ma il numero delle 10.000 ore è diventato una regola che non ha mai proposto. Conta il tipo di pratica, non solo la quantità.",
+        "storia": "Studiando gli studenti di violino dell'Accademia di Musica di Berlino, Anders Ericsson notò che i migliori avevano accumulato migliaia di ore di studio solitario e mirato. Quando quel dato fu poi divulgato come la regola magica delle diecimila ore, Ericsson dovette precisare di non averla mai proposta. Ore distratte non portano mai all'eccellenza.",
+        "pratica": "A fine giornata conta quanti minuti hai studiato con concentrazione totale anziché misurare solo il tempo passato alla scrivania."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Il talento conta meno di quanto pensiamo",
+        "testo": "Molte abilità che sembrano doni innati, come l'orecchio assoluto, si sviluppano con l'allenamento giusto al momento giusto. Il talento spesso è il risultato, non il punto di partenza.",
+        "storia": "La psicologa Ayako Sakakibara allenò ventiquattro bambini giapponesi con brevi esercizi quotidiani di ascolto sugli accordi al pianoforte. Alla fine del percorso ogni singolo bambino che aveva completato l'allenamento sviluppò l'orecchio assoluto, a lungo considerato un dono innato rarissimo. Spesso chiamiamo talento il risultato di un metodo giusto.",
+        "pratica": "Smetti di etichettarti come «non portato» su un'abilità difficile e provala per due settimane con un esercizio guidato."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Trova un buon maestro",
+        "testo": "Un insegnante esperto sa quali esercizi fare e vede gli errori che tu non vedi. È uno dei modi più rapidi per migliorare.",
+        "storia": "Guardarsi dall'interno nasconde quasi sempre gli errori che ripetiamo senza accorgercene: una spalla rigida mentre suoniamo, un giro di parole confuso in una spiegazione, un ritmo sbagliato nello sport. Proprio per questo musicisti e atleti di alto livello non si allenano mai da soli: un occhio esperto accorcia subito la strada.",
+        "pratica": "Chiedi oggi un consiglio o una lezione mirata a una persona che fa già molto bene ciò che vuoi imparare."
+      }
+    ],
+    "idLibreria": 80
+  }
 ]

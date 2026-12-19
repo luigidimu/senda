@@ -38,19 +38,26 @@ let filtroRaccolta = null;
 
 // Dati di ogni libro (copertina, colori della categoria, sommario), per titolo.
 const META = {};
-const COLORI_BASE = { bg: '#172235', accent: '#D4B36B', text: '#EDEFE4' };
-const metaDi = (libro) => META[libro] || { libro, autore: '', categoria: '', colori: COLORI_BASE, copertina: '' };
+const COLORI_BASE = { bg: '#172235', accent: '#D4B36B', coverAccent: '#D4B36B', text: '#EDEFE4' };
+const metaDi = (libro) => META[libro] || { libro, autore: '', categoria: '', colori: COLORI_BASE, copertina: '', starterPack: false };
+const vibra = (ms = 12) => { if (navigator.vibrate && !riduciMovimento()) navigator.vibrate(ms); };
 
 function normalizza(libri, origine, linguaDefault) {
   const out = [];
   for (const l of [].concat(libri)) {
     if (l.libro && !META[l.libro]) META[l.libro] = { libro: l.libro, autore: l.autore || '', categoria: l.categoria || '', cat: l.cat || '',
-      colori: l.colori || COLORI_BASE, copertina: l.copertina || '', sommario: l.sommario || '' };
-    for (const s of l.schede || []) {
-      if (!s.titolo || !s.testo) continue;
+      colori: l.colori || COLORI_BASE, copertina: l.copertina || '', sommario: l.sommario || '', starterPack: !!l.starterPack };
+    const valide = (l.schede || []).filter((s) => s.titolo && s.testo);
+    valide.forEach((s, idx) => {
       const lingua = l.lingua || linguaDefault;
-      out.push({ id: hash(lingua + '|' + l.libro + '|' + s.titolo), lingua, categoria: l.categoria || '', libro: l.libro, autore: l.autore || '', titolo: s.titolo, testo: s.testo, tema: s.tema || '', origine });
-    }
+      out.push({
+        id: hash(lingua + '|' + l.libro + '|' + s.titolo),
+        lingua, categoria: l.categoria || '', libro: l.libro, autore: l.autore || '',
+        titolo: s.titolo, testo: s.testo, storia: s.storia || '', pratica: s.pratica || '',
+        indice: idx + 1, totaleLibro: valide.length,
+        tema: s.tema || '', origine,
+      });
+    });
   }
   return out;
 }
@@ -103,6 +110,14 @@ function disegnaStorico() {
   $('#ho-letto').textContent = S.lettura[oggi()]?.man ? T('oggiSegnato') : T('hoLetto');
 }
 
+function aggiornaBarraFeed() {
+  const bar = $('#feed-prog i'); if (!bar) return;
+  const n = S.lettura[oggi()]?.n || 0;
+  const fatto = giornoFatto(oggi());
+  bar.style.width = `${Math.min(100, fatto ? 100 : (n / SCHEDE_PER_GIORNO) * 100)}%`;
+  bar.classList.toggle('fatto', fatto);
+}
+
 function segnaVista(id) {
   const d = oggi();
   if (S.visti[id] === d) return;
@@ -110,6 +125,7 @@ function segnaVista(id) {
   S.visti[id] = d;
   S.lettura[d] = S.lettura[d] || { n: 0, man: false };
   S.lettura[d].n++;
+  aggiornaBarraFeed();
   premia('vista', id);
   if (S.lettura[d].n === SCHEDE_PER_GIORNO) { aggiornaGiorno(); disegnaSettimana(); festa(T('giornoFatto'), '📖'); }
   const c = perId(id);
@@ -141,6 +157,7 @@ function disegnaFiltri() {
   // seconda riga: i libri della categoria scelta (o tutti, se i libri sono pochi e senza categoria)
   const libriDi = [...new Set(tutteC.filter((c) => filtroCat && filtroCat !== MIE ? c.categoria === filtroCat : !c.categoria && c.origine !== 'mia').map((c) => c.libro))];
   if (libriDi.length > 1 || (filtroCat && filtroCat !== MIE)) box.append(riga([[null, T('tutti')], ...libriDi.map((l) => [l, l])], filtro, (v) => { filtro = v; }));
+  requestAnimationFrame(() => box.querySelectorAll('.chip.attiva').forEach((c) => c.scrollIntoView({ inline: 'center', block: 'nearest' })));
   $('#elenco-libri').innerHTML = [...new Set(tutteC.map((c) => c.libro))].map((l) => `<option value="${esc(l)}">`).join('');
 }
 
@@ -149,7 +166,7 @@ function disegnaFiltri() {
 // con i colori della categoria. Se l'immagine non si carica, si torna al segnaposto.
 function segnaposto(m, mini) {
   const d = el('div', 'copertina ph' + (mini ? ' mini' : ''));
-  d.style.setProperty('--bg', m.colori.bg); d.style.setProperty('--ac', m.colori.accent); d.style.setProperty('--tx', m.colori.text);
+  d.style.setProperty('--bg', m.colori.bg); d.style.setProperty('--ac', m.colori.coverAccent || m.colori.accent); d.style.setProperty('--tx', m.colori.text);
   d.innerHTML = mini
     ? `<span class="iniziale">${esc((m.libro || '?').replace(/^(il|lo|la|le|gli|i|l'|un|una|the) /i, '').charAt(0))}</span>`
     : `<span class="cat">${esc(m.categoria)}</span><i></i><span class="tit">${esc(m.libro)}</span><span class="spazio"></span><i></i><span class="aut">${esc(m.autore)}</span>`;
@@ -164,48 +181,120 @@ function copertina(libro, mini) {
   return img;
 }
 
-function carta(c) {
+const SVG_SHARE = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>';
+const svgSegnalibro = (on) => `<svg viewBox="0 0 24 24" width="16" height="16" fill="${on ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>`;
+function aggiornaBtnSalva(btn, on) {
+  btn.classList.toggle('on', !!on);
+  btn.innerHTML = `${svgSegnalibro(on)}<span>${esc(on ? T('salvata') : T('salva'))}</span>`;
+}
+async function condividiScheda(c) {
+  vibra(10);
+  const righe = [`${c.titolo}`, '', c.testo];
+  if (c.storia) righe.push('', `${T('storiaLabel')}: ${c.storia}`);
+  if (c.pratica) righe.push('', `${T('praticaLabel')}: ${c.pratica}`);
+  righe.push('', `— ${c.libro}${c.autore ? ' (' + c.autore + ')' : ''}`);
+  const testo = righe.join('\n');
+  if (navigator.share) {
+    try { await navigator.share({ title: c.titolo, text: testo }); return; }
+    catch (e) { if (e && e.name === 'AbortError') return; }
+  }
+  try { await navigator.clipboard.writeText(testo); toast(T('copiata')); }
+  catch { toast(T('copiaDalRiquadro')); }
+}
+
+function carta(c, inRipasso = false) {
   const s = S.salvati[c.id];
+  const m = metaDi(c.libro);
   const w = el('div', 'carta');
+  w.style.setProperty('--bg', m.colori.bg);
+  w.style.setProperty('--ac', m.colori.accent);
+  const pos = c.totaleLibro > 1 && c.indice ? `<span class="scheda-pos">${c.indice}/${c.totaleLibro}</span>` : '';
+  const storiaHtml = c.storia ? `<div class="storia"><div class="storia-lab">${esc(T('storiaLabel'))}</div><p>${esc(c.storia)}</p></div>` : '';
+  const praticaHtml = c.pratica ? `<div class="pratica"><span class="pratica-ico">→</span><div><b>${esc(T('praticaLabel'))}:</b> ${esc(c.pratica)}</div></div>` : '';
   w.innerHTML = `
-    <div class="fonte"><span class="mini-cop"></span><div><b>${esc(c.libro)}</b>${c.autore ? '<br>' + esc(c.autore) : ''}</div></div>
-    <h2>${esc(c.titolo)}</h2>
-    <p>${esc(c.testo)}</p>
-    <div class="spazio"></div>
+    <div class="fonte" ${!inRipasso && c.origine !== 'mia' ? 'role="button" tabindex="0"' : ''}>
+      <span class="mini-cop"></span>
+      <div class="fonte-testo"><b>${esc(c.libro)}</b>${c.autore ? '<br>' + esc(c.autore) : ''}</div>
+      ${pos}
+    </div>
+    <div class="carta-corpo">
+      <h2>${esc(c.titolo)}</h2>
+      <p class="concetto">${esc(c.testo)}</p>
+      ${storiaHtml}
+      ${praticaHtml}
+    </div>
     <div class="azioni">
       <span class="tema ${c.origine === 'mia' ? 'mia' : ''}">${c.origine === 'mia' ? T('tuaNota') : esc(c.tema)}</span>
-      <button class="ico salva-btn ${s ? 'on' : ''}">${s ? T('salvata') : T('salva')}</button>
+      <button type="button" class="ico copia-btn" aria-label="${esc(T('condividi'))}" title="${esc(T('condividi'))}">${SVG_SHARE}</button>
+      <button type="button" class="ico salva-btn"></button>
     </div>`;
-  w.querySelector('.salva-btn').onclick = (e) => toggleSalva(c.id, e.currentTarget);
+  const salvaBtn = w.querySelector('.salva-btn');
+  aggiornaBtnSalva(salvaBtn, !!s);
+  salvaBtn.onclick = (e) => { e.stopPropagation(); vibra(14); toggleSalva(c.id, salvaBtn); };
+  w.querySelector('.copia-btn').onclick = (e) => { e.stopPropagation(); condividiScheda(c); };
+  const fonte = w.querySelector('.fonte');
+  if (!inRipasso && c.origine !== 'mia') {
+    fonte.classList.add('cliccabile');
+    fonte.onclick = (e) => { e.stopPropagation(); vibra(10); apriLibro(c.libro); };
+  }
   w.querySelector('.mini-cop').replaceWith(copertina(c.libro, true));
-  w.style.setProperty('--ac', metaDi(c.libro).colori.accent);
+  if (!inRipasso) {
+    let ultimoTap = 0;
+    const corpo = w.querySelector('.carta-corpo');
+    corpo.addEventListener('touchend', (e) => {
+      const ora = Date.now();
+      if (ora - ultimoTap < 310 && ora - ultimoTap > 40) {
+        const pulse = el('div', 'cuore-tap', svgSegnalibro(true));
+        w.append(pulse); setTimeout(() => pulse.remove(), 700);
+        vibra(15);
+        toggleSalva(c.id, salvaBtn);
+      }
+      ultimoTap = ora;
+    }, { passive: true });
+    corpo.addEventListener('dblclick', () => {
+      const pulse = el('div', 'cuore-tap', svgSegnalibro(true));
+      w.append(pulse); setTimeout(() => pulse.remove(), 700);
+      vibra(15);
+      toggleSalva(c.id, salvaBtn);
+    });
+  }
   return w;
 }
 
 let osservatore;
-function disegnaFeed() {
+function disegnaFeed(vaiAId = null) {
   let lista = tutte();
   if (filtroCat === MIE) lista = lista.filter((c) => c.origine === 'mia');
   else if (filtroCat) lista = lista.filter((c) => c.categoria === filtroCat);
   if (filtro) lista = lista.filter((c) => c.libro === filtro);
-  // un libro solo: nell'ordine del libro (prima quelle da leggere); altrimenti mescolato
-  const ord = (a) => (filtro ? a : mescola(a));
-  const ordine = [...ord(lista.filter((c) => !S.visti[c.id])), ...ord(lista.filter((c) => S.visti[c.id]))];
+  // se si salta a una scheda precisa di un libro, si mantiene l'ordine naturale del libro
+  const ordine = (filtro && vaiAId)
+    ? lista
+    : [...(filtro ? lista.filter((c) => !S.visti[c.id]) : mescola(lista.filter((c) => !S.visti[c.id]))),
+       ...(filtro ? lista.filter((c) => S.visti[c.id]) : mescola(lista.filter((c) => S.visti[c.id])))];
   const feed = $('#feed'); feed.innerHTML = ''; feed.scrollTop = 0;
+  aggiornaBarraFeed();
   osservatore?.disconnect();
   osservatore = new IntersectionObserver((voci) => {
     for (const v of voci) if (v.isIntersecting) { v.target.classList.add('dentro'); segnaVista(v.target.dataset.id); }
   }, { root: feed, threshold: 0.7 });
-  // le schede si aggiungono a blocchi di 20 mentre scorri, così il feed resta leggero anche con centinaia di schede
   let fatte = 0;
   const fine = el('div', 'fine', `<div>${lista.length ? T('fineFeed', lista.length) : T('vuotoLingua')}</div>`);
-  const altre = () => {
-    for (const c of ordine.slice(fatte, fatte + 20)) {
+  const altre = (quanto = 20) => {
+    for (const c of ordine.slice(fatte, fatte + quanto)) {
       const s = el('div', 'scheda'); s.dataset.id = c.id; s.append(carta(c)); feed.insertBefore(s, fine); osservatore.observe(s);
     }
-    fatte += 20;
+    fatte += quanto;
   };
-  feed.append(fine); altre();
+  feed.append(fine);
+  const idxTarget = vaiAId ? ordine.findIndex((c) => c.id === vaiAId) : -1;
+  altre(idxTarget >= 20 ? Math.min(ordine.length, idxTarget + 5) : 20);
+  if (idxTarget >= 0) {
+    requestAnimationFrame(() => {
+      const target = feed.querySelector(`.scheda[data-id="${vaiAId}"]`);
+      if (target) { target.classList.add('dentro'); target.scrollIntoView({ behavior: 'instant' }); }
+    });
+  }
   feed.onscroll = () => { if (fatte < ordine.length && feed.scrollTop + feed.clientHeight * 3 > feed.scrollHeight) altre(); };
 }
 
@@ -213,7 +302,7 @@ function disegnaFeed() {
 function toggleSalva(id, bottone) {
   if (S.salvati[id]) {
     delete S.salvati[id]; salva();
-    if (bottone) { bottone.classList.remove('on'); bottone.textContent = T('salva'); }
+    if (bottone) aggiornaBtnSalva(bottone, false);
     toast(T('tolta')); aggiornaBadge(); return;
   }
   const dlg = $('#dlg-salva'); const box = $('#dlg-raccolte');
@@ -234,7 +323,7 @@ function toggleSalva(id, bottone) {
     if (!S.raccolte.includes(scelta)) S.raccolte.push(scelta);
     S.salvati[id] = { raccolta: scelta, liv: 0, prossimo: piuGiorni(INTERVALLI[0]), quando: oggi() };
     salva(); aggiornaBadge();
-    if (bottone) { bottone.classList.add('on'); bottone.textContent = T('salvata'); bottone.classList.remove('pop'); void bottone.offsetWidth; bottone.classList.add('pop'); }
+    if (bottone) { aggiornaBtnSalva(bottone, true); bottone.classList.remove('pop'); void bottone.offsetWidth; bottone.classList.add('pop'); }
     toast(T('salvataIn', scelta));
   };
   dlg.showModal();
@@ -255,16 +344,17 @@ function disegnaRipasso() {
     return;
   }
   const id = ids[0]; const c = perId(id); const s = S.salvati[id];
-  const w = carta(c); w.classList.add('nascosto');
+  const w = carta(c, true); w.classList.add('nascosto');
   w.querySelector('.azioni').innerHTML = `<span class="tema">${esc(T('daRipassare', ids.length, s.raccolta))}</span>`;
   const sugg = el('div', 'suggerimento', T('prova'));
   w.onclick = () => {
     if (!w.classList.contains('nascosto')) return;
+    vibra(10);
     w.classList.remove('nascosto'); sugg.remove();
     const az = el('div', 'riga');
     const no = el('button', '', T('nonRicordavo')); const si = el('button', 'primario', T('ricordavo'));
-    no.onclick = (e) => { e.stopPropagation(); s.liv = 0; s.prossimo = piuGiorni(INTERVALLI[0]); premia('ripassoNo', id); fine(); };
-    si.onclick = (e) => { e.stopPropagation(); s.liv = Math.min(s.liv + 1, INTERVALLI.length - 1); s.prossimo = piuGiorni(INTERVALLI[s.liv]); premia('ripasso', id); fine(); };
+    no.onclick = (e) => { e.stopPropagation(); vibra(10); s.liv = 0; s.prossimo = piuGiorni(INTERVALLI[0]); premia('ripassoNo', id); fine(); };
+    si.onclick = (e) => { e.stopPropagation(); vibra(18); s.liv = Math.min(s.liv + 1, INTERVALLI.length - 1); s.prossimo = piuGiorni(INTERVALLI[s.liv]); premia('ripasso', id); fine(); };
     az.append(no, si); box.append(az);
   };
   const fine = () => { segnaVista(id); salva(); aggiornaBadge(); disegnaRipasso(); };
@@ -290,7 +380,10 @@ function disegnaSalvati() {
     const c = perId(id);
     const v = el('div', 'voce', `
       <div class="meta"><span>${esc(c.libro)} · ${esc(s.raccolta)}</span><button>${T('togli')}</button></div>
-      <h3>${esc(c.titolo)}</h3><p>${esc(c.testo)}</p>`);
+      <h3>${esc(c.titolo)}</h3><p>${esc(c.testo)}</p>
+      ${c.storia ? `<p class="voce-storia">${esc(c.storia)}</p>` : ''}
+      ${c.pratica ? `<div class="voce-pratica">→ ${esc(c.pratica)}</div>` : ''}`);
+    v.style.setProperty('--ac', metaDi(c.libro).colori.accent);
     v.querySelector('button').onclick = () => { delete S.salvati[id]; salva(); aggiornaBadge(); disegnaSalvati(); };
     box.append(v);
   }
@@ -306,7 +399,8 @@ $('#ho-letto').onclick = () => {
 $('#form-nota').onsubmit = (e) => {
   e.preventDefault();
   const f = new FormData(e.target);
-  const c = { lingua: S.lingua, libro: f.get('libro').trim(), autore: '', titolo: f.get('titolo').trim(), testo: f.get('testo').trim(), tema: f.get('tema').trim(), origine: 'mia' };
+  const c = { lingua: S.lingua, libro: f.get('libro').trim(), autore: '', titolo: f.get('titolo').trim(), testo: f.get('testo').trim(),
+    storia: (f.get('storia') || '').trim(), pratica: (f.get('pratica') || '').trim(), tema: f.get('tema').trim(), origine: 'mia' };
   c.id = 'm' + hash(c.libro + '|' + c.titolo + '|' + Date.now());
   S.mie.push(c); premia('nota', c.id); e.target.reset(); disegnaFiltri(); disegnaFeed(); toast(T('aggiuntaFeed'));
 };
@@ -340,10 +434,17 @@ $('#ripristina').onchange = async (e) => {
 };
 
 // ---------- navigazione ----------
+let homeDirty = true;
+let homeScrollY = 0;
 function mostra(v) {
+  const primaHome = $('#v-home');
+  if (primaHome.classList.contains('attiva') && v !== 'home') homeScrollY = primaHome.scrollTop;
   document.querySelectorAll('.view').forEach((x) => x.classList.toggle('attiva', x.id === 'v-' + v));
   document.querySelectorAll('#tabs button').forEach((b) => b.classList.toggle('attiva', b.dataset.v === v));
-  if (v === 'home') disegnaHome();
+  if (v === 'home') {
+    if (homeDirty || !$('#home').childElementCount) { disegnaHome(); homeDirty = false; }
+    requestAnimationFrame(() => { $('#v-home').scrollTop = homeScrollY; });
+  }
   if (v === 'ripasso') disegnaRipasso();
   if (v === 'salvati') disegnaSalvati();
   if (v === 'io') disegnaStorico();
@@ -360,9 +461,10 @@ async function avvia() {
   if (!S.attivita) { S.attivita = attivitaIniziali(); salva(); }
   try { LIBRERIA = normalizza(await (await fetch(`libri-${S.lingua}.json`, { cache: 'no-cache' })).json(), 'libreria', S.lingua); }
   catch { LIBRERIA = []; }
-  disegnaFiltri(); disegnaFeed(); disegnaSettimana(); aggiornaBadge(); disegnaTesta();
+  disegnaFiltri(); disegnaFeed(); disegnaSettimana(); aggiornaBadge(); disegnaTesta(); aggiornaBarraFeed();
   xpMostrati = xpTotale();
-  if ($('#v-home').classList.contains('attiva')) disegnaHome();
+  homeDirty = true;
+  if ($('#v-home').classList.contains('attiva')) { disegnaHome(); homeDirty = false; }
 }
 avvia();
 

@@ -1,5 +1,194 @@
 [
-  {"libro": "Atomic Habits", "autore": "James Clear", "schede": [{"tema": "abitudini", "titolo": "L'1% al giorno fa la differenza", "testo": "Migliorare dell'1% al giorno non si nota per settimane, poi i risultati si sommano come gli interessi composti. Vale anche al contrario: un piccolo peggioramento ripetuto ogni giorno pesa tanto alla fine dell'anno."}, {"tema": "abitudini", "titolo": "Contano i sistemi, non gli obiettivi", "testo": "Chi vince e chi perde hanno spesso lo stesso obiettivo. Cambia il sistema, cioè quello che fai ogni giorno. L'obiettivo ti dà la direzione, il sistema ti fa andare avanti."}, {"tema": "identità", "titolo": "Parti da chi vuoi essere", "testo": "Le abitudini più solide si costruiscono sull'identità, non sul risultato. Non \"voglio leggere un libro\", ma \"sono uno che legge\". Ogni volta che lo fai è un voto per quella persona."}, {"tema": "abitudini", "titolo": "Le quattro leggi", "testo": "Per creare un'abitudine rendila ovvia, attraente, facile e appagante. Per toglierne una fai il contrario: invisibile, poco attraente, difficile e insoddisfacente."}, {"tema": "abitudini", "titolo": "Aggancia l'abitudine nuova a una vecchia", "testo": "Usa la formula: \"Dopo [abitudine che hai già], farò [abitudine nuova]\". Per esempio: dopo essermi seduto in metro, apro il libro. Quella vecchia fa da promemoria."}, {"tema": "ambiente", "titolo": "L'ambiente batte la motivazione", "testo": "Quello che vedi guida quello che fai. Se vuoi leggere di più, tieni il libro dove cade l'occhio e il telefono lontano. Cambiare l'ambiente costa meno che contare sulla forza di volontà."}, {"tema": "abitudini", "titolo": "La regola dei due minuti", "testo": "Ogni abitudine nuova deve partire da una versione che dura due minuti: \"leggere una pagina\", non \"leggere trenta pagine\". Prima ti abitui a presentarti, poi aumenti."}, {"tema": "abitudini", "titolo": "Mai saltare due volte", "testo": "Saltare un giorno capita a tutti. Il problema è il secondo giorno, perché lì inizia un'abitudine nuova al contrario. Se salti oggi, la priorità di domani è solo ricominciare."}], "categoria": "Abitudini", "idLibreria": 31},
-  {"libro": "La psicologia dei soldi", "autore": "Morgan Housel", "schede": [{"tema": "soldi", "titolo": "Nessuno è pazzo con i soldi", "testo": "Ognuno decide sui soldi in base a quello che ha vissuto: chi è cresciuto con l'inflazione alta ragiona in modo diverso da chi ha visto solo borse in salita. Scelte che sembrano assurde hanno spesso una storia dietro."}, {"tema": "soldi", "titolo": "Fortuna e rischio sono gemelli", "testo": "Dietro ogni grande successo e ogni grande fallimento c'è anche una parte di caso. Per questo è meglio studiare gli schemi generali che copiare le singole storie."}, {"tema": "soldi", "titolo": "Sapere cos'è abbastanza", "testo": "Il rischio più grande è non fermarsi mai: rischiare ciò che hai e che ti serve per ottenere ciò che non hai e non ti serve. Se l'asticella sale sempre, nessun traguardo basta."}, {"tema": "investimenti", "titolo": "Il tempo è il vero motore", "testo": "Gran parte del patrimonio di Warren Buffett è arrivata dopo i 65 anni. Il segreto non sono solo i rendimenti, ma averli mantenuti per decenni. Il composto ha bisogno di tempo e di non essere interrotto."}, {"tema": "soldi", "titolo": "La ricchezza è quello che non vedi", "testo": "Un'auto costosa mostra soldi spesi, non soldi posseduti. La ricchezza vera sono i soldi non spesi: restano invisibili e danno possibilità future."}, {"tema": "soldi", "titolo": "Risparmia anche senza un motivo", "testo": "Non serve un obiettivo preciso per mettere da parte. Il risparmio compra flessibilità: tempo per aspettare, la possibilità di cambiare lavoro, la calma davanti a un imprevisto."}, {"tema": "investimenti", "titolo": "La volatilità è il prezzo del biglietto", "testo": "I rendimenti delle azioni non sono gratis: si pagano con i periodi di ribasso e l'incertezza. Chi vede la volatilità come una multa scappa; chi la vede come il prezzo d'ingresso resta."}, {"tema": "soldi", "titolo": "Il dividendo più alto è il controllo del tempo", "testo": "Poter decidere cosa fare, quando e con chi rende più felici di quasi tutto ciò che i soldi comprano. Usa i soldi per comprarti libertà, non solo cose."}], "categoria": "Finanza", "idLibreria": 51},
-  {"libro": "Ingoia il rospo!", "autore": "Brian Tracy", "schede": [{"tema": "lavoro", "titolo": "Il rospo va mangiato per primo", "testo": "Il rospo è il compito più importante e più fastidioso della giornata, quello che tendi a rimandare. Fallo per primo: il resto della giornata pesa meno e hai già portato a casa la cosa che conta."}, {"tema": "lavoro", "titolo": "Se i rospi sono due, prima il più brutto", "testo": "Tra due compiti difficili, inizia da quello più grande e sgradevole. Partire dal più facile ti dà l'illusione di avanzare mentre il problema vero resta lì."}, {"tema": "lavoro", "titolo": "Pianifica la sera prima", "testo": "Scrivi la lista del giorno dopo la sera prima. Al mattino non perdi energie a decidere da dove partire, e la mente ci lavora mentre dormi."}, {"tema": "lavoro", "titolo": "La regola dell'80/20", "testo": "Spesso il 20% delle attività porta l'80% dei risultati. Su una lista di dieci cose, due valgono più delle altre otto insieme: trovale e falle prima."}, {"tema": "lavoro", "titolo": "Il metodo ABCDE", "testo": "Dai una lettera a ogni attività. A: conseguenze serie se non la fai. B: dovresti farla. C: sarebbe bello. D: delegala. E: eliminala. Non si passa a una B finché c'è una A aperta."}, {"tema": "lavoro", "titolo": "Pensa alle conseguenze", "testo": "Un compito è importante quando farlo o non farlo cambia molto il futuro. Chiediti: cosa succede tra un mese se oggi non lo faccio?"}, {"tema": "lavoro", "titolo": "Rimanda le cose giuste", "testo": "Non puoi fare tutto, quindi rimandare è inevitabile. La differenza è scegliere cosa rimandare: le attività a basso valore, non il rospo."}, {"tema": "lavoro", "titolo": "Una cosa alla volta, fino in fondo", "testo": "Quando inizi un compito importante, portalo a termine senza saltare ad altro. Ogni volta che interrompi e riprendi perdi tempo per ritrovare il filo."}], "categoria": "Produttività", "idLibreria": 79}
+  {
+    "libro": "Atomic Habits",
+    "autore": "James Clear",
+    "schede": [
+      {
+        "tema": "abitudini",
+        "titolo": "L'1% al giorno fa la differenza",
+        "testo": "Migliorare dell'1% al giorno non si nota per settimane, poi i risultati si sommano come gli interessi composti. Vale anche al contrario: un piccolo peggioramento ripetuto ogni giorno pesa tanto alla fine dell'anno.",
+        "storia": "Quando Dave Brailsford prese la guida della nazionale britannica di ciclismo nel 2003, la squadra aveva vinto quasi nulla in un secolo. Invece di cercare un colpo di genio, cambiò decine di dettagli minuscoli: la forma delle selle, il tessuto delle divise, perfino i cuscini e i materassi portati negli hotel per dormire meglio. Sommando quel minuscolo vantaggio su ogni fronte, la Gran Bretagna finì per dominare Olimpiadi e Tour de France.",
+        "pratica": "Scegli un solo gesto minuscolo da migliorare oggi e ripetilo senza guardare subito il risultato."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Contano i sistemi, non gli obiettivi",
+        "testo": "Chi vince e chi perde hanno spesso lo stesso obiettivo. Cambia il sistema, cioè quello che fai ogni giorno. L'obiettivo ti dà la direzione, il sistema ti fa andare avanti.",
+        "storia": "Quando Bill Walsh arrivò ad allenare i San Francisco 49ers, la squadra era tra le peggiori della lega. Non parlò di vincere il Super Bowl, ma impose uno standard quotidiano di cura su ogni dettaglio: dall'ordine negli spogliatoi al modo di fare una telefonata. Il punteggio arrivò da solo, proprio perché ogni giorno girava bene l'ingranaggio giusto.",
+        "pratica": "Prendi un obiettivo che hai in mente e scrivi l'azione quotidiana che lo sostiene davvero."
+      },
+      {
+        "tema": "identità",
+        "titolo": "Parti da chi vuoi essere",
+        "testo": "Le abitudini più solide si costruiscono sull'identità, non sul risultato. Non \"voglio leggere un libro\", ma \"sono uno che legge\". Ogni volta che lo fai è un voto per quella persona.",
+        "storia": "Immagina due persone che ricevono l'offerta di una sigaretta. La prima risponde: \"No grazie, sto cercando di smettere\", lasciando intendere che in fondo si sente ancora una fumatrice. La seconda dice: \"No grazie, non fumo\". Stessa rinuncia fuori, identità opposta dentro: la seconda si riconosce già in una persona diversa.",
+        "pratica": "Riscrivi una tua abitudine completando questa frase: \"Oggi faccio questo perché sono uno che...\"."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Le quattro leggi",
+        "testo": "Per creare un'abitudine rendila ovvia, attraente, facile e appagante. Per toglierne una fai il contrario: invisibile, poco attraente, difficile e insoddisfacente.",
+        "storia": "Chi tiene la chitarra chiusa nella custodia dentro l'armadio finisce per non toccarla mai: è invisibile e richiede fatica. Chi la lascia su un supporto in mezzo al salotto, già accordata, la prende in mano appena si siede sul divano. Rendere comoda un'azione buona e scomoda una distrazione batte qualsiasi buon proposito serale.",
+        "pratica": "Scegli una distrazione di oggi e aggiungi subito un ostacolo concreto che la renda più scomoda."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Aggancia l'abitudine nuova a una vecchia",
+        "testo": "Usa la formula: \"Dopo [abitudine che hai già], farò [abitudine nuova]\". Per esempio: dopo essermi seduto in metro, apro il libro. Quella vecchia fa da promemoria.",
+        "storia": "Molti si ripromettono di meditare o fare stretching \"appena hanno un attimo\", e quell'attimo non arriva mai. In cucina, invece, il rito del caffè della mattina avviene ogni singolo giorno senza sforzo. Quando attacchi due minuti di respiro profondo al suono della moka che gorgoglia, non devi più ricordare nulla: ci pensa la routine già accesa.",
+        "pratica": "Scrivi su un post-it: \"Dopo [gesto che fai ogni mattina], farò [nuovo gesto di un minuto]\"."
+      },
+      {
+        "tema": "ambiente",
+        "titolo": "L'ambiente batte la motivazione",
+        "testo": "Quello che vedi guida quello che fai. Se vuoi leggere di più, tieni il libro dove cade l'occhio e il telefono lontano. Cambiare l'ambiente costa meno che contare sulla forza di volontà.",
+        "storia": "Alla mensa del Massachusetts General Hospital, la ricercatrice Anne Thorndike riorganizzò lo spazio senza dire una parola ai clienti. Aggiunse bottiglie d'acqua accanto alle bibite gassate nei frigoriferi e sistemò cesti di acqua vicino alle casse. Nei mesi seguenti le vendite d'acqua salirono sensibilmente e quelle di bibite calarono, solo per ciò che cadeva sotto gli occhi.",
+        "pratica": "Prima di dormire, metti sul tavolo il libro o gli abiti pronti e sposta fuori vista il telefono."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "La regola dei due minuti",
+        "testo": "Ogni abitudine nuova deve partire da una versione che dura due minuti: \"leggere una pagina\", non \"leggere trenta pagine\". Prima ti abitui a presentarti, poi aumenti.",
+        "storia": "Nel libro James Clear racconta di un uomo che voleva rimettersi in forma e si impose una regola bizzarra: andare in palestra ogni giorno, ma restarci solo cinque minuti. Non gli era permesso allenarsi di più. Poteva sembrare inutile, eppure in pochi mesi divenne una persona che in palestra ci andava davvero, e solo allora allungò la durata.",
+        "pratica": "Riduci l'abitudine che rimandi alla sua versione più corta possibile e falla subito per due minuti."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Mai saltare due volte",
+        "testo": "Saltare un giorno capita a tutti. Il problema è il secondo giorno, perché lì inizia un'abitudine nuova al contrario. Se salti oggi, la priorità di domani è solo ricominciare.",
+        "storia": "Martedì sera esci tardi a cena con gli amici e salti la tua solita camminata. Fin qui non è successo nulla: è solo un imprevisto. Il vero bivio arriva mercoledì, quando sei stanco e ti dici che ormai la settimana è rovinata. Mettere le scarpe e uscire anche solo dieci minuti salva il filo e ti impedisce di scivolare nella direzione opposta.",
+        "pratica": "Se ieri hai saltato un'abitudine, oggi falla anche in versione minima prima che finisca la giornata."
+      }
+    ],
+    "categoria": "Abitudini",
+    "idLibreria": 31
+  },
+  {
+    "libro": "La psicologia dei soldi",
+    "autore": "Morgan Housel",
+    "schede": [
+      {
+        "tema": "soldi",
+        "titolo": "Nessuno è pazzo con i soldi",
+        "testo": "Ognuno decide sui soldi in base a quello che ha vissuto: chi è cresciuto con l'inflazione alta ragiona in modo diverso da chi ha visto solo borse in salita. Scelte che sembrano assurde hanno spesso una storia dietro.",
+        "storia": "Chi ha vissuto l'inflazione feroce degli anni Settanta guarda i titoli di Stato e il contante con occhi molto diversi da chi ha conosciuto solo mercati in crescita e tassi bassi. Al bar due colleghi discutono se tenere i risparmi sul conto o investirli, convinti che l'altro sbagli tutto. In realtà stanno entrambi reagendo alle lezioni che la vita ha insegnato loro.",
+        "pratica": "Prima di giudicare la scelta economica di qualcuno, chiediti quale esperienza passata la rende logica per lui."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "Fortuna e rischio sono gemelli",
+        "testo": "Dietro ogni grande successo e ogni grande fallimento c'è anche una parte di caso. Per questo è meglio studiare gli schemi generali che copiare le singole storie.",
+        "storia": "Da ragazzo Bill Gates frequentava la Lakeside School, una delle pochissime scuole al mondo ad avere un computer. Il suo migliore amico, Kent Evans, era brillante e ambizioso quanto lui, e condividevano la stessa passione. Eppure Evans morì in un incidente in montagna prima del diploma: la stessa vita dimostra quanto caso favorevole e sfortuna camminino sempre fianco a fianco.",
+        "pratica": "Quando ammiri un grande successo, annota almeno un fattore fortunato che non dipese solo dal talento."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "Sapere cos'è abbastanza",
+        "testo": "Il rischio più grande è non fermarsi mai: rischiare ciò che hai e che ti serve per ottenere ciò che non hai e non ti serve. Se l'asticella sale sempre, nessun traguardo basta.",
+        "storia": "Rajat Gupta era stato a capo di McKinsey e possedeva già un patrimonio enorme, rispetto e influenza globale. Ma voleva diventare miliardario come gli uomini d'affari che frequentava. Quando passò informazioni riservate su Goldman Sachs per guadagnare ancora di più, finì condannato per insider trading e perse in un colpo libertà, carriera e reputazione.",
+        "pratica": "Scrivi un limite chiaro di ciò che ti basta oggi e che non rischieresti per avere di più."
+      },
+      {
+        "tema": "investimenti",
+        "titolo": "Il tempo è il vero motore",
+        "testo": "Gran parte del patrimonio di Warren Buffett è arrivata dopo i 65 anni. Il segreto non sono solo i rendimenti, ma averli mantenuti per decenni. Il composto ha bisogno di tempo e di non essere interrotto.",
+        "storia": "L'investitore Jim Simons ha ottenuto rendimenti medi annui molto più alti di quelli di Warren Buffett. Eppure il patrimonio di Buffett è enormemente più grande. Il motivo non è un trucco segreto in borsa, ma il calendario: Buffett ha iniziato a investire da ragazzino e non ha interrotto quel meccanismo per decenni, raccogliendo quasi tutto il frutto dopo i 65 anni.",
+        "pratica": "Controlla i tuoi piani di risparmio e chiediti quale scelta ti permette di restare investito più a lungo."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "La ricchezza è quello che non vedi",
+        "testo": "Un'auto costosa mostra soldi spesi, non soldi posseduti. La ricchezza vera sono i soldi non spesi: restano invisibili e danno possibilità future.",
+        "storia": "Da giovane Morgan Housel faceva il parcheggiatore in un hotel di lusso a Los Angeles e vedeva sfilare Ferrari e Lamborghini ogni sera. Sembra naturale credere che il proprietario sia ricchissimo. In realtà l'unica certezza è che adesso ha meno soldi di prima di comprarla: la ricchezza vera resta invisibile sul conto, fatta di tutte le auto mai acquistate.",
+        "pratica": "Oggi nota un acquisto fatto per apparire e sposta invece una piccola cifra verso ciò che resta."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "Risparmia anche senza un motivo",
+        "testo": "Non serve un obiettivo preciso per mettere da parte. Il risparmio compra flessibilità: tempo per aspettare, la possibilità di cambiare lavoro, la calma davanti a un imprevisto.",
+        "storia": "Due colleghi ricevono lo stesso brutto colpo al lavoro: il progetto chiude e arriva una proposta sottopagata. Chi ha speso ogni stipendio fino all'ultimo euro non ha scelta e accetta subito con il nodo in gola. Chi ha messo da parte per anni senza un obiettivo preciso può fermarsi, respirare un mese e aspettare un'occasione migliore.",
+        "pratica": "Imposta un bonifico automatico mensile verso un fondo libero, anche piccolo, senza etichettarlo per una spesa."
+      },
+      {
+        "tema": "investimenti",
+        "titolo": "La volatilità è il prezzo del biglietto",
+        "testo": "I rendimenti delle azioni non sono gratis: si pagano con i periodi di ribasso e l'incertezza. Chi vede la volatilità come una multa scappa; chi la vede come il prezzo d'ingresso resta.",
+        "storia": "Quando vai a Disneyland e paghi il biglietto all'ingresso, non ti senti punito o truffato: sai che è il costo per entrare e goderti le giostre. Nei mercati finanziari molti fanno l'errore opposto e vivono ogni ribasso come una multa ingiusta, correndo subito verso l'uscita. Accettare la discesa come parte del prezzo cambia del tutto come dormi la notte.",
+        "pratica": "Scrivi su un foglio la regola che seguirai al prossimo calo di borsa prima che arrivi davvero."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "Il dividendo più alto è il controllo del tempo",
+        "testo": "Poter decidere cosa fare, quando e con chi rende più felici di quasi tutto ciò che i soldi comprano. Usa i soldi per comprarti libertà, non solo cose.",
+        "storia": "Lo psicologo Angus Campbell, studiando cosa rendesse davvero soddisfatte le persone, scoprì che la sensazione di controllare il proprio tempo pesava più di uno stipendio alto o di una casa più grande. Anche un lavoro prestigioso e ben pagato logora se ogni tua ora appartiene alle emergenze degli altri. I soldi valgono davvero quando ti comprano una giornata libera.",
+        "pratica": "Prima del prossimo acquisto importante, chiediti se ti regala un po' di tempo libero o te ne toglie."
+      }
+    ],
+    "categoria": "Finanza",
+    "idLibreria": 51
+  },
+  {
+    "libro": "Ingoia il rospo!",
+    "autore": "Brian Tracy",
+    "schede": [
+      {
+        "tema": "lavoro",
+        "titolo": "Il rospo va mangiato per primo",
+        "testo": "Il rospo è il compito più importante e più fastidioso della giornata, quello che tendi a rimandare. Fallo per primo: il resto della giornata pesa meno e hai già portato a casa la cosa che conta.",
+        "storia": "Un celebre aforisma attribuito a Mark Twain, ripreso in apertura del libro, suggerisce che se devi ingoiare un rospo vivo conviene farlo subito al mattino così il resto della giornata non può che migliorare. In ufficio succede il contrario: si aprono le email, si sistemano due slide inutili e quella telefonata scomoda resta lì a rovinare l'umore fino alle cinque. Affrontarla alle nove libera la testa per tutto il giorno.",
+        "pratica": "Domattina apri la giornata sul compito che temi di più prima ancora di controllare le email."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Se i rospi sono due, prima il più brutto",
+        "testo": "Tra due compiti difficili, inizia da quello più grande e sgradevole. Partire dal più facile ti dà l'illusione di avanzare mentre il problema vero resta lì.",
+        "storia": "Sulla scrivania ti aspettano due impegni pesanti: riordinare l'archivio delle fatture vecchie e chiamare un cliente arrabbiato per un ritardo. Ti butti sull'archivio perché ti fa sentire rapido ed efficiente. Ma più il tempo passa e più quel cliente diventa un pensiero fisso che pesa su ogni clic finché non ti decidi a comporre il numero.",
+        "pratica": "Se hai due compiti pesanti davanti, cerchia il più fastidioso e affrontalo per primo senza riscaldamento."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Pianifica la sera prima",
+        "testo": "Scrivi la lista del giorno dopo la sera prima. Al mattino non perdi energie a decidere da dove partire, e la mente ci lavora mentre dormi.",
+        "storia": "Ore 8:30, due scrivanie vicine. Chi arriva senza lista apre tre schede, legge un messaggio in chat e perde la prima ora rincorrendo richieste di altri. Chi invece la sera prima ha lasciato sul quaderno il piano del giorno successivo sa già da che riga partire, si siede tranquillo e inizia subito mentre l'ufficio è ancora silenzioso.",
+        "pratica": "Stasera, prima di chiudere il computer, scrivi su un foglio i primi tre compiti di domani mattina."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "La regola dell'80/20",
+        "testo": "Spesso il 20% delle attività porta l'80% dei risultati. Su una lista di dieci cose, due valgono più delle altre otto insieme: trovale e falle prima.",
+        "storia": "L'economista italiano Vilfredo Pareto notò studiando la società del suo tempo che una piccola parte della popolazione possedeva quasi tutta la terra e la ricchezza del Paese. Lo stesso squilibrio torna ogni giorno sulla tua scrivania: scorri una lista di dieci impegni o di dieci clienti. Quasi sempre due sole voci generano il grosso dei risultati concreti, mentre le altre otto riempiono solo ore e fatica.",
+        "pratica": "Leggi la lista di oggi e segna con un asterisco le due sole attività che muovono davvero il risultato."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Il metodo ABCDE",
+        "testo": "Dai una lettera a ogni attività. A: conseguenze serie se non la fai. B: dovresti farla. C: sarebbe bello. D: delegala. E: eliminala. Non si passa a una B finché c'è una A aperta.",
+        "storia": "Di lunedì mattina sul foglio ci sono otto impegni che sembrano tutti urgenti: una presentazione chiave per domani, una newsletter da rileggere, un libro da ordinare, un hotel di routine e una riunione facoltativa. Senza etichette finisci per ordinare il libro e rileggere la newsletter mentre la presentazione scivola a tarda sera. Con le lettere salvi subito la vera priorità.",
+        "pratica": "Metti una lettera da A a E davanti a ogni voce della tua lista prima di iniziare a lavorare."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Pensa alle conseguenze",
+        "testo": "Un compito è importante quando farlo o non farlo cambia molto il futuro. Chiediti: cosa succede tra un mese se oggi non lo faccio?",
+        "storia": "Un collega ti scrive in chat: \"Hai cinque minuti per darmi un parere veloce su questo logo?\". Intanto il preventivo che devi inviare entro sera è fermo a metà. Rispondere al collega dà una gratificazione immediata, ma tra un mese quel parere non lo ricorderà nessuno; il preventivo saltato, invece, può costarti un cliente intero.",
+        "pratica": "Quando esiti tra due impegni, chiediti: \"Quale dei due avrà ancora peso tra trenta giorni?\"."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Rimanda le cose giuste",
+        "testo": "Non puoi fare tutto, quindi rimandare è inevitabile. La differenza è scegliere cosa rimandare: le attività a basso valore, non il rospo.",
+        "storia": "Alle sei di sera quasi nessuno ha svuotato davvero la lista delle cose da fare. Un collega lascia indietro il riordino dei vecchi file e il riepilogo mensile non urgente, ma chiude la proposta commerciale decisiva. L'altro risponde a ogni piccola richiesta e rinvia la proposta per il terzo giorno consecutivo. Entrambi hanno rimandato, con effetti opposti.",
+        "pratica": "Scegli adesso un'attività a basso valore della giornata e rimandala con decisione a domani."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Una cosa alla volta, fino in fondo",
+        "testo": "Quando inizi un compito importante, portalo a termine senza saltare ad altro. Ogni volta che interrompi e riprendi perdi tempo per ritrovare il filo.",
+        "storia": "Stai scrivendo una relazione delicata e ogni pochi minuti ti fermi a sbirciare una notifica sul telefono o a rispondere a una domanda in chat. Ogni volta che torni sul documento perdi preziosi minuti solo per ritrovare il filo della frase. È come spegnere il fuoco sotto la pentola ogni due minuti e stupirsi che la pasta non sia mai pronta.",
+        "pratica": "Silenzia il telefono per trenta minuti e lavora su un solo compito finché non arrivi al punto finale."
+      }
+    ],
+    "categoria": "Produttività",
+    "idLibreria": 79
+  }
 ]

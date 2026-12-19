@@ -1,12 +1,502 @@
 [
-  {"categoria": "Crescita personale", "libro": "Le 7 regole per avere successo", "autore": "Stephen R. Covey", "schede": [{"tema": "crescita", "titolo": "Sii proattivo", "testo": "Tra ciò che succede e la tua risposta c'è uno spazio in cui scegli. Chi è proattivo si concentra su ciò che può cambiare, invece di lamentarsi di ciò che non dipende da lui."}, {"tema": "crescita", "titolo": "Cerchio di influenza", "testo": "Disegna due cerchi: le cose che ti preoccupano e, dentro, quelle su cui puoi agire. Più energia metti sulle seconde, più il cerchio di influenza si allarga."}, {"tema": "crescita", "titolo": "Inizia con la fine in mente", "testo": "Prima di agire chiediti dove vuoi arrivare. Covey suggerisce di immaginare cosa vorresti che le persone dicessero di te alla fine della vita: le priorità diventano chiare."}, {"tema": "lavoro", "titolo": "Prima le cose importanti", "testo": "Dividi le attività in urgenti e importanti. Le più trascurate sono quelle importanti ma non urgenti: formazione, relazioni, prevenzione. Sono proprio quelle che cambiano il futuro."}, {"tema": "relazioni", "titolo": "Cerca prima di capire", "testo": "Di solito ascoltiamo per rispondere, non per capire. Ascoltare davvero prima di parlare rende l'altro disposto ad ascoltare te."}, {"tema": "crescita", "titolo": "Affila la sega", "testo": "Un boscaiolo che non si ferma mai ad affilare la sega taglia sempre più lentamente. Prendersi cura di corpo, mente, relazioni e senso non è tempo perso: mantiene efficace tutto il resto."}], "idLibreria": 61},
-  {"categoria": "Crescita personale", "libro": "Colloqui con sé stesso", "autore": "Marco Aurelio", "schede": [{"tema": "stoicismo", "titolo": "Ciò che dipende da te", "testo": "Molte cose non dipendono da noi: gli altri, gli eventi, la fortuna. Dipende da noi come giudichiamo e come agiamo. Concentrare lì l'energia porta serenità."}, {"tema": "stoicismo", "titolo": "Preparati al mattino", "testo": "Marco Aurelio si ricordava ogni mattina che avrebbe incontrato persone ingrate, arroganti o scortesi. Aspettarselo non lo rendeva cinico, ma gli evitava di esserne travolto."}, {"tema": "stoicismo", "titolo": "È il giudizio che ferisce", "testo": "Non sono le cose a turbarci, ma l'opinione che ne abbiamo. Cambiare il giudizio su un fatto cambia quanto ci fa soffrire."}, {"tema": "stoicismo", "titolo": "Tutto passa", "testo": "Ricordare che tutto è temporaneo, i problemi come i successi, aiuta a dare il giusto peso alle cose e a godersi quelle buone mentre ci sono."}, {"tema": "stoicismo", "titolo": "L'ostacolo diventa la strada", "testo": "Ciò che impedisce l'azione può diventare un modo di agire. Un ostacolo è un'occasione per esercitare pazienza, coraggio o ingegno."}, {"tema": "stoicismo", "titolo": "Fai ciò che va fatto", "testo": "Non perdere tempo a discutere su come dovrebbe essere una persona buona: siilo. Fai il tuo dovere qui e ora, come se fosse l'ultima cosa che fai."}], "idLibreria": 62},
-  {"categoria": "Crescita personale", "libro": "Lettere a Lucilio", "autore": "Seneca", "schede": [{"tema": "tempo", "titolo": "La vita non è breve, la sprechiamo", "testo": "Seneca osserva che il tempo è l'unica cosa davvero nostra, eppure lo regaliamo a chiunque. Riprendersi il proprio tempo è il primo passo per vivere bene."}, {"tema": "stoicismo", "titolo": "Soffriamo più nella fantasia", "testo": "Molte paure non si realizzano mai, eppure soffriamo per esse in anticipo. Chiediti se ciò che temi sta accadendo davvero o solo nella tua testa."}, {"tema": "stoicismo", "titolo": "Allenati alla difficoltà", "testo": "Seneca consiglia di vivere ogni tanto qualche giorno con poco, cibo semplice e vestiti modesti. Scoprire che si sta bene lo stesso toglie la paura di perdere le comodità."}, {"tema": "crescita", "titolo": "Pochi libri, letti a fondo", "testo": "Leggere tutto in fretta non nutre: è come assaggiare cento piatti senza mangiarne uno. Meglio pochi autori, riletti e meditati."}, {"tema": "relazioni", "titolo": "Scegli gli amici con cura", "testo": "Si diventa simili a chi si frequenta. Prima di diventare amico di qualcuno, valutalo; dopo, fidati di lui fino in fondo."}, {"tema": "crescita", "titolo": "L'esame della sera", "testo": "Ogni sera Seneca ripercorreva la giornata: cosa ho fatto bene, dove ho sbagliato, cosa posso migliorare. Pochi minuti che trasformano l'esperienza in miglioramento."}], "idLibreria": 63},
-  {"categoria": "Crescita personale", "libro": "Grit", "autore": "Angela Duckworth", "schede": [{"tema": "crescita", "titolo": "Passione e perseveranza", "testo": "Duckworth chiama grit l'unione di passione e perseveranza per obiettivi di lungo periodo. Nelle sue ricerche predice il successo spesso più del talento."}, {"tema": "crescita", "titolo": "Lo sforzo conta due volte", "testo": "Talento per sforzo dà abilità; abilità per sforzo dà risultati. Lo sforzo compare due volte: chi ha meno talento ma lavora di più può superare chi ne ha di più."}, {"tema": "crescita", "titolo": "L'interesse viene prima", "testo": "La passione non nasce all'improvviso: si sviluppa esplorando, poi approfondendo. Prima di decidere che qualcosa non fa per te, dagli il tempo di diventare interessante."}, {"tema": "crescita", "titolo": "Pratica con intenzione", "testo": "Chi ha grit non si limita a ripetere: si concentra sui punti deboli, cerca riscontri e corregge. Ogni giorno un po' meglio di ieri."}, {"tema": "senso", "titolo": "Uno scopo più grande", "testo": "La perseveranza regge meglio quando ciò che fai aiuta anche gli altri. Sentire che il proprio lavoro conta per qualcuno dà forza nei momenti difficili."}, {"tema": "crescita", "titolo": "La regola della cosa difficile", "testo": "Nella famiglia di Duckworth ognuno sceglie un'attività impegnativa e non può smettere a metà: si finisce la stagione o il corso. Si impara a non mollare quando arriva la fatica."}], "idLibreria": 64},
-  {"categoria": "Crescita personale", "libro": "L'ostacolo è la via", "autore": "Ryan Holiday", "schede": [{"tema": "stoicismo", "titolo": "Tre passaggi", "testo": "Holiday riprende gli stoici: per affrontare un ostacolo servono la giusta percezione (vedere le cose come sono), l'azione (fare ciò che si può) e la volontà (accettare ciò che non si può cambiare)."}, {"tema": "stoicismo", "titolo": "Guarda senza drammi", "testo": "Il primo passo è vedere la situazione senza aggiungere paura o rabbia. \"Il cliente ha detto no\" è un fatto; \"sono un fallito\" è un'aggiunta."}, {"tema": "stoicismo", "titolo": "Un passo alla volta", "testo": "Davanti a un problema grande, concentrati sul prossimo passo, fatto bene. Il processo, ripetuto, porta più lontano di qualsiasi piano perfetto."}, {"tema": "stoicismo", "titolo": "L'ostacolo come allenamento", "testo": "Ogni difficoltà è un'occasione per sviluppare una qualità: pazienza, creatività, coraggio. Chiediti cosa può insegnarti, non solo come evitarla."}, {"tema": "stoicismo", "titolo": "Pensa a cosa può andare storto", "testo": "Immaginare in anticipo i problemi possibili non è pessimismo: ti prepara e ti toglie lo shock quando arrivano."}, {"tema": "stoicismo", "titolo": "Ama ciò che accade", "testo": "Accettare anche le cose che non hai scelto, invece di combatterle, libera energia per agire. Non è rassegnazione, è partire dalla realtà."}], "idLibreria": 65},
-  {"categoria": "Crescita personale", "libro": "La sottile arte di fare quello che c***o ti pare", "autore": "Mark Manson", "schede": [{"tema": "crescita", "titolo": "Non puoi interessarti a tutto", "testo": "L'energia e l'attenzione sono limitate. Vivere bene vuol dire scegliere con cura poche cose a cui tenere davvero e lasciar andare il resto."}, {"tema": "crescita", "titolo": "La felicità è risolvere problemi", "testo": "Una vita senza problemi non esiste. La differenza è avere problemi che ti piace risolvere. Scegli i problemi per cui vale la pena faticare."}, {"tema": "crescita", "titolo": "Più cerchi di stare bene, peggio stai", "testo": "Il desiderio continuo di sentirsi sempre positivi è esso stesso fonte di ansia. Accettare le emozioni negative le rende più leggere."}, {"tema": "crescita", "titolo": "Responsabilità non è colpa", "testo": "Non è colpa tua tutto ciò che ti succede, ma è tua responsabilità come rispondi. Prendersi questa responsabilità è il modo per riprendersi il controllo."}, {"tema": "crescita", "titolo": "Valori buoni e valori cattivi", "testo": "Valori come \"essere popolare\" o \"vincere sempre\" dipendono da cose fuori controllo. Valori come onestà, crescita e cura degli altri dipendono da te e reggono nel tempo."}, {"tema": "crescita", "titolo": "Sii meno sicuro di te", "testo": "Molti problemi nascono dall'essere certi di avere ragione. Mettere in dubbio le proprie convinzioni apre a cambiare e a crescere."}], "idLibreria": 66},
-  {"categoria": "Crescita personale", "libro": "Antifragile", "autore": "Nassim Nicholas Taleb", "schede": [{"tema": "rischio", "titolo": "Oltre il robusto", "testo": "Ciò che è fragile si rompe con gli urti, ciò che è robusto resiste. Ciò che è antifragile migliora con gli urti, come i muscoli che si rafforzano sotto sforzo."}, {"tema": "rischio", "titolo": "La strategia del bilanciere", "testo": "Metti gran parte delle risorse in qualcosa di molto sicuro e una piccola parte in scommesse con molto potenziale. Eviti la zona di mezzo, che sembra prudente ma nasconde rischi."}, {"tema": "rischio", "titolo": "Togliere invece di aggiungere", "testo": "Spesso si migliora eliminando: abitudini dannose, debiti, persone tossiche, complicazioni. Ciò che togli funziona in modo più affidabile di ciò che aggiungi."}, {"tema": "rischio", "titolo": "Pelle in gioco", "testo": "Fidati di chi paga di persona le conseguenze dei propri consigli. Chi guadagna se va bene e non perde niente se va male ha incentivi diversi dai tuoi."}, {"tema": "rischio", "titolo": "Tieni aperte le opzioni", "testo": "Avere molte possibilità a basso costo, da sfruttare se le cose vanno bene, rende antifragili. Non serve prevedere il futuro se puoi approfittare di ciò che arriva."}, {"tema": "rischio", "titolo": "Piccoli stress fanno bene", "testo": "Piccole dosi di difficoltà, come il digiuno, l'esercizio o un errore che costa poco, rafforzano il sistema. Eliminare ogni stress rende fragili."}], "idLibreria": 67},
-  {"categoria": "Crescita personale", "libro": "L'almanacco di Naval Ravikant", "autore": "Eric Jorgenson", "schede": [{"tema": "lavoro", "titolo": "Ricchezza, non solo soldi", "testo": "Per Naval la ricchezza sono beni che producono valore mentre dormi: un'azienda, un software, dei contenuti. I soldi sono il modo di scambiarla, lo status è un'altra cosa ancora."}, {"tema": "lavoro", "titolo": "La conoscenza specifica", "testo": "È ciò che sai fare in modo unico, spesso nato dalla tua curiosità, che non si impara in un corso. È difficile da insegnare e quindi difficile da sostituire."}, {"tema": "lavoro", "titolo": "La leva", "testo": "Esistono tre forme di leva: le persone, il capitale e la tecnologia o i contenuti. L'ultima è la più nuova e non chiede il permesso a nessuno: un video o un programma lavorano per te infinite volte."}, {"tema": "relazioni", "titolo": "Giochi lunghi con persone lunghe", "testo": "I guadagni più grandi, nei soldi, nelle relazioni e nella conoscenza, vengono dall'interesse composto. Lavora a lungo con persone affidabili e lascia che la fiducia si accumuli."}, {"tema": "felicità", "titolo": "La felicità è un'abilità", "testo": "Per Naval la felicità si può allenare, come la forma fisica: con scelte, abitudini e attenzione a ciò che si desidera. Non è qualcosa che arriva da fuori."}, {"tema": "felicità", "titolo": "Ogni desiderio è un contratto", "testo": "Desiderare qualcosa vuol dire accettare di essere insoddisfatto finché non lo ottieni. Scegli con cura pochi desideri, e il resto lascialo andare."}], "idLibreria": 68},
-  {"categoria": "Crescita personale", "libro": "So Good They Can't Ignore You", "autore": "Cal Newport", "schede": [{"tema": "lavoro", "titolo": "Segui la passione? Non proprio", "testo": "Newport osserva che poche persone hanno una passione chiara prima di iniziare. Più spesso la passione arriva dopo, quando diventi bravo in qualcosa."}, {"tema": "lavoro", "titolo": "Mentalità da artigiano", "testo": "Invece di chiederti cosa il lavoro può darti, chiediti cosa puoi dare tu, cioè quanto puoi diventare bravo. Concentrarsi sulla qualità del proprio lavoro porta soddisfazione."}, {"tema": "lavoro", "titolo": "Il capitale di carriera", "testo": "Le competenze rare e preziose sono come un capitale. Più ne accumuli, più puoi ottenere ciò che rende un lavoro bello: autonomia, impatto, riconoscimento."}, {"tema": "lavoro", "titolo": "Allenarsi dove è scomodo", "testo": "Per diventare davvero bravi serve pratica mirata, che spinge oltre ciò che si sa già fare. È scomoda per definizione: se è comoda, non stai crescendo."}, {"tema": "lavoro", "titolo": "Il controllo va guadagnato", "testo": "Chiedere autonomia prima di avere competenze rare spesso fallisce. Quando invece hai un valore riconosciuto, ottenere libertà diventa molto più facile."}, {"tema": "lavoro", "titolo": "Piccole scommesse", "testo": "Una missione chiara nasce spesso da piccoli progetti che ricevono un riscontro concreto. Prova in piccolo, guarda cosa funziona, poi investi di più."}], "idLibreria": 69},
-  {"categoria": "Crescita personale", "libro": "Range", "autore": "David Epstein", "schede": [{"tema": "crescita", "titolo": "Tiger o Roger", "testo": "Tiger Woods ha iniziato il golf da piccolissimo; Roger Federer ha praticato molti sport prima di scegliere il tennis. Epstein mostra che il percorso di Federer, ampio prima di specializzarsi, è il più comune tra chi eccelle."}, {"tema": "crescita", "titolo": "Ambienti gentili e ambienti difficili", "testo": "Negli ambienti con regole chiare e riscontri immediati, come gli scacchi, la specializzazione precoce funziona. Nella maggior parte dei lavori le regole cambiano e serve una mente ampia."}, {"tema": "crescita", "titolo": "Il periodo di prova", "testo": "Provare cose diverse prima di scegliere non è tempo perso: aiuta a trovare ciò in cui si è più adatti. Chi cambia strada spesso ottiene una corrispondenza migliore."}, {"tema": "crescita", "titolo": "Ragionare per analogia", "testo": "Chi conosce campi diversi riesce a usare idee di un settore per risolvere problemi di un altro. Molte innovazioni nascono così."}, {"tema": "crescita", "titolo": "Gli esterni risolvono problemi", "testo": "Problemi bloccati da anni sono stati risolti da persone di altri campi, che li guardavano senza i preconcetti degli esperti."}, {"tema": "apprendimento", "titolo": "Imparare lento, ricordare meglio", "testo": "Le difficoltà nell'apprendere, come provare a rispondere prima di sapere o mescolare argomenti diversi, rallentano all'inizio ma rendono la conoscenza più solida."}], "idLibreria": 70}
+  {
+    "categoria": "Crescita personale",
+    "libro": "Le 7 regole per avere successo",
+    "autore": "Stephen R. Covey",
+    "schede": [
+      {
+        "tema": "crescita",
+        "titolo": "Sii proattivo",
+        "testo": "Tra ciò che succede e la tua risposta c'è uno spazio in cui scegli. Chi è proattivo si concentra su ciò che può cambiare, invece di lamentarsi di ciò che non dipende da lui.",
+        "storia": "Covey riprende la lezione dello psichiatra Viktor Frankl, internato in un campo di concentramento: anche quando gli avevano tolto ogni libertà esterna, nessuno poteva decidere al suo posto come rispondere dentro di sé. In ufficio, un collega scatta appena riceve una critica; un altro fa un respiro e sceglie la risposta più utile. Quel breve silenzio è tutta la differenza.",
+        "pratica": "Quando qualcosa ti irrita, conta tre secondi prima di rispondere e chiediti quale reazione ti rappresenta davvero."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Cerchio di influenza",
+        "testo": "Disegna due cerchi: le cose che ti preoccupano e, dentro, quelle su cui puoi agire. Più energia metti sulle seconde, più il cerchio di influenza si allarga.",
+        "storia": "Due pendolari restano fermi nello stesso ingorgo del lunedì mattina. Il primo passa quaranta minuti a inveire contro il traffico, il meteo e il comune, arrivando in ufficio svuotato. Il secondo accetta la coda, ascolta un audiolibro e sposta una telefonata che può fare in vivavoce. Stesso traffico, ma uno ha bruciato energia e l'altro ha guadagnato terreno.",
+        "pratica": "Disegna due cerchi, elenca i tuoi problemi e agisci solo su quelli interni."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Inizia con la fine in mente",
+        "testo": "Prima di agire chiediti dove vuoi arrivare. Covey suggerisce di immaginare cosa vorresti che le persone dicessero di te alla fine della vita: le priorità diventano chiare.",
+        "storia": "Covey apre questo capitolo con un esercizio spiazzante: immaginare la propria commemorazione mentre un familiare, un amico, un collega e un vicino prendono la parola. Molti si accorgono con sorpresa di voler sentire parole di cura e onestà, eppure passano la settimana a inseguire solo scadenze e approvazione superficiale. L'immagine finale rimette subito a fuoco l'agenda.",
+        "pratica": "Prima di aprire il calendario di domani, scrivi una frase su che persona vuoi sembrare a fine giornata."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Prima le cose importanti",
+        "testo": "Dividi le attività in urgenti e importanti. Le più trascurate sono quelle importanti ma non urgenti: formazione, relazioni, prevenzione. Sono proprio quelle che cambiano il futuro.",
+        "storia": "In una nota dimostrazione legata al metodo di Covey, una formatrice riempie un barattolo prima con sabbia e ghiaia, poi prova a infilarci i sassi grandi e non ci stanno più. Quando ricomincia mettendo i sassi grandi per primi, la ghiaia e la sabbia si sistemano da sole negli spazi vuoti. Le chiamate urgenti sono sabbia; salute, studio e affetti sono i sassi.",
+        "pratica": "Stasera blocca trenta minuti di domani mattina per un'attività importante ma non urgente, prima di leggere le email."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Cerca prima di capire",
+        "testo": "Di solito ascoltiamo per rispondere, non per capire. Ascoltare davvero prima di parlare rende l'altro disposto ad ascoltare te.",
+        "storia": "Covey racconta di andare dall'oculista lamentando di vederci sfocato: il medico si toglie i propri occhiali, glieli porge e insiste che a lui funzionano benissimo da dieci anni. Ridiamo della scena, ma nelle discussioni facciamo lo stesso: consigliamo soluzioni pronte dopo appena dieci secondi di ascolto. Solo quando l'altro si sente davvero visto abbassa le difese.",
+        "pratica": "Alla prossima discussione, riassumi ciò che l'altro ha detto prima di dare il tuo parere."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Affila la sega",
+        "testo": "Un boscaiolo che non si ferma mai ad affilare la sega taglia sempre più lentamente. Prendersi cura di corpo, mente, relazioni e senso non è tempo perso: mantiene efficace tutto il resto.",
+        "storia": "Un libero professionista salta il pranzo, taglia il sonno e smette di fare sport per consegnare più progetti. Dopo qualche mese resta davanti allo schermo il doppio delle ore, ma si distrae ogni cinque minuti e sbaglia dettagli banali. Una collega che difende passeggiata, sonno e lettura finisce prima di lui e con la mente fresca.",
+        "pratica": "Metti in agenda un'ora tutta per te questa settimana e proteggila come una riunione importante."
+      }
+    ],
+    "idLibreria": 61
+  },
+  {
+    "categoria": "Crescita personale",
+    "libro": "Colloqui con sé stesso",
+    "autore": "Marco Aurelio",
+    "schede": [
+      {
+        "tema": "stoicismo",
+        "titolo": "Ciò che dipende da te",
+        "testo": "Molte cose non dipendono da noi: gli altri, gli eventi, la fortuna. Dipende da noi come giudichiamo e come agiamo. Concentrare lì l'energia porta serenità.",
+        "storia": "Marco Aurelio scriveva il suo diario sotto la tenda durante dure campagne militari lungo il Danubio. Perfino da imperatore di Roma non poteva impedire epidemie, tradimenti o temporali, ma poteva governare la propria reazione. Ricordarselo lo riportava con i piedi per terra, evitando di sprecare forze contro ciò che non gli ubbidiva.",
+        "pratica": "Davanti a un contrattempo, dividi il foglio tra cosa dipende da te e cosa no."
+      },
+      {
+        "tema": "stoicismo",
+        "titolo": "Preparati al mattino",
+        "testo": "Marco Aurelio si ricordava ogni mattina che avrebbe incontrato persone ingrate, arroganti o scortesi. Aspettarselo non lo rendeva cinico, ma gli evitava di esserne travolto.",
+        "storia": "Due persone escono di casa la stessa mattina. La prima si aspetta strade libere, colleghi gentili e piani filati: al primo clacson si guasta l'umore fino a sera. La seconda mette già in conto un ritardo, una risposta secca o un imprevisto fastidioso. Quando arrivano davvero, non la colgono di sorpresa e lei mantiene la calma.",
+        "pratica": "Appena ti svegli, nomina mentalmente un fastidio probabile della giornata e decidi in anticipo come reagirai con calma."
+      },
+      {
+        "tema": "stoicismo",
+        "titolo": "È il giudizio che ferisce",
+        "testo": "Non sono le cose a turbarci, ma l'opinione che ne abbiamo. Cambiare il giudizio su un fatto cambia quanto ci fa soffrire.",
+        "storia": "In corridoio un collega incrocia due persone senza salutarle. La prima pensa subito che ce l'abbia con lei e trascorre il pomeriggio a rimuginare su vecchi torti. La seconda nota che il collega guarda fisso un foglio e conclude che probabilmente ha solo la testa piena di pensieri. Il gesto è identico; la ferita nasce tutta dal commento interno.",
+        "pratica": "La prossima volta che ti senti offeso, separa in due frasi il fatto nudo dall'interpretazione che stai aggiungendo."
+      },
+      {
+        "tema": "stoicismo",
+        "titolo": "Tutto passa",
+        "testo": "Ricordare che tutto è temporaneo, i problemi come i successi, aiuta a dare il giusto peso alle cose e a godersi quelle buone mentre ci sono.",
+        "storia": "Una sera un imprevisto lavorativo rovina una cena attesa da settimane e sembra la fine del mondo. Basta pensare a una delusione di cinque anni fa per accorgersi che fatichiamo persino a ricordarne il motivo. Anche Marco Aurelio guardava alle gioie presenti con la stessa lucidità: proprio perché non durano per sempre, meritano attenzione adesso.",
+        "pratica": "Quando un problema ti sembra enorme, chiediti se ti peserà ancora tra un anno."
+      },
+      {
+        "tema": "stoicismo",
+        "titolo": "L'ostacolo diventa la strada",
+        "testo": "Ciò che impedisce l'azione può diventare un modo di agire. Un ostacolo è un'occasione per esercitare pazienza, coraggio o ingegno.",
+        "storia": "Un treno regionale viene soppresso e sul binario partono subito sospiri e proteste. Una viaggiatrice sbuffa per tutto il tempo; un altro passeggero si siede su una panchina, tira fuori il taccuino e prepara con calma la scaletta del progetto rimandato da giorni. L'attesa non è scomparsa, ma da tempo perso è diventata un'occasione concreta.",
+        "pratica": "Al prossimo intoppo della giornata, nomina ad alta voce quale qualità puoi allenare proprio grazie a quel problema."
+      },
+      {
+        "tema": "stoicismo",
+        "titolo": "Fai ciò che va fatto",
+        "testo": "Non perdere tempo a discutere su come dovrebbe essere una persona buona: siilo. Fai il tuo dovere qui e ora, come se fosse l'ultima cosa che fai.",
+        "storia": "In una riunione di condominio o in ufficio si discute per un'ora su chi avrebbe dovuto avvisare chi e su come sarebbe giusto comportarsi. Poi arriva una persona che smette di commentare, raccoglie i punti chiari e sistema il problema in dieci minuti. Marco Aurelio diffidava dei bei discorsi morali: il carattere si vede solo nell'azione silenziosa.",
+        "pratica": "Scegli adesso un piccolo dovere che stai rimandando e portalo a termine senza lamentarti né cercare applausi."
+      }
+    ],
+    "idLibreria": 62
+  },
+  {
+    "categoria": "Crescita personale",
+    "libro": "Lettere a Lucilio",
+    "autore": "Seneca",
+    "schede": [
+      {
+        "tema": "tempo",
+        "titolo": "La vita non è breve, la sprechiamo",
+        "testo": "Seneca osserva che il tempo è l'unica cosa davvero nostra, eppure lo regaliamo a chiunque. Riprendersi il proprio tempo è il primo passo per vivere bene.",
+        "storia": "Se qualcuno ci fermasse per strada chiedendo cento euro al giorno senza motivo, rifiuteremmo indignati. Eppure, nota Seneca, lasciamo che riunioni vuote, favori non sentiti e notifiche ci portino via ore intere senza battere ciglio. Ci lamentiamo di avere poco tempo solo perché non lo difendiamo mai con lo stesso rigore con cui difendiamo il portafoglio.",
+        "pratica": "Controlla il tempo al telefono di ieri e recupera mezz'ora per qualcosa che ami davvero."
+      },
+      {
+        "tema": "stoicismo",
+        "titolo": "Soffriamo più nella fantasia",
+        "testo": "Molte paure non si realizzano mai, eppure soffriamo per esse in anticipo. Chiediti se ciò che temi sta accadendo davvero o solo nella tua testa.",
+        "storia": "Il venerdì sera arriva un messaggio asciutto dal responsabile: «Lunedì mattina parliamo un attimo». Un impiegato trascorre tutto il weekend a immaginare rimproveri, tagli e scenari neri, rovinandosi anche la gita di domenica. Lunedì alle nove scopre che si trattava solo di spostare una scadenza di due giorni. Ha sofferto per intero un dolore inesistente.",
+        "pratica": "Quando l'ansia sale, scrivi su un foglio cosa sta succedendo davvero adesso, senza aggiungere supposizioni sul domani."
+      },
+      {
+        "tema": "stoicismo",
+        "titolo": "Allenati alla difficoltà",
+        "testo": "Seneca consiglia di vivere ogni tanto qualche giorno con poco, cibo semplice e vestiti modesti. Scoprire che si sta bene lo stesso toglie la paura di perdere le comodità.",
+        "storia": "Seneca consigliava a Lucilio una piccola prova pratica: dedicare qualche giorno al mese al cibo più semplice, all'acqua e a vestiti essenziali, come se si fosse perso tutto. Poi guardarsi intorno e chiedersi: «Era davvero questo che mi spaventava tanto?». Togliere il velo alla paura del disagio rende molto più liberi anche nei giorni comodi.",
+        "pratica": "Rinuncia domani a una piccola comodità, come l'ascensore, e nota che stai bene uguale."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Pochi libri, letti a fondo",
+        "testo": "Leggere tutto in fretta non nutre: è come assaggiare cento piatti senza mangiarne uno. Meglio pochi autori, riletti e meditati.",
+        "storia": "Seneca paragona il lettore frettoloso a un viaggiatore che accumula conoscenze superficiali in ogni città ma non trova mai un vero amico, oppure a una pianta trapiantata ogni settimana che non riesce a mettere radici. Chi accumula trenta riassunti al mese ricorda poco; chi rilegge un solo libro prezioso con la matita in mano cambia modo di pensare.",
+        "pratica": "Rileggi tre pagine del tuo libro migliore e annota un'idea concreta da applicare oggi."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Scegli gli amici con cura",
+        "testo": "Si diventa simili a chi si frequenta. Prima di diventare amico di qualcuno, valutalo; dopo, fidati di lui fino in fondo.",
+        "storia": "Una ragazza entusiasta del nuovo lavoro inizia a pranzare ogni giorno con un gruppetto che passa l'ora a lamentarsi e a prendere in giro i colleghi. Nel giro di qualche settimana scopre di usare le stesse battute acide anche fuori dall'ufficio. Seneca sapeva che assorbiamo quasi senza accorgercene lo stile, le paure e le abitudini di chi frequentiamo.",
+        "pratica": "Questa settimana scrivi per primo a una persona che ti lascia più lucido e sereno dopo ogni chiacchierata."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "L'esame della sera",
+        "testo": "Ogni sera Seneca ripercorreva la giornata: cosa ho fatto bene, dove ho sbagliato, cosa posso migliorare. Pochi minuti che trasformano l'esperienza in miglioramento.",
+        "storia": "Seneca racconta di essersi ispirato al filosofo Sestio, che ogni sera, spenta la luce e calato il silenzio in camera, interrogava il proprio animo: quale difetto ho corretto oggi, a quale tentazione ho resistito, in cosa sono diventato migliore? Non era un processo pieno di sensi di colpa, ma una revisione calma per non ripetere gli stessi errori domani.",
+        "pratica": "Prima di dormire, scrivi una cosa fatta bene oggi e un dettaglio da correggere domani."
+      }
+    ],
+    "idLibreria": 63
+  },
+  {
+    "categoria": "Crescita personale",
+    "libro": "Grit",
+    "autore": "Angela Duckworth",
+    "schede": [
+      {
+        "tema": "crescita",
+        "titolo": "Passione e perseveranza",
+        "testo": "Duckworth chiama grit l'unione di passione e perseveranza per obiettivi di lungo periodo. Nelle sue ricerche predice il successo spesso più del talento.",
+        "storia": "All'accademia militare di West Point, i cadetti più brillanti superavano test severi prima dell'ingresso, eppure durante l'estate intensiva molti abbandonavano lo stesso. Studiandoli insieme ai ragazzi dello Scripps National Spelling Bee, Angela Duckworth vide emergere un fattore più decisivo del talento iniziale: la tenacia silenziosa di chi continua a lavorare verso una meta lontana.",
+        "pratica": "Scrivi un obiettivo a lungo termine e il passo minimo da ripetere ogni settimana."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Lo sforzo conta due volte",
+        "testo": "Talento per sforzo dà abilità; abilità per sforzo dà risultati. Lo sforzo compare due volte: chi ha meno talento ma lavora di più può superare chi ne ha di più.",
+        "storia": "Nel libro Duckworth cita spesso l'attore Will Smith, che si definiva senza un talento eccezionale ma certo di una cosa: se saliamo entrambi su un tapis roulant, scenderai prima tu. Anche un apprendista meno rapido, se torna sul banco di lavoro ogni giorno con disciplina, accumula prima abilità solide e poi risultati che lasciano indietro chi si affida solo al dono.",
+        "pratica": "Individua una capacità che attribuisci al talento naturale e programma tre sessioni brevi di esercizio mirato questa settimana."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "L'interesse viene prima",
+        "testo": "La passione non nasce all'improvviso: si sviluppa esplorando, poi approfondendo. Prima di decidere che qualcosa non fa per te, dagli il tempo di diventare interessante.",
+        "storia": "Molti pensano che la passione arrivi come un fulmine, ma Julia Child arrivò in Francia oltre i trent'anni senza saper cucinare. Fu un pranzo indimenticabile in un ristorante di Rouen ad accendere una curiosità che poi alimentò con anni di corsi, prove e ricette fallite. Solo restando abbastanza a lungo su un tema nasce la profondità che chiamiamo vocazione.",
+        "pratica": "Scegli un tema che ti attrae appena e dagli due settimane prima di giudicare."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Pratica con intenzione",
+        "testo": "Chi ha grit non si limita a ripetere: si concentra sui punti deboli, cerca riscontri e corregge. Ogni giorno un po' meglio di ieri.",
+        "storia": "Due pianisti studiano un brano per un'ora. Il primo lo suona dall'inizio alla fine godendosi le parti che già gli riescono bene, e conclude soddisfatto ma uguale a ieri. La seconda si ferma proprio sulle quattro battute in cui esita, rallenta il metronomo, si registra e ripete finché non scompaiono le sbavature. Il tempo sul cronometro è identico, il salto no.",
+        "pratica": "Dedica i primi venti minuti di studio al tuo punto debole, non a ciò che sai già."
+      },
+      {
+        "tema": "senso",
+        "titolo": "Uno scopo più grande",
+        "testo": "La perseveranza regge meglio quando ciò che fai aiuta anche gli altri. Sentire che il proprio lavoro conta per qualcuno dà forza nei momenti difficili.",
+        "storia": "Duckworth riprende una celebre parabola: tre muratori al lavoro ricevono la stessa domanda su cosa stiano facendo. Il primo risponde «poso mattoni», il secondo «costruisco una chiesa» e il terzo «costruisco la casa di Dio». Il gesto fisico è identico per tutti e tre, ma solo chi vede a chi serve il proprio impegno trova la forza di reggere nei giorni stanchi.",
+        "pratica": "Prima del compito più noioso, scrivi in una frase chi beneficerà del tuo lavoro."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "La regola della cosa difficile",
+        "testo": "Nella famiglia di Duckworth ognuno sceglie un'attività impegnativa e non può smettere a metà: si finisce la stagione o il corso. Si impara a non mollare quando arriva la fatica.",
+        "storia": "In casa Duckworth vigeva un patto preciso: ogni componente della famiglia doveva scegliere un'attività impegnativa, che richiedesse esercizio e fatica. Non era permesso abbandonarla in una settimana no; si poteva cambiare, ma solo alla fine della stagione o dell'anno. Così i figli imparavano che lo scoraggiamento passeggero non è un segnale per scappare subito.",
+        "pratica": "Se vuoi mollare un progetto per stanchezza, resisti fino alla fine del mese prima di decidere."
+      }
+    ],
+    "idLibreria": 64
+  },
+  {
+    "categoria": "Crescita personale",
+    "libro": "L'ostacolo è la via",
+    "autore": "Ryan Holiday",
+    "schede": [
+      {
+        "tema": "stoicismo",
+        "titolo": "Tre passaggi",
+        "testo": "Holiday riprende gli stoici: per affrontare un ostacolo servono la giusta percezione (vedere le cose come sono), l'azione (fare ciò che si può) e la volontà (accettare ciò che non si può cambiare).",
+        "storia": "Quando un incendio distrusse gran parte del laboratorio di Thomas Edison a West Orange, l'inventore non si abbandonò al pianto: disse al figlio di chiamare la madre e le amiche perché non avrebbero mai più visto un falò simile. Guardò il disastro con lucidità, si mise subito a ricostruire il salvabile e accettò ciò che il fuoco aveva portato via.",
+        "pratica": "Davanti al prossimo ostacolo, scrivi tre parole — Percezione, Azione, Volontà — e annota un'idea concreta sotto ciascuna."
+      },
+      {
+        "tema": "stoicismo",
+        "titolo": "Guarda senza drammi",
+        "testo": "Il primo passo è vedere la situazione senza aggiungere paura o rabbia. \"Il cliente ha detto no\" è un fatto; \"sono un fallito\" è un'aggiunta.",
+        "storia": "Dopo una presentazione curata per settimane, il cliente chiude con un secco «non fa per noi». Un professionista esce dalla sala pensando di aver sbagliato carriera e si blocca per giorni. Un altro si ferma al fatto nudo, rilegge gli appunti della riunione e nota quale obiezione precisa non era stata chiarita. Togliere il dramma riaccende il cervello.",
+        "pratica": "Quando qualcosa va storto, descrivilo in una frase secca, senza aggiungere aggettivi emotivi."
+      },
+      {
+        "tema": "stoicismo",
+        "titolo": "Un passo alla volta",
+        "testo": "Davanti a un problema grande, concentrati sul prossimo passo, fatto bene. Il processo, ripetuto, porta più lontano di qualsiasi piano perfetto.",
+        "storia": "Holiday racconta il metodo dell'allenatore di football Nick Saban, celebre per vietare alla squadra di pensare al trofeo o al tabellone finale. Durante la partita contava soltanto l'azione successiva: eseguita bene, una giocata dietro l'altra, avrebbe pensato al risultato da sé. Davanti a un progetto enorme che paralizza, rimpicciolire l'orizzonte rimette in moto le gambe.",
+        "pratica": "Scegli il problema più grande che hai in testa e definisci l'unica azione concreta dei prossimi quindici minuti."
+      },
+      {
+        "tema": "stoicismo",
+        "titolo": "L'ostacolo come allenamento",
+        "testo": "Ogni difficoltà è un'occasione per sviluppare una qualità: pazienza, creatività, coraggio. Chiediti cosa può insegnarti, non solo come evitarla.",
+        "storia": "Da giovane l'oratore greco Demostene aveva voce debole, fiato corto e un difetto di pronuncia che gli valeva le risate della folla. Invece di rinunciare al discorso pubblico, trasformò quel limite in palestra: recitava con i sassolini in bocca e allenava la voce davanti al frastuono delle onde. Ciò che sembrava la fine della sua strada divenne la sua firma.",
+        "pratica": "Scegli un limite che ti irrita e annota quale qualità puoi allenarci oggi."
+      },
+      {
+        "tema": "stoicismo",
+        "titolo": "Pensa a cosa può andare storto",
+        "testo": "Immaginare in anticipo i problemi possibili non è pessimismo: ti prepara e ti toglie lo shock quando arrivano.",
+        "storia": "Due relatori devono presentare lo stesso progetto dal vivo. Il primo si limita a sperare che vada tutto liscio; quando la connessione cade a metà slide, va nel panico e perde il filo. La seconda ha salvato tutto in locale, stampato una scaletta su carta e provato il piano B. Quando salta il Wi-Fi, prosegue con un sorriso naturale.",
+        "pratica": "Prima di un impegno chiave, annota due imprevisti possibili e prepara un piano B semplice."
+      },
+      {
+        "tema": "stoicismo",
+        "titolo": "Ama ciò che accade",
+        "testo": "Accettare anche le cose che non hai scelto, invece di combatterle, libera energia per agire. Non è rassegnazione, è partire dalla realtà.",
+        "storia": "Dopo una chiusura aziendale improvvisa, un artigiano resta senza il contratto principale su cui contava da anni. Per settimane potrebbe combattere contro la realtà chiedendosi perché sia toccato proprio a lui. Oppure può accettare l'accaduto come punto di partenza, chiamare i vecchi clienti e lanciare finalmente la linea indipendente che rimandava da tempo.",
+        "pratica": "Prendi una cosa che non puoi cambiare e scrivi come ripartire proprio da lì."
+      }
+    ],
+    "idLibreria": 65
+  },
+  {
+    "categoria": "Crescita personale",
+    "libro": "La sottile arte di fare quello che c***o ti pare",
+    "autore": "Mark Manson",
+    "schede": [
+      {
+        "tema": "crescita",
+        "titolo": "Non puoi interessarti a tutto",
+        "testo": "L'energia e l'attenzione sono limitate. Vivere bene vuol dire scegliere con cura poche cose a cui tenere davvero e lasciar andare il resto.",
+        "storia": "Prima ancora di mezzogiorno, qualcuno si è già innervosito per un commento sotto un post, per la fila lenta alla cassa e per una battuta storta in ufficio. Arrivato a casa, non gli resta più pazienza per ascoltare davvero chi ama. Manson ricorda che la serenità nasce dal decidere quali sciocchezze non meritano nemmeno un grammo di attenzione.",
+        "pratica": "Quando ti irriti per una sciocchezza, chiediti se merita davvero parte della tua energia oggi."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "La felicità è risolvere problemi",
+        "testo": "Una vita senza problemi non esiste. La differenza è avere problemi che ti piace risolvere. Scegli i problemi per cui vale la pena faticare.",
+        "storia": "Molti sognano di scrivere un romanzo o aprire un locale perché immaginano gli applausi finali e la sala piena. Ma Manson sposta la domanda: che tipo di fatica sei disposto ad accettare con gusto? Chi ama davvero la scrittura sopporta volentieri le bozze cancellate e le sere solitarie; chi ama solo il premio si arrende alla prima revisione dura.",
+        "pratica": "Davanti a un grande desiderio, chiediti se sei disposto ad accettarne anche le fatiche."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Più cerchi di stare bene, peggio stai",
+        "testo": "Il desiderio continuo di sentirsi sempre positivi è esso stesso fonte di ansia. Accettare le emozioni negative le rende più leggere.",
+        "storia": "Manson chiama «circolo vizioso dall'inferno» una trappola molto comune: ti senti ansioso prima di un incontro, poi ti rimproveri perché non riesci a essere positivo, e infine ti agiti ancora di più perché ti stai rimproverando. Il fastidio iniziale sarebbe passato in mezz'ora; la guerra contro quel fastidio lo trasforma in una giornata intera persa.",
+        "pratica": "Quando arriva un'emozione scomoda, riconoscila per nome senza giudicarla e lascia che passi mentre continui la tua attività."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Responsabilità non è colpa",
+        "testo": "Non è colpa tua tutto ciò che ti succede, ma è tua responsabilità come rispondi. Prendersi questa responsabilità è il modo per riprendersi il controllo.",
+        "storia": "Manson usa un'immagine folgorante: immagina di aprire la porta di casa al mattino e trovare un neonato abbandonato sulla soglia. Non l'hai messo lì tu e non è in alcun modo colpa tua, ma dal momento in cui lo vedi scegliere cosa fare diventa responsabilità tua. Distinguere le due cose spegne il vittimismo e restituisce potere.",
+        "pratica": "Pensa a un problema nato per colpa d'altri e scrivi un'unica azione che oggi dipende interamente da te."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Valori buoni e valori cattivi",
+        "testo": "Valori come \"essere popolare\" o \"vincere sempre\" dipendono da cose fuori controllo. Valori come onestà, crescita e cura degli altri dipendono da te e reggono nel tempo.",
+        "storia": "Nel libro Manson racconta di Dave Mustaine, cacciato dai Metallica prima che la band diventasse leggendaria. Fondò i Megadeth e vendette milioni di dischi, eppure per anni si sentì un fallito perché aveva scelto come metro di misura superare la sua vecchia band. Quando i nostri valori dipendono dai risultati altrui, anche un enorme successo lascia amaro in bocca.",
+        "pratica": "Verifica se il tuo obiettivo ansioso dipende dalle tue scelte o dal giudizio altrui."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Sii meno sicuro di te",
+        "testo": "Molti problemi nascono dall'essere certi di avere ragione. Mettere in dubbio le proprie convinzioni apre a cambiare e a crescere.",
+        "storia": "Durante una discussione accesa tra due colleghi, il primo difende la sua tesi come un trofeo personale e ascolta solo per smontare l'altro. La seconda fa una domanda semplice: «Cos'è che non sto vedendo?». In pochi minuti scopre un dettaglio cruciale che le evita un errore costoso. La certezza assoluta ci fa sentire forti, ma ci impedisce di imparare.",
+        "pratica": "Nella prossima divergenza di opinioni, chiedi all'altro qual è l'argomento più forte a favore della sua posizione."
+      }
+    ],
+    "idLibreria": 66
+  },
+  {
+    "categoria": "Crescita personale",
+    "libro": "Antifragile",
+    "autore": "Nassim Nicholas Taleb",
+    "schede": [
+      {
+        "tema": "rischio",
+        "titolo": "Oltre il robusto",
+        "testo": "Ciò che è fragile si rompe con gli urti, ciò che è robusto resiste. Ciò che è antifragile migliora con gli urti, come i muscoli che si rafforzano sotto sforzo.",
+        "storia": "Taleb apre il libro con un'immagine mitologica: la spada di Damocle pesa sul fragile, la fenice rinasce uguale a prima come ciò che è robusto, ma l'Idra di Lerna va oltre: ogni volta che le tagli una testa ne spuntano due. Un calice di cristallo si rompe con un urto, l'acciaio resiste, mentre i muscoli dopo lo sforzo si ricostruiscono più forti.",
+        "pratica": "Trova una routine che crolla al primo imprevisto e rendila un po' più flessibile."
+      },
+      {
+        "tema": "rischio",
+        "titolo": "La strategia del bilanciere",
+        "testo": "Metti gran parte delle risorse in qualcosa di molto sicuro e una piccola parte in scommesse con molto potenziale. Eviti la zona di mezzo, che sembra prudente ma nasconde rischi.",
+        "storia": "Un'aspirante autrice sogna di vivere di scrittura, ma invece di licenziarsi subito e rischiare tutto, tiene un impiego tranquillo che copre affitto e spese fisse. Poi investe le sere libere e un piccolo budget in racconti, newsletter ed esperimenti creativi. Se falliscono perde poco; se uno funziona, cambia la sua vita intera.",
+        "pratica": "Assicurati prima una base stabile e poi dedica una piccola quota fissa a progetti rischiosi."
+      },
+      {
+        "tema": "rischio",
+        "titolo": "Togliere invece di aggiungere",
+        "testo": "Spesso si migliora eliminando: abitudini dannose, debiti, persone tossiche, complicazioni. Ciò che togli funziona in modo più affidabile di ciò che aggiungi.",
+        "storia": "Per secoli la medicina aggiungeva salassi e intrugli complicati a pazienti già deboli, mentre spesso la svolta stava nel togliere ciò che danneggiava — basti pensare a quando lavarsi le mani cambiò le sorti degli ospedali. Anche nella vita quotidiana, dormire bene ed eliminare distrazioni inutili funziona molto più di accumulare nuove app e integratori.",
+        "pratica": "Invece di aggiungere un'altra buona abitudine, scegli oggi una sola distrazione o spesa inutile da eliminare subito."
+      },
+      {
+        "tema": "rischio",
+        "titolo": "Pelle in gioco",
+        "testo": "Fidati di chi paga di persona le conseguenze dei propri consigli. Chi guadagna se va bene e non perde niente se va male ha incentivi diversi dai tuoi.",
+        "storia": "Taleb cita il codice di Hammurabi: nell'antica Babilonia, se un costruttore edificava male una casa e questa crollava causando la morte del proprietario, il costruttore rispondeva con la propria vita. Era una regola estrema, ma chiarissima: impediva di vendere belle parole senza sopportarne le conseguenze. Un consiglio vale quanto il rischio che corre chi lo dà.",
+        "pratica": "Prima di seguire un consiglio, chiediti cosa rischia davvero chi te lo sta dando."
+      },
+      {
+        "tema": "rischio",
+        "titolo": "Tieni aperte le opzioni",
+        "testo": "Avere molte possibilità a basso costo, da sfruttare se le cose vanno bene, rende antifragili. Non serve prevedere il futuro se puoi approfittare di ciò che arriva.",
+        "storia": "Un tecnico che coltiva solo un'unica mansione aziendale si ritrova scoperto il giorno in cui quel reparto chiude. Una collega che impara strumenti vicini, scrive bene e frequenta anche persone di altri settori non ha bisogno di indovinare il futuro: quando una porta si chiude, ha già tre sentieri percorribili senza ripartire da zero.",
+        "pratica": "Ogni mese accetta almeno un piccolo incontro o progetto esplorativo a basso costo che possa aprirti porte nuove."
+      },
+      {
+        "tema": "rischio",
+        "titolo": "Piccoli stress fanno bene",
+        "testo": "Piccole dosi di difficoltà, come il digiuno, l'esercizio o un errore che costa poco, rafforzano il sistema. Eliminare ogni stress rende fragili.",
+        "storia": "Una pianta tenuta sempre in serra, riparata dal vento e dalle variazioni di temperatura, cresce fragile e si piega al primo temporale aperto. Lo stesso accade alle abitudini e al corpo: una breve salita a piedi, un piccolo errore che costa poco o una conversazione scomoda allenano la resistenza molto meglio di una vita ovattata.",
+        "pratica": "Inserisci oggi una piccola scomodità volontaria, come le scale o una telefonata rimandata."
+      }
+    ],
+    "idLibreria": 67
+  },
+  {
+    "categoria": "Crescita personale",
+    "libro": "L'almanacco di Naval Ravikant",
+    "autore": "Eric Jorgenson",
+    "schede": [
+      {
+        "tema": "lavoro",
+        "titolo": "Ricchezza, non solo soldi",
+        "testo": "Per Naval la ricchezza sono beni che producono valore mentre dormi: un'azienda, un software, dei contenuti. I soldi sono il modo di scambiarla, lo status è un'altra cosa ancora.",
+        "storia": "Due professionisti lavorano sodo e guadagnano bene ogni mese. Il primo, però, se si ferma una settimana per influenza o ferie vede scendere subito le entrate a zero. La seconda ha creato un piccolo strumento digitale e delle guide pratiche che continuano a essere acquistate e usate anche mentre dorme. Solo il secondo modello costruisce vera autonomia.",
+        "pratica": "Chiediti quale piccola parte del tuo lavoro attuale potresti trasformare in un contenuto, modello o strumento riutilizzabile."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "La conoscenza specifica",
+        "testo": "È ciò che sai fare in modo unico, spesso nato dalla tua curiosità, che non si impara in un corso. È difficile da insegnare e quindi difficile da sostituire.",
+        "storia": "Se una competenza si impara tutta in un corso standard di tre settimane, quasi chiunque può copiarla e sostituirti. Diverso è il caso di chi, seguendo curiosità sincere, unisce analisi tecnica, scrittura chiara e sensibilità verso i clienti: nessuno ha seguito lo stesso percorso strano e nessun manuale insegna esattamente quel mix.",
+        "pratica": "Scrivi tre capacità che hai sviluppato naturalmente e cerca un problema in cui unirle."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "La leva",
+        "testo": "Esistono tre forme di leva: le persone, il capitale e la tecnologia o i contenuti. L'ultima è la più nuova e non chiede il permesso a nessuno: un video o un programma lavorano per te infinite volte.",
+        "storia": "Un bravissimo insegnante in una piccola aula trasmette il suo talento a venti studenti in un'ora. Quando decide di registrare le stesse spiegazioni con cura e pubblicarle online, raggiunge migliaia di persone anche alle tre di notte senza dover chiedere il permesso a un editore o affittare stadi. Il valore creato si moltiplica senza moltiplicare le ore.",
+        "pratica": "Trasforma una spiegazione che ripeti spesso in una guida, un post o un breve video."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Giochi lunghi con persone lunghe",
+        "testo": "I guadagni più grandi, nei soldi, nelle relazioni e nella conoscenza, vengono dall'interesse composto. Lavora a lungo con persone affidabili e lascia che la fiducia si accumuli.",
+        "storia": "Un progettista cambia fornitori e collaboratori ogni stagione pur di strappare uno sconto minimo, e ogni volta riparte da zero tra malintesi e controlli. Due colleghi onesti che collaborano per anni, invece, si conoscono al volo, risparmiano tempo e si segnalano le occasioni migliori senza tenere il conto al centesimo. La fiducia compone interessi invisibili.",
+        "pratica": "Fai oggi un gesto generoso senza tornaconto verso una persona fidata che stimi."
+      },
+      {
+        "tema": "felicità",
+        "titolo": "La felicità è un'abilità",
+        "testo": "Per Naval la felicità si può allenare, come la forma fisica: con scelte, abitudini e attenzione a ciò che si desidera. Non è qualcosa che arriva da fuori.",
+        "storia": "Molti trattano la serenità come un premio che arriverà dopo il trasloco, la promozione o la fine del mutuo. Eppure Naval osserva che, una volta raggiunto quel traguardo, l'irrequietezza cambia solo etichetta. Chi tratta la calma come una forma fisica la coltiva ogni giorno: dorme meglio, sceglie pensieri meno frenetici e sa godersi una stanza silenziosa.",
+        "pratica": "Ritagliati dieci minuti senza schermi e nota due cose che già funzionano bene oggi."
+      },
+      {
+        "tema": "felicità",
+        "titolo": "Ogni desiderio è un contratto",
+        "testo": "Desiderare qualcosa vuol dire accettare di essere insoddisfatto finché non lo ottieni. Scegli con cura pochi desideri, e il resto lascialo andare.",
+        "storia": "Un uomo entra in un centro commerciale o scorre un catalogo del tutto sereno, senza sentirsi mancante di nulla. Vede un oggetto luccicante che un minuto prima ignorava e d'un tratto avverte una piccola punta di insoddisfazione: si è appena legato a un nuovo patto. Scegliere pochissimi desideri autentici libera subito la mente.",
+        "pratica": "Prima di comprare qualcosa di superfluo, aspetta quarantotto ore per vedere se passa."
+      }
+    ],
+    "idLibreria": 68
+  },
+  {
+    "categoria": "Crescita personale",
+    "libro": "So Good They Can't Ignore You",
+    "autore": "Cal Newport",
+    "schede": [
+      {
+        "tema": "lavoro",
+        "titolo": "Segui la passione? Non proprio",
+        "testo": "Newport osserva che poche persone hanno una passione chiara prima di iniziare. Più spesso la passione arriva dopo, quando diventi bravo in qualcosa.",
+        "storia": "Una neolaureata passa mesi bloccata davanti agli annunci perché nessuno le suscita la folgorazione descritta nei discorsi motivazionali. Un amico, invece, accetta un ruolo tecnico un po' anonimo, diventa bravo a risolvere casi complicati e riceve stima e autonomia: due anni dopo racconta con entusiasmo quanto ama quel lavoro. La passione è arrivata dopo la competenza.",
+        "pratica": "Smetti di attendere la vocazione perfetta e migliora in una competenza utile questo mese."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Mentalità da artigiano",
+        "testo": "Invece di chiederti cosa il lavoro può darti, chiediti cosa puoi dare tu, cioè quanto puoi diventare bravo. Concentrarsi sulla qualità del proprio lavoro porta soddisfazione.",
+        "storia": "Newport cita spesso la battuta secca dell'attore Steve Martin a chi gli chiedeva come sfondare: «Sii così bravo che non possano ignorarti». Invece di chiedersi ogni lunedì se l'azienda lo valorizza abbastanza, l'artigiano abbassa la testa e affina il proprio mestiere fino a far parlare la qualità. La soddisfazione cresce di pari passo con la maestria.",
+        "pratica": "Scegli un compito di oggi e curalo in modo visibilmente migliore della media."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Il capitale di carriera",
+        "testo": "Le competenze rare e preziose sono come un capitale. Più ne accumuli, più puoi ottenere ciò che rende un lavoro bello: autonomia, impatto, riconoscimento.",
+        "storia": "Due colleghi chiedono di lavorare con più autonomia e orari flessibili. Il primo fa compiti che chiunque può imparare in un mese e ottiene un rifiuto cortese. La seconda ha speso anni a costruire una competenza rara e affidabile che risolve problemi critici: quando chiede più libertà, è l'azienda a trovare un accordo pur di non perderla.",
+        "pratica": "Annota una competenza rara nel tuo campo e allenala per mezz'ora al giorno."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Allenarsi dove è scomodo",
+        "testo": "Per diventare davvero bravi serve pratica mirata, che spinge oltre ciò che si sa già fare. È scomoda per definizione: se è comoda, non stai crescendo.",
+        "storia": "Molti scambiano l'esperienza accumulata per crescita reale. Un redattore che scrive da dieci anni sempre gli stessi comunicati si muove rapido ma resta fermo allo stesso livello; una collega che chiede revisioni schiette su articoli più complessi e riscrive i punti deboli fatica molto di più oggi, ma nel giro di mesi lo sorpassa di netto.",
+        "pratica": "Prendi un compito che fai in automatico e alza di poco la difficoltà."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Il controllo va guadagnato",
+        "testo": "Chiedere autonomia prima di avere competenze rare spesso fallisce. Quando invece hai un valore riconosciuto, ottenere libertà diventa molto più facile.",
+        "storia": "Un giovane grafico si mette in proprio appena uscito dall'università, attratto dalla promessa della piena libertà, ma passa il tempo a rincorrere clienti improvvisati con budget minuscoli e richieste continue. Chi prima accumula competenza solida e credibilità si ritrova davvero libero di scegliere orari, tariffe e progetti, perché ha qualcosa che il mercato paga volentieri.",
+        "pratica": "Prima di chiedere più autonomia, costruisci una prova chiara del valore che porti."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Piccole scommesse",
+        "testo": "Una missione chiara nasce spesso da piccoli progetti che ricevono un riscontro concreto. Prova in piccolo, guarda cosa funziona, poi investi di più.",
+        "storia": "Chi sogna di cambiare carriera spesso immagina un grande salto drammatico: dimettersi all'improvviso e scommettere tutto su una sola intuizione. Nei casi studiati da Newport funziona meglio il percorso opposto: un breve laboratorio, una newsletter di prova, un progetto laterale seguito nei ritagli di tempo. I riscontri reali del pubblico mostrano presto cosa vale la pena far crescere.",
+        "pratica": "Riduci una grande idea a un piccolo test di una settimana a costo quasi zero."
+      }
+    ],
+    "idLibreria": 69
+  },
+  {
+    "categoria": "Crescita personale",
+    "libro": "Range",
+    "autore": "David Epstein",
+    "schede": [
+      {
+        "tema": "crescita",
+        "titolo": "Tiger o Roger",
+        "testo": "Tiger Woods ha iniziato il golf da piccolissimo; Roger Federer ha praticato molti sport prima di scegliere il tennis. Epstein mostra che il percorso di Federer, ampio prima di specializzarsi, è il più comune tra chi eccelle.",
+        "storia": "Fin da piccolissimo Tiger Woods ricevette un bastone da golf e un percorso rigidissimo. Roger Federer, invece, provò sci, nuoto, calcio, basket, lotta e pallamano, e la madre stessa evitò di spingerlo solo verso il tennis finché non fu lui a sceglierlo da adolescente. Epstein dimostra che l'esplorazione ampia prima della scelta è molto più comune di quanto pensiamo.",
+        "pratica": "Esplora questo mese un argomento estraneo al tuo lavoro, senza cercare subito un ritorno."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Ambienti gentili e ambienti difficili",
+        "testo": "Negli ambienti con regole chiare e riscontri immediati, come gli scacchi, la specializzazione precoce funziona. Nella maggior parte dei lavori le regole cambiano e serve una mente ampia.",
+        "storia": "Su una scacchiera le regole non cambiano mai e un errore riceve un riscontro immediato. Nella gestione di un'impresa, in politica o nelle scelte di vita, invece, le regole mutano mentre si gioca e i segnali arrivano tardi o confusi. Chi si affida a un solo schema rigido eccelle finché il gioco resta identico, ma fatica quando il terreno si sposta.",
+        "pratica": "Davanti a un problema complesso, ascolta almeno due punti di vista diversi dal tuo."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Il periodo di prova",
+        "testo": "Provare cose diverse prima di scegliere non è tempo perso: aiuta a trovare ciò in cui si è più adatti. Chi cambia strada spesso ottiene una corrispondenza migliore.",
+        "storia": "Epstein racconta che perfino Vincent van Gogh passò molti anni in cerca della propria strada: lavorò nel commercio d'arte, insegnò, studiò teologia e predicò tra i minatori prima di dedicarsi davvero alla pittura. Non erano giri a vuoto, ma un periodo di assaggio che gli fece capire con chiarezza cosa non gli apparteneva e dove mettere la sua energia.",
+        "pratica": "Scrivi cosa ti ha insegnato l'ultimo cambio di rotta su ciò che ti riesce bene."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Ragionare per analogia",
+        "testo": "Chi conosce campi diversi riesce a usare idee di un settore per risolvere problemi di un altro. Molte innovazioni nascono così.",
+        "storia": "Quando l'astronomo Giovanni Keplero cercò di spiegare il movimento invisibile dei pianeti intorno al Sole, non si limitò ai numeri: attinse a immagini familiari come la luce, i magneti e la geometria per intuire un meccanismo del tutto nuovo. Usare la struttura di un campo conosciuto per illuminare un terreno inesplorato è il cuore dell'innovazione creativa.",
+        "pratica": "Per sbloccare un problema su cui sei fermo, chiediti a quale situazione di un settore completamente diverso assomiglia."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Gli esterni risolvono problemi",
+        "testo": "Problemi bloccati da anni sono stati risolti da persone di altri campi, che li guardavano senza i preconcetti degli esperti.",
+        "storia": "Epstein descrive piattaforme come InnoCentive, dove grandi aziende pubblicavano enigmi tecnici che i loro migliori esperti interni non riuscivano a sbloccare da anni. A trovare la soluzione era spesso un outsider proveniente da tutt'altra disciplina, proprio perché guardava il problema senza dare per scontati i presupposti che gli specialisti non vedevano più.",
+        "pratica": "Quando sei bloccato da giorni, racconta il problema a chi fa un altro mestiere."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Imparare lento, ricordare meglio",
+        "testo": "Le difficoltà nell'apprendere, come provare a rispondere prima di sapere o mescolare argomenti diversi, rallentano all'inizio ma rendono la conoscenza più solida.",
+        "storia": "Due studenti preparano un esame di matematica. Il primo risolve venti esercizi identici in fila e chiude il libro sentendosi fortissimo; il secondo mescola problemi di capitoli diversi e prova a rispondere prima di guardare la soluzione. Il secondo fa molta più fatica e sbaglia di più oggi, ma all'esame riconosce subito quale metodo applicare.",
+        "pratica": "Chiudi gli appunti e prova a spiegare a voce l'argomento prima di rileggere."
+      }
+    ],
+    "idLibreria": 70
+  }
 ]

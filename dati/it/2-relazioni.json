@@ -1,12 +1,502 @@
 [
-  {"categoria": "Relazioni", "libro": "Come trattare gli altri e farseli amici", "autore": "Dale Carnegie", "schede": [{"tema": "relazioni", "titolo": "Non criticare, non condannare, non lamentarti", "testo": "La critica mette l'altro sulla difensiva e quasi mai lo cambia. Prima di criticare, prova a capire perché si comporta così: di solito ha delle ragioni, almeno ai suoi occhi."}, {"tema": "relazioni", "titolo": "Apprezzamento sincero", "testo": "Le persone hanno un bisogno profondo di sentirsi importanti. Un apprezzamento onesto e specifico (non una lusinga) è uno dei modi più semplici e rari per conquistare qualcuno."}, {"tema": "relazioni", "titolo": "Interessati davvero agli altri", "testo": "Ti fai più amici in due mesi interessandoti agli altri che in due anni cercando di farli interessare a te. Fai domande, ricorda cosa ti hanno detto, chiedi come è andata."}, {"tema": "relazioni", "titolo": "Il nome è il suono più dolce", "testo": "Per ognuno di noi il proprio nome è importante. Ricordarlo e usarlo fa sentire la persona riconosciuta. Se lo dimentichi, chiedilo di nuovo: è meglio di evitarlo."}, {"tema": "relazioni", "titolo": "Fai parlare l'altro di sé", "testo": "Un buon conversatore è soprattutto un buon ascoltatore. Incoraggia l'altro a parlare delle sue cose: uscirà dalla conversazione pensando che sei una persona piacevole."}, {"tema": "relazioni", "titolo": "Una discussione non si vince", "testo": "Anche se hai ragione, se umili l'altro lui non cambierà idea e ti porterà rancore. Evita il \"hai torto\" diretto; se sbagli tu, ammettilo subito e senza giri di parole."}], "idLibreria": 11},
-  {"categoria": "Relazioni", "libro": "Never Split the Difference", "autore": "Chris Voss", "schede": [{"tema": "negoziazione", "titolo": "Empatia tattica", "testo": "Negoziare bene non vuol dire essere duri, ma capire cosa prova e vuole l'altro e dirglielo. Non devi essere d'accordo con lui: devi fargli vedere che hai capito."}, {"tema": "negoziazione", "titolo": "Il rispecchiamento", "testo": "Ripeti in tono interrogativo le ultime una-tre parole dell'altro (\"…troppo caro?\"). È semplicissimo, crea sintonia e lo spinge a spiegare di più senza che tu debba fare domande."}, {"tema": "negoziazione", "titolo": "Dai un nome alle emozioni", "testo": "Frasi come \"Sembra che tu sia preoccupato per…\" o \"Ho l'impressione che…\" etichettano l'emozione dell'altro. Nominarla la ridimensiona e gli fa capire che lo stai ascoltando."}, {"tema": "negoziazione", "titolo": "Cerca il no, non il sì", "testo": "Un \"sì\" ottenuto con la pressione spesso è falso. Il \"no\" fa sentire l'altro al sicuro e in controllo. Domande come \"È una cattiva idea se…?\" aprono più porte di \"Sei d'accordo che…?\"."}, {"tema": "negoziazione", "titolo": "Domande che iniziano con \"come\" e \"cosa\"", "testo": "\"Come posso farlo con questo budget?\" fa lavorare l'altro sul tuo problema senza che si senta attaccato. Evita i \"perché\", che suonano come un'accusa."}, {"tema": "negoziazione", "titolo": "Anticipa le accuse", "testo": "Prima di una richiesta difficile, elenca tu le cose negative che l'altro potrebbe pensare: \"Probabilmente penserai che sono pazzo a chiederlo…\". Dette da te, perdono forza."}], "idLibreria": 12},
-  {"categoria": "Relazioni", "libro": "L'arte del negoziato (Getting to Yes)", "autore": "Roger Fisher, William Ury, Bruce Patton", "schede": [{"tema": "negoziazione", "titolo": "Separa le persone dal problema", "testo": "In una trattativa ci sono sempre due cose: il rapporto e il merito. Sii morbido con le persone e fermo sul problema: puoi rispettare l'altro e allo stesso tempo non cedere."}, {"tema": "negoziazione", "titolo": "Interessi, non posizioni", "testo": "Due persone litigano su una finestra: uno la vuole aperta, l'altro chiusa. Chiedendo perché, scopri che uno vuole aria fresca e l'altro non vuole correnti. Si apre la finestra della stanza accanto."}, {"tema": "negoziazione", "titolo": "Crea opzioni prima di decidere", "testo": "Prima di dividere la torta, prova a ingrandirla. Cerca più soluzioni possibili, in cui entrambi guadagnano qualcosa, e solo dopo scegli."}, {"tema": "negoziazione", "titolo": "Usa criteri oggettivi", "testo": "Invece di scontrarvi su chi la spunta, mettetevi d'accordo su un criterio esterno: prezzo di mercato, perizia, precedenti. Un criterio giusto rende accettabile anche una concessione."}, {"tema": "negoziazione", "titolo": "Conosci la tua alternativa migliore", "testo": "Prima di negoziare chiediti cosa farai se non trovate un accordo. Più è buona la tua alternativa, più sei forte al tavolo. E non accettare mai un accordo peggiore di quella."}, {"tema": "negoziazione", "titolo": "Non mercanteggiare sulle posizioni", "testo": "Se ognuno parte da una posizione e cede poco alla volta, vince chi è più testardo e il rapporto ne esce rovinato. Parlare di interessi porta ad accordi migliori e più stabili."}], "idLibreria": 13},
-  {"categoria": "Relazioni", "libro": "Intelligenza emotiva", "autore": "Daniel Goleman", "schede": [{"tema": "emozioni", "titolo": "Le cinque capacità", "testo": "Secondo Goleman l'intelligenza emotiva ha cinque parti: conoscere le proprie emozioni, gestirle, motivarsi, riconoscere le emozioni degli altri e gestire le relazioni. Si possono allenare tutte."}, {"tema": "emozioni", "titolo": "Il sequestro emotivo", "testo": "Quando un'emozione forte scatta, la parte più antica del cervello può prendere il comando prima che la ragione intervenga. Riconoscere questo momento è il primo passo per non dire o fare cose di cui ci si pente."}, {"tema": "emozioni", "titolo": "Nominare le emozioni", "testo": "Chi riesce a dire con precisione cosa prova (\"sono deluso\", non solo \"sto male\") le gestisce meglio. La consapevolezza di sé è la base di tutte le altre capacità emotive."}, {"tema": "emozioni", "titolo": "Saper rimandare la ricompensa", "testo": "Nel famoso esperimento del marshmallow, i bambini che riuscivano ad aspettare per avere due dolcetti invece di uno, da grandi avevano in media risultati migliori. La capacità di rimandare si può costruire."}, {"tema": "relazioni", "titolo": "L'empatia si legge nel non detto", "testo": "La maggior parte delle emozioni passa dal tono di voce, dalle espressioni e dai gesti, non dalle parole. L'empatia nasce dall'attenzione a questi segnali."}, {"tema": "lavoro", "titolo": "Contano quanto le competenze tecniche", "testo": "Secondo Goleman, a parità di preparazione tecnica, chi gestisce bene emozioni e relazioni fa più strada nel lavoro. Le competenze emotive diventano più importanti salendo di responsabilità."}], "idLibreria": 14},
-  {"categoria": "Relazioni", "libro": "Il coraggio di non piacere", "autore": "Ichiro Kishimi, Fumitake Koga", "schede": [{"tema": "mente", "titolo": "Non sei il tuo passato", "testo": "Secondo la psicologia di Adler, non è il passato a determinarci, ma il significato che gli diamo e gli scopi che perseguiamo oggi. Questo vuol dire che puoi cambiare, anche se non è facile."}, {"tema": "relazioni", "titolo": "Tutti i problemi sono relazionali", "testo": "Per Adler quasi ogni sofferenza nasce dal confronto con gli altri: sentirsi inferiori, voler essere approvati, competere. Capirlo aiuta a guardare i problemi da un'altra prospettiva."}, {"tema": "relazioni", "titolo": "Separa i compiti", "testo": "Chiediti: di chi sono le conseguenze di questa scelta? Se sono dell'altro, è un suo compito e non devi intrometterti. Il tuo compito è fare la tua parte, non controllare come gli altri ti giudicano."}, {"tema": "mente", "titolo": "Il coraggio di non piacere", "testo": "Se vivi per essere approvato, vivi la vita che gli altri si aspettano da te. Essere liberi comporta accettare che a qualcuno non piacerai. Non è cercare il conflitto, è smettere di temerlo."}, {"tema": "relazioni", "titolo": "Rapporti alla pari", "testo": "Lodare e rimproverare creano un rapporto verticale, da superiore a inferiore. Ringraziare e incoraggiare creano un rapporto orizzontale. \"Grazie per l'aiuto\" vale più di \"bravo\"."}, {"tema": "mente", "titolo": "Contribuire dà valore", "testo": "Ci sentiamo di valere quando sentiamo di essere utili a qualcuno. Non serve un grande gesto: conta la sensazione di contribuire, anche in piccolo, alla vita degli altri."}], "idLibreria": 15},
-  {"categoria": "Relazioni", "libro": "Set Boundaries, Find Peace", "autore": "Nedra Glover Tawwab", "schede": [{"tema": "relazioni", "titolo": "Un confine è un'aspettativa detta", "testo": "Un confine è una regola su come vuoi essere trattato, comunicata in modo chiaro. Se non lo dici, gli altri non possono saperlo: aspettarsi che lo intuiscano porta a risentimento."}, {"tema": "relazioni", "titolo": "Confini troppo deboli o troppo rigidi", "testo": "Confini troppo deboli: dici sempre sì e ti senti sfruttato. Troppo rigidi: tieni tutti a distanza. I confini sani stanno nel mezzo e cambiano a seconda della persona e della situazione."}, {"tema": "relazioni", "titolo": "Il senso di colpa non vuol dire che sbagli", "testo": "Quando inizi a dire di no, è normale sentirsi in colpa. Non è il segnale che stai facendo qualcosa di sbagliato, ma che stai cambiando un'abitudine."}, {"tema": "relazioni", "titolo": "Un no non richiede un discorso", "testo": "Più giustificazioni dai, più l'altro trova appigli per insistere. Una risposta breve e gentile basta: \"No, questa volta non riesco.\""}, {"tema": "relazioni", "titolo": "Il confine vale se lo mantieni", "testo": "Dire il confine è metà del lavoro, l'altra metà è comportarsi di conseguenza quando non viene rispettato. Se lo dici e poi lasci correre, gli altri impareranno che non conta."}, {"tema": "relazioni", "titolo": "Ci sono confini di tanti tipi", "testo": "Riguardano il corpo, il tempo, le emozioni, le idee, le cose e i soldi. Un amico che chiede sempre prestiti o un collega che chiama la sera toccano confini diversi, ma il principio è lo stesso."}], "idLibreria": 16},
-  {"categoria": "Relazioni", "libro": "Dare e avere (Give and Take)", "autore": "Adam Grant", "schede": [{"tema": "lavoro", "titolo": "Chi dà, chi prende, chi pareggia", "testo": "Grant divide le persone in tre stili: chi dà senza fare i conti, chi prende più che può, chi scambia alla pari. Lo stile con cui tratti gli altri influenza molto la carriera."}, {"tema": "lavoro", "titolo": "Chi dà sta in fondo e in cima", "testo": "Chi dà è sovrarappresentato sia tra chi ottiene i risultati peggiori sia tra chi ottiene i migliori. La differenza non è quanto dai, ma come lo fai."}, {"tema": "lavoro", "titolo": "Dare con intelligenza", "testo": "Chi dà e ha successo protegge il proprio tempo, aiuta in modo mirato e non si fa sfruttare. Si occupa degli altri senza dimenticare i propri obiettivi."}, {"tema": "relazioni", "titolo": "I favori da cinque minuti", "testo": "Molto aiuto prezioso costa pochissimo: una presentazione, un consiglio, un contatto. Fare spesso favori piccoli costruisce una rete di persone che si ricorderanno di te."}, {"tema": "relazioni", "titolo": "Riattiva i vecchi contatti", "testo": "Le persone che non senti da anni sono una risorsa sottovalutata: ti conoscono e frequentano ambienti diversi dai tuoi. Un messaggio per ricontattarle spesso porta idee e occasioni nuove."}, {"tema": "relazioni", "titolo": "Riconosci chi prende", "testo": "Chi prende è spesso gentile con chi sta sopra e sgarbato con chi sta sotto. Con loro passa a uno scambio alla pari: aiuta quando c'è reciprocità, non a fondo perduto."}], "idLibreria": 17},
-  {"categoria": "Relazioni", "libro": "Radical Candor", "autore": "Kim Scott", "schede": [{"tema": "lavoro", "titolo": "Tenerci e sfidare insieme", "testo": "Il buon feedback nasce da due cose: tenere davvero alla persona e avere il coraggio di dirle le cose in modo diretto. Servono entrambe, nello stesso momento."}, {"tema": "lavoro", "titolo": "L'empatia che rovina", "testo": "Il caso più frequente è tenere alla persona ma non dirle niente per non ferirla. Sembra gentile, ma la lascia sbagliare senza saperlo. È il modo più comune di fallire come capo o come collega."}, {"tema": "lavoro", "titolo": "Le altre due trappole", "testo": "Sfidare senza tenere all'altro diventa aggressività. Non tenere all'altro e non sfidarlo diventa falsità: lodi vuote e critiche alle spalle. Entrambe distruggono la fiducia."}, {"tema": "lavoro", "titolo": "Chiedi un feedback prima di darlo", "testo": "Se vuoi dare feedback sinceri, inizia chiedendoli: \"Cosa potrei fare meglio?\". E quando arrivano, ringrazia senza difenderti, altrimenti non arriveranno più."}, {"tema": "lavoro", "titolo": "Subito, breve, in privato", "testo": "Il feedback funziona meglio subito dopo il fatto, in pochi minuti e a tu per tu quando è una critica. Le lodi invece si possono fare in pubblico."}, {"tema": "lavoro", "titolo": "Parla del comportamento, non della persona", "testo": "\"La presentazione era confusa nella parte sui costi\" aiuta, \"sei disorganizzato\" no. Un feedback utile descrive cosa è successo e cosa si può fare diversamente."}], "idLibreria": 18},
-  {"categoria": "Relazioni", "libro": "Attached", "autore": "Amir Levine, Rachel Heller", "schede": [{"tema": "relazioni", "titolo": "Tre stili di attaccamento", "testo": "Nelle relazioni le persone tendono a uno di tre stili: sicuro (a proprio agio con la vicinanza), ansioso (teme di essere lasciato) o evitante (teme di perdere l'indipendenza). Lo stile influenza come reagiamo in coppia."}, {"tema": "relazioni", "titolo": "Il bisogno di vicinanza è biologico", "testo": "Il bisogno di sentirsi vicini a qualcuno non è debolezza: è un meccanismo che abbiamo tutti. Negarlo non lo fa sparire, lo rende solo più confuso."}, {"tema": "relazioni", "titolo": "Il paradosso della dipendenza", "testo": "Chi sa di poter contare sul partner si sente più sicuro e quindi più libero di esplorare il mondo. Dipendere in modo sano rende più indipendenti, non meno."}, {"tema": "relazioni", "titolo": "La trappola ansioso-evitante", "testo": "Ansiosi ed evitanti si attraggono spesso: uno cerca vicinanza, l'altro si allontana, e il primo si agita ancora di più. Riconoscere questo schema aiuta a uscirne o a scegliere diversamente."}, {"tema": "relazioni", "titolo": "Comunica i bisogni in modo diretto", "testo": "Invece di comportamenti di protesta (non rispondere, provocare gelosia), dì chiaramente cosa ti serve: \"Mi tranquillizza se mi scrivi quando fai tardi.\" La risposta ti dice molto della compatibilità."}, {"tema": "relazioni", "titolo": "Gli stili si possono spostare", "testo": "Lo stile non è una condanna. Stare con un partner sicuro e diventare consapevoli dei propri schemi aiuta a spostarsi, nel tempo, verso uno stile più sicuro."}], "idLibreria": 19},
-  {"categoria": "Relazioni", "libro": "L'arte di amare", "autore": "Erich Fromm", "schede": [{"tema": "relazioni", "titolo": "Amare è un'arte, si impara", "testo": "Spesso pensiamo che l'amore sia una cosa che capita. Per Fromm è un'arte, come la musica: richiede teoria, pratica, disciplina e pazienza."}, {"tema": "relazioni", "titolo": "Amare, non solo essere amati", "testo": "Molti si chiedono come essere amati e lavorano per essere attraenti. Fromm sposta la domanda: come si diventa capaci di amare? È una capacità attiva, non un oggetto da trovare."}, {"tema": "relazioni", "titolo": "Dare non è perdere", "testo": "Per chi è maturo dare non è un sacrificio ma un modo di esprimere la propria forza. Si dà tempo, attenzione, interesse, ciò che c'è di vivo in sé."}, {"tema": "relazioni", "titolo": "Quattro elementi dell'amore", "testo": "Cura, responsabilità, rispetto e conoscenza. Rispettare vuol dire vedere l'altro per com'è e volere che cresca a modo suo, non come lo vorremmo noi."}, {"tema": "relazioni", "titolo": "Unione che lascia liberi", "testo": "L'amore maturo unisce due persone senza annullarle: ognuno resta se stesso. Quando uno dei due si annulla o domina, non è amore ma dipendenza."}, {"tema": "mente", "titolo": "Volersi bene non è egoismo", "testo": "Per Fromm chi non riesce a rispettare se stesso fatica a rispettare gli altri. L'egoista in realtà non si ama: cerca fuori quello che non trova dentro."}], "idLibreria": 20}
+  {
+    "categoria": "Relazioni",
+    "libro": "Come trattare gli altri e farseli amici",
+    "autore": "Dale Carnegie",
+    "schede": [
+      {
+        "tema": "relazioni",
+        "titolo": "Non criticare, non condannare, non lamentarti",
+        "testo": "La critica mette l'altro sulla difensiva e quasi mai lo cambia. Prima di criticare, prova a capire perché si comporta così: di solito ha delle ragioni, almeno ai suoi occhi.",
+        "storia": "Nel famoso caso raccontato da Carnegie, il criminale \"Two Gun\" Crowley, circondato dalla polizia a New York dopo una sparatoria, scrisse un biglietto straordinario: «Sotto questa giacca c'è un cuore stanco, ma buono, che non farebbe del male a nessuno». Nemmeno lui si riteneva colpevole. Se persino un fuorilegge giustifica le proprie azioni, figuriamoci un collega o un familiare davanti a un rimprovero.",
+        "pratica": "Prima di rimproverare qualcuno oggi, fai una domanda sincera per capire il motivo del suo gesto."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Apprezzamento sincero",
+        "testo": "Le persone hanno un bisogno profondo di sentirsi importanti. Un apprezzamento onesto e specifico (non una lusinga) è uno dei modi più semplici e rari per conquistare qualcuno.",
+        "storia": "Charles Schwab, presidente della U.S. Steel, spiegava che il segreto per tirare fuori il meglio dalle persone non era la frusta ma l'entusiasmo alimentato da lodi autentiche. Un «ottimo lavoro, come sempre» distratto scivola via senza lasciare traccia. Dire invece «mi ha colpito come hai calmato il cliente spiegando i tempi con calma» fa sentire l'altro visto davvero.",
+        "pratica": "Scrivi o pronuncia oggi un complimento specifico indicando esattamente cosa ha fatto bene l'altra persona."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Interessati davvero agli altri",
+        "testo": "Ti fai più amici in due mesi interessandoti agli altri che in due anni cercando di farli interessare a te. Fai domande, ricorda cosa ti hanno detto, chiedi come è andata.",
+        "storia": "Pensa alla differenza tra due colleghi che incontri alla macchinetta del caffè. Il primo ti racconta per cinque minuti del suo weekend senza farti nemmeno una domanda; il secondo ricorda che ieri avevi una visita importante o l'esame di tua figlia e ti chiede come sia andata. Basta un minuto di curiosità autentica per cambiare il clima di un'intera giornata.",
+        "pratica": "Alla prossima chiacchierata, segna un dettaglio importante che ti raccontano e richiamalo la volta dopo."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Il nome è il suono più dolce",
+        "testo": "Per ognuno di noi il proprio nome è importante. Ricordarlo e usarlo fa sentire la persona riconosciuta. Se lo dimentichi, chiedilo di nuovo: è meglio di evitarlo.",
+        "storia": "Carnegie racconta il caso di James Farley, celebre organizzatore politico americano, che riusciva a salutare per nome decine di migliaia di persone incontrate in giro per il Paese, creando un legame immediato e duraturo. Anche nel quotidiano funziona allo stesso modo: un barista o un collega che ti chiama per nome ti fa sentire una persona, non un numero di passaggio.",
+        "pratica": "Quando ti presentano qualcuno oggi, ripeti il suo nome nella frase successiva per fissarlo in memoria."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Fai parlare l'altro di sé",
+        "testo": "Un buon conversatore è soprattutto un buon ascoltatore. Incoraggia l'altro a parlare delle sue cose: uscirà dalla conversazione pensando che sei una persona piacevole.",
+        "storia": "Durante una cena, Dale Carnegie si trovò accanto a un botanico. Non sapeva quasi nulla di piante, ma gli fece domande curiose sui giardini interni e lo ascoltò con autentico interesse per tutta la sera. A fine cena il botanico confidò al padrone di casa che Carnegie era stato «un conversatore brillantissimo», pur avendo parlato a malapena.",
+        "pratica": "Durante una conversazione oggi, resisti alla voglia di raccontarti e fai due domande aperte sull'altro."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Una discussione non si vince",
+        "testo": "Anche se hai ragione, se umili l'altro lui non cambierà idea e ti porterà rancore. Evita il \"hai torto\" diretto; se sbagli tu, ammettilo subito e senza giri di parole.",
+        "storia": "Carnegie ricordava una cena in cui un ospite attribuì per errore una citazione alla Bibbia. Lui lo corresse davanti a tutti, finché l'amico Frank Gammond gli diede un calcio sotto il tavolo. Più tardi gli spiegò con franchezza: «Avevi ragione, Dale, ma perché umiliarlo? Non ti aveva chiesto un'opinione e adesso non gli stai affatto più simpatico».",
+        "pratica": "Quando qualcuno dice un'inesattezza irrilevante oggi, lascia correre senza correggerlo davanti agli altri."
+      }
+    ],
+    "idLibreria": 11
+  },
+  {
+    "categoria": "Relazioni",
+    "libro": "Never Split the Difference",
+    "autore": "Chris Voss",
+    "schede": [
+      {
+        "tema": "negoziazione",
+        "titolo": "Empatia tattica",
+        "testo": "Negoziare bene non vuol dire essere duri, ma capire cosa prova e vuole l'altro e dirglielo. Non devi essere d'accordo con lui: devi fargli vedere che hai capito.",
+        "storia": "Un fornitore ti chiama teso minacciando di annullare il contratto per un ritardo. Se rispondi elencando le clausole o alzando la voce, si irrigidisce subito. Se invece rallenti e gli dici «Capisco la pressione che hai addosso con la tua direzione per questa consegna», la tensione scende all'istante e smette di vederti come un nemico.",
+        "pratica": "In una trattativa o discussione tesa, apri descrivendo la pressione o l'obiettivo dell'altra persona."
+      },
+      {
+        "tema": "negoziazione",
+        "titolo": "Il rispecchiamento",
+        "testo": "Ripeti in tono interrogativo le ultime una-tre parole dell'altro (\"…troppo caro?\"). È semplicissimo, crea sintonia e lo spinge a spiegare di più senza che tu debba fare domande.",
+        "storia": "Immagina di inviare un preventivo e sentirti rispondere: «È un po' troppo fuori budget». Chi reagisce d'istinto inizia subito a giustificarsi o a tagliare il prezzo. Chi applica il rispecchiamento fa un respiro e ripete con voce calma: «Fuori budget?». Dopo due secondi di silenzio il cliente spiega il vero problema, magari solo la scadenza della fattura.",
+        "pratica": "La prossima volta che qualcuno solleva un'obiezione, ripeti le ultime due parole con tono curioso e aspetta."
+      },
+      {
+        "tema": "negoziazione",
+        "titolo": "Dai un nome alle emozioni",
+        "testo": "Frasi come \"Sembra che tu sia preoccupato per…\" o \"Ho l'impressione che…\" etichettano l'emozione dell'altro. Nominarla la ridimensiona e gli fa capire che lo stai ascoltando.",
+        "storia": "Durante uno degli assedi descritti da Chris Voss ad Harlem, alcuni fuggitivi armati erano barricati in un appartamento e rifiutavano ogni dialogo. Voss e la sua squadra continuarono a dare voce a ciò che probabilmente sentivano: «Sembra che abbiate paura di essere uccisi se uscite». Nominare quel terrore abbassò lentamente la rabbia fino a una resa pacifica.",
+        "pratica": "Quando percepisci tensione in qualcuno oggi, prova a iniziare una frase con «Sembra che tu ti senta…»."
+      },
+      {
+        "tema": "negoziazione",
+        "titolo": "Cerca il no, non il sì",
+        "testo": "Un \"sì\" ottenuto con la pressione spesso è falso. Il \"no\" fa sentire l'altro al sicuro e in controllo. Domande come \"È una cattiva idea se…?\" aprono più porte di \"Sei d'accordo che…?\".",
+        "storia": "Un cliente sparisce da settimane e tu sei tentato di scrivergli: «Hai ancora tempo per sentirci questa settimana?». Di solito resta silenzio assoluto. Voss consiglia una frase quasi magica: «Hai rinunciato a questo progetto?». Davanti alla libertà di dire «No», la persona si sente al sicuro e risponde subito per chiarire la situazione.",
+        "pratica": "Se un contatto non ti risponde da giorni, inviagli una domanda breve pensata per ottenere un «no»."
+      },
+      {
+        "tema": "negoziazione",
+        "titolo": "Domande che iniziano con \"come\" e \"cosa\"",
+        "testo": "\"Come posso farlo con questo budget?\" fa lavorare l'altro sul tuo problema senza che si senta attaccato. Evita i \"perché\", che suonano come un'accusa.",
+        "storia": "Durante un'esercitazione universitaria raccontata nel libro, un esperto professore di Harvard recitò la parte del rapitore chiedendo una cifra enorme per liberare il figlio di Voss. Invece di minacciare o discutere, Voss sorrise e chiese con calma: «Come faccio a fare una cosa del genere?». Di colpo costrinse il professore a pensare a una soluzione insieme a lui.",
+        "pratica": "Sostituisci il prossimo «Perché hai fatto così?» con «Come possiamo gestire meglio questa situazione?»."
+      },
+      {
+        "tema": "negoziazione",
+        "titolo": "Anticipa le accuse",
+        "testo": "Prima di una richiesta difficile, elenca tu le cose negative che l'altro potrebbe pensare: \"Probabilmente penserai che sono pazzo a chiederlo…\". Dette da te, perdono forza.",
+        "storia": "Devi annunciare al tuo capo che una consegna slitterà di due giorni. Se arrivi cercando scuse, lui si prepara a esplodere. Se invece apri dicendo: «Probabilmente penserai che sia stato disorganizzato e che ti stia mettendo in difficoltà prima della riunione», hai già disinnescato le sue critiche prima che le pronunci e puoi concentrarti subito sul piano B.",
+        "pratica": "Prima di dare una brutta notizia oggi, elenca tu a voce alta i dubbi negativi che potrebbe avere l'altro."
+      }
+    ],
+    "idLibreria": 12
+  },
+  {
+    "categoria": "Relazioni",
+    "libro": "L'arte del negoziato (Getting to Yes)",
+    "autore": "Roger Fisher, William Ury, Bruce Patton",
+    "schede": [
+      {
+        "tema": "negoziazione",
+        "titolo": "Separa le persone dal problema",
+        "testo": "In una trattativa ci sono sempre due cose: il rapporto e il merito. Sii morbido con le persone e fermo sul problema: puoi rispettare l'altro e allo stesso tempo non cedere.",
+        "storia": "In ufficio un progetto accumula ritardi e la tentazione è sbottare: «Non rispetti mai una scadenza, non si può lavorare con te!». A quel punto la riunione diventa uno scontro personale senza via d'uscita. Dire invece con tono fermo e gentile: «Ti apprezzo molto, ma questo slittamento blocca il lancio; guardiamo insieme il calendario» tiene intatto il rispetto e affronta il nodo reale.",
+        "pratica": "In un disaccordo oggi, nomina prima il problema concreto sul tavolo senza etichettare il carattere dell'altro."
+      },
+      {
+        "tema": "negoziazione",
+        "titolo": "Interessi, non posizioni",
+        "testo": "Due persone litigano su una finestra: uno la vuole aperta, l'altro chiusa. Chiedendo perché, scopri che uno vuole aria fresca e l'altro non vuole correnti. Si apre la finestra della stanza accanto.",
+        "storia": "Nel libro compare il celebre caso degli accordi di Camp David tra Egitto e Israele per la penisola del Sinai. Le posizioni sembravano inconciliabili su dove tracciare il confine. Guardando agli interessi emerse che Israele voleva sicurezza e l'Egitto voleva sovranità: la soluzione fu restituire l'intero territorio all'Egitto ma mantenerlo demilitarizzato.",
+        "pratica": "Quando qualcuno si impunta su una richiesta oggi, chiedigli con curiosità: «Cosa è davvero importante per te in questo?»."
+      },
+      {
+        "tema": "negoziazione",
+        "titolo": "Crea opzioni prima di decidere",
+        "testo": "Prima di dividere la torta, prova a ingrandirla. Cerca più soluzioni possibili, in cui entrambi guadagnano qualcosa, e solo dopo scegli.",
+        "storia": "La classica parabola citata spesso nella scuola di Harvard racconta di due sorelle che litigano per un'unica arancia. Per fare alla svelta la tagliano a metà: una mangia la polpa e butta la buccia, l'altra gratta la buccia per una torta e butta la polpa. Se avessero inventato opzioni prima di dividere, entrambe avrebbero ottenuto l'intera parte che desideravano.",
+        "pratica": "Prima di accettare un compromesso al ribasso, butta giù su un foglio almeno tre soluzioni creative insieme."
+      },
+      {
+        "tema": "negoziazione",
+        "titolo": "Usa criteri oggettivi",
+        "testo": "Invece di scontrarvi su chi la spunta, mettetevi d'accordo su un criterio esterno: prezzo di mercato, perizia, precedenti. Un criterio giusto rende accettabile anche una concessione.",
+        "storia": "Trattare l'acquisto di un'auto usata tra privati può scivolare subito in una guerra d'orgoglio: «Ottomila», «No, dodicimila». Quando invece entrambi aprono il listino di riferimento e controllano chilometri, anno e manutenzione su una fonte neutra, il tono cambia all'istante. Non è più tu contro di me, ma due persone che verificano un dato giusto.",
+        "pratica": "Prima di discutere un prezzo o una condizione, proponi un riferimento esterno condiviso su cui basarvi."
+      },
+      {
+        "tema": "negoziazione",
+        "titolo": "Conosci la tua alternativa migliore",
+        "testo": "Prima di negoziare chiediti cosa farai se non trovate un accordo. Più è buona la tua alternativa, più sei forte al tavolo. E non accettare mai un accordo peggiore di quella.",
+        "storia": "Due candidati ricevono la stessa proposta di stipendio inferiore alle attese. Il primo non ha altri colloqui in corso, trema all'idea di restare fermo e firma subito controvoglia. La seconda ha già una buona offerta alternativa sul tavolo: resta serena, rilancia con garbo e ottiene condizioni migliori perché sa di potersi alzare dal tavolo senza panico.",
+        "pratica": "Prima di qualsiasi trattativa importante, scrivi in una frase il piano concreto che seguirai se non trovate un accordo."
+      },
+      {
+        "tema": "negoziazione",
+        "titolo": "Non mercanteggiare sulle posizioni",
+        "testo": "Se ognuno parte da una posizione e cede poco alla volta, vince chi è più testardo e il rapporto ne esce rovinato. Parlare di interessi porta ad accordi migliori e più stabili.",
+        "storia": "Un fornitore chiede sei settimane per consegnare un lavoro e tu rispondi «ne voglio due». Scatta subito il teatro delle ripicche: lui scende a cinque, tu sali a tre, nessuno è davvero soddisfatto e il clima si avvelena. Chiedersi invece quale parte serva subito per partire permette spesso una consegna a tappe che salva tempi, qualità e fiducia.",
+        "pratica": "Alla prossima contrattazione, smetti di ribattere numero su numero e proponi di ragionare per priorità."
+      }
+    ],
+    "idLibreria": 13
+  },
+  {
+    "categoria": "Relazioni",
+    "libro": "Intelligenza emotiva",
+    "autore": "Daniel Goleman",
+    "schede": [
+      {
+        "tema": "emozioni",
+        "titolo": "Le cinque capacità",
+        "testo": "Secondo Goleman l'intelligenza emotiva ha cinque parti: conoscere le proprie emozioni, gestirle, motivarsi, riconoscere le emozioni degli altri e gestire le relazioni. Si possono allenare tutte.",
+        "storia": "Arriva un'email durissima di un cliente che minaccia di chiudere tutto. Il primo responsabile si infuria, alza la voce in sala riunioni e scarica la colpa sul team. Il secondo avverte lo stomaco chiudersi, fa un respiro profondo, legge lo smarrimento sui volti dei colleghi e li guida con calma a rispondere punto per punto. È lo stesso imprevisto, ma con un esito opposto.",
+        "pratica": "Scegli una delle cinque capacità di Goleman e osservala su te stesso in almeno una riunione di oggi."
+      },
+      {
+        "tema": "emozioni",
+        "titolo": "Il sequestro emotivo",
+        "testo": "Quando un'emozione forte scatta, la parte più antica del cervello può prendere il comando prima che la ragione intervenga. Riconoscere questo momento è il primo passo per non dire o fare cose di cui ci si pente.",
+        "storia": "Sei stanco, leggi un messaggio sarcastico nella chat di lavoro e in mezzo secondo il cuore accelera e le dita scrivono già una risposta tagliente. È il classico sequestro dell'amigdala: il cervello emotivo ha preso il volante prima che la corteccia razionale potesse intervenire. Solo dieci minuti dopo ti rendi conto che quella frase ti è costata settimane di gelo.",
+        "pratica": "Quando senti il polso accelerare per la rabbia, posa il telefono e attendi dieci minuti prima di rispondere."
+      },
+      {
+        "tema": "emozioni",
+        "titolo": "Nominare le emozioni",
+        "testo": "Chi riesce a dire con precisione cosa prova (\"sono deluso\", non solo \"sto male\") le gestisce meglio. La consapevolezza di sé è la base di tutte le altre capacità emotive.",
+        "storia": "A cena uno dei due risponde secco: «Lasciami stare, oggi sto malissimo». Finché il malessere resta una nebbia generica, sembra enorme e spinge solo a chiudersi o ad attaccare. Quando invece trova la parola giusta — «Sono deluso e ho paura di aver gestito male la presentazione» — l'agitazione si sgonfia subito e diventa qualcosa di cui si può parlare.",
+        "pratica": "Oggi, quando provi un disagio, sostituisci il generico «sto male» con l'emozione precisa che senti."
+      },
+      {
+        "tema": "emozioni",
+        "titolo": "Saper rimandare la ricompensa",
+        "testo": "Nel famoso esperimento del marshmallow, i bambini che riuscivano ad aspettare per avere due dolcetti invece di uno, da grandi avevano in media risultati migliori. La capacità di rimandare si può costruire.",
+        "storia": "Nel celebre esperimento di Walter Mischel a Stanford, a dei bambini di quattro anni veniva lasciato un marshmallow davanti con una promessa: se non l'avessero mangiato fino al ritorno del ricercatore, ne avrebbero ricevuti due. Chi resisteva non fissava il dolce stringendo i denti: si copriva gli occhi, cantava o immaginava che fosse solo una nuvola per distrarsi.",
+        "pratica": "Quando una distrazione ti tenta durante un compito importante, spostala fuori vista per i prossimi trenta minuti."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "L'empatia si legge nel non detto",
+        "testo": "La maggior parte delle emozioni passa dal tono di voce, dalle espressioni e dai gesti, non dalle parole. L'empatia nasce dall'attenzione a questi segnali.",
+        "storia": "Chiedi a un amico come stia andando il nuovo lavoro e lui risponde in fretta «Tutto bene, benissimo». Ma le spalle sono chiuse, lo sguardo scappa verso il tavolo e la voce si spegne sull'ultima sillaba. Le parole provano a proteggerlo; tono, postura ed esitazione ti stanno già dicendo che avrebbe bisogno di un orecchio sincero.",
+        "pratica": "Nella prossima conversazione importante, posa lo schermo e osserva tono di voce e postura oltre alle parole."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Contano quanto le competenze tecniche",
+        "testo": "Secondo Goleman, a parità di preparazione tecnica, chi gestisce bene emozioni e relazioni fa più strada nel lavoro. Le competenze emotive diventano più importanti salendo di responsabilità.",
+        "storia": "In azienda si libera il ruolo di responsabile tecnico e ci sono due candidati preparatissimi. Il primo risolve ogni problema da solo ma zittisce i colleghi più giovani alle revisioni; la seconda gestisce con lucidità i momenti di crisi, ascolta i dubbi e fa crescere il gruppo. A parità di bravura sul codice, la scelta della direzione non sorprende nessuno.",
+        "pratica": "Prima di chiudere la giornata, aiuta un collega bloccato o riconosci il merito di qualcuno nel gruppo."
+      }
+    ],
+    "idLibreria": 14
+  },
+  {
+    "categoria": "Relazioni",
+    "libro": "Il coraggio di non piacere",
+    "autore": "Ichiro Kishimi, Fumitake Koga",
+    "schede": [
+      {
+        "tema": "mente",
+        "titolo": "Non sei il tuo passato",
+        "testo": "Secondo la psicologia di Adler, non è il passato a determinarci, ma il significato che gli diamo e gli scopi che perseguiamo oggi. Questo vuol dire che puoi cambiare, anche se non è facile.",
+        "storia": "Nel dialogo tra il filosofo e il giovane si cita un episodio chiarissimo: un cameriere rovescia il caffè sulla giacca di un cliente e quello esplode urlando. L'ira non è un destino incontrollabile imposto dal passato, ma un'emozione «fabbricata» in quel momento per piegare il cameriere. Lo stesso vale per chi trasforma una ferita antica in un'identità immutabile.",
+        "pratica": "Quando ripeti «sono fatto così», chiediti che scopo ha oggi quel comportamento e quale alternativa puoi scegliere."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Tutti i problemi sono relazionali",
+        "testo": "Per Adler quasi ogni sofferenza nasce dal confronto con gli altri: sentirsi inferiori, voler essere approvati, competere. Capirlo aiuta a guardare i problemi da un'altra prospettiva.",
+        "storia": "Pensa a quando ti ritrovi sul divano a sentirti inadeguato per il tuo stipendio o per la piega presa dalla carriera. Se fossi solo su un'isola deserta, quel numero non ti toglierebbe il sonno. La sofferenza scatta quasi sempre nell'istante in cui immagini la casa di un amico, la promozione di un fratello o il giudizio silenzioso dei tuoi genitori.",
+        "pratica": "Quando un'ansia ti pesa oggi, chiediti: «A chi mi sto paragonando o di chi temo il giudizio in questo momento?»."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Separa i compiti",
+        "testo": "Chiediti: di chi sono le conseguenze di questa scelta? Se sono dell'altro, è un suo compito e non devi intrometterti. Il tuo compito è fare la tua parte, non controllare come gli altri ti giudicano.",
+        "storia": "Uno degli esempi più noti del libro riguarda un ragazzo che non ha voglia di studiare. Il filosofo ricorda il vecchio adagio: puoi condurre un cavallo fino al fiume, ma non puoi costringerlo a bere. Studiare resta un compito del figlio; urli e ricatti portano solo guerra in casa. Esserci con calma quando chiede una mano rispetta i confini di entrambi.",
+        "pratica": "Scegli una preoccupazione legata a un'altra persona e chiediti chi ne pagherà davvero le conseguenze."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Il coraggio di non piacere",
+        "testo": "Se vivi per essere approvato, vivi la vita che gli altri si aspettano da te. Essere liberi comporta accettare che a qualcuno non piacerai. Non è cercare il conflitto, è smettere di temerlo.",
+        "storia": "Sei esausto dopo una settimana pesante e un conoscente ti invita a una cena o ti chiede l'ennesimo favore fuori orario. La paura di deluderlo ti spinge a sorridere e dire di sì, trascinandoti fuori casa pieno di risentimento. Declinare con gentilezza e sopportare quel piccolo imbarazzo ti restituisce all'istante la tua serata e la tua libertà.",
+        "pratica": "Oggi esprimi un'opinione sincera o un rifiuto gentile senza scusarti in modo eccessivo per piacere a tutti."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Rapporti alla pari",
+        "testo": "Lodare e rimproverare creano un rapporto verticale, da superiore a inferiore. Ringraziare e incoraggiare creano un rapporto orizzontale. \"Grazie per l'aiuto\" vale più di \"bravo\".",
+        "storia": "Dopo che hai riordinato la cucina o chiuso un compito delicato, qualcuno ti dice con aria benevola: «Bravo, bel lavoro!». Suona caldo, ma nasconde un giudizio dall'alto in basso, come tra maestro e alunno. Sentirti dire invece «Grazie di cuore, stasera mi hai aiutato davvero» vi rimette sullo stesso piano e ti riempie di energia autentica.",
+        "pratica": "Sostituisci oggi il prossimo «bravo» con un ringraziamento concreto per il contributo ricevuto."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Contribuire dà valore",
+        "testo": "Ci sentiamo di valere quando sentiamo di essere utili a qualcuno. Non serve un grande gesto: conta la sensazione di contribuire, anche in piccolo, alla vita degli altri.",
+        "storia": "Un vicino anziano da poco in pensione passa giorni interi sentendosi invisibile e di peso. Finché una giovane coppia gli chiede se può annaffiare le piante sul terrazzo e tenere d'occhio la posta mentre viaggiano. Quel piccolo compito ordinario gli riaccende lo sguardo per un'intera settimana: torna a sentire di avere un posto utile nella vita degli altri.",
+        "pratica": "Fai oggi un piccolo gesto utile per qualcuno senza aspettarti nulla in cambio né grandi applausi."
+      }
+    ],
+    "idLibreria": 15
+  },
+  {
+    "categoria": "Relazioni",
+    "libro": "Set Boundaries, Find Peace",
+    "autore": "Nedra Glover Tawwab",
+    "schede": [
+      {
+        "tema": "relazioni",
+        "titolo": "Un confine è un'aspettativa detta",
+        "testo": "Un confine è una regola su come vuoi essere trattato, comunicata in modo chiaro. Se non lo dici, gli altri non possono saperlo: aspettarsi che lo intuiscano porta a risentimento.",
+        "storia": "Ogni domenica pomeriggio rispondi ai messaggi di lavoro sul cellulare con il nodo alla gola, arrabbiandoti in silenzio con il tuo responsabile che non rispetta il riposo. Eppure non gli hai mai detto chiaramente che nel weekend stacchi. Lui non legge nel pensiero: ripete semplicemente un comportamento che il tuo silenzio gli ha lasciato intendere accettabile.",
+        "pratica": "Individua una piccola seccatura che tolleri da settimane ed esprimila oggi in una frase chiara e gentile."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Confini troppo deboli o troppo rigidi",
+        "testo": "Confini troppo deboli: dici sempre sì e ti senti sfruttato. Troppo rigidi: tieni tutti a distanza. I confini sani stanno nel mezzo e cambiano a seconda della persona e della situazione.",
+        "storia": "Un'amica cancella l'appuntamento mezz'ora prima per la quarta volta. Con confini deboli rispondi «Tranquilla, nessun problema!» ingoiando rabbia; con confini rigidi la blocchi e sparisci senza spiegazioni. Il confine sano sta in mezzo: «Mi dispiace non vederci, ma la prossima volta avvisami entro mezzogiorno così posso riorganizzare la serata».",
+        "pratica": "Riconosci oggi una relazione in cui oscilli tra sopportare tutto e chiuderti a riccio, poi scegli una via di mezzo."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Il senso di colpa non vuol dire che sbagli",
+        "testo": "Quando inizi a dire di no, è normale sentirsi in colpa. Non è il segnale che stai facendo qualcosa di sbagliato, ma che stai cambiando un'abitudine.",
+        "storia": "Per la prima volta spegni le notifiche alle otto di sera e decidi di non intervenire su un'urgenza non tua. Appena posi il telefono sale un forte senso di colpa e ti senti quasi egoista. Ma quel fastidio allo stomaco non è la prova che stai ferendo qualcuno: è solo il segnale che stai finalmente uscendo da una vecchia abitudine.",
+        "pratica": "Dopo aver detto un no necessario oggi, nota il senso di colpa senza cedere e lascialo passare con calma."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Un no non richiede un discorso",
+        "testo": "Più giustificazioni dai, più l'altro trova appigli per insistere. Una risposta breve e gentile basta: \"No, questa volta non riesco.\"",
+        "storia": "Un collega ti chiede di coprire il suo turno venerdì sera. Se rispondi: «Scusa, è che devo portare il cane dal veterinario, poi passa mia madre e sono sfinito…», l'altro trova subito uno spiraglio: «Dai, allora vieni dopo le nove!». Dire invece «No, venerdì non riesco, mi dispiace» chiude il tema con dolcezza e senza lasciare appigli.",
+        "pratica": "Al prossimo invito o richiesta che non puoi accettare, rispondi con un no cortese di una sola frase."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Il confine vale se lo mantieni",
+        "testo": "Dire il confine è metà del lavoro, l'altra metà è comportarsi di conseguenza quando non viene rispettato. Se lo dici e poi lasci correre, gli altri impareranno che non conta.",
+        "storia": "Un genitore stabilisce la regola che a cena non si porta il telefono a tavola. Per due sere funziona, poi il terzo giorno si stanca delle lamentele e lascia correre «solo per stasera». Entro una settimana gli schermi tornano fissi accanto ai piatti. Un confine si regge solo sulla coerenza tranquilla di farlo valere ogni singola volta.",
+        "pratica": "Scegli un limite che avevi già dichiarato e preparati oggi a farlo rispettare con calma se verrà superato."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Ci sono confini di tanti tipi",
+        "testo": "Riguardano il corpo, il tempo, le emozioni, le idee, le cose e i soldi. Un amico che chiede sempre prestiti o un collega che chiama la sera toccano confini diversi, ma il principio è lo stesso.",
+        "storia": "Una settimana qualunque può metterti alla prova su fronti diversi: il cugino che chiede l'ennesimo prestito tocca i confini economici, il parente che commenta il tuo peso invade quelli fisici, l'amica che si sfoga al telefono per due ore prosciuga quelli emotivi. Capire esattamente quale area ti sta pesando aiuta a mettere un limite mirato.",
+        "pratica": "Passa in rassegna tempo, soldi, corpo ed emozioni e proteggi oggi il confine che senti più logorato."
+      }
+    ],
+    "idLibreria": 16
+  },
+  {
+    "categoria": "Relazioni",
+    "libro": "Dare e avere (Give and Take)",
+    "autore": "Adam Grant",
+    "schede": [
+      {
+        "tema": "lavoro",
+        "titolo": "Chi dà, chi prende, chi pareggia",
+        "testo": "Grant divide le persone in tre stili: chi dà senza fare i conti, chi prende più che può, chi scambia alla pari. Lo stile con cui tratti gli altri influenza molto la carriera.",
+        "storia": "Su un progetto condiviso emergono subito tre stili. Il primo collega aiuta solo chi gli può restituire il favore al momento giusto (chi pareggia). Il secondo si accaparra il merito davanti alla direzione appena può (chi prende). Il terzo si ferma mezz'ora in più per sistemare le slide di un compagno in affanno così la presentazione riesce a tutti (chi dà).",
+        "pratica": "Osserva il tuo comportamento in una riunione di oggi e nota quale dei tre stili stai usando d'istinto."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Chi dà sta in fondo e in cima",
+        "testo": "Chi dà è sovrarappresentato sia tra chi ottiene i risultati peggiori sia tra chi ottiene i migliori. La differenza non è quanto dai, ma come lo fai.",
+        "storia": "Studiando studenti di ingegneria, medici e venditori, Adam Grant notò un paradosso sorprendente: le persone più generose finivano spesso all'ultimo posto perché dicevano sì a tutto e trascuravano il proprio lavoro. Eppure anche in cima alla classifica dominavano proprio coloro che davano agli altri — con una differenza decisiva nel modo di farlo.",
+        "pratica": "Prima di accettare di aiutare qualcuno oggi, verifica di aver già protetto il tempo per la tua priorità."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Dare con intelligenza",
+        "testo": "Chi dà e ha successo protegge il proprio tempo, aiuta in modo mirato e non si fa sfruttare. Si occupa degli altri senza dimenticare i propri obiettivi.",
+        "storia": "Due designer sono ugualmente disponibili e generosi. Il primo risponde a ogni richiesta urgente in chat durante il giorno, accumula ritardi sui propri clienti e arriva a sera svuotato. La seconda protegge la mattina per il lavoro profondo e dedica due ore il venerdì a fare revisioni ai colleghi più giovani: aiuta altrettanto bene senza sacrificare se stessa.",
+        "pratica": "Raggruppa i favori e le risposte ai colleghi in una fascia oraria precisa anziché disperderli tutto il giorno."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "I favori da cinque minuti",
+        "testo": "Molto aiuto prezioso costa pochissimo: una presentazione, un consiglio, un contatto. Fare spesso favori piccoli costruisce una rete di persone che si ricorderanno di te.",
+        "storia": "Nel libro Grant racconta l'abitudine di Adam Rifkin, imprenditore celebre nella Silicon Valley per i suoi «favori da cinque minuti». Un'introduzione tra due persone compatibili, un articolo utile girato a chi ne ha bisogno, un consiglio rapido su una presentazione: gesti piccolissimi che costano pochissimo tempo ma costruiscono fiducia e legami solidi negli anni.",
+        "pratica": "Dedica oggi cinque minuti a un favore leggero: presenta due persone che potrebbero trarre valore l'una dall'altra."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Riattiva i vecchi contatti",
+        "testo": "Le persone che non senti da anni sono una risorsa sottovalutata: ti conoscono e frequentano ambienti diversi dai tuoi. Un messaggio per ricontattarle spesso porta idee e occasioni nuove.",
+        "storia": "Grant cita gli studi sui cosiddetti legami dormienti: ex colleghi o compagni di studio che non senti da anni. Quando dei professionisti chiesero pareri su un progetto sia agli amici stretti sia a vecchi contatti, furono spesso questi ultimi a portare gli spunti più freschi, proprio perché nel frattempo si erano mossi in ambienti e settori diversi.",
+        "pratica": "Manda oggi un messaggio breve e sincero a qualcuno con cui non parli da anni, senza chiedere nulla in cambio."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Riconosci chi prende",
+        "testo": "Chi prende è spesso gentile con chi sta sopra e sgarbato con chi sta sotto. Con loro passa a uno scambio alla pari: aiuta quando c'è reciprocità, non a fondo perduto.",
+        "storia": "Il classico indizio salta fuori a pranzo con un collega brillante. Con il vicepresidente è affabile, attento e pieno di complimenti; appena passa il cameriere o si avvicina uno stagista, il tono diventa brusco e sprezzante. Il divario tra come tratta chi sta sopra e chi non può offrirgli nulla racconta già il suo vero stile.",
+        "pratica": "Con chi prende e basta, passa a uno scambio chiaro ed equilibrato invece di continuare a dare a vuoto."
+      }
+    ],
+    "idLibreria": 17
+  },
+  {
+    "categoria": "Relazioni",
+    "libro": "Radical Candor",
+    "autore": "Kim Scott",
+    "schede": [
+      {
+        "tema": "lavoro",
+        "titolo": "Tenerci e sfidare insieme",
+        "testo": "Il buon feedback nasce da due cose: tenere davvero alla persona e avere il coraggio di dirle le cose in modo diretto. Servono entrambe, nello stesso momento.",
+        "storia": "Dopo una presentazione di Kim Scott davanti ai vertici di Google, la sua manager Sheryl Sandberg la fermò in corridoio. Prima sottolineò con entusiasmo ciò che aveva funzionato, poi la guardò dritta negli occhi: «Hai detto 'ehm' tantissime volte, ti fa sembrare insicura». Quando Scott minimizzò, Sandberg insistette offrendole un coach: diretta, scomoda e lealmente interessata.",
+        "pratica": "Quando devi dare una critica oggi, ricorda prima cosa apprezzi davvero nella persona e poi vai dritto al punto."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "L'empatia che rovina",
+        "testo": "Il caso più frequente è tenere alla persona ma non dirle niente per non ferirla. Sembra gentile, ma la lascia sbagliare senza saperlo. È il modo più comune di fallire come capo o come collega.",
+        "storia": "Kim Scott confessa un grande errore fatto con un collaboratore simpatico di nome Bob. Pur vedendo che il suo lavoro era insufficiente, evitò di parlargli chiaro per non ferirlo. Quando ormai era troppo tardi e dovette licenziarlo, Bob rimase sconvolto e le chiese: «Perché non me l'hai mai detto?». Quel finto tatto gli aveva tolto la possibilità di migliorare.",
+        "pratica": "Smetti di rimandare una conversazione utile che stai evitando solo per paura di dispiacere all'altro."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Le altre due trappole",
+        "testo": "Sfidare senza tenere all'altro diventa aggressività. Non tenere all'altro e non sfidarlo diventa falsità: lodi vuote e critiche alle spalle. Entrambe distruggono la fiducia.",
+        "storia": "In una riunione di squadra un direttore ridicolizza il grafico di un analista junior davanti a tutti: è aggressività mascherata da franchezza. Un altro manager invece annuisce sorridendo durante la riunione, poi si sfoga contro l'analista davanti alla macchinetta del caffè: è insincerità manipolativa. Entrambe le strade uccidono la fiducia e bloccano chi lavora con te.",
+        "pratica": "Evita oggi qualsiasi commento alle spalle: se una cosa ti stona davvero, dilla direttamente all'interessato."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Chiedi un feedback prima di darlo",
+        "testo": "Se vuoi dare feedback sinceri, inizia chiedendoli: \"Cosa potrei fare meglio?\". E quando arrivano, ringrazia senza difenderti, altrimenti non arriveranno più.",
+        "storia": "Se chiedi al tuo team «Avete qualche feedback per me?», otterrai solo sorrisi imbarazzati e un rapido «No, tutto bene». Kim Scott suggerisce una domanda impossibile da liquidare: «Cosa potrei fare o smettere di fare per renderti il lavoro più semplice?». Poi reggi il silenzio per qualche secondo e accogli la risposta senza difenderti.",
+        "pratica": "Chiedi oggi a un collega una sola cosa concreta che potresti migliorare, e limitati a dire «grazie»."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Subito, breve, in privato",
+        "testo": "Il feedback funziona meglio subito dopo il fatto, in pochi minuti e a tu per tu quando è una critica. Le lodi invece si possono fare in pubblico.",
+        "storia": "Invece di accumulare una lista di lamentele fino alla valutazione annuale, un buon responsabile avvicina il collega appena conclusa la call con il cliente. Bastano tre minuti in disparte: «Sei stato chiarissimo sui tempi, ma quando hanno chiesto dello sconto li abbiamo persi; la prossima volta rimandiamo il prezzo alla proposta scritta».",
+        "pratica": "Dai la prossima osservazione correttiva entro ventiquattr'ore dal fatto, in privato e in meno di tre minuti."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Parla del comportamento, non della persona",
+        "testo": "\"La presentazione era confusa nella parte sui costi\" aiuta, \"sei disorganizzato\" no. Un feedback utile descrive cosa è successo e cosa si può fare diversamente.",
+        "storia": "Sentirsi dire «Sei sempre superficiale e disordinato» spinge chiunque sulla difensiva perché attacca la sua identità. Sentire invece «Nella quarta slide mancavano le fonti e i totali non tornavano con il foglio Excel» indica con precisione un errore riparabile in dieci minuti. Il primo commento ferisce, il secondo mette subito in movimento.",
+        "pratica": "Riformula il prossimo feedback togliendo aggettivi sulla persona e descrivendo solo il fatto osservato."
+      }
+    ],
+    "idLibreria": 18
+  },
+  {
+    "categoria": "Relazioni",
+    "libro": "Attached",
+    "autore": "Amir Levine, Rachel Heller",
+    "schede": [
+      {
+        "tema": "relazioni",
+        "titolo": "Tre stili di attaccamento",
+        "testo": "Nelle relazioni le persone tendono a uno di tre stili: sicuro (a proprio agio con la vicinanza), ansioso (teme di essere lasciato) o evitante (teme di perdere l'indipendenza). Lo stile influenza come reagiamo in coppia.",
+        "storia": "Una persona che stai iniziando a frequentare non risponde a un messaggio per quattro ore. Lo stile sicuro pensa che sia impegnata al lavoro e prosegue la sua giornata. Lo stile ansioso rilegge la chat dieci volte cercando l'errore commesso. Lo stile evitante si sente quasi sollevato dallo spazio libero e lascia passare ancora altro tempo prima di scrivere.",
+        "pratica": "La prossima volta che un silenzio ti agita, annota il tuo primo pensiero automatico senza agire subito."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Il bisogno di vicinanza è biologico",
+        "testo": "Il bisogno di sentirsi vicini a qualcuno non è debolezza: è un meccanismo che abbiamo tutti. Negarlo non lo fa sparire, lo rende solo più confuso.",
+        "storia": "Gli autori richiamano decenni di ricerca sull'attaccamento umano: dall'infanzia all'età adulta il nostro sistema nervoso è cablato per calmarsi accanto a una base sicura. Proprio come stringere la mano di una persona cara riduce la tensione prima di una visita o di un colloquio difficile, cercare rassicurazione non è debolezza ma pura biologia.",
+        "pratica": "Quando ti senti vulnerabile oggi, smetti di giudicarti «bisognoso» e riconosci il legittimo bisogno di vicinanza."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Il paradosso della dipendenza",
+        "testo": "Chi sa di poter contare sul partner si sente più sicuro e quindi più libero di esplorare il mondo. Dipendere in modo sano rende più indipendenti, non meno.",
+        "storia": "Osserva un bambino al parco giochi: se intravede la mamma tranquilla sulla panchina, corre a esplorare lo scivolo più alto con slancio; se si volta e non la vede più, si blocca e torna a cercare la sua mano. Anche da adulti funziona allo stesso modo: sapere che qualcuno ti sostiene davvero ti rende più coraggioso nel lavoro e nel mondo.",
+        "pratica": "Esprimi oggi un piccolo gesto di supporto affidabile verso chi ami, così che possa sentirsi al sicuro."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "La trappola ansioso-evitante",
+        "testo": "Ansiosi ed evitanti si attraggono spesso: uno cerca vicinanza, l'altro si allontana, e il primo si agita ancora di più. Riconoscere questo schema aiuta a uscirne o a scegliere diversamente.",
+        "storia": "Una sera lui sente distante la partner e invia tre messaggi in fila: «Tutto bene? Non mi pensi più?». Lei si sente subito messa sotto pressione, appoggia il telefono a schermo in giù e sparisce per tutto il resto della serata. Quel silenzio fa scattare un allarme ancora più forte in lui, chiudendo entrambi in un cerchio che nessuno desidera.",
+        "pratica": "Quando noti che più rincorri più l'altro arretra, fermati e rompi il copione prendendo un respiro lucido."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Comunica i bisogni in modo diretto",
+        "testo": "Invece di comportamenti di protesta (non rispondere, provocare gelosia), dì chiaramente cosa ti serve: \"Mi tranquillizza se mi scrivi quando fai tardi.\" La risposta ti dice molto della compatibilità.",
+        "storia": "Invece di chiuderti nel mutismo o lanciare frecciatine quando il partner rientra tardi, puoi provare una frase limpida: «Quando fai tardi senza avvisare mi preoccupo; mi farebbe stare tranquillo un messaggio veloce verso le dieci». Nessun gioco psicologico, nessuna colpa: la risposta che ricevi ti racconta già moltissimo su di voi.",
+        "pratica": "Esprimi oggi un bisogno affettivo concreto in modo calmo e diretto, senza ricorrere a silenzi punitivi."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Gli stili si possono spostare",
+        "testo": "Lo stile non è una condanna. Stare con un partner sicuro e diventare consapevoli dei propri schemi aiuta a spostarsi, nel tempo, verso uno stile più sicuro.",
+        "storia": "Chi è abituato da anni a temere l'abbandono entra in ogni relazione pronto al peggio. Ma incontrando una persona costante, che mantiene le promesse, risponde con chiarezza e non sparisce dopo una discussione, l'allarme interiore comincia a suonare meno spesso. Mese dopo mese, quella calma che all'inizio sembrava strana diventa la nuova normalità.",
+        "pratica": "Scegli di notare e valorizzare oggi un segnale di costanza in una persona affidabile della tua vita."
+      }
+    ],
+    "idLibreria": 19
+  },
+  {
+    "categoria": "Relazioni",
+    "libro": "L'arte di amare",
+    "autore": "Erich Fromm",
+    "schede": [
+      {
+        "tema": "relazioni",
+        "titolo": "Amare è un'arte, si impara",
+        "testo": "Spesso pensiamo che l'amore sia una cosa che capita. Per Fromm è un'arte, come la musica: richiede teoria, pratica, disciplina e pazienza.",
+        "storia": "Nessuno si siederebbe mai davanti a un pianoforte per la prima volta pretendendo di suonare un notturno perfetto solo perché si sente «ispirato». Eppure nelle relazioni spesso ci aspettiamo che basti la scintilla iniziale a far funzionare tutto, senza dedicare tempo, pazienza e pratica quotidiana nei martedì ordinari quando l'entusiasmo si raffredda.",
+        "pratica": "Tratta oggi la tua relazione come una pratica da curare, dedicandole almeno venti minuti di attenzione piena."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Amare, non solo essere amati",
+        "testo": "Molti si chiedono come essere amati e lavorano per essere attraenti. Fromm sposta la domanda: come si diventa capaci di amare? È una capacità attiva, non un oggetto da trovare.",
+        "storia": "Passare ore a scegliere la foto migliore, lucidare le proprie battute e inseguire approvazione significa concentrarsi solo sul desiderio passivo di essere amati. Sedersi invece accanto al partner la sera e ascoltare con vera cura il racconto di una giornata storta, senza sbirciare il telefono, è esercitare la capacità attiva di amare.",
+        "pratica": "Chiediti oggi «cosa posso offrire di sincero a questa persona?» invece di «cosa sto ricevendo da lei?»."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Dare non è perdere",
+        "testo": "Per chi è maturo dare non è un sacrificio ma un modo di esprimere la propria forza. Si dà tempo, attenzione, interesse, ciò che c'è di vivo in sé.",
+        "storia": "Pensa a un sorriso autentico, a una risata che contagia la stanza o a insegnare a un amico una ricetta che ami. Quando regali attenzione viva e calore, non esci svuotato come dopo aver svuotato il portafoglio: senti la tua stessa vitalità crescere e risvegliare qualcosa di altrettanto vero nell'altro.",
+        "pratica": "Dona oggi tempo, ascolto o entusiasmo a qualcuno senza fare calcoli sul ritorno."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Quattro elementi dell'amore",
+        "testo": "Cura, responsabilità, rispetto e conoscenza. Rispettare vuol dire vedere l'altro per com'è e volere che cresca a modo suo, non come lo vorremmo noi.",
+        "storia": "Fromm propone un'immagine semplicissima: chi dice di amare un fiore ma dimentica di annaffiarlo non lo ama davvero. La cura è esserci ogni giorno, la responsabilità è rispondere ai bisogni, la conoscenza è vedere chi hai davanti e il rispetto è lasciare crescere una rosa come una rosa, senza costringerla a diventare un tulipano.",
+        "pratica": "Sostieni oggi una scelta o un'inclinazione di una persona cara anche se è diversa da come faresti tu."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Unione che lascia liberi",
+        "testo": "L'amore maturo unisce due persone senza annullarle: ognuno resta se stesso. Quando uno dei due si annulla o domina, non è amore ma dipendenza.",
+        "storia": "A volte in coppia uno dei due abbandona piano piano i vecchi amici, mette da parte le proprie passioni e plasma ogni giornata sui desideri dell'altro, scambiando questo annullamento per grande intimità. Due persone mature invece tengono vive le proprie radici e i propri interessi, tornando poi a casa più ricche da condividere.",
+        "pratica": "Coltiva oggi un piccolo spazio o interesse tutto tuo e racconta poi con gioia la scoperta a chi ami."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Volersi bene non è egoismo",
+        "testo": "Per Fromm chi non riesce a rispettare se stesso fatica a rispettare gli altri. L'egoista in realtà non si ama: cerca fuori quello che non trova dentro.",
+        "storia": "Chi si critica senza tregua, ignora la propria stanchezza e tratta i propri bisogni come inutili finisce inevitabilmente per sentirsi prosciugato e rispondere male a chiunque gli capiti vicino. Prendersi cura con rispetto di se stessi non chiude il cuore agli altri: riempie semplicemente la brocca da cui poi riesci a versare.",
+        "pratica": "Concediti oggi un gesto concreto di cura verso te stesso senza provare alcun senso di colpa."
+      }
+    ],
+    "idLibreria": 20
+  }
 ]

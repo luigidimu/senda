@@ -11,9 +11,10 @@
     {
       "slug": "02-relazioni",
       "folder": "02-relazioni",
-      "name": "Come trattare gli altri",
+      "name": "Relazioni",
       "bg": "#B8503A",
       "accent": "#1E242B",
+      "uiAccent": "#E8846B",
       "text": "#F7F3EC"
     },
     {
@@ -59,7 +60,7 @@
     {
       "slug": "08-produttivita",
       "folder": "08-produttivita",
-      "name": "Produttività e Focus",
+      "name": "Produttività",
       "bg": "#252A30",
       "accent": "#D95D39",
       "text": "#F4F4F0"
@@ -67,7 +68,7 @@
     {
       "slug": "09-pensiero-critico",
       "folder": "09-pensiero-critico",
-      "name": "Pensiero Critico e Strategia",
+      "name": "Pensiero critico",
       "bg": "#1A4B5C",
       "accent": "#D9A441",
       "text": "#F5F3EC"

@@ -25,6 +25,7 @@
 
   <section id="v-feed" class="view">
     <div id="filtri"></div>
+    <div id="feed-prog"><i></i></div>
     <div id="feed"></div>
   </section>
 
@@ -61,6 +62,8 @@
         <datalist id="elenco-libri"></datalist>
         <input name="titolo" data-tp="phTitolo" required maxlength="90">
         <textarea name="testo" data-tp="phTesto" rows="4" required></textarea>
+        <textarea name="storia" data-tp="phStoria" rows="3"></textarea>
+        <input name="pratica" data-tp="phPratica" maxlength="140">
         <input name="tema" data-tp="phTema">
         <button class="primario" data-t="salvaScheda"></button>
       </form>

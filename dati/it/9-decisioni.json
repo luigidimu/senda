@@ -1,12 +1,502 @@
 [
-  {"categoria": "Decisioni e strategia", "libro": "L'arte della guerra", "autore": "Sun Tzu", "schede": [{"tema": "strategia", "titolo": "Vincere senza combattere", "testo": "La vittoria migliore è quella ottenuta senza scontro: con la preparazione, la posizione e l'intelligenza. Combattere è l'ultima risorsa, non la prima."}, {"tema": "strategia", "titolo": "Conosci te stesso e l'altro", "testo": "Se conosci te stesso e l'avversario, non temere cento battaglie. Se conosci solo te stesso, a volte vincerai e a volte perderai. Se non conosci nessuno dei due, perderai."}, {"tema": "strategia", "titolo": "La vittoria si prepara prima", "testo": "Chi vince ha già creato le condizioni per vincere prima dello scontro. Chi entra nella battaglia sperando di vincere strada facendo, di solito perde."}, {"tema": "strategia", "titolo": "Colpisci i punti deboli", "testo": "Come l'acqua evita le alture e scorre verso il basso, la strategia evita i punti forti e si concentra sui punti deboli."}, {"tema": "strategia", "titolo": "Scegli il terreno", "testo": "Chi sceglie dove e quando affrontare una situazione ha un vantaggio enorme. Non accettare lo scontro alle condizioni dell'altro, se puoi stabilire le tue."}, {"tema": "strategia", "titolo": "La rapidità", "testo": "Le campagne lunghe consumano risorse ed energie. Una volta deciso, agire in modo rapido e deciso è spesso la scelta migliore."}], "idLibreria": 81},
-  {"categoria": "Decisioni e strategia", "libro": "Thinking in Bets", "autore": "Annie Duke", "schede": [{"tema": "decisioni", "titolo": "Non giudicare dal risultato", "testo": "Una buona decisione può finire male per sfortuna, una cattiva finire bene per fortuna. Giudicare le scelte solo dal risultato porta a imparare le lezioni sbagliate."}, {"tema": "decisioni", "titolo": "Ogni decisione è una scommessa", "testo": "Decidere vuol dire scommettere su un futuro incerto con informazioni incomplete. Pensarla così aiuta ad accettare l'incertezza invece di fingere di non vederla."}, {"tema": "decisioni", "titolo": "Quanto ne sei sicuro?", "testo": "Invece di \"è così\", prova a dire \"ne sono sicuro al 70%\". Esprimere la fiducia in percentuale ti rende più aperto a cambiare idea e più onesto con te stesso."}, {"tema": "decisioni", "titolo": "Fortuna o abilità?", "testo": "Tendiamo ad attribuire i successi alla nostra abilità e gli insuccessi alla sfortuna. Chiederti onestamente quanta parte è dovuta all'una e all'altra migliora le decisioni successive."}, {"tema": "decisioni", "titolo": "Un gruppo che cerca la verità", "testo": "Circondati di persone che ti dicono la verità sulle tue decisioni e che premiano l'onestà più del sentirsi dare ragione. Da soli vediamo i nostri errori molto male."}, {"tema": "decisioni", "titolo": "Viaggia nel tempo", "testo": "Prima di decidere, chiediti come ti sentirai tra 10 minuti, 10 mesi e 10 anni. La prospettiva lunga ridimensiona le emozioni del momento."}], "idLibreria": 82},
-  {"categoria": "Decisioni e strategia", "libro": "Factfulness", "autore": "Hans Rosling, Ola Rosling, Anna Rosling Rönnlund", "schede": [{"tema": "pensiero critico", "titolo": "Il mondo va meglio di quanto pensiamo", "testo": "Nei test di Rosling la maggior parte delle persone, anche istruite, sbaglia le domande sullo stato del mondo in modo più pessimista della realtà. Per esempio, la quota di persone in povertà estrema si è ridotta molto negli ultimi decenni."}, {"tema": "pensiero critico", "titolo": "L'istinto del divario", "testo": "Tendiamo a dividere il mondo in due gruppi, ricchi e poveri, noi e loro. In realtà la maggior parte delle persone sta nel mezzo. Guarda la distribuzione, non solo gli estremi."}, {"tema": "pensiero critico", "titolo": "L'istinto negativo", "testo": "Le cattive notizie fanno più rumore dei lenti miglioramenti. Una cosa può essere ancora grave e migliorare allo stesso tempo: le due cose non si escludono."}, {"tema": "pensiero critico", "titolo": "Le linee non sono sempre dritte", "testo": "Molte tendenze non continuano all'infinito nella stessa direzione: rallentano, si fermano o curvano. Prima di proiettare una linea nel futuro, chiediti che forma ha davvero."}, {"tema": "pensiero critico", "titolo": "Metti i numeri in proporzione", "testo": "Un numero da solo inganna. Confrontalo con qualcos'altro, dividilo per la popolazione, guardalo nel tempo. \"Mille casi\" su quanti?"}, {"tema": "pensiero critico", "titolo": "L'urgenza fa decidere male", "testo": "\"Bisogna agire subito\" spinge a decisioni affrettate. Davanti alla pressione, chiedi i dati e prenditi un momento: quasi nulla è così urgente da non poter pensare."}], "idLibreria": 83},
-  {"categoria": "Decisioni e strategia", "libro": "Il cigno nero", "autore": "Nassim Nicholas Taleb", "schede": [{"tema": "rischio", "titolo": "Cos'è un cigno nero", "testo": "Un evento raro, con un impatto enorme, che dopo spieghiamo come se fosse prevedibile. Taleb sostiene che questi eventi pesano sulla storia più di tutti quelli normali messi insieme."}, {"tema": "rischio", "titolo": "Il tacchino", "testo": "Un tacchino viene nutrito ogni giorno per mille giorni e diventa sempre più sicuro che l'allevatore gli voglia bene. Il giorno prima del Ringraziamento la sua fiducia è massima. Il passato non garantisce il futuro."}, {"tema": "rischio", "titolo": "Due mondi", "testo": "In alcuni campi nessun caso singolo cambia la media, come l'altezza delle persone. In altri un solo caso può dominare tutto, come la ricchezza o le vendite dei libri. Nel secondo tipo le previsioni sono molto più fragili."}, {"tema": "pensiero critico", "titolo": "La trappola delle storie", "testo": "Ci piace spiegare i fatti con storie semplici di causa ed effetto. Ma le storie ci danno l'illusione di capire anche ciò che è avvenuto per caso."}, {"tema": "pensiero critico", "titolo": "Le prove che non vediamo", "testo": "Vediamo i vincitori e non i molti che hanno fatto le stesse cose e hanno perso. Guardare solo chi ce l'ha fatta porta conclusioni sbagliate."}, {"tema": "rischio", "titolo": "Preparati invece di prevedere", "testo": "Visto che i cigni neri non si prevedono, conviene essere robusti a quelli negativi e aperti a quelli positivi: limitare le perdite possibili e tenersi esposti a occasioni inaspettate."}], "idLibreria": 84},
-  {"categoria": "Decisioni e strategia", "libro": "Good Strategy Bad Strategy", "autore": "Richard Rumelt", "schede": [{"tema": "strategia", "titolo": "Il nucleo di una strategia", "testo": "Una buona strategia ha tre parti: una diagnosi di cosa sta succedendo, una linea guida per affrontarlo e azioni coerenti tra loro. Se ne manca una, non è una strategia."}, {"tema": "strategia", "titolo": "Un obiettivo non è una strategia", "testo": "\"Crescere del 20%\" è un desiderio, non un piano. La strategia spiega come, affrontando l'ostacolo principale."}, {"tema": "strategia", "titolo": "Attenti alle parole vuote", "testo": "Frasi altisonanti piene di parole come \"eccellenza\" e \"sinergia\" spesso nascondono l'assenza di scelte. Una strategia vera si capisce in parole semplici."}, {"tema": "strategia", "titolo": "Scegliere vuol dire rinunciare", "testo": "La cattiva strategia cerca di accontentare tutti e fare tutto. La buona concentra le risorse su poche cose e accetta di trascurarne altre."}, {"tema": "strategia", "titolo": "Trova la leva", "testo": "Una buona strategia individua il punto in cui uno sforzo concentrato produce l'effetto più grande. È lì che vanno messe le energie."}, {"tema": "strategia", "titolo": "Parti dalla diagnosi", "testo": "Molti piani falliscono perché saltano il primo passo: capire bene il problema. Una diagnosi chiara semplifica tutte le decisioni successive."}], "idLibreria": 85},
-  {"categoria": "Decisioni e strategia", "libro": "Superforecasting", "autore": "Philip E. Tetlock, Dan Gardner", "schede": [{"tema": "decisioni", "titolo": "Alcuni prevedono meglio", "testo": "In un grande torneo di previsioni, alcune persone comuni hanno battuto in modo costante esperti e analisti. Non erano geni: avevano un metodo e un atteggiamento."}, {"tema": "decisioni", "titolo": "Volpi e ricci", "testo": "Il riccio ha una grande idea e la applica a tutto; la volpe sa molte cose piccole e cambia approccio. Nelle previsioni le volpi fanno meglio."}, {"tema": "decisioni", "titolo": "Parti dalla media", "testo": "Prima di guardare il caso specifico, chiediti quanto spesso succede in generale. \"Quante nuove attività superano i primi tre anni?\" è un punto di partenza migliore della tua impressione."}, {"tema": "decisioni", "titolo": "Scomponi il problema", "testo": "Una domanda impossibile diventa gestibile se la dividi in pezzi più piccoli che puoi stimare. Gli errori dei singoli pezzi tendono a compensarsi."}, {"tema": "decisioni", "titolo": "Aggiorna spesso, a piccoli passi", "testo": "I migliori previsori cambiano idea spesso, ma di poco, quando arrivano nuove informazioni. Non restano fermi e non saltano da un estremo all'altro."}, {"tema": "decisioni", "titolo": "Misura le tue previsioni", "testo": "Annotare le previsioni con una percentuale e controllare dopo come sono andate è l'unico modo per capire se sei bravo. Senza misura, ci ricordiamo solo dei colpi giusti."}], "idLibreria": 86},
-  {"categoria": "Decisioni e strategia", "libro": "L'arte di pensare chiaramente", "autore": "Rolf Dobelli", "schede": [{"tema": "pensiero critico", "titolo": "I sopravvissuti", "testo": "Vediamo le storie di chi ce l'ha fatta e non quelle dei tanti che hanno fallito facendo le stesse cose. Questo ci fa sopravvalutare le probabilità di successo."}, {"tema": "decisioni", "titolo": "I costi già spesi", "testo": "Continuiamo un progetto sbagliato perché ci abbiamo già messo soldi e tempo. Ma ciò che hai speso non torna: conta solo se da qui in poi conviene continuare."}, {"tema": "pensiero critico", "titolo": "Cerchiamo conferme", "testo": "Tendiamo a notare le informazioni che confermano ciò che pensiamo già e a ignorare le altre. Cerca attivamente le prove contrarie alla tua idea."}, {"tema": "pensiero critico", "titolo": "Il ritorno alla media", "testo": "Dopo un periodo eccezionale, buono o cattivo, le cose tendono a tornare normali da sole. Attenzione ad attribuire quel ritorno a ciò che hai fatto nel frattempo."}, {"tema": "pensiero critico", "titolo": "Ciò che viene in mente non è ciò che è frequente", "testo": "Giudichiamo probabili le cose che ricordiamo facilmente, come un incidente aereo visto in TV. La facilità di ricordo non dice quanto spesso una cosa accade."}, {"tema": "decisioni", "titolo": "Evitare gli errori è già molto", "testo": "Dobelli suggerisce che spesso si vive meglio evitando le trappole più comuni che cercando la mossa geniale. Togliere gli errori è più affidabile che aggiungere brillantezza."}], "idLibreria": 87},
-  {"categoria": "Decisioni e strategia", "libro": "Pensare per sistemi", "autore": "Donella H. Meadows", "schede": [{"tema": "sistemi", "titolo": "Stock e flussi", "testo": "Un sistema si capisce guardando ciò che si accumula (stock) e ciò che entra ed esce (flussi). Un conto in banca è uno stock; stipendio e spese sono i flussi."}, {"tema": "sistemi", "titolo": "Circoli che rinforzano", "testo": "Alcuni circoli spingono sempre nella stessa direzione: più risparmi, più interessi, più risparmi. Possono portare a crescite enormi o a crolli, a seconda del verso."}, {"tema": "sistemi", "titolo": "Circoli che bilanciano", "testo": "Altri circoli riportano il sistema verso un equilibrio, come il termostato che accende e spegne il riscaldamento. Spiegano perché molte cose resistono al cambiamento."}, {"tema": "sistemi", "titolo": "I ritardi ingannano", "testo": "Quando l'effetto arriva molto dopo la causa, tendiamo a esagerare le correzioni. Come sotto una doccia che risponde lenta: giri troppo e passi dal freddo al bollente."}, {"tema": "sistemi", "titolo": "I punti di leva", "testo": "Alcuni punti di un sistema cambiano molto con poco sforzo. I più potenti non sono i numeri ma le regole, gli obiettivi e il modo di pensare di chi partecipa."}, {"tema": "sistemi", "titolo": "Le trappole tipiche", "testo": "Risorse comuni sfruttate finché finiscono, escalation in cui ognuno risponde alzando la posta, regole aggirate: sono schemi che si ripetono. Riconoscerli è il primo passo per uscirne."}], "idLibreria": 88},
-  {"categoria": "Decisioni e strategia", "libro": "Decisive", "autore": "Chip Heath, Dan Heath", "schede": [{"tema": "decisioni", "titolo": "Quattro nemici delle decisioni", "testo": "Decidiamo male per quattro motivi: vediamo poche opzioni, cerchiamo conferme, ci facciamo guidare dall'emozione del momento e siamo troppo sicuri del futuro. Il metodo dei fratelli Heath ha un rimedio per ognuno."}, {"tema": "decisioni", "titolo": "Allarga le opzioni", "testo": "\"Lo faccio o no?\" è una scelta troppo stretta. Chiediti: cosa farei se questa opzione non esistesse? Spesso appaiono alternative migliori."}, {"tema": "decisioni", "titolo": "Metti alla prova le idee", "testo": "Cerca chi la pensa diversamente e chiedi cosa dovrebbe succedere perché la tua idea sia sbagliata. Meglio ancora: fai un piccolo esperimento prima di impegnarti del tutto."}, {"tema": "decisioni", "titolo": "Prendi le distanze", "testo": "Chiediti cosa consiglieresti a un amico nella tua situazione. Il consiglio che daresti a lui è spesso più lucido di quello che dai a te stesso."}, {"tema": "decisioni", "titolo": "Preparati a sbagliare", "testo": "Immagina che la decisione sia andata male tra un anno: perché? Poi stabilisci in anticipo un segnale che ti farà fermare e riconsiderare."}, {"tema": "decisioni", "titolo": "Piccoli passi di prova", "testo": "Invece di buttarti, prova in piccolo: un mese di prova, un progetto pilota, una giornata nel nuovo ruolo. Ti dà informazioni vere a basso costo."}], "idLibreria": 89},
-  {"categoria": "Decisioni e strategia", "libro": "Il mondo infestato dai demoni", "autore": "Carl Sagan", "schede": [{"tema": "pensiero critico", "titolo": "La scienza è un metodo", "testo": "Per Sagan la scienza non è un insieme di nozioni, ma un modo di pensare: fare ipotesi, controllarle con i fatti e cambiare idea quando i fatti lo chiedono."}, {"tema": "pensiero critico", "titolo": "Il kit dello scettico", "testo": "Davanti a un'affermazione, chiedi conferme indipendenti, ascolta chi la pensa diversamente e non fidarti solo dell'autorità di chi parla. Gli esperti si sbagliano anche loro."}, {"tema": "pensiero critico", "titolo": "Considera più ipotesi", "testo": "Prima di accettare una spiegazione, pensa a tutte le altre possibili e chiediti come potresti escluderle. Quella che resta è più affidabile."}, {"tema": "pensiero critico", "titolo": "Quantifica", "testo": "Quando è possibile, misura. I numeri permettono di distinguere tra spiegazioni diverse molto meglio delle impressioni."}, {"tema": "pensiero critico", "titolo": "La spiegazione più semplice", "testo": "Tra due spiegazioni che spiegano ugualmente i fatti, scegli la più semplice. Le affermazioni straordinarie richiedono prove straordinarie."}, {"tema": "pensiero critico", "titolo": "Deve poter essere smentita", "testo": "Un'idea che non può essere messa alla prova in nessun modo non vale molto. Chiediti: quale fatto mi farebbe cambiare idea? Se non esiste, c'è un problema."}], "idLibreria": 90}
+  {
+    "categoria": "Decisioni e strategia",
+    "libro": "L'arte della guerra",
+    "autore": "Sun Tzu",
+    "schede": [
+      {
+        "tema": "strategia",
+        "titolo": "Vincere senza combattere",
+        "testo": "La vittoria migliore è quella ottenuta senza scontro: con la preparazione, la posizione e l'intelligenza. Combattere è l'ultima risorsa, non la prima.",
+        "storia": "Quando una città fortificata resisteva a lungo, un generale antico perdeva mesi, viveri e metà dell'esercito anche in caso di conquista. Sun Tzu notava che espugnare le mura con la forza lasciava tra le mani solo macerie e casse vuote. Chi invece tagliava in anticipo le vie di rifornimento o negoziava da una posizione solida otteneva la resa con le forze intatte.",
+        "pratica": "Prima di iniziare una discussione accesa, chiediti come risolverla in anticipo con una proposta chiara."
+      },
+      {
+        "tema": "strategia",
+        "titolo": "Conosci te stesso e l'altro",
+        "testo": "Se conosci te stesso e l'avversario, non temere cento battaglie. Se conosci solo te stesso, a volte vincerai e a volte perderai. Se non conosci nessuno dei due, perderai.",
+        "storia": "Prima di un colloquio per cambiare lavoro, Giulia ripassa solo il proprio curriculum e si presenta convinta di fare colpo. Al tavolo scopre che l'azienda sta tagliando i costi e cerca qualcuno capace di semplificare i processi, non solo di vendere di più. La sua preparazione a metà la spiazza subito, perché ha ignorato cosa serviva davvero dall'altra parte.",
+        "pratica": "Prima di una trattativa importante, scrivi tre punti di forza tuoi e due priorità dell'interlocutore."
+      },
+      {
+        "tema": "strategia",
+        "titolo": "La vittoria si prepara prima",
+        "testo": "Chi vince ha già creato le condizioni per vincere prima dello scontro. Chi entra nella battaglia sperando di vincere strada facendo, di solito perde.",
+        "storia": "Nella corsa verso il Polo Sud, Roald Amundsen non si affidò al coraggio del momento: passò mesi a testare cani da slitta, vestiti caldi e depositi di cibo lungo il percorso. Robert Falcon Scott partì con attrezzature meno rodate e piani improvvisati strada facendo. La differenza decisiva non nacque tra i ghiacci, ma negli anni di preparazione silenziosa.",
+        "pratica": "Prima di lanciarti in un progetto difficile, prepara in anticipo due risorse di riserva essenziali."
+      },
+      {
+        "tema": "strategia",
+        "titolo": "Colpisci i punti deboli",
+        "testo": "Come l'acqua evita le alture e scorre verso il basso, la strategia evita i punti forti e si concentra sui punti deboli.",
+        "storia": "Una piccola panetteria di quartiere non può battere un grande supermercato sui prezzi del pane industriale. Se prova a fare la guerra agli sconti, chiude in pochi mesi. Concentrandosi invece sul pane caldo a lievitazione lenta e sui consigli personali al banco, conquista clienti fedeli esattamente dove la grande distribuzione è rigida e lenta.",
+        "pratica": "Quando affronti un concorrente più grande, concentra le tue energie sul servizio che lui trascura."
+      },
+      {
+        "tema": "strategia",
+        "titolo": "Scegli il terreno",
+        "testo": "Chi sceglie dove e quando affrontare una situazione ha un vantaggio enorme. Non accettare lo scontro alle condizioni dell'altro, se puoi stabilire le tue.",
+        "storia": "Un cliente ti ferma in corridoio tra due riunioni e ti chiede uno sconto secco sul preventivo, sperando in una risposta frettolosa. Se accetti di discutere lì, in piedi e senza numeri davanti, giochi nel suo campo. Rimandare con calma a una call fissata il giorno dopo ti restituisce tempo, appunti e margine di scelta.",
+        "pratica": "Quando ti mettono fretta su un tema delicato, sposta la conversazione in un momento preparato."
+      },
+      {
+        "tema": "strategia",
+        "titolo": "La rapidità",
+        "testo": "Le campagne lunghe consumano risorse ed energie. Una volta deciso, agire in modo rapido e deciso è spesso la scelta migliore.",
+        "storia": "Un team di sviluppo discute per mesi la tonalità perfetta del pulsante principale e rimanda il lancio settimana dopo settimana. Intanto il budget si assottiglia, l'entusiasmo si spegne e un concorrente meno rifinito pubblica la sua app e prende i primi utenti. Decidere in tempi brevi e correggere dopo costa molto meno di una perfezione infinita.",
+        "pratica": "Quando una scelta è reversibile e hai già i dati chiave, fissa una scadenza stretta e agisci."
+      }
+    ],
+    "idLibreria": 81
+  },
+  {
+    "categoria": "Decisioni e strategia",
+    "libro": "Thinking in Bets",
+    "autore": "Annie Duke",
+    "schede": [
+      {
+        "tema": "decisioni",
+        "titolo": "Non giudicare dal risultato",
+        "testo": "Una buona decisione può finire male per sfortuna, una cattiva finire bene per fortuna. Giudicare le scelte solo dal risultato porta a imparare le lezioni sbagliate.",
+        "storia": "Durante il finale del Super Bowl tra Seattle Seahawks e New England Patriots, l'allenatore Pete Carroll scelse un lancio a pochi passi dalla meta anziché una corsa. La palla venne intercettata e tutti lo massacrarono come la peggior chiamata della storia. Eppure, per la situazione del cronometro e i tentativi rimasti, era una scelta ragionevole finita semplicemente male.",
+        "pratica": "Rivedi una scelta recente chiedendoti se la rifaresti con le stesse informazioni che avevi allora."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Ogni decisione è una scommessa",
+        "testo": "Decidere vuol dire scommettere su un futuro incerto con informazioni incomplete. Pensarla così aiuta ad accettare l'incertezza invece di fingere di non vederla.",
+        "storia": "Annie Duke veniva dai tavoli da poker professionisti, un gioco ben diverso dagli scacchi. Sugli scacchi tutti i pezzi sono visibili sul tavolo e vince chi calcola meglio; nel poker le carte avversarie restano coperte e un imprevisto può rovesciare la mano migliore. La vita quotidiana somiglia molto di più al poker che alla scacchiera.",
+        "pratica": "Davanti a un bivio importante, elenca almeno due possibili imprevisti oltre allo scenario che speri."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Quanto ne sei sicuro?",
+        "testo": "Invece di \"è così\", prova a dire \"ne sono sicuro al 70%\". Esprimere la fiducia in percentuale ti rende più aperto a cambiare idea e più onesto con te stesso.",
+        "storia": "In riunione Marco dichiara sicuro: \"Il sito nuovo sarà online venerdì senza problemi\". Quando il fornitore ritarda, si sente in colpa e difende la propria stima invece di avvisare in tempo. Se avesse detto \"sono sicuro al settanta per cento che ce la facciamo\", avrebbe lasciato spazio alle incognite e ascoltato meglio i segnali d'allarme.",
+        "pratica": "La prossima volta che fai una previsione, affianca alla frase una percentuale realistica di fiducia."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Fortuna o abilità?",
+        "testo": "Tendiamo ad attribuire i successi alla nostra abilità e gli insuccessi alla sfortuna. Chiederti onestamente quanta parte è dovuta all'una e all'altra migliora le decisioni successive.",
+        "storia": "Quando un venditore chiude un grosso contratto perché il concorrente ha avuto un ritardo improvviso, brinda alla propria bravura senza ricordare quel dettaglio fortunato. Il mese dopo, se un cliente rinvia la firma per tagli al budget, dà tutta la colpa al mercato sfortunato. Così il cervello protegge l'ego, ma impedisce di capire davvero cosa migliorare.",
+        "pratica": "Dopo ogni successo o passo falso, annota un fattore che dipendeva da te e uno dal caso."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Un gruppo che cerca la verità",
+        "testo": "Circondati di persone che ti dicono la verità sulle tue decisioni e che premiano l'onestà più del sentirsi dare ragione. Da soli vediamo i nostri errori molto male.",
+        "storia": "Nel circuito del poker, Annie Duke si circondava di colleghi con un patto chiaro: vietato consolarsi con un facile \"è solo sfortuna\". Se raccontavi una mano persa, gli altri ti chiedevano esattamente quale scelta avevi fatto e cosa non avevi visto. Avere qualcuno disposto a correggerti con rispetto vale più di dieci amici pronti a darti ragione.",
+        "pratica": "Chiedi a un collega di fiducia di indicarti il punto più debole della tua prossima decisione."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Viaggia nel tempo",
+        "testo": "Prima di decidere, chiediti come ti sentirai tra 10 minuti, 10 mesi e 10 anni. La prospettiva lunga ridimensiona le emozioni del momento.",
+        "storia": "Dopo un'email acida ricevuta alle sette di sera, ti prude la voglia di rispondere subito con una frase tagliente che ti darebbe sollievo immediato. Prima di premere invio ti fermi un istante: tra dieci minuti sarai soddisfatto, tra dieci mesi forse imbarazzato, tra dieci anni non ricorderai nemmeno il messaggio. La prospettiva lunga raffredda la rabbia.",
+        "pratica": "Prima di rispondere a una provocazione, chiediti come valuterai quella reazione tra dieci mesi."
+      }
+    ],
+    "idLibreria": 82
+  },
+  {
+    "categoria": "Decisioni e strategia",
+    "libro": "Factfulness",
+    "autore": "Hans Rosling, Ola Rosling, Anna Rosling Rönnlund",
+    "schede": [
+      {
+        "tema": "pensiero critico",
+        "titolo": "Il mondo va meglio di quanto pensiamo",
+        "testo": "Nei test di Rosling la maggior parte delle persone, anche istruite, sbaglia le domande sullo stato del mondo in modo più pessimista della realtà. Per esempio, la quota di persone in povertà estrema si è ridotta molto negli ultimi decenni.",
+        "storia": "Durante le sue conferenze, Hans Rosling proponeva domande elementari su vaccinazioni, istruzione femminile e povertà a professori, giornalisti e manager. Quasi sempre il pubblico otteneva risultati peggiori di quelli di uno scimpanzé che sceglieva risposte a caso. Non mancava l'intelligenza: mancava una mappa aggiornata di quanto il mondo fosse cambiato negli ultimi decenni.",
+        "pratica": "Prima di trarre conclusioni su un grande tema globale, controlla un dato aggiornato degli ultimi dieci anni."
+      },
+      {
+        "tema": "pensiero critico",
+        "titolo": "L'istinto del divario",
+        "testo": "Tendiamo a dividere il mondo in due gruppi, ricchi e poveri, noi e loro. In realtà la maggior parte delle persone sta nel mezzo. Guarda la distribuzione, non solo gli estremi.",
+        "storia": "Con il progetto fotografico Dollar Street, la famiglia Rosling ha fotografato case, cucine e scarpe di famiglie con redditi diversi in tutto il mondo. Mettendo le immagini in fila si scopre che i due estremi, ricchissimi e poverissimi, sono una minoranza. Nel mezzo vive la maggior parte dell'umanità, con abitudini e oggetti quotidiani molto più simili tra loro di quanto crediamo.",
+        "pratica": "Quando senti parlare di due campi opposti, chiediti come sta davvero la maggioranza nel mezzo."
+      },
+      {
+        "tema": "pensiero critico",
+        "titolo": "L'istinto negativo",
+        "testo": "Le cattive notizie fanno più rumore dei lenti miglioramenti. Una cosa può essere ancora grave e migliorare allo stesso tempo: le due cose non si escludono.",
+        "storia": "I giornali aprono volentieri con l'incendio di oggi o il crollo di un ponte, perché il pericolo improvviso attira subito lo sguardo. Difficilmente troverai in prima pagina un titolo che annuncia quanti bambini in più hanno iniziato la scuola quest'anno. I progressi avanzano piano e in silenzio, ma accadono anche mentre le notizie gridano all'emergenza.",
+        "pratica": "Quando una notizia negativa ti abbatte, cerca nello stesso argomento un trend che sta migliorando."
+      },
+      {
+        "tema": "pensiero critico",
+        "titolo": "Le linee non sono sempre dritte",
+        "testo": "Molte tendenze non continuano all'infinito nella stessa direzione: rallentano, si fermano o curvano. Prima di proiettare una linea nel futuro, chiediti che forma ha davvero.",
+        "storia": "Un neonato raddoppia velocemente la propria altezza nei primi anni di vita, eppure nessun genitore traccia una riga dritta su un foglio prevedendo un adulto alto quattro metri. Tutti sappiamo che la crescita prima accelera e poi rallenta fino a fermarsi. Quando però guardiamo grafici economici o demografici, spesso proiettiamo il trend recente all'infinito.",
+        "pratica": "Davanti a una crescita rapida, chiediti quale limite naturale potrebbe farla rallentare o curvare."
+      },
+      {
+        "tema": "pensiero critico",
+        "titolo": "Metti i numeri in proporzione",
+        "testo": "Un numero da solo inganna. Confrontalo con qualcos'altro, dividilo per la popolazione, guardalo nel tempo. \"Mille casi\" su quanti?",
+        "storia": "Leggere che in un anno sono stati registrati diecimila casi di un problema fa paura a colpo d'occhio. Ma quella cifra cambia completamente significato se scopri che riguarda una nazione di pochi milioni di abitanti oppure un continente intero, o se l'anno prima i casi erano il doppio. Un numero lasciato da solo fa impressione, non chiarezza.",
+        "pratica": "Ogni volta che leggi una cifra allarmante, dividila per il totale o confrontala con gli anni passati."
+      },
+      {
+        "tema": "pensiero critico",
+        "titolo": "L'urgenza fa decidere male",
+        "testo": "\"Bisogna agire subito\" spinge a decisioni affrettate. Davanti alla pressione, chiedi i dati e prenditi un momento: quasi nulla è così urgente da non poter pensare.",
+        "storia": "Un venditore chiude la telefonata con un tono teso: \"Questa tariffa scade stasera, o decidi adesso o la perdi\". La pressione accelera il battito e spegne la curiosità critica, proprio come accade davanti a certi allarmi gridati in riunione. Anche Rosling ammetteva che l'ansia dell'urgenza spinge spesso ad azioni impulsive invece che a scelte lucide.",
+        "pratica": "Quando ti dicono di decidere subito, chiedi una notte di tempo e verifica cosa succede davvero se aspetti."
+      }
+    ],
+    "idLibreria": 83
+  },
+  {
+    "categoria": "Decisioni e strategia",
+    "libro": "Il cigno nero",
+    "autore": "Nassim Nicholas Taleb",
+    "schede": [
+      {
+        "tema": "rischio",
+        "titolo": "Cos'è un cigno nero",
+        "testo": "Un evento raro, con un impatto enorme, che dopo spieghiamo come se fosse prevedibile. Taleb sostiene che questi eventi pesano sulla storia più di tutti quelli normali messi insieme.",
+        "storia": "Per secoli in Europa nessuno dubitava che i cigni fossero soltanto bianchi: ogni singolo uccello osservato lo confermava. Poi gli esploratori olandesi arrivarono in Australia e videro cigni neri nuotare nei fiumi. Bastò un'unica osservazione inattesa per spazzare via una certezza costruita su generazioni di esperienza, mostrando quanto siano fragili le nostre regole assolute.",
+        "pratica": "Individua una certezza che dai per scontata nel lavoro e immagina cosa succederebbe se crollasse."
+      },
+      {
+        "tema": "rischio",
+        "titolo": "Il tacchino",
+        "testo": "Un tacchino viene nutrito ogni giorno per mille giorni e diventa sempre più sicuro che l'allevatore gli voglia bene. Il giorno prima del Ringraziamento la sua fiducia è massima. Il passato non garantisce il futuro.",
+        "storia": "Riprendendo un'immagine di Bertrand Russell, Taleb racconta di un tacchino nutrito con puntualità svizzera ogni mattina. Passano mesi e poi un intero anno: per il tacchino ogni nuovo giorno conferma l'amore incrollabile dell'allevatore, e alla vigilia del Ringraziamento la sua sicurezza è al massimo. Proprio il giorno dopo scopre che l'esperienza passata non legge il futuro.",
+        "pratica": "Quando un'attività va liscia da molto tempo, chiediti quale rischio silenzioso potrebbe spezzarla."
+      },
+      {
+        "tema": "rischio",
+        "titolo": "Due mondi",
+        "testo": "In alcuni campi nessun caso singolo cambia la media, come l'altezza delle persone. In altri un solo caso può dominare tutto, come la ricchezza o le vendite dei libri. Nel secondo tipo le previsioni sono molto più fragili.",
+        "storia": "Prendi cento persone a caso e aggiungi al gruppo l'essere umano più pesante del pianeta: il peso medio della stanza cambia appena. Ora ripeti l'esperimento con il patrimonio personale e fai entrare nella stanza un miliardario: quasi tutta la ricchezza del gruppo finisce concentrata in una sola sedia. Nel primo mondo regna la media; nel secondo comanda l'eccezione.",
+        "pratica": "Prima di affidarti a una media, controlla se un singolo caso estremo può ribaltare l'intero risultato."
+      },
+      {
+        "tema": "pensiero critico",
+        "titolo": "La trappola delle storie",
+        "testo": "Ci piace spiegare i fatti con storie semplici di causa ed effetto. Ma le storie ci danno l'illusione di capire anche ciò che è avvenuto per caso.",
+        "storia": "Dopo una giornata storta in borsa, nessuno ammette volentieri di non sapere perché i prezzi siano scesi. La sera stessa in televisione spuntano spiegazioni impeccabili che cuciono una singola dichiarazione politica o un dato di passaggio in un racconto filato. Quel copione ci rassicura, ma è stato inventato a posteriori per dare un senso al rumore.",
+        "pratica": "Dopo un evento inatteso, scrivi una seconda spiegazione possibile alternativa a quella più raccontata."
+      },
+      {
+        "tema": "pensiero critico",
+        "titolo": "Le prove che non vediamo",
+        "testo": "Vediamo i vincitori e non i molti che hanno fatto le stesse cose e hanno perso. Guardare solo chi ce l'ha fatta porta conclusioni sbagliate.",
+        "storia": "Taleb richiama un antico aneddoto di Cicerone sul filosofo Diagora di Melo. Davanti ai quadri votivi appesi nel tempio da marinai salvatisi dal naufragio pregando gli dèi, qualcuno gli chiese se ora credesse nel potere delle preghiere. Diagora rispose subito con calma: \"Ma dove sono i ritratti di chi ha pregato ed è annegato?\"",
+        "pratica": "Quando studi una storia di successo, cerca almeno una persona che ha fatto lo stesso senza riuscirci."
+      },
+      {
+        "tema": "rischio",
+        "titolo": "Preparati invece di prevedere",
+        "testo": "Visto che i cigni neri non si prevedono, conviene essere robusti a quelli negativi e aperti a quelli positivi: limitare le perdite possibili e tenersi esposti a occasioni inaspettate.",
+        "storia": "Un progettista freelance non può sapere quale cliente taglierà il budget l'anno prossimo, né quale incontro fortuito porterà il contratto più grosso. Invece di indovinare il futuro, tiene bassi i costi fissi, mette da parte una riserva liquida e pubblica con costanza piccoli prototipi. Resta al riparo dalle cadute brusche e aperto ai colpi di fortuna.",
+        "pratica": "Metti al sicuro il tuo margine di errore oggi invece di scommettere tutto su una previsione precisa."
+      }
+    ],
+    "idLibreria": 84
+  },
+  {
+    "categoria": "Decisioni e strategia",
+    "libro": "Good Strategy Bad Strategy",
+    "autore": "Richard Rumelt",
+    "schede": [
+      {
+        "tema": "strategia",
+        "titolo": "Il nucleo di una strategia",
+        "testo": "Una buona strategia ha tre parti: una diagnosi di cosa sta succedendo, una linea guida per affrontarlo e azioni coerenti tra loro. Se ne manca una, non è una strategia.",
+        "storia": "Un bar vicino alla stazione perde clienti perché la fila del mattino fa perdere il treno ai pendolari. Il titolare potrebbe limitarsi a dire: \"Vogliamo diventare la caffetteria numero uno\". Invece identifica il collo di bottiglia (tempi lenti al banco), sceglie una linea guida (servizio espresso senza fronzoli) e adegua cassa, menù e turni in modo coerente.",
+        "pratica": "Riassumi un tuo piano in tre righe: ostacolo reale, direzione scelta e prime due azioni coerenti."
+      },
+      {
+        "tema": "strategia",
+        "titolo": "Un obiettivo non è una strategia",
+        "testo": "\"Crescere del 20%\" è un desiderio, non un piano. La strategia spiega come, affrontando l'ostacolo principale.",
+        "storia": "In molte aziende si esce dal ritiro annuale con una presentazione fiammante che proclama: \"Raddoppiare il fatturato in due anni\". Tutti applaudono l'ambizione, poi il lunedì successivo tornano esattamente alle solite email e agli stessi blocchi. Un traguardo numerico accende la voglia, ma senza spiegare come superare l'ostacolo resta soltanto un desiderio.",
+        "pratica": "Accanto a ogni obiettivo che scrivi, aggiungi subito la mossa concreta per rimuovere l'ostacolo principale."
+      },
+      {
+        "tema": "strategia",
+        "titolo": "Attenti alle parole vuote",
+        "testo": "Frasi altisonanti piene di parole come \"eccellenza\" e \"sinergia\" spesso nascondono l'assenza di scelte. Una strategia vera si capisce in parole semplici.",
+        "storia": "Durante la presentazione del nuovo piano trimestrale, la slide recita: \"Sfrutteremo sinergie dinamiche per guidare l'eccellenza incentrata sul valore\". Finita la riunione, nessuno in sala saprebbe dire cosa fare alle nove del giorno dopo. Quando le parole suonano grandi ma vuote, spesso coprono la paura di scegliere una direzione precisa.",
+        "pratica": "Riscrivi il tuo prossimo piano usando parole semplici che capirebbe anche chi non è del settore."
+      },
+      {
+        "tema": "strategia",
+        "titolo": "Scegliere vuol dire rinunciare",
+        "testo": "La cattiva strategia cerca di accontentare tutti e fare tutto. La buona concentra le risorse su poche cose e accetta di trascurarne altre.",
+        "storia": "Un ristorante in difficoltà cerca di salvarsi aggiungendo pagine su pagine al menù: pizza, sushi, piatti vegani, hamburger e dolci espressi. La cucina si intasa, le scorte marciscono e nessuno ricorda quel locale per una specialità vera. Al contrario, la trattoria che riduce la carta a pochi piatti fatti bene riempie i tavoli ogni sera.",
+        "pratica": "Scegli una sola attività secondaria da mettere in pausa questa settimana per proteggere ciò che conta."
+      },
+      {
+        "tema": "strategia",
+        "titolo": "Trova la leva",
+        "testo": "Una buona strategia individua il punto in cui uno sforzo concentrato produce l'effetto più grande. È lì che vanno messe le energie.",
+        "storia": "Nel racconto di Davide e Golia che Richard Rumelt cita nel libro, Davide non si presenta con un'armatura pesante per battersi corpo a corpo contro un gigante più forte. Cambia il punto di scontro e usa la fionda a distanza, concentrando tutta la spinta nell'unico punto vulnerabile. Una forza modesta vince quando colpisce la leva giusta.",
+        "pratica": "Identifica il singolo collo di bottiglia dove un'ora di lavoro mirato sblocca anche tutto il resto."
+      },
+      {
+        "tema": "strategia",
+        "titolo": "Parti dalla diagnosi",
+        "testo": "Molti piani falliscono perché saltano il primo passo: capire bene il problema. Una diagnosi chiara semplifica tutte le decisioni successive.",
+        "storia": "Davanti a un paziente con la febbre alta, nessun medico serio prescrive subito tre farmaci a caso sperando che uno funzioni. Prima ascolta, fa domande e cerca la causa precisa del sintomo. In azienda o nello studio accade lo stesso: se cambi gli strumenti quando il problema sta nelle priorità, lavori il doppio senza risolvere nulla.",
+        "pratica": "Prima di cercare nuove soluzioni, dedica dieci minuti a descrivere con precisione quale sia il vero problema."
+      }
+    ],
+    "idLibreria": 85
+  },
+  {
+    "categoria": "Decisioni e strategia",
+    "libro": "Superforecasting",
+    "autore": "Philip E. Tetlock, Dan Gardner",
+    "schede": [
+      {
+        "tema": "decisioni",
+        "titolo": "Alcuni prevedono meglio",
+        "testo": "In un grande torneo di previsioni, alcune persone comuni hanno battuto in modo costante esperti e analisti. Non erano geni: avevano un metodo e un atteggiamento.",
+        "storia": "Nel grande progetto di ricerca Good Judgment Project guidato da Philip Tetlock, migliaia di volontari comuni — ingegneri, insegnanti, pensionati — hanno sfidato analisti professionisti su eventi politici ed economici internazionali. I migliori dilettanti hanno battuto in modo costante persino gli esperti con accesso a rapporti riservati. Non avevano segreti magici, ma umiltà e disciplina di metodo.",
+        "pratica": "Davanti a una previsione difficile, diffida del titolo altisonante di chi parla e verifica il metodo."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Volpi e ricci",
+        "testo": "Il riccio ha una grande idea e la applica a tutto; la volpe sa molte cose piccole e cambia approccio. Nelle previsioni le volpi fanno meglio.",
+        "storia": "Tetlock riprende un antico verso greco reso celebre dal filosofo Isaiah Berlin: la volpe sa molte cose, mentre il riccio ne sa una sola, ma grande. Nei dibattiti pubblici i ricci piacciono perché spiegano ogni crisi con un'unica teoria sicura. Eppure, quando si contano i fatti mesi dopo, sono le volpi curiose e duttili ad azzeccare la realtà molto più spesso.",
+        "pratica": "Quando formuli un'opinione netta, consulta una fonte con un punto di vista molto diverso dal tuo."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Parti dalla media",
+        "testo": "Prima di guardare il caso specifico, chiediti quanto spesso succede in generale. \"Quante nuove attività superano i primi tre anni?\" è un punto di partenza migliore della tua impressione.",
+        "storia": "Una coppia che sta per ristrutturare casa guarda il preventivo iniziale e si convince di finire in due mesi esatti senza sforare di un euro. Bastano cinque telefonate a chi ci è già passato per scoprire che i ritardi e gli imprevisti sono quasi la regola. Partire dalla storia dei casi simili ridimensiona subito gli entusiasmi irrealistici.",
+        "pratica": "Prima di stimare tempi o costi di un progetto, controlla quanto hanno impiegato casi simili in passato."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Scomponi il problema",
+        "testo": "Una domanda impossibile diventa gestibile se la dividi in pezzi più piccoli che puoi stimare. Gli errori dei singoli pezzi tendono a compensarsi.",
+        "storia": "Il fisico Enrico Fermi amava chiedere agli studenti quanti accordatori di pianoforti lavorassero a Chicago, senza permettere ricerche. Sembrava impossibile, ma dividendo la domanda in pezzi stimabili — abitanti, case con un pianoforte, accordature annue, ore di lavoro — si arrivava sorprendentemente vicino al valore reale. Spezzare un enigma grande abbatte la confusione.",
+        "pratica": "Quando una stima ti sembra impossibile, dividila in tre o quattro numeri piccoli più facili da intuire."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Aggiorna spesso, a piccoli passi",
+        "testo": "I migliori previsori cambiano idea spesso, ma di poco, quando arrivano nuove informazioni. Non restano fermi e non saltano da un estremo all'altro.",
+        "storia": "Quando un fornitore chiave annuncia un ritardo di qualche giorno, due responsabili reagiscono all'opposto: il primo ignora la notizia sperando che passi, il secondo va nel panico e blocca l'intera campagna. Un bravo previsore fa una mossa modesta ma immediata: abbassa leggermente la probabilità di consegna puntuale e resta attento al prossimo indizio.",
+        "pratica": "Quando arriva un nuovo indizio affidabile, ritocca la tua stima di poco invece di ignorarlo o stravolgere tutto."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Misura le tue previsioni",
+        "testo": "Annotare le previsioni con una percentuale e controllare dopo come sono andate è l'unico modo per capire se sei bravo. Senza misura, ci ricordiamo solo dei colpi giusti.",
+        "storia": "Un appassionato di sport o di finanza ripete fiero \"l'avevo detto!\" dopo una grande sorpresa indovinata al bar. La memoria è generosa e cancella senza rumore le dieci chiamate completamente sbagliate dei mesi precedenti. Scrivere su un taccuino previsione e percentuale elimina questa illusione e mostra nero su bianco dove sbagli davvero.",
+        "pratica": "Annota su una nota tre previsioni lavorative di questo mese con una data precisa per verificarle."
+      }
+    ],
+    "idLibreria": 86
+  },
+  {
+    "categoria": "Decisioni e strategia",
+    "libro": "L'arte di pensare chiaramente",
+    "autore": "Rolf Dobelli",
+    "schede": [
+      {
+        "tema": "pensiero critico",
+        "titolo": "I sopravvissuti",
+        "testo": "Vediamo le storie di chi ce l'ha fatta e non quelle dei tanti che hanno fallito facendo le stesse cose. Questo ci fa sopravvalutare le probabilità di successo.",
+        "storia": "Durante la Seconda guerra mondiale, i tecnici militari volevano rinforzare le ali degli aerei rientrati dalla battaglia perché erano crivellate di fori. Lo statistico Abraham Wald li fermò: quegli aerei erano riusciti a tornare proprio perché quei punti non erano fatali. Bisognava blindare le zone senza nemmeno un buco, cioè quelle colpite sugli aerei mai rientrati alla base.",
+        "pratica": "Quando leggi i segreti di chi ha sfondato, chiediti quanti li hanno seguiti restando comunque invisibili."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "I costi già spesi",
+        "testo": "Continuiamo un progetto sbagliato perché ci abbiamo già messo soldi e tempo. Ma ciò che hai speso non torna: conta solo se da qui in poi conviene continuare.",
+        "storia": "Compri un biglietto del cinema piuttosto caro, ti siedi comodo e dopo venti minuti capisci che il film è terribile. Invece di alzarti, resti in sala a sbadigliare fino ai titoli di coda \"per non buttare via quei soldi\". Ma il biglietto è già perso per sempre: restando finisci per perdere anche due ore preziose della tua serata.",
+        "pratica": "Quando un'iniziativa ti drena energie, decidi come se partissi da zero oggi senza guardare quanto hai già speso."
+      },
+      {
+        "tema": "pensiero critico",
+        "titolo": "Cerchiamo conferme",
+        "testo": "Tendiamo a notare le informazioni che confermano ciò che pensiamo già e a ignorare le altre. Cerca attivamente le prove contrarie alla tua idea.",
+        "storia": "Sara vuole aprire un nuovo corso online ed è convinta che avrà successo. Mostra la bozza solo a due amici entusiasti e cerca articoli che lodano la formazione digitale, mentre scarta il commento di un potenziale cliente che trova il prezzo troppo alto. Il cervello raccoglie prove per difendere il proprio entusiasmo invece che per testarlo.",
+        "pratica": "Scrivi un motivo concreto per cui la tua idea preferita potrebbe fallire e verificalo sul campo."
+      },
+      {
+        "tema": "pensiero critico",
+        "titolo": "Il ritorno alla media",
+        "testo": "Dopo un periodo eccezionale, buono o cattivo, le cose tendono a tornare normali da sole. Attenzione ad attribuire quel ritorno a ciò che hai fatto nel frattempo.",
+        "storia": "Durante un corso per istruttori di volo, gli ufficiali erano convinti che urlare funzionasse meglio dei complimenti: dopo una lode i piloti peggioravano, dopo un rimprovero miglioravano. Daniel Kahneman fece notare la verità semplice: una prestazione eccezionale o disastrosa è spesso seguita da una più vicina alla media, indipendentemente dal tono dell'istruttore.",
+        "pratica": "Dopo una settimana straordinaria o pessima, aspetta un secondo turno prima di attribuire tutto all'ultima mossa."
+      },
+      {
+        "tema": "pensiero critico",
+        "titolo": "Ciò che viene in mente non è ciò che è frequente",
+        "testo": "Giudichiamo probabili le cose che ricordiamo facilmente, come un incidente aereo visto in TV. La facilità di ricordo non dice quanto spesso una cosa accade.",
+        "storia": "Dopo una settimana di telegiornali che mostrano uno stesso incidente aereo da ogni angolazione, molte persone salgono a bordo con le mani sudate. Poi scendono in aeroporto e tornano a casa guidando nel traffico senza alcuna paura. Un'immagine viva resta incollata alla memoria e gonfia il pericolo, anche quando la statistica racconta l'opposto.",
+        "pratica": "Quando un timore ti blocca, verifica quanto è davvero frequente quel caso invece di fidarti della prima immagine."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Evitare gli errori è già molto",
+        "testo": "Dobelli suggerisce che spesso si vive meglio evitando le trappole più comuni che cercando la mossa geniale. Togliere gli errori è più affidabile che aggiungere brillantezza.",
+        "storia": "Nel tennis amatoriale raramente si vince una partita a colpi di servizi imprendibili: chi porta a casa il punto di solito è il giocatore paziente che butta meno palline in rete o fuori campo. Anche l'investitore Charlie Munger ama ricordare un principio simile: evitare le sciocchezze evidenti ripaga spesso molto più che inseguire il colpo geniale.",
+        "pratica": "Prima di cercare una nuova scorciatoia brillante, elimina un errore ripetuto che ti frena ogni settimana."
+      }
+    ],
+    "idLibreria": 87
+  },
+  {
+    "categoria": "Decisioni e strategia",
+    "libro": "Pensare per sistemi",
+    "autore": "Donella H. Meadows",
+    "schede": [
+      {
+        "tema": "sistemi",
+        "titolo": "Stock e flussi",
+        "testo": "Un sistema si capisce guardando ciò che si accumula (stock) e ciò che entra ed esce (flussi). Un conto in banca è uno stock; stipendio e spese sono i flussi.",
+        "storia": "Donella Meadows spiega questo concetto con una semplice vasca da bagno. L'acqua che si trova dentro è lo stock, il rubinetto aperto è il flusso in entrata e lo scarico è il flusso in uscita. Se dal rubinetto scende anche solo un filo d'acqua più rapido dello scarico, il livello sale piano ma inesorabile fino a traboccare.",
+        "pratica": "Scegli una risorsa importante — soldi, tempo o energie — e misura cosa entra e cosa esce ogni settimana."
+      },
+      {
+        "tema": "sistemi",
+        "titolo": "Circoli che rinforzano",
+        "testo": "Alcuni circoli spingono sempre nella stessa direzione: più risparmi, più interessi, più risparmi. Possono portare a crescite enormi o a crolli, a seconda del verso.",
+        "storia": "Avvicina troppo un microfono acceso alla cassa acustica: un sussurro impercettibile entra, esce amplificato, rientra ancora più forte e in un attimo si trasforma in un fischio assordante. È lo stesso meccanismo che spinge sia i debiti lasciati crescere con gli interessi sia le buone abitudini che diventano più facili giorno dopo giorno.",
+        "pratica": "Individua una piccola abitudine che si autoalimenta e proteggi il primo giro prima che si spezzi."
+      },
+      {
+        "tema": "sistemi",
+        "titolo": "Circoli che bilanciano",
+        "testo": "Altri circoli riportano il sistema verso un equilibrio, come il termostato che accende e spegne il riscaldamento. Spiegano perché molte cose resistono al cambiamento.",
+        "storia": "Immagina il termostato di casa in una sera d'inverno: appena l'aria si raffredda sotto la soglia scelta, accende la caldaia; raggiunta la temperatura giusta, la spegne di nuovo. Anche nelle organizzazioni certi equilibri lavorano così: ogni volta che qualcuno prova a spingere forte un cambiamento, vecchie abitudini riportano tutto al punto di partenza.",
+        "pratica": "Quando un cambiamento si arena sempre nello stesso punto, cerca quale meccanismo lo sta frenando."
+      },
+      {
+        "tema": "sistemi",
+        "titolo": "I ritardi ingannano",
+        "testo": "Quando l'effetto arriva molto dopo la causa, tendiamo a esagerare le correzioni. Come sotto una doccia che risponde lenta: giri troppo e passi dal freddo al bollente.",
+        "storia": "Nella doccia di un albergo sconosciuto apri il rubinetto e arriva solo acqua gelata, così giri subito la manopola tutta verso il caldo. Per qualche secondo non cambia nulla, poi arriva un getto bollente che ti fa saltare indietro e sterzare di nuovo sul freddo. Quando la risposta è in ritardo, ogni reazione brusca amplifica l'oscillazione.",
+        "pratica": "Dopo aver apportato una modifica importante, aspetta di vederne il primo effetto reale prima di correggerla ancora."
+      },
+      {
+        "tema": "sistemi",
+        "titolo": "I punti di leva",
+        "testo": "Alcuni punti di un sistema cambiano molto con poco sforzo. I più potenti non sono i numeri ma le regole, gli obiettivi e il modo di pensare di chi partecipa.",
+        "storia": "Un'azienda fatica a trattenere i clienti e passa mesi a limare piccoli dettagli sul sito o sul listino prezzi, ottenendo risultati minimi. Poi cambia una sola regola: smette di premiare i venditori solo per il numero di nuovi contratti e inizia a premiarli per quanti clienti restano soddisfatti dopo un anno. L'intero comportamento del team si trasforma.",
+        "pratica": "Chiediti quale regola o incentivo, cambiato oggi, migliorerebbe più comportamenti in un colpo solo."
+      },
+      {
+        "tema": "sistemi",
+        "titolo": "Le trappole tipiche",
+        "testo": "Risorse comuni sfruttate finché finiscono, escalation in cui ognuno risponde alzando la posta, regole aggirate: sono schemi che si ripetono. Riconoscerli è il primo passo per uscirne.",
+        "storia": "Su un lago condiviso da molti pescatori, ognuno pensa di poter aggiungere una barca in più senza fare grandi danni: \"Tanto il lago è enorme\". Ma quando tutti applicano lo stesso ragionamento individuale, i pesci spariscono nel giro di poche stagioni e nessuno riesce più a lavorare. La somma di tante scelte furbe può creare una rovina comune.",
+        "pratica": "Riconosci un conflitto o uno spreco ripetuto e prova a cambiare le regole del gioco invece di alzare la posta."
+      }
+    ],
+    "idLibreria": 88
+  },
+  {
+    "categoria": "Decisioni e strategia",
+    "libro": "Decisive",
+    "autore": "Chip Heath, Dan Heath",
+    "schede": [
+      {
+        "tema": "decisioni",
+        "titolo": "Quattro nemici delle decisioni",
+        "testo": "Decidiamo male per quattro motivi: vediamo poche opzioni, cerchiamo conferme, ci facciamo guidare dall'emozione del momento e siamo troppo sicuri del futuro. Il metodo dei fratelli Heath ha un rimedio per ognuno.",
+        "storia": "Un responsabile ha fretta di coprire un posto vacante prima del ponte. Colloquia soltanto un candidato consigliato da un amico, resta colpito dal suo sorriso, legge distrattamente i punti deboli nel curriculum e zittisce i dubbi dei colleghi per chiudere in fretta. Quattro piccoli errori mentali si sommano uno dopo l'altro in un'assunzione sbagliata.",
+        "pratica": "Prima di una scelta impegnativa, controlla di non stare decidendo di fretta, al buio o con un'unica opzione."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Allarga le opzioni",
+        "testo": "\"Lo faccio o no?\" è una scelta troppo stretta. Chiediti: cosa farei se questa opzione non esistesse? Spesso appaiono alternative migliori.",
+        "storia": "Molte persone restano intrappolate in un falso aut-aut, come un professionista che si chiede soltanto: \"Lascio questo lavoro o resto qui a soffrire?\". I fratelli Heath invitano a far sparire mentalmente entrambe le vie per un istante. Appena la domanda diventa \"cos'altro potrei provare?\", emergono strade nuove come chiedere un cambio reparto o avviare un progetto part-time.",
+        "pratica": "Davanti a una scelta \"sì o no\", obbligati a scrivere almeno due alternative diverse prima di decidere."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Metti alla prova le idee",
+        "testo": "Cerca chi la pensa diversamente e chiedi cosa dovrebbe succedere perché la tua idea sia sbagliata. Meglio ancora: fai un piccolo esperimento prima di impegnarti del tutto.",
+        "storia": "Prima di firmare un affitto lungo e spendere tutti i risparmi in una nuova pasticceria, una fornaia affitta un piccolo banco al mercato rionale per qualche sabato. Osservando cosa compra davvero chi tira fuori il portafoglio scopre subito i dolci che vanno a ruba e quelli che restano sul vassoio, ben oltre i complimenti educati dei parenti.",
+        "pratica": "Prima di impegnarti su una grande idea, costruisci un piccolo test reale da lanciare questa settimana."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Prendi le distanze",
+        "testo": "Chiediti cosa consiglieresti a un amico nella tua situazione. Il consiglio che daresti a lui è spesso più lucido di quello che dai a te stesso.",
+        "storia": "A metà degli anni Ottanta, Andy Grove e Gordon Moore di Intel erano bloccati da mesi nel decidere se uscire dal mercato delle memorie, la loro origine storica. Grove pose a Moore una domanda gelida: \"Se ci licenziassero e arrivasse un nuovo amministratore delegato, cosa farebbe?\". Moore rispose subito: \"Uscirebbe dalle memorie\". Guardarono il problema da fuori e decisero quel giorno stesso.",
+        "pratica": "Quando ti senti troppo coinvolto in un bivio, chiediti che consiglio daresti a un amico nella tua stessa situazione."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Preparati a sbagliare",
+        "testo": "Immagina che la decisione sia andata male tra un anno: perché? Poi stabilisci in anticipo un segnale che ti farà fermare e riconsiderare.",
+        "storia": "Con la tecnica del \"premortem\" resa celebre dallo psicologo Gary Klein, prima di un lancio un team si immagina un anno avanti nel futuro, dando per scontato che il progetto sia stato un fiasco. Improvvisamente anche le persone più timide raccontano rischi pratici che durante il brindisi iniziale non avrebbero mai osato nominare.",
+        "pratica": "Immagina che la tua scelta sia andata male tra un anno, poi fissa subito un segnale che ti farà fermare."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Piccoli passi di prova",
+        "testo": "Invece di buttarti, prova in piccolo: un mese di prova, un progetto pilota, una giornata nel nuovo ruolo. Ti dà informazioni vere a basso costo.",
+        "storia": "Nessuno comprerebbe una casa affidandosi solo a una bella fotografia sul cellulare senza mai entrarci, eppure molti accettano un lavoro per anni basandosi su due colloqui curatissimi. Passare anche solo una giornata ad affiancare un collega o collaborare su un piccolo incarico svela il ritmo vero del ruolo molto prima di cambiare vita.",
+        "pratica": "Trasforma una scommessa grande in una prova breve a basso costo prima di firmare un impegno lungo."
+      }
+    ],
+    "idLibreria": 89
+  },
+  {
+    "categoria": "Decisioni e strategia",
+    "libro": "Il mondo infestato dai demoni",
+    "autore": "Carl Sagan",
+    "schede": [
+      {
+        "tema": "pensiero critico",
+        "titolo": "La scienza è un metodo",
+        "testo": "Per Sagan la scienza non è un insieme di nozioni, ma un modo di pensare: fare ipotesi, controllarle con i fatti e cambiare idea quando i fatti lo chiedono.",
+        "storia": "L'astronomo Johannes Kepler sognava che i pianeti si muovessero su orbite circolari perfette, in armonia con l'universo. Quando le misurazioni precise di Marte lasciarono un piccolissimo scarto, Kepler non cercò di forzare i dati per salvare la sua idea più cara. Accettò la smentita dei fatti e scoprì che le orbite planetarie sono ellittiche.",
+        "pratica": "Quando un fatto smentisce una tua convinzione, trattalo come una scoperta utile anziché come un fastidio."
+      },
+      {
+        "tema": "pensiero critico",
+        "titolo": "Il kit dello scettico",
+        "testo": "Davanti a un'affermazione, chiedi conferme indipendenti, ascolta chi la pensa diversamente e non fidarti solo dell'autorità di chi parla. Gli esperti si sbagliano anche loro.",
+        "storia": "Un parente inoltra sul gruppo di famiglia un messaggio vocale allarmato su un rimedio miracoloso che \"nessun medico vuole far conoscere\". L'istinto spinge a condividerlo per prudenza o a crederci per paura. Bastano tre domande calme — chi lo dice, ci sono verifiche indipendenti, qualcuno ci guadagna? — per smascherare quasi sempre la bufala.",
+        "pratica": "Prima di condividere una notizia sorprendente, controlla almeno una fonte indipendente e affidabile."
+      },
+      {
+        "tema": "pensiero critico",
+        "titolo": "Considera più ipotesi",
+        "testo": "Prima di accettare una spiegazione, pensa a tutte le altre possibili e chiediti come potresti escluderle. Quella che resta è più affidabile.",
+        "storia": "Una mattina di pioggia giri la chiave dell'auto e il motore non parte. Se ti convinci subito che sia saltata la centralina, rischi di spendere una fortuna per il guasto sbagliato. Un meccanico attento mette sul tavolo più spiegazioni — batteria scarica, fusibile, carburante — e le controlla una alla volta finché resta in piedi soltanto quella vera.",
+        "pratica": "Davanti a un problema imprevisto, scrivi almeno tre possibili cause prima di agire sulla prima che ti viene in mente."
+      },
+      {
+        "tema": "pensiero critico",
+        "titolo": "Quantifica",
+        "testo": "Quando è possibile, misura. I numeri permettono di distinguere tra spiegazioni diverse molto meglio delle impressioni.",
+        "storia": "Due colleghi discutono per mezz'ora su una nuova pagina web: uno giura che \"sembra molto più lenta\", l'altro ripete che \"la gente la trova comoda\". Le impressioni personali potrebbero andare avanti fino a sera senza cambiare l'opinione di nessuno. Bastano pochi minuti per misurare tempi di caricamento reali e quanti utenti chiudono la pagina prima di concludere.",
+        "pratica": "Quando una discussione gira a vuoto tra opinioni, proponi di misurare un solo dato concreto."
+      },
+      {
+        "tema": "pensiero critico",
+        "titolo": "La spiegazione più semplice",
+        "testo": "Tra due spiegazioni che spiegano ugualmente i fatti, scegli la più semplice. Le affermazioni straordinarie richiedono prove straordinarie.",
+        "storia": "Torni a casa e trovi un bicchiere in mille pezzi sul pavimento della cucina, vicino a qualche impronta fangosa. Potresti costruire un'ipotesi avventurosa su un ladro acrobata entrato dal balcone per farti uno scherzo silenzioso. Oppure accettare la spiegazione molto più semplice che richiede zero fantasie extra e ti fissa innocentemente dal divano: il cane.",
+        "pratica": "Tra due spiegazioni plausibili dello stesso fatto, verifica prima quella che richiede meno presupposti straordinari."
+      },
+      {
+        "tema": "pensiero critico",
+        "titolo": "Deve poter essere smentita",
+        "testo": "Un'idea che non può essere messa alla prova in nessun modo non vale molto. Chiediti: quale fatto mi farebbe cambiare idea? Se non esiste, c'è un problema.",
+        "storia": "Carl Sagan racconta la storia del drago sputafuoco nel garage: dici a un amico che ne hai uno lì dentro, e lui chiede di vederlo. Rispondi che è invisibile; propone di spargere farina sul pavimento, ma replichi che fluttua; porta una termocamera, ma il fuoco è senza calore. Se nessuna prova può mai smentire un'affermazione, non resta alcuna differenza con il nulla.",
+        "pratica": "Per ogni idea forte in cui credi, scrivi in anticipo quale prova concreta ti farebbe cambiare opinione."
+      }
+    ],
+    "idLibreria": 90
+  }
 ]

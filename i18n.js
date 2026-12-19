@@ -148,12 +148,12 @@ Book: [TITLE AND AUTHOR]
 Rules:
 - 10 cards, one per key idea of the book, in the order they appear.
 - Write everything in ${TESTI[lingua].linguaPrompt}.
-- Each card: "titolo" (the idea in one line, max 70 characters) and "testo" (2-4 sentences in your own words, with a concrete example if it helps). No long quotes.
+- Each card: "titolo" (the idea in one line, max 70 characters), "testo" (2-3 sentences explaining the core idea in your own words), "storia" (3-4 sentences with a vivid concrete anecdote, real study, or everyday scene showing the idea in action), and "pratica" (1 crisp actionable sentence to apply it today). No long quotes.
 - "tema": one word (habits, money, work, mind, relationships, health...).
 - If you don't know the book well, say so instead of inventing.
 
 Reply ONLY with this JSON, no other text:
-{"lingua":"${lingua}","libro":"...","autore":"...","schede":[{"titolo":"...","testo":"...","tema":"..."}]}`;
+{"lingua":"${lingua}","libro":"...","autore":"...","schede":[{"titolo":"...","testo":"...","storia":"...","pratica":"...","tema":"..."}]}`;
 }
 
 // ---------- testi di livelli, attività, badge ----------
@@ -280,3 +280,33 @@ const TESTI_HOME = {
     libroCompletato: 'Livre terminé !', schedeDi: (v, t) => `${v} fiches lues sur ${t}`, leggi: 'Commencer', continuaLibro: 'Continuer', rileggi: 'Relire' },
 };
 for (const k in TESTI_HOME) Object.assign(TESTI[k], TESTI_HOME[k]);
+
+// ---------- testi schede ricche e interazioni ----------
+const TESTI_EXTRA = {
+  it: {
+    storiaLabel: 'La storia', praticaLabel: 'In pratica', copiata: 'Scheda copiata',
+    condividi: 'Condividi', idee: (n) => `${n} idee`,
+    phStoria: 'Storia o esempio concreto (facoltativo)', phPratica: 'Azione pratica in 1 frase (facoltativo)',
+  },
+  en: {
+    storiaLabel: 'The story', praticaLabel: 'In practice', copiata: 'Card copied',
+    condividi: 'Share', idee: (n) => `${n} ideas`,
+    phStoria: 'Story or concrete example (optional)', phPratica: 'Practical action in 1 sentence (optional)',
+  },
+  es: {
+    storiaLabel: 'La historia', praticaLabel: 'En práctica', copiata: 'Ficha copiada',
+    condividi: 'Compartir', idee: (n) => `${n} ideas`,
+    phStoria: 'Historia o ejemplo concreto (opcional)', phPratica: 'Acción práctica en 1 frase (opcional)',
+  },
+  pt: {
+    storiaLabel: 'A história', praticaLabel: 'Na prática', copiata: 'Card copiado',
+    condividi: 'Compartilhar', idee: (n) => `${n} ideias`,
+    phStoria: 'História ou exemplo concreto (opcional)', phPratica: 'Ação prática em 1 frase (opcional)',
+  },
+  fr: {
+    storiaLabel: "L'histoire", praticaLabel: 'En pratique', copiata: 'Fiche copiée',
+    condividi: 'Partager', idee: (n) => `${n} idées`,
+    phStoria: 'Histoire ou exemple concret (facultatif)', phPratica: 'Action pratique en 1 phrase (facultatif)',
+  },
+};
+for (const k in TESTI_EXTRA) Object.assign(TESTI[k], TESTI_EXTRA[k]);

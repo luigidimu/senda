@@ -36,7 +36,8 @@ for cartella in sorted(glob.glob(os.path.join(QUI, '*', ''))):
                 'autore': p['author'] if lingua == 'it' else l['autore'],
                 'sommario': p.get('summary', '') if lingua == 'it' else l.get('sommario', ''),
                 'categoria': c['name'] if lingua == 'it' else l['categoria'], 'cat': c['slug'],
-                'colori': {'bg': c['bg'], 'accent': c['accent'], 'text': c['text']},
+                'colori': {'bg': c['bg'], 'accent': c.get('uiAccent', c['accent']), 'coverAccent': c['accent'], 'text': c['text']},
+                'starterPack': bool(p.get('starterPack', False)),
                 'copertina': p['coverPath'] if p['hasCover'] else '',
                 'schede': l['schede'],
             })

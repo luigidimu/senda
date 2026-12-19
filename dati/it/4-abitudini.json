@@ -1,11 +1,452 @@
 [
-  {"categoria": "Abitudini", "libro": "La dittatura delle abitudini", "autore": "Charles Duhigg", "schede": [{"tema": "abitudini", "titolo": "Segnale, routine, ricompensa", "testo": "Ogni abitudine è un ciclo: un segnale fa partire una routine, che porta una ricompensa. Ripetuto abbastanza, il ciclo diventa automatico e il cervello smette di decidere."}, {"tema": "abitudini", "titolo": "È il desiderio a muovere l'abitudine", "testo": "Il ciclo diventa forte quando il cervello inizia a desiderare la ricompensa già al segnale. È per questo che senti voglia di controllare il telefono appena vibra."}, {"tema": "abitudini", "titolo": "La regola d'oro", "testo": "Un'abitudine non si cancella, si sostituisce. Tieni lo stesso segnale e la stessa ricompensa e cambia solo la routine in mezzo. Se lo spuntino delle 16 serve a staccare, una passeggiata può dare lo stesso effetto."}, {"tema": "abitudini", "titolo": "Le abitudini chiave", "testo": "Alcune abitudini ne trascinano altre. Iniziare a fare esercizio spesso porta a mangiare meglio, dormire di più e spendere meno. Conviene partire da una di queste."}, {"tema": "abitudini", "titolo": "Pianifica i momenti difficili", "testo": "La forza di volontà cede nei momenti di stanchezza o stress. Decidere prima cosa farai in quei momenti (\"se mi viene voglia di X, faccio Y\") rende molto più facile resistere."}, {"tema": "abitudini", "titolo": "Il gruppo aiuta a credere", "testo": "Il cambiamento regge meglio quando si crede di potercela fare, e questa fiducia nasce spesso in un gruppo. Vedere altri che ci sono riusciti rende credibile anche il proprio cambiamento."}], "idLibreria": 32},
-  {"categoria": "Abitudini", "libro": "Tiny Habits", "autore": "BJ Fogg", "schede": [{"tema": "abitudini", "titolo": "Comportamento = motivazione, capacità, spinta", "testo": "Un comportamento avviene quando nello stesso momento ci sono motivazione, capacità di farlo e un segnale che lo fa partire. Se ne manca uno, non succede niente."}, {"tema": "abitudini", "titolo": "Non contare sulla motivazione", "testo": "La motivazione va e viene, non si può controllare. Conviene invece rendere il comportamento così facile da farlo anche nelle giornate in cui la motivazione è a zero."}, {"tema": "abitudini", "titolo": "Parti minuscolo", "testo": "Invece di \"fare 30 minuti di esercizio\", inizia con due flessioni. Un'abitudine minuscola si fa sempre, e una volta radicata cresce da sola."}, {"tema": "abitudini", "titolo": "La formula dell'ancora", "testo": "\"Dopo che [cosa che faccio già], farò [nuova abitudine minuscola].\" Per esempio: dopo aver acceso la macchinetta del caffè, scrivo le tre cose da fare oggi. Quella vecchia fa da promemoria."}, {"tema": "abitudini", "titolo": "Festeggia subito", "testo": "Subito dopo aver fatto la nuova abitudine, festeggia: un \"bravo!\" detto a te stesso, un gesto, un sorriso. L'emozione positiva immediata è ciò che fissa l'abitudine nel cervello."}, {"tema": "abitudini", "titolo": "Se non funziona, cambia il piano", "testo": "Se un'abitudine non attacca, non è colpa tua: è il piano che va rivisto. Rendila più piccola, cambia l'ancora o scegline un'altra. Niente sensi di colpa, solo aggiustamenti."}], "idLibreria": 33},
-  {"categoria": "Abitudini", "libro": "Good Habits, Bad Habits", "autore": "Wendy Wood", "schede": [{"tema": "abitudini", "titolo": "Una buona parte della giornata va in automatico", "testo": "Le ricerche di Wood indicano che circa il 40% di ciò che facciamo ogni giorno è abitudine: lo facciamo nello stesso posto, quasi senza pensarci. Cambiare vuol dire lavorare su questa parte nascosta."}, {"tema": "abitudini", "titolo": "La forza di volontà è sopravvalutata", "testo": "Chi sembra avere tanto autocontrollo in realtà resiste poco alle tentazioni: ha costruito abitudini e ambienti in cui le tentazioni compaiono raramente."}, {"tema": "ambiente", "titolo": "L'attrito decide", "testo": "Piccoli ostacoli cambiano molto il comportamento. Se le scale sono più vicine dell'ascensore, più persone le usano. Aggiungi attrito alle cattive abitudini e toglilo alle buone."}, {"tema": "ambiente", "titolo": "Il contesto fa partire l'abitudine", "testo": "Luogo, ora, persone e azione precedente fanno scattare le abitudini. Per questo cambiare casa o lavoro è un ottimo momento per cambiare abitudini: i vecchi segnali spariscono."}, {"tema": "abitudini", "titolo": "Ripetere, sempre allo stesso modo", "testo": "Un'abitudine si forma ripetendo la stessa azione nello stesso contesto. Fare esercizio sempre alla stessa ora attacca più in fretta che farlo quando capita."}, {"tema": "abitudini", "titolo": "Ricompensa subito", "testo": "Il cervello impara da ciò che è gratificante subito, non da benefici lontani. Rendi piacevole il momento: musica preferita in palestra, un podcast solo mentre cammini."}], "idLibreria": 34},
-  {"categoria": "Abitudini", "libro": "L'effetto composto", "autore": "Darren Hardy", "schede": [{"tema": "abitudini", "titolo": "Piccole scelte, risultati grandi", "testo": "Scelte piccole + costanza + tempo = risultati enormi. Non si vede subito la differenza tra chi legge 10 pagine al giorno e chi no, ma dopo cinque anni è enorme."}, {"tema": "abitudini", "titolo": "Il centesimo che raddoppia", "testo": "Un centesimo che raddoppia ogni giorno per un mese diventa più di 5 milioni. Per settimane sembra niente, poi esplode. Le abitudini funzionano così: il grosso del risultato arriva tardi."}, {"tema": "abitudini", "titolo": "Traccia quello che vuoi cambiare", "testo": "Scrivere ogni spesa o ogni cosa che mangi per qualche settimana rende visibili le abitudini che non vedi. È difficile cambiare ciò che non misuri."}, {"tema": "abitudini", "titolo": "Lo slancio", "testo": "Partire è la parte più faticosa, come spingere una macchina ferma. Una volta preso il ritmo, mantenerlo costa molto meno. Per questo interrompere una buona abitudine costa caro."}, {"tema": "ambiente", "titolo": "Le influenze contano", "testo": "Cosa leggi e ascolti, con chi passi il tempo e in che ambiente vivi orientano le tue scelte quotidiane. Scegli queste influenze con la stessa cura con cui scegli gli obiettivi."}, {"tema": "abitudini", "titolo": "Le routine all'inizio e alla fine", "testo": "Mattina e sera sono i momenti più facili da controllare. Una routine fissa all'inizio e alla fine della giornata dà ordine a tutto il resto."}], "idLibreria": 35},
-  {"categoria": "Abitudini", "libro": "Better Than Before", "autore": "Gretchen Rubin", "schede": [{"tema": "abitudini", "titolo": "Le quattro tendenze", "testo": "Rubin divide le persone in base a come rispondono alle aspettative: chi rispetta sia quelle interne sia quelle esterne, chi le mette in discussione, chi rispetta solo quelle degli altri, chi si ribella a tutte. La strategia giusta dipende dal tipo."}, {"tema": "abitudini", "titolo": "Chi rispetta solo gli impegni con gli altri", "testo": "Se mantieni sempre le promesse agli altri ma non a te stesso, ti serve qualcuno che ti aspetti: un amico in palestra, un gruppo, una scadenza esterna. Non è debolezza, è il tuo modo di funzionare."}, {"tema": "abitudini", "titolo": "Astinenti e moderati", "testo": "Alcune persone fanno meglio a eliminare del tutto una tentazione (mai dolci), altre a concedersene un po' (un dolce la domenica). Sapere quale sei evita molte lotte inutili."}, {"tema": "abitudini", "titolo": "Le fondamenta", "testo": "Sonno, movimento, alimentazione e ordine sono abitudini di base: quando vanno male, peggiora tutto il resto. Conviene sistemare prima queste."}, {"tema": "abitudini", "titolo": "Attento alle scappatoie", "testo": "\"Oggi non conta, è un giorno speciale\", \"domani recupero\". Riconoscere le scuse che ti racconti è il modo più semplice per non caderci."}, {"tema": "abitudini", "titolo": "I nuovi inizi", "testo": "Un trasloco, un nuovo lavoro, l'inizio dell'anno: ogni nuovo inizio è un'occasione per partire con abitudini diverse, perché le vecchie non hanno ancora i loro segnali."}], "idLibreria": 36},
-  {"categoria": "Abitudini", "libro": "La forza di volontà (The Willpower Instinct)", "autore": "Kelly McGonigal", "schede": [{"tema": "mente", "titolo": "Tre poteri: farò, non farò, voglio", "testo": "La forza di volontà serve a fare cose difficili (farò), a resistere alle tentazioni (non farò) e a ricordare cosa vuoi davvero nel lungo periodo (voglio). Tenere a mente il terzo aiuta gli altri due."}, {"tema": "mente", "titolo": "Pausa e pianifica", "testo": "Davanti a una tentazione, rallenta: respira piano per qualche istante prima di agire. Il corpo passa dalla reazione impulsiva a uno stato più calmo, in cui scegliere è più facile."}, {"tema": "salute", "titolo": "Il corpo sostiene l'autocontrollo", "testo": "Dormire abbastanza, muoversi e respirare lentamente migliorano la capacità di autocontrollo. Quando sei stanco, la forza di volontà è più debole: non è un difetto di carattere."}, {"tema": "mente", "titolo": "La licenza morale", "testo": "Dopo aver fatto una cosa buona tendiamo a concederci una cosa cattiva (\"sono andato in palestra, mi merito la pizza\"). Pensare agli obiettivi come parte di chi sei, non come meriti, evita questo effetto."}, {"tema": "mente", "titolo": "L'effetto \"ormai è andata\"", "testo": "Dopo un piccolo sgarro molti pensano \"ormai è rovinato\" e esagerano. Trattarsi con comprensione invece che con durezza riduce questo effetto: chi si perdona ricade meno."}, {"tema": "mente", "titolo": "Il te del futuro sembra un estraneo", "testo": "Tendiamo a vedere il nostro futuro come un'altra persona, a cui lasciamo i compiti difficili. Immaginarlo in modo concreto, magari scrivergli, aiuta a fare scelte migliori oggi."}], "idLibreria": 37},
-  {"categoria": "Abitudini", "libro": "Indistraibile", "autore": "Nir Eyal", "schede": [{"tema": "concentrazione", "titolo": "La distrazione nasce dentro", "testo": "Non è il telefono a distrarci: usiamo il telefono per scappare da noia, ansia o fatica. Per gestire la distrazione bisogna prima riconoscere il disagio che stiamo evitando."}, {"tema": "concentrazione", "titolo": "Trazione e distrazione", "testo": "Trazione è tutto ciò che ti avvicina ai tuoi obiettivi, distrazione è tutto ciò che te ne allontana. Anche controllare la posta può essere distrazione, se non era ciò che avevi deciso di fare."}, {"tema": "concentrazione", "titolo": "Metti tutto in agenda", "testo": "Non puoi dire di esserti distratto se non sai da cosa. Pianifica il tempo in blocchi, compresi quelli per riposare e per i social. Così ogni momento ha un'intenzione."}, {"tema": "concentrazione", "titolo": "La regola dei 10 minuti", "testo": "Quando senti l'impulso di distrarti, aspetta 10 minuti. Spesso l'impulso passa da solo, come un'onda. Se dopo 10 minuti lo vuoi ancora, decidi con calma."}, {"tema": "concentrazione", "titolo": "Taglia i segnali esterni", "testo": "Notifiche, chat e riunioni inutili sono segnali esterni. Chiediti di ognuno: mi serve o mi usa? Disattiva tutto ciò che non ti serve."}, {"tema": "concentrazione", "titolo": "Gli impegni presi in anticipo", "testo": "Decidere prima rende più difficile cedere: un blocco delle app, un appuntamento con un amico in palestra, dire agli altri cosa vuoi fare. Funzionano perché agiscono prima della tentazione."}], "idLibreria": 38},
-  {"categoria": "Abitudini", "libro": "Una cosa sola (The One Thing)", "autore": "Gary Keller, Jay Papasan", "schede": [{"tema": "lavoro", "titolo": "La domanda che focalizza", "testo": "\"Qual è l'unica cosa che posso fare, tale che facendola tutto il resto diventi più facile o inutile?\" Fattela ogni mattina, per la giornata e per ogni obiettivo."}, {"tema": "lavoro", "titolo": "L'effetto domino", "testo": "Un tessera del domino può farne cadere una più grande della metà. Fare la cosa giusta per prima mette in moto una catena di risultati sempre più grandi."}, {"tema": "concentrazione", "titolo": "Il multitasking è un mito", "testo": "Quando passiamo da un compito all'altro, perdiamo tempo e qualità a ogni cambio. Fare due cose importanti insieme vuol dire farle entrambe peggio."}, {"tema": "lavoro", "titolo": "Blocca il tempo per la cosa importante", "testo": "Riserva ogni giorno un blocco di tempo, gli autori suggeriscono fino a 4 ore, solo per la tua attività più importante. Proteggilo come un appuntamento con un cliente."}, {"tema": "lavoro", "titolo": "Dire sì a una cosa è dire no alle altre", "testo": "Ogni sì toglie tempo a qualcos'altro. Per proteggere la cosa importante bisogna imparare a dire molti no, anche a cose buone."}, {"tema": "lavoro", "titolo": "Dal grande obiettivo al passo di oggi", "testo": "Parti dall'obiettivo per la vita e scendi: cosa devo fare quest'anno, questo mese, questa settimana, oggi, adesso? Così l'azione di adesso è collegata a ciò che conta."}], "idLibreria": 39},
-  {"categoria": "Abitudini", "libro": "Perché dormiamo", "autore": "Matthew Walker", "schede": [{"tema": "sonno", "titolo": "Il sonno non si recupera", "testo": "Per Walker un adulto ha bisogno in genere di 7-9 ore. Dormire poco nei giorni feriali e tanto nel weekend non compensa del tutto il debito accumulato."}, {"tema": "sonno", "titolo": "Il sonno fissa la memoria", "testo": "Dormire prima di studiare prepara il cervello a imparare, dormire dopo fissa ciò che hai imparato. Una notte corta prima di un esame o di un incontro importante peggiora la prestazione."}, {"tema": "sonno", "titolo": "La fase REM regola le emozioni", "testo": "Nella fase dei sogni il cervello rielabora le esperienze emotive e ne attenua il peso. Chi dorme poco è più irritabile e reagisce in modo più forte alle cose negative."}, {"tema": "sonno", "titolo": "La caffeina resta a lungo", "testo": "La caffeina resta in circolo per molte ore: metà di quella di un caffè del pomeriggio è ancora attiva la sera. Anche se ti addormenti, il sonno profondo può essere più leggero."}, {"tema": "sonno", "titolo": "L'alcol non fa dormire bene", "testo": "L'alcol aiuta ad addormentarsi ma frammenta il sonno e riduce la fase dei sogni. Ci si sveglia più stanchi anche dopo molte ore a letto."}, {"tema": "sonno", "titolo": "Le regole semplici", "testo": "Andare a letto e alzarsi alla stessa ora (anche nel weekend), camera fresca e buia, poca luce forte la sera. La regolarità è il consiglio che Walker considera più importante."}], "idLibreria": 40}
+  {
+    "categoria": "Abitudini",
+    "libro": "La dittatura delle abitudini",
+    "autore": "Charles Duhigg",
+    "schede": [
+      {
+        "tema": "abitudini",
+        "titolo": "Segnale, routine, ricompensa",
+        "testo": "Ogni abitudine è un ciclo: un segnale fa partire una routine, che porta una ricompensa. Ripetuto abbastanza, il ciclo diventa automatico e il cervello smette di decidere.",
+        "storia": "Al MIT alcuni ricercatori osservarono dei topi in un labirinto a forma di T con un pezzetto di cioccolato nascosto alla fine. Le prime volte l'attività cerebrale era altissima mentre annusavano ogni angolo. Dopo decine di ripetizioni il cervello si accendeva soltanto al clic di apertura e all'arrivo del premio, mentre il tragitto in mezzo scorreva ormai col pilota automatico.",
+        "pratica": "Scegli un'abitudine che fai ogni giorno e scrivi su un foglio il suo segnale, la routine e la ricompensa."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "È il desiderio a muovere l'abitudine",
+        "testo": "Il ciclo diventa forte quando il cervello inizia a desiderare la ricompensa già al segnale. È per questo che senti voglia di controllare il telefono appena vibra.",
+        "storia": "Quando Claude Hopkins lanciò il dentifricio Pepsodent, non puntò sulla salute dentale ma sulla patina appiccicosa sui denti e sul fresco pizzicore della menta. Aggiunse olio di menta proprio per lasciare una sensazione immediata in bocca. Nel giro di poco la gente cominciò a desiderare quel pizzicore già appena vedeva lo spazzolino, e lavarsi i denti diventò un rito quotidiano.",
+        "pratica": "Appena senti l'impulso di aprire il telefono, fermati un attimo e chiediti quale sensazione stai davvero cercando."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "La regola d'oro",
+        "testo": "Un'abitudine non si cancella, si sostituisce. Tieni lo stesso segnale e la stessa ricompensa e cambia solo la routine in mezzo. Se lo spuntino delle 16 serve a staccare, una passeggiata può dare lo stesso effetto.",
+        "storia": "Charles Duhigg stesso scendeva ogni pomeriggio in mensa per un biscotto al cioccolato, convinto di avere fame. Facendo piccole prove capì che non cercava zucchero, ma dieci minuti di stacco e due chiacchiere coi colleghi. Tenne l'ora e il bisogno di socialità, ma sostituì il biscotto con un giro alla scrivania di un amico: in pochi giorni la voglia sparì.",
+        "pratica": "Individua una routine che vuoi cambiare e prova per tre giorni a sostituirla mantenendo lo stesso orario e la stessa pausa."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Le abitudini chiave",
+        "testo": "Alcune abitudini ne trascinano altre. Iniziare a fare esercizio spesso porta a mangiare meglio, dormire di più e spendere meno. Conviene partire da una di queste.",
+        "storia": "Quando Paul O'Neill prese la guida del colosso dell'alluminio Alcoa, lasciò di stucco gli investitori parlando solo di una cosa: azzerare gli infortuni in fabbrica. Nessun discorso su margini o tagli, solo sicurezza sul lavoro. Per proteggere gli operai i manager dovettero ripensare flussi, manutenzione e comunicazione interna, finché l'intera azienda diventò più efficiente e redditizia.",
+        "pratica": "Scegli una sola abitudine trainante per il prossimo mese, come camminare venti minuti ogni mattina, e metti tutto il focus lì."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Pianifica i momenti difficili",
+        "testo": "La forza di volontà cede nei momenti di stanchezza o stress. Decidere prima cosa farai in quei momenti (\"se mi viene voglia di X, faccio Y\") rende molto più facile resistere.",
+        "storia": "Nei corsi di formazione di Starbucks i baristi non ricevono consigli generici sulla calma davanti a un cliente furioso. Studiano schemi scritti, passo dopo passo, con frasi precise da usare quando qualcuno alza la voce al bancone. Avendo già deciso la risposta a mente fredda, riescono a restare gentili anche a fine turno, quando la stanchezza prende il sopravvento.",
+        "pratica": "Scrivi oggi una frase \"se succede questo, allora faccio quello\" per il momento della giornata in cui cedi più spesso."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Il gruppo aiuta a credere",
+        "testo": "Il cambiamento regge meglio quando si crede di potercela fare, e questa fiducia nasce spesso in un gruppo. Vedere altri che ci sono riusciti rende credibile anche il proprio cambiamento.",
+        "storia": "Duhigg osservò che negli Alcolisti Anonimi cambiare solo la routine serale spesso regge finché tutto va liscio, ma crolla alla prima crisi personale. A tenere in piedi le persone nei periodi duri sono gli incontri di gruppo. Sedersi accanto a chi era già passato dallo stesso baratro e oggi ce la fa trasforma una speranza astratta in una possibilità concreta.",
+        "pratica": "Racconta l'abitudine che stai costruendo a un amico o entra in un piccolo gruppo che condivide lo stesso obiettivo."
+      }
+    ],
+    "idLibreria": 32
+  },
+  {
+    "categoria": "Abitudini",
+    "libro": "Tiny Habits",
+    "autore": "BJ Fogg",
+    "schede": [
+      {
+        "tema": "abitudini",
+        "titolo": "Comportamento = motivazione, capacità, spinta",
+        "testo": "Un comportamento avviene quando nello stesso momento ci sono motivazione, capacità di farlo e un segnale che lo fa partire. Se ne manca uno, non succede niente.",
+        "storia": "Immagina di ricevere un'email di beneficenza mentre stai correndo in stazione con una valigia pesante: anche se ci tieni, dover cercare la carta di credito blocca tutto. La sera sul divano, invece, compare una notifica con un solo tocco da confermare. Stessa persona e stessa buona causa, ma cambiano fatica e momento: solo quando si incastrano tutti e tre gli elementi agisci.",
+        "pratica": "Prima di rinunciare a un'abitudine, controlla quale elemento manca oggi: la voglia, la facilità o un promemoria chiaro."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Non contare sulla motivazione",
+        "testo": "La motivazione va e viene, non si può controllare. Conviene invece rendere il comportamento così facile da farlo anche nelle giornate in cui la motivazione è a zero.",
+        "storia": "Domenica sera guardi un video ispirante e giuri che da domani correrai un'ora prima dell'ufficio. Mercoledì mattina piove, hai dormito male e la sveglia suona come un affronto: la grande spinta domenicale è evaporata. BJ Fogg paragona la motivazione a un'onda che sale e scende di continuo, troppo instabile per reggere un'abitudine da sola.",
+        "pratica": "Chiediti quale versione del tuo obiettivo riusciresti a fare anche in una giornata no e riparti da quella."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Parti minuscolo",
+        "testo": "Invece di \"fare 30 minuti di esercizio\", inizia con due flessioni. Un'abitudine minuscola si fa sempre, e una volta radicata cresce da sola.",
+        "storia": "Il metodo Tiny Habits nacque da un fastidio banalissimo di BJ Fogg: non riusciva mai a usare il filo interdentale con costanza. Stanco di promettersi tutta la bocca e fallire, ridusse la sfida all'assurdo: passare il filo su un solo dente dopo essersi lavato. Era talmente ridicolo da non trovare scuse, e una volta preso il ritmo passarlo anche sugli altri venne naturale.",
+        "pratica": "Rimpicciolisci subito l'abitudine che rimandi fino a farla durare meno di trenta secondi, come due flessioni o una pagina letta."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "La formula dell'ancora",
+        "testo": "\"Dopo che [cosa che faccio già], farò [nuova abitudine minuscola].\" Per esempio: dopo aver acceso la macchinetta del caffè, scrivo le tre cose da fare oggi. Quella vecchia fa da promemoria.",
+        "storia": "Per allenarsi di più senza installare sveglie né app, Fogg legò i piegamenti a un gesto che già ripeteva più volte al giorno senza pensarci. Ogni volta che tirava lo sciacquone in bagno, faceva subito due flessioni sul pavimento. Quel vecchio automatismo faceva da campanello gratuito, e senza alcuno sforzo mentale i piegamenti entrarono nella sua giornata.",
+        "pratica": "Scrivi sul telefono la tua formula esatta \"Dopo che [gesto quotidiano], farò [azione minuscola]\" e provala già oggi."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Festeggia subito",
+        "testo": "Subito dopo aver fatto la nuova abitudine, festeggia: un \"bravo!\" detto a te stesso, un gesto, un sorriso. L'emozione positiva immediata è ciò che fissa l'abitudine nel cervello.",
+        "storia": "Chi finisce due flessioni o beve un bicchiere d'acqua di solito pensa: \"Tutto qui? Non serve a niente\". Fogg invita a fare il contrario: un sorriso convinto, un piccolo gesto di esultanza, un \"bravo!\" sottovoce nello stesso istante. Quella scintilla di soddisfazione immediata segnala al cervello che vale la pena ripetere il gesto domani.",
+        "pratica": "Appena completi la tua micro-abitudine, sorridi e fai un piccolo gesto di approvazione prima di passare oltre."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Se non funziona, cambia il piano",
+        "testo": "Se un'abitudine non attacca, non è colpa tua: è il piano che va rivisto. Rendila più piccola, cambia l'ancora o scegline un'altra. Niente sensi di colpa, solo aggiustamenti.",
+        "storia": "Elena si ripromette di meditare venti minuti prima di dormire, salta quattro sere e conclude scoraggiata di non avere abbastanza disciplina. Quando rivede il piano con occhio pratico, nota che a mezzanotte è troppo stanca e che venti minuti la spaventano. Sposta la soglia a tre respiri lenti appena chiude il computer del lavoro, e la routine comincia finalmente a funzionare.",
+        "pratica": "Se oggi salti un'abitudine, non colpevolizzarti: riducila ancora un po' oppure agganciala a un altro momento della giornata."
+      }
+    ],
+    "idLibreria": 33
+  },
+  {
+    "categoria": "Abitudini",
+    "libro": "Good Habits, Bad Habits",
+    "autore": "Wendy Wood",
+    "schede": [
+      {
+        "tema": "abitudini",
+        "titolo": "Una buona parte della giornata va in automatico",
+        "testo": "Le ricerche di Wood indicano che circa il 40% di ciò che facciamo ogni giorno è abitudine: lo facciamo nello stesso posto, quasi senza pensarci. Cambiare vuol dire lavorare su questa parte nascosta.",
+        "storia": "Nelle sue ricerche Wendy Wood chiedeva ai partecipanti di portare un piccolo dispositivo che suonava a sorpresa durante la giornata per annotare cosa stessero facendo e pensando. La scena ricorrente era sorprendente: moltissime persone guidavano, preparavano il caffè o facevano la doccia mentre la testa vagava altrove. Una grande fetta della giornata scorre così, eseguita da soli mentre la coscienza è già avanti.",
+        "pratica": "Scegli un tragitto o un gesto del mattino e osservalo con attenzione, notando ciò che fai senza decidere davvero."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "La forza di volontà è sopravvalutata",
+        "testo": "Chi sembra avere tanto autocontrollo in realtà resiste poco alle tentazioni: ha costruito abitudini e ambienti in cui le tentazioni compaiono raramente.",
+        "storia": "Quando pensiamo a chi ha grande autocontrollo, immaginiamo una persona che stringe i denti davanti a torte e notifiche tutto il giorno. Seguendo da vicino chi ottiene punteggi alti, però, Wendy Wood ha visto il contrario: queste persone riferiscono meno tentazioni quotidiane, non lotte continue. Hanno semplicemente organizzato casa e orari in modo da non trovarsi le distrazioni sotto gli occhi.",
+        "pratica": "Togli stasera dalla vista una tentazione che ti frena, come gli snack sulla scrivania o le app social dalla schermata principale."
+      },
+      {
+        "tema": "ambiente",
+        "titolo": "L'attrito decide",
+        "testo": "Piccoli ostacoli cambiano molto il comportamento. Se le scale sono più vicine dell'ascensore, più persone le usano. Aggiungi attrito alle cattive abitudini e toglilo alle buone.",
+        "storia": "Per non saltare la corsa mattutina, Wendy Wood raccontò di aver reso il primo passo quasi privo di ostacoli: andava a letto con i vestiti comodi per allenarsi e lasciava le scarpe pronte vicino alla porta. Al risveglio bastava infilarsi le scarpe e uscire, prima ancora che il sonno potesse convincerla a restare sotto le coperte. Anche un minuto di fatica risparmiata cambia la direzione della scelta.",
+        "pratica": "Prepara stasera tutto ciò che ti serve per una buona abitudine di domani, così al mattino potrai partire senza ostacoli."
+      },
+      {
+        "tema": "ambiente",
+        "titolo": "Il contesto fa partire l'abitudine",
+        "testo": "Luogo, ora, persone e azione precedente fanno scattare le abitudini. Per questo cambiare casa o lavoro è un ottimo momento per cambiare abitudini: i vecchi segnali spariscono.",
+        "storia": "In un celebre esperimento Wendy Wood offrì a degli spettatori del cinema dei popcorn vecchi e gommosi, che quasi nessuno trovava buoni. Chi era abituato a sgranocchiarli in sala continuò comunque a mangiarli al buio davanti allo schermo. Quando però lo stesso esperimento venne ripetuto in una sala riunioni guardando video musicali, quasi tutti lasciarono intatta la ciotola: era il contesto a guidare la mano.",
+        "pratica": "Associa una sola attività a un posto preciso della casa, ad esempio leggere sempre sulla stessa poltrona e lavorare solo alla scrivania."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Ripetere, sempre allo stesso modo",
+        "testo": "Un'abitudine si forma ripetendo la stessa azione nello stesso contesto. Fare esercizio sempre alla stessa ora attacca più in fretta che farlo quando capita.",
+        "storia": "Marta decide di leggere \"quando le capita un momento libero\" e dopo un mese ha sfogliato a malapena un capitolo. Giulia invece si siede sempre sullo stesso divano appena sparecchiato, con una tisana calda e il libro aperto sul tavolino. Dopo qualche settimana Giulia apre il libro quasi in automatico, senza dover negoziare ogni sera con se stessa.",
+        "pratica": "Fissa oggi un orario e un luogo stabili per l'abitudine che vuoi radicare, evitando di lasciarla \"a quando capita\"."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Ricompensa subito",
+        "testo": "Il cervello impara da ciò che è gratificante subito, non da benefici lontani. Rendi piacevole il momento: musica preferita in palestra, un podcast solo mentre cammini.",
+        "storia": "Allenarsi per stare meglio tra dieci anni parla alla ragione, ma raramente muove le gambe in una sera piovosa. Quando invece abbini quel momento faticoso a un piacere immediato — la tua serie preferita concessa solo sul tapis roulant o un podcast appassionante solo mentre cammini — il cervello cambia subito registro. La fatica smette di sembrare un sacrificio e diventa un appuntamento.",
+        "pratica": "Riserva un podcast, una playlist o un audiolibro che adori soltanto al momento in cui svolgi un'abitudine faticosa."
+      }
+    ],
+    "idLibreria": 34
+  },
+  {
+    "categoria": "Abitudini",
+    "libro": "L'effetto composto",
+    "autore": "Darren Hardy",
+    "schede": [
+      {
+        "tema": "abitudini",
+        "titolo": "Piccole scelte, risultati grandi",
+        "testo": "Scelte piccole + costanza + tempo = risultati enormi. Non si vede subito la differenza tra chi legge 10 pagine al giorno e chi no, ma dopo cinque anni è enorme.",
+        "storia": "Darren Hardy racconta la storia di tre amici quasi identici: il primo non cambia nulla, il secondo taglia qualche eccesso e legge poche pagine al giorno, il terzo si concede ogni sera un dolcetto e un po' di TV in più. Per mesi sembrano tutti uguali, quasi indistinguibili. Dopo un paio d'anni, invece, forma fisica, umore e risultati sul lavoro li separano come due mondi lontani.",
+        "pratica": "Scegli una scelta minuscola ma positiva, come leggere dieci pagine o camminare, e ripetila anche oggi senza eccezioni."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Il centesimo che raddoppia",
+        "testo": "Un centesimo che raddoppia ogni giorno per un mese diventa più di 5 milioni. Per settimane sembra niente, poi esplode. Le abitudini funzionano così: il grosso del risultato arriva tardi.",
+        "storia": "All'inizio del libro Hardy pone una scelta secca: preferisci incassare subito una cifra enorme in contanti oppure un solo centesimo che raddoppia ogni giorno per un mese? D'istinto quasi tutti prendono il denaro immediato, perché dopo dieci giorni quel centesimo vale ancora pochi euro. Solo negli ultimi giorni del mese la curva esplode all'improvviso, mostrando perché chi si ferma troppo presto perde il premio più grande.",
+        "pratica": "Non giudicare oggi una buona abitudine dai risultati della prima settimana: continua a ripeterla dando tempo alla crescita."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Traccia quello che vuoi cambiare",
+        "testo": "Scrivere ogni spesa o ogni cosa che mangi per qualche settimana rende visibili le abitudini che non vedi. È difficile cambiare ciò che non misuri.",
+        "storia": "Hardy ha reso concreto questo principio portando sempre in tasca un piccolo taccuino per annotare ogni spesa o ogni boccone della giornata. All'inizio sembra solo un esercizio noioso, finché ti ritrovi davanti a uno snack o a un acquisto d'impulso. Il semplice pensiero di doverlo scrivere a penna risveglia l'attenzione e ferma molte scelte distratte prima ancora che accadano.",
+        "pratica": "Tieni per i prossimi sette giorni una lista veloce di ogni spesa extra o di ogni distrazione che vuoi ridurre."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Lo slancio",
+        "testo": "Partire è la parte più faticosa, come spingere una macchina ferma. Una volta preso il ritmo, mantenerlo costa molto meno. Per questo interrompere una buona abitudine costa caro.",
+        "storia": "Per spiegare lo slancio, Hardy richiama una vecchia pompa dell'acqua a mano in un cortile. All'inizio pompi a lungo e fai una fatica tremenda per vedere solo qualche goccia timida. Quando però l'acqua comincia a sgorgare forte, basta un movimento leggero per tenerla viva; se però molli del tutto troppo presto, la colonna ricade giù e tocca ricominciare.",
+        "pratica": "Quando oggi sei stanco, riduci la durata dell'abitudine al minimo pur di non spezzare la serie che stai costruendo."
+      },
+      {
+        "tema": "ambiente",
+        "titolo": "Le influenze contano",
+        "testo": "Cosa leggi e ascolti, con chi passi il tempo e in che ambiente vivi orientano le tue scelte quotidiane. Scegli queste influenze con la stessa cura con cui scegli gli obiettivi.",
+        "storia": "Pensa a due colleghi che guidano ogni mattina verso lo stesso ufficio. Uno ascolta notiziari pieni di polemiche e pranza con chi si lamenta di tutto; l'altro usa il tragitto per ascoltare interviste interessanti e cerca pause con persone curiose. Nessuno dei due se ne accorge giorno per giorno, ma a fine anno affrontano problemi e scelte con due teste diverse.",
+        "pratica": "Sostituisci oggi un'abitudine passiva, come lo scroll al risveglio o i notiziari in loop, con una fonte che ti arricchisce."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Le routine all'inizio e alla fine",
+        "testo": "Mattina e sera sono i momenti più facili da controllare. Una routine fissa all'inizio e alla fine della giornata dà ordine a tutto il resto.",
+        "storia": "Tra le nove e le sei succede sempre qualcosa che non puoi prevedere: un collega ti blocca, un treno tarda, arriva un imprevisto. Hardy chiama la mattina presto e la sera prima di dormire i \"reggilibri\" della giornata, perché sono gli unici momenti quasi sempre tuoi. Proteggere quei due margini con gesti semplici dà struttura anche ai giorni più caotici.",
+        "pratica": "Scegli due gesti semplici per domani mattina e due per stasera, e tienili lontani dallo schermo del telefono."
+      }
+    ],
+    "idLibreria": 35
+  },
+  {
+    "categoria": "Abitudini",
+    "libro": "Better Than Before",
+    "autore": "Gretchen Rubin",
+    "schede": [
+      {
+        "tema": "abitudini",
+        "titolo": "Le quattro tendenze",
+        "testo": "Rubin divide le persone in base a come rispondono alle aspettative: chi rispetta sia quelle interne sia quelle esterne, chi le mette in discussione, chi rispetta solo quelle degli altri, chi si ribella a tutte. La strategia giusta dipende dal tipo.",
+        "storia": "Proponi a quattro amici di camminare ogni mattina alle sette. Il primo lo segna in agenda e si presenta da solo; il secondo chiede se sia davvero meglio farlo al mattino; il terzo viene solo se sa che lo aspetti all'angolo; il quarto si irrigidisce subito e ci andrà soltanto se sentirà di volerlo. Gretchen Rubin spiega che forzare tutti nello stesso metodo è il motivo per cui tanti consigli falliscono.",
+        "pratica": "Ripensa a un'abitudine che hai mantenuto a lungo e nota cosa ti ha spinto davvero: dovere personale, logica, altri o libertà."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Chi rispetta solo gli impegni con gli altri",
+        "testo": "Se mantieni sempre le promesse agli altri ma non a te stesso, ti serve qualcuno che ti aspetti: un amico in palestra, un gruppo, una scadenza esterna. Non è debolezza, è il tuo modo di funzionare.",
+        "storia": "Anna rimanda la palestra da sola tre sere di fila perché si sente stanca dopo l'ufficio. Eppure non ha mai saltato una partita di tennis del martedì con Marco, nemmeno sotto la pioggia, perché non sopporta l'idea di lasciarlo ad aspettare in campo. Quando capisce di appartenere agli Obbligati smette di sentirsi fragile e si sceglie un compagno o un corso fisso.",
+        "pratica": "Se fatici a mantenere promesse solo con te stesso, fissa subito un impegno concreto con qualcuno che ti aspetterà."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Astinenti e moderati",
+        "testo": "Alcune persone fanno meglio a eliminare del tutto una tentazione (mai dolci), altre a concedersene un po' (un dolce la domenica). Sapere quale sei evita molte lotte inutili.",
+        "storia": "Prendi una tavoletta di cioccolato in dispensa. Per un moderato basta un quadratino dopo cena e poi richiude il cassetto sereno, mentre vietarselo del tutto lo farebbe impazzire. Per un astinente quel primo quadratino apre una trattativa infinita in testa finché la tavoletta sparisce: smettere di comprarla gli toglie un peso e lo rende finalmente libero.",
+        "pratica": "Decidi se per una tentazione specifica ti rilassa di più eliminarla del tutto oppure concedertela solo in un momento preciso."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Le fondamenta",
+        "testo": "Sonno, movimento, alimentazione e ordine sono abitudini di base: quando vanno male, peggiora tutto il resto. Conviene sistemare prima queste.",
+        "storia": "Luca si convince di non avere carattere perché nel pomeriggio risponde male ai colleghi e rimanda tutte le decisioni importanti. A guardar bene la sua settimana, però, dorme poco, salta il pranzo e tira avanti a caffè. Quando anticipa l'orario in cui va a letto e mangia con regolarità, scopre che la pazienza e la lucidità tornano da sole.",
+        "pratica": "Prima di aggiungere nuove sfide questa settimana, sistema per primo il pilastro che stai trascurando di più tra sonno, cibo e ordine."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Attento alle scappatoie",
+        "testo": "\"Oggi non conta, è un giorno speciale\", \"domani recupero\". Riconoscere le scuse che ti racconti è il modo più semplice per non caderci.",
+        "storia": "Gretchen Rubin ama osservare il piccolo avvocato che si accende nella nostra testa davanti a una tentazione. È bravo a trovare formule morbide: \"oggi è venerdì\", \"ho avuto una giornata pesante\", \"da lunedì riparto sul serio\", \"tanto ormai ho già saltato ieri\". Dare un nome a quella scusa nel momento in cui la pronunci la rende subito molto meno convincente.",
+        "pratica": "Scrivi la scusa che usi più spesso per saltare un'abitudine, così potrai riconoscerla al volo la prossima volta che arriva."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "I nuovi inizi",
+        "testo": "Un trasloco, un nuovo lavoro, l'inizio dell'anno: ogni nuovo inizio è un'occasione per partire con abitudini diverse, perché le vecchie non hanno ancora i loro segnali.",
+        "storia": "Per anni Paolo lascia la chitarra coperta di polvere accanto al divano, dove il telecomando vince ogni sera senza combattere. Quando trasloca in una casa nuova, la appoggia su un cavalletto in un angolo luminoso e mette la TV fuori dalla linea di sguardo principale. Nel nuovo spazio non esistono ancora vecchi copioni automatici, e prendere in mano le corde diventa subito più naturale.",
+        "pratica": "Approfitta del prossimo lunedì, cambio di stagione o rientro da un viaggio per cambiare un gesto della tua routine quotidiana."
+      }
+    ],
+    "idLibreria": 36
+  },
+  {
+    "categoria": "Abitudini",
+    "libro": "La forza di volontà (The Willpower Instinct)",
+    "autore": "Kelly McGonigal",
+    "schede": [
+      {
+        "tema": "mente",
+        "titolo": "Tre poteri: farò, non farò, voglio",
+        "testo": "La forza di volontà serve a fare cose difficili (farò), a resistere alle tentazioni (non farò) e a ricordare cosa vuoi davvero nel lungo periodo (voglio). Tenere a mente il terzo aiuta gli altri due.",
+        "storia": "Sei davanti a una relazione impegnativa mentre sul telefono lampeggia la chat degli amici. Ti serve il potere \"non farò\" per lasciare lo schermo spento e il potere \"farò\" per scrivere la prima riga difficile. Ma entrambi reggono molto meglio quando tieni acceso il terzo potere, \"voglio\": ricordare che finirla oggi ti regala un fine settimana davvero libero.",
+        "pratica": "Davanti al prossimo compito che rimandi, nomina prima ad alta voce ciò che vuoi davvero ottenere nel lungo periodo."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Pausa e pianifica",
+        "testo": "Davanti a una tentazione, rallenta: respira piano per qualche istante prima di agire. Il corpo passa dalla reazione impulsiva a uno stato più calmo, in cui scegliere è più facile.",
+        "storia": "Quando senti il profumo di brioche calde o leggi un messaggio che ti fa salire la rabbia, il corpo entra subito in una specie di allarme che spinge a reagire d'impulso. Kelly McGonigal descrive la risposta opposta, \"pausa e pianifica\", che rallenta il battito cardiaco. Qualche secondo di respiro lento riporta lucidità alla mente prima che la mano afferri il dolce o invii la risposta acida.",
+        "pratica": "Quando senti un impulso forte, fai tre respiri lenti prima di agire e lascia passare dieci secondi in silenzio."
+      },
+      {
+        "tema": "salute",
+        "titolo": "Il corpo sostiene l'autocontrollo",
+        "testo": "Dormire abbastanza, muoversi e respirare lentamente migliorano la capacità di autocontrollo. Quando sei stanco, la forza di volontà è più debole: non è un difetto di carattere.",
+        "storia": "Dopo una notte agitata anche decidere cosa preparare per cena o restare calmi nel traffico sembra un'impresa eroica. Quando McGonigal invita i suoi studenti a sperimentare piccole cure fisiche — dormire un po' di più, uscire a camminare o respirare lentamente — molti notano che le voglie improvvise si attenuano. L'autocontrollo non è solo un muscolo mentale, dipende molto da quanto è riposato il corpo.",
+        "pratica": "Stasera vai a letto trenta minuti prima o concediti dieci minuti di camminata all'aperto per ricaricare la tua lucidità."
+      },
+      {
+        "tema": "mente",
+        "titolo": "La licenza morale",
+        "testo": "Dopo aver fatto una cosa buona tendiamo a concederci una cosa cattiva (\"sono andato in palestra, mi merito la pizza\"). Pensare agli obiettivi come parte di chi sei, non come meriti, evita questo effetto.",
+        "storia": "Ti sei svegliato presto, hai finito una riunione pesante e sei pure passato in palestra: ti senti un campione. Proprio allora si insinua un pensiero furbo: \"Oggi sono stato bravissimo, una pizza doppia e due ore perse sui social me le merito davvero\". McGonigal mostra che questo meccanismo di \"licenza morale\" trasforma una buona azione nel permesso silenzioso di sabotare proprio l'obiettivo a cui tieni.",
+        "pratica": "Quando fai un progresso, festeggia ciò che stai costruendo invece di usare quello sforzo come scusa per fare uno sgarro."
+      },
+      {
+        "tema": "mente",
+        "titolo": "L'effetto \"ormai è andata\"",
+        "testo": "Dopo un piccolo sgarro molti pensano \"ormai è rovinato\" e esagerano. Trattarsi con comprensione invece che con durezza riduce questo effetto: chi si perdona ricade meno.",
+        "storia": "In uno studio classico sulle diete, persone molto rigide cedevano a un singolo biscotto o a un piccolo assaggio proibito. Subito partiva il pensiero distruttivo \"ormai ho rovinato tutto\", e finivano per svuotare il resto della scatola. McGonigal nota che rispondere a se stessi con un tono indulgente spezza quella spirale: chi si perdona un passo falso riparte subito invece di affondare.",
+        "pratica": "Dopo uno sgarro, parlati come faresti con un amico: di' \"è successo, riprendo dal prossimo pasto o dalla prossima ora\"."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Il te del futuro sembra un estraneo",
+        "testo": "Tendiamo a vedere il nostro futuro come un'altra persona, a cui lasciamo i compiti difficili. Immaginarlo in modo concreto, magari scrivergli, aiuta a fare scelte migliori oggi.",
+        "storia": "Osservando le scansioni cerebrali, gli studiosi hanno visto qualcosa di curioso: quando immaginiamo noi stessi tra qualche anno, il cervello si attiva spesso come se stessimo pensando a uno sconosciuto. Ecco perché rimandiamo con tanta leggerezza tasse, palestra o risparmi a \"domani\". Lo scarichiamo sull'ipotetico estraneo del futuro, dando per scontato che lui avrà più voglia ed energia di noi.",
+        "pratica": "Prima di rimandare una cosa faticosa, chiediti concretamente come si sentirà domani il te stesso che dovrà gestirla."
+      }
+    ],
+    "idLibreria": 37
+  },
+  {
+    "categoria": "Abitudini",
+    "libro": "Indistraibile",
+    "autore": "Nir Eyal",
+    "schede": [
+      {
+        "tema": "concentrazione",
+        "titolo": "La distrazione nasce dentro",
+        "testo": "Non è il telefono a distrarci: usiamo il telefono per scappare da noia, ansia o fatica. Per gestire la distrazione bisogna prima riconoscere il disagio che stiamo evitando.",
+        "storia": "Apri il computer per scrivere un'email delicata che rimandi da giorni, senti un lieve fastidio alla bocca dello stomaco e, quasi senza accorgertene, sblocchi il telefono per controllare le notizie. Non è stata una notifica a interromperti: il dito ha cercato una piccola fuga da quel disagio. Nir Eyal insiste che finché non guardiamo il fastidio interno, qualsiasi blocco tecnologico prima o poi verrà aggirato.",
+        "pratica": "La prossima volta che ti distrai senza notifiche, annota in tre parole cosa stavi provando un attimo prima di staccare."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Trazione e distrazione",
+        "testo": "Trazione è tutto ciò che ti avvicina ai tuoi obiettivi, distrazione è tutto ciò che te ne allontana. Anche controllare la posta può essere distrazione, se non era ciò che avevi deciso di fare.",
+        "storia": "Riordinare le cartelle del desktop, svuotare la posta o rifare una presentazione non essenziale sembra lavoro serio. Eyal fa però un test spietato: se nella tua agenda quel blocco di tempo era dedicato a chiudere un progetto difficile, anche la posta \"urgente\" è pura distrazione. La differenza non sta nell'attività in sé, ma nel fatto che coincida o meno con ciò che avevi scelto di fare.",
+        "pratica": "Ogni volta che cambi attività al computer, chiediti se stai facendo quello che avevi deciso oppure solo qualcosa di più comodo."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Metti tutto in agenda",
+        "testo": "Non puoi dire di esserti distratto se non sai da cosa. Pianifica il tempo in blocchi, compresi quelli per riposare e per i social. Così ogni momento ha un'intenzione.",
+        "storia": "Nir Eyal racconta la scintilla che lo spinse a scrivere il libro: stava giocando con sua figlia piccola mentre sbirciava di nascosto il telefono, e lei se ne accorse delusa. Da allora iniziò a mettere in agenda non solo riunioni e lavoro concentrato, ma anche il tempo di gioco, il riposo e persino i minuti sui social. Quando ogni momento ha un posto dichiarato, smetti di rubare attenzione alle persone e alle cose che ami.",
+        "pratica": "Apri oggi il calendario e blocca almeno uno spazio preciso per il lavoro concentrato e uno per il riposo senza sensi di colpa."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "La regola dei 10 minuti",
+        "testo": "Quando senti l'impulso di distrarti, aspetta 10 minuti. Spesso l'impulso passa da solo, come un'onda. Se dopo 10 minuti lo vuoi ancora, decidi con calma.",
+        "storia": "Sei nel mezzo di un testo impegnativo e all'improvviso senti una smania quasi fisica di sbirciare offerte online o messaggi. Invece di ripeterti severamente \"non devi farlo\", provi la tecnica dei dieci minuti: osservi la voglia e ti concedi di soddisfarla solo dopo dieci minuti di attesa. Tornato sul foglio, la maggior parte delle volte quell'onda sale e poi si scioglie da sola senza lasciar traccia.",
+        "pratica": "Quando ti sale la voglia di controllare un'app fuori orario, guarda l'orologio e aspetta dieci minuti prima di decidere."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Taglia i segnali esterni",
+        "testo": "Notifiche, chat e riunioni inutili sono segnali esterni. Chiediti di ognuno: mi serve o mi usa? Disattiva tutto ciò che non ti serve.",
+        "storia": "Chiara trascorre la mattinata con anteprime email, chat di gruppo e avvisi di notizie che lampeggiano in un angolo dello schermo. Alle cinque si sente sfinita come dopo una maratona, eppure il documento principale è ancora a metà. Un giorno silenzia tutto lasciando attive solo le chiamate dei familiari: per la prima ora il silenzio le pare strano, poi scopre quanta calma entra nella stanza.",
+        "pratica": "Disattiva oggi le notifiche di almeno due app che ti interrompono spesso ma non richiedono mai una risposta immediata."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Gli impegni presi in anticipo",
+        "testo": "Decidere prima rende più difficile cedere: un blocco delle app, un appuntamento con un amico in palestra, dire agli altri cosa vuoi fare. Funzionano perché agiscono prima della tentazione.",
+        "storia": "Nir Eyal richiama l'astuzia di Ulisse davanti al canto delle Sirene: sapeva benissimo che la sua volontà si sarebbe sciolta una volta sentita la melodia. Così chiese ai marinai di tapparsi le orecchie con la cera e di legarlo stretto all'albero maestro prima di avvicinarsi. Impostare un blocco alle app, lasciare il telefono in un'altra stanza o fissare un orario con un amico funziona allo stesso modo.",
+        "pratica": "Prendi adesso un impegno preventivo per stasera, ad esempio mettere il telefono in carica fuori dalla camera da letto."
+      }
+    ],
+    "idLibreria": 38
+  },
+  {
+    "categoria": "Abitudini",
+    "libro": "Una cosa sola (The One Thing)",
+    "autore": "Gary Keller, Jay Papasan",
+    "schede": [
+      {
+        "tema": "lavoro",
+        "titolo": "La domanda che focalizza",
+        "testo": "\"Qual è l'unica cosa che posso fare, tale che facendola tutto il resto diventi più facile o inutile?\" Fattela ogni mattina, per la giornata e per ogni obiettivo.",
+        "storia": "Lunedì mattina apri il quaderno e trovi quattordici voci etichettate come urgenti, così finisci per rispondere alle email più semplici solo per fare qualche spunta. Poi provi a fermarti e farti la domanda chiave di Keller e Papasan. D'un tratto emerge quella telefonata spinosa o quella bozza rimandata che, una volta chiusa, toglie peso a metà della lista.",
+        "pratica": "Scrivi oggi in cima alla tua lista l'unica cosa che, completata, renderà più semplice il resto della giornata."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "L'effetto domino",
+        "testo": "Un tessera del domino può farne cadere una più grande della metà. Fare la cosa giusta per prima mette in moto una catena di risultati sempre più grandi.",
+        "storia": "Gli autori ricordano la dimostrazione del fisico Lorne Whitehead con una fila di tessere del domino sempre più grandi. Una tessera piccola riesce ad abbatterne una circa della metà più alta, che a sua volta ne fa cadere una ancora più imponente. Il segreto non è spingere subito il blocco gigante in fondo alla fila, ma allineare bene la prima tessera e colpirla con precisione.",
+        "pratica": "Individua questa mattina il primo passo piccolo ma decisivo di un grande progetto e completalo prima di aprire altro."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Il multitasking è un mito",
+        "testo": "Quando passiamo da un compito all'altro, perdiamo tempo e qualità a ogni cambio. Fare due cose importanti insieme vuol dire farle entrambe peggio.",
+        "storia": "Marco partecipa a una videochiamata di strategia mentre risponde alle chat dei colleghi convinto di risparmiare tempo prezioso. A fine riunione non ricorda un dettaglio cruciale discusso a voce e ha mandato un messaggio frettoloso che deve subito chiarire con un'altra telefonata. Invece di fare due cose insieme, ha allungato la fatica di entrambe e peggiorato il risultato.",
+        "pratica": "Nella prossima call o attività importante chiudi tutte le altre schede e metti il telefono a faccia in giù lontano dalla mano."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Blocca il tempo per la cosa importante",
+        "testo": "Riserva ogni giorno un blocco di tempo, gli autori suggeriscono fino a 4 ore, solo per la tua attività più importante. Proteggilo come un appuntamento con un cliente.",
+        "storia": "Quasi nessuno interromperebbe a metà una visita dal dentista o l'incontro con il cliente più importante per guardare un messaggio banale. Eppure la maggior parte delle persone cancella il proprio blocco di lavoro profondo appena un collega chiede \"hai cinque minuti?\". Keller e Papasan trattano quel tempo come un appuntamento sacro, prenotato in anticipo e difeso con gentile fermezza.",
+        "pratica": "Prenota domani mattina un blocco protetto di un'ora per la tua priorità principale e difendilo dalle riunioni."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Dire sì a una cosa è dire no alle altre",
+        "testo": "Ogni sì toglie tempo a qualcos'altro. Per proteggere la cosa importante bisogna imparare a dire molti no, anche a cose buone.",
+        "storia": "Un collega ti sorride in corridoio e dice: \"Ti unisci al gruppo per organizzare l'evento? Ti porta via solo un paio d'ore a settimana\". Sembra una richiesta innocua e persino bella, finché non ti accorgi che quelle ore non arrivano dal nulla. Escono dritte dal tempo riservato al progetto che conta davvero per te: proteggerlo richiede anche dei no cortesi.",
+        "pratica": "Prima di dire sì alla prossima richiesta extra di oggi, verifica mentalmente a quale priorità dovrai sottrarre quel tempo."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Dal grande obiettivo al passo di oggi",
+        "testo": "Parti dall'obiettivo per la vita e scendi: cosa devo fare quest'anno, questo mese, questa settimana, oggi, adesso? Così l'azione di adesso è collegata a ciò che conta.",
+        "storia": "Guardare solo la cima della montagna — scrivere un libro, lanciare un'attività o rimettersi davvero in forma — spesso paralizza per quanto sembra lontana. Quando però scendi di scala anno, mese, settimana e giornata, la nebbia si dirada. Quel traguardo enorme smette di intimorire e si trasforma in una mossa chiara da fare adesso, come scrivere il primo paragrafo prima di pranzo.",
+        "pratica": "Prendi un obiettivo di quest'anno e riscrivilo fino all'azione concreta che puoi fare nei prossimi trenta minuti."
+      }
+    ],
+    "idLibreria": 39
+  },
+  {
+    "categoria": "Abitudini",
+    "libro": "Perché dormiamo",
+    "autore": "Matthew Walker",
+    "schede": [
+      {
+        "tema": "sonno",
+        "titolo": "Il sonno non si recupera",
+        "testo": "Per Walker un adulto ha bisogno in genere di 7-9 ore. Dormire poco nei giorni feriali e tanto nel weekend non compensa del tutto il debito accumulato.",
+        "storia": "Durante la settimana Giulia dorme poco, tira avanti a caffè e ripete a tutti che recupererà volentieri nel weekend. Il sabato dorme a lungo ma si sveglia comunque con la testa ovattata e le energie basse. Walker paragona il sonno a un conto che non accetta saldi tardivi: qualche ora in più la domenica non cancella il conto lasciato aperto nei giorni feriali.",
+        "pratica": "Fissa stasera un orario realistico per spegnere la luce che ti permetta almeno sette ore piene di riposo nei giorni feriali."
+      },
+      {
+        "tema": "sonno",
+        "titolo": "Il sonno fissa la memoria",
+        "testo": "Dormire prima di studiare prepara il cervello a imparare, dormire dopo fissa ciò che hai imparato. Una notte corta prima di un esame o di un incontro importante peggiora la prestazione.",
+        "storia": "Walker descrive l'ippocampo come una casella di posta provvisoria che durante la giornata si riempie di appunti, nomi e nozioni. Mentre dormiamo il cervello sposta quelle informazioni nel magazzino a lungo termine e libera spazio per l'indomani. Ecco perché studiare tutta la notte prima di un esame lascia stanchi e fa faticare sia a ricordare ciò che si è letto sia a imparare cose nuove.",
+        "pratica": "Quando studi o prepari una presentazione importante, chiudi i libri a un'ora decente e lascia che il sonno faccia il resto."
+      },
+      {
+        "tema": "sonno",
+        "titolo": "La fase REM regola le emozioni",
+        "testo": "Nella fase dei sogni il cervello rielabora le esperienze emotive e ne attenua il peso. Chi dorme poco è più irritabile e reagisce in modo più forte alle cose negative.",
+        "storia": "Walker chiama la fase dei sogni una specie di \"terapia notturna\" naturale. Durante il sonno REM il cervello ripercorre le esperienze emotive vissute ma abbassa gli ormoni dello stress, ammorbidendo la spigolosità dei ricordi pesanti. Quando accorciamo proprio le ultime ore di sonno del mattino, saltiamo gran parte di questa cura e il giorno dopo reagiamo male a ogni piccola frizione.",
+        "pratica": "Prima di inviare una risposta dura o rimuginare su una giornata storta, concediti una notte intera di sonno e rivalutala al mattino."
+      },
+      {
+        "tema": "sonno",
+        "titolo": "La caffeina resta a lungo",
+        "testo": "La caffeina resta in circolo per molte ore: metà di quella di un caffè del pomeriggio è ancora attiva la sera. Anche se ti addormenti, il sonno profondo può essere più leggero.",
+        "storia": "Paolo beve un espresso alle quattro del pomeriggio per superare il calo di energia e ride dicendo: \"A me il caffè non fa niente, alle undici crollo subito\". Non sa però che ore dopo una buona parte di quella caffeina è ancora in circolo e disturba la qualità del sonno profondo. La mattina si sveglia poco riposato e finisce così per cercare subito un altro caffè, alimentando il circolo.",
+        "pratica": "Prova oggi a prendere l'ultimo caffè o tè contenente caffeina almeno otto ore prima dell'orario in cui vuoi dormire."
+      },
+      {
+        "tema": "sonno",
+        "titolo": "L'alcol non fa dormire bene",
+        "testo": "L'alcol aiuta ad addormentarsi ma frammenta il sonno e riduce la fase dei sogni. Ci si sveglia più stanchi anche dopo molte ore a letto.",
+        "storia": "Dopo un paio di bicchieri di vino a cena Lorenzo si addormenta sul divano in un lampo e crede sinceramente che l'alcol lo aiuti a riposare. Walker chiarisce però che la sedazione alcolica non è un sonno naturale: durante la notte frammenta il riposo in tanti piccoli risvegli spesso dimenticati e taglia la fase REM. Così la sveglia suona su un corpo che ha passato ore a letto senza essersi rigenerato davvero.",
+        "pratica": "Nelle sere prima di una giornata impegnativa, sostituisci il bicchiere della sera con una tisana calda o dell'acqua frizzante."
+      },
+      {
+        "tema": "sonno",
+        "titolo": "Le regole semplici",
+        "testo": "Andare a letto e alzarsi alla stessa ora (anche nel weekend), camera fresca e buia, poca luce forte la sera. La regolarità è il consiglio che Walker considera più importante.",
+        "storia": "Marta va a dormire presto durante la settimana e poi tira tardi nel weekend con la luce blu dello schermo sul viso, finendo ogni lunedì stanca come dopo un volo intercontinentale. Quando inizia a tenere regolari sveglia e ora di andare a letto, ad abbassare le luci un'ora prima e a rinfrescare la camera, cambia tutto senza bisogno di integratori. Il corpo riconosce quei segnali semplici e scivola nel sonno con molta meno fatica.",
+        "pratica": "Stasera abbassa le luci di casa un'ora prima di coricarti e metti la sveglia di domani alla stessa ora abituale."
+      }
+    ],
+    "idLibreria": 40
+  }
 ]
