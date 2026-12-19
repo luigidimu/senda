@@ -1,10 +1,10 @@
-# Libreria Visiva — Starter Pack per App
+# Libreria Visiva — Collezione Completa (90 Copertine) per App
 
 Pacchetto leggero pronto per l'integrazione in app (Web, React/Next.js, Mobile, Flutter, ecc.).
 
 ## Contenuto dell'archivio
-- `books.json` — metadati completi delle **9 categorie** e dei **90 libri** (`5` con copertina già generata, `85` in arrivo negli stessi percorsi `coverPath`).
-- `covers/<categoria>/<slug>.webp` — copertine editoriali ottimizzate (`600×900` px, rapporto **2:3**, formato WebP leggero).
+- `books.json` — metadati completi delle **9 categorie** e di tutti i **90 libri** (`90 / 90` con copertina generata).
+- `covers/<categoria>/<slug>.webp` — tutte le **90** copertine editoriali ottimizzate (`600×900` px, rapporto **2:3**, formato WebP leggero).
 
 ## Schema di `books.json`
 ```json
@@ -37,7 +37,7 @@ Pacchetto leggero pronto per l'integrazione in app (Web, React/Next.js, Mobile, 
 ## Note per l'integrazione UI
 - Usa `hasCover` per decidere se renderizzare `<img src="{book.coverPath}">` oppure una card placeholder tipografica con i colori `bg`, `accent` e `text` della categoria corrispondente.
 - Rapporto consigliato per i contenitori copertina: `aspect-ratio: 2 / 3`.
-- Quando verranno generate le restanti 85 copertine, manterranno esattamente la stessa struttura `covers/<categoria>/<slug>.webp` e lo stesso schema JSON.
+- Tutte le 90 copertine sono già presenti e verificate nei percorsi `covers/<categoria>/<slug>.webp`.
 
 ## Palette categorie
 - `01-comunicazione` — **Comunicazione** (`bg: #1E3A5F`, `accent: #D96B43`, `text: #F6F2EA`)

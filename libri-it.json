@@ -12,7 +12,7 @@
    "accent": "#D96B43",
    "text": "#F6F2EA"
   },
-  "copertina": "",
+  "copertina": "covers/01-comunicazione/le-parole-sono-finestre.webp",
   "schede": [
    {
     "tema": "comunicazione",
@@ -59,7 +59,7 @@
    "accent": "#D96B43",
    "text": "#F6F2EA"
   },
-  "copertina": "",
+  "copertina": "covers/01-comunicazione/conversazioni-difficili.webp",
   "schede": [
    {
     "tema": "comunicazione",
@@ -106,7 +106,7 @@
    "accent": "#D96B43",
    "text": "#F6F2EA"
   },
-  "copertina": "",
+  "copertina": "covers/01-comunicazione/conversazioni-cruciali.webp",
   "schede": [
    {
     "tema": "comunicazione",
@@ -153,7 +153,7 @@
    "accent": "#D96B43",
    "text": "#F6F2EA"
   },
-  "copertina": "",
+  "copertina": "covers/01-comunicazione/ted-talks.webp",
   "schede": [
    {
     "tema": "parlare in pubblico",
@@ -200,7 +200,7 @@
    "accent": "#D96B43",
    "text": "#F6F2EA"
   },
-  "copertina": "",
+  "copertina": "covers/01-comunicazione/non-siamo-piu-capaci-di-ascoltare.webp",
   "schede": [
    {
     "tema": "ascolto",
@@ -247,7 +247,7 @@
    "accent": "#D96B43",
    "text": "#F6F2EA"
   },
-  "copertina": "",
+  "copertina": "covers/01-comunicazione/supercommunicators.webp",
   "schede": [
    {
     "tema": "comunicazione",
@@ -294,7 +294,7 @@
    "accent": "#D96B43",
    "text": "#F6F2EA"
   },
-  "copertina": "",
+  "copertina": "covers/01-comunicazione/il-principio-della-piramide.webp",
   "schede": [
    {
     "tema": "scrittura",
@@ -341,7 +341,7 @@
    "accent": "#D96B43",
    "text": "#F6F2EA"
   },
-  "copertina": "",
+  "copertina": "covers/01-comunicazione/l-arte-di-fare-domande.webp",
   "schede": [
    {
     "tema": "comunicazione",
@@ -388,7 +388,7 @@
    "accent": "#D96B43",
    "text": "#F6F2EA"
   },
-  "copertina": "",
+  "copertina": "covers/01-comunicazione/on-writing-well.webp",
   "schede": [
    {
     "tema": "scrittura",
@@ -435,7 +435,7 @@
    "accent": "#D96B43",
    "text": "#F6F2EA"
   },
-  "copertina": "",
+  "copertina": "covers/01-comunicazione/idee-che-restano.webp",
   "schede": [
    {
     "tema": "comunicazione",
@@ -529,7 +529,7 @@
    "accent": "#1E242B",
    "text": "#F7F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/02-relazioni/non-dividere-mai-la-differenza.webp",
   "schede": [
    {
     "tema": "negoziazione",
@@ -576,7 +576,7 @@
    "accent": "#1E242B",
    "text": "#F7F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/02-relazioni/l-arte-del-negoziato.webp",
   "schede": [
    {
     "tema": "negoziazione",
@@ -623,7 +623,7 @@
    "accent": "#1E242B",
    "text": "#F7F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/02-relazioni/intelligenza-emotiva.webp",
   "schede": [
    {
     "tema": "emozioni",
@@ -670,7 +670,7 @@
    "accent": "#1E242B",
    "text": "#F7F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/02-relazioni/il-coraggio-di-non-piacere.webp",
   "schede": [
    {
     "tema": "mente",
@@ -717,7 +717,7 @@
    "accent": "#1E242B",
    "text": "#F7F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/02-relazioni/set-boundaries-find-peace.webp",
   "schede": [
    {
     "tema": "relazioni",
@@ -764,7 +764,7 @@
    "accent": "#1E242B",
    "text": "#F7F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/02-relazioni/dare-e-avere.webp",
   "schede": [
    {
     "tema": "lavoro",
@@ -811,7 +811,7 @@
    "accent": "#1E242B",
    "text": "#F7F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/02-relazioni/radical-candor.webp",
   "schede": [
    {
     "tema": "lavoro",
@@ -858,7 +858,7 @@
    "accent": "#1E242B",
    "text": "#F7F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/02-relazioni/attached.webp",
   "schede": [
    {
     "tema": "relazioni",
@@ -905,7 +905,7 @@
    "accent": "#1E242B",
    "text": "#F7F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/02-relazioni/l-arte-di-amare.webp",
   "schede": [
    {
     "tema": "relazioni",
@@ -999,7 +999,7 @@
    "accent": "#C89B3C",
    "text": "#F4EFE6"
   },
-  "copertina": "",
+  "copertina": "covers/03-persuasione/spin-selling.webp",
   "schede": [
    {
     "tema": "vendita",
@@ -1046,7 +1046,7 @@
    "accent": "#C89B3C",
    "text": "#F4EFE6"
   },
-  "copertina": "",
+  "copertina": "covers/03-persuasione/nudge.webp",
   "schede": [
    {
     "tema": "decisioni",
@@ -1093,7 +1093,7 @@
    "accent": "#C89B3C",
    "text": "#F4EFE6"
   },
-  "copertina": "",
+  "copertina": "covers/03-persuasione/l-arte-di-avere-ragione.webp",
   "schede": [
    {
     "tema": "dialettica",
@@ -1140,7 +1140,7 @@
    "accent": "#C89B3C",
    "text": "#F4EFE6"
   },
-  "copertina": "",
+  "copertina": "covers/03-persuasione/thank-you-for-arguing.webp",
   "schede": [
    {
     "tema": "persuasione",
@@ -1187,7 +1187,7 @@
    "accent": "#C89B3C",
    "text": "#F4EFE6"
   },
-  "copertina": "",
+  "copertina": "covers/03-persuasione/pitch-anything.webp",
   "schede": [
    {
     "tema": "vendita",
@@ -1234,7 +1234,7 @@
    "accent": "#C89B3C",
    "text": "#F4EFE6"
   },
-  "copertina": "",
+  "copertina": "covers/03-persuasione/questo-e-il-marketing.webp",
   "schede": [
    {
     "tema": "marketing",
@@ -1281,7 +1281,7 @@
    "accent": "#C89B3C",
    "text": "#F4EFE6"
   },
-  "copertina": "",
+  "copertina": "covers/03-persuasione/vendere-e-umano.webp",
   "schede": [
    {
     "tema": "vendita",
@@ -1328,7 +1328,7 @@
    "accent": "#C89B3C",
    "text": "#F4EFE6"
   },
-  "copertina": "",
+  "copertina": "covers/03-persuasione/building-a-storybrand.webp",
   "schede": [
    {
     "tema": "marketing",
@@ -1375,7 +1375,7 @@
    "accent": "#C89B3C",
    "text": "#F4EFE6"
   },
-  "copertina": "",
+  "copertina": "covers/03-persuasione/the-catalyst.webp",
   "schede": [
    {
     "tema": "persuasione",
@@ -1479,7 +1479,7 @@
    "accent": "#E09F3E",
    "text": "#F5F2EB"
   },
-  "copertina": "",
+  "copertina": "covers/04-abitudini/la-dittatura-delle-abitudini.webp",
   "schede": [
    {
     "tema": "abitudini",
@@ -1526,7 +1526,7 @@
    "accent": "#E09F3E",
    "text": "#F5F2EB"
   },
-  "copertina": "",
+  "copertina": "covers/04-abitudini/tiny-habits.webp",
   "schede": [
    {
     "tema": "abitudini",
@@ -1573,7 +1573,7 @@
    "accent": "#E09F3E",
    "text": "#F5F2EB"
   },
-  "copertina": "",
+  "copertina": "covers/04-abitudini/good-habits-bad-habits.webp",
   "schede": [
    {
     "tema": "abitudini",
@@ -1620,7 +1620,7 @@
    "accent": "#E09F3E",
    "text": "#F5F2EB"
   },
-  "copertina": "",
+  "copertina": "covers/04-abitudini/l-effetto-composto.webp",
   "schede": [
    {
     "tema": "abitudini",
@@ -1667,7 +1667,7 @@
    "accent": "#E09F3E",
    "text": "#F5F2EB"
   },
-  "copertina": "",
+  "copertina": "covers/04-abitudini/better-than-before.webp",
   "schede": [
    {
     "tema": "abitudini",
@@ -1714,7 +1714,7 @@
    "accent": "#E09F3E",
    "text": "#F5F2EB"
   },
-  "copertina": "",
+  "copertina": "covers/04-abitudini/la-forza-di-volonta.webp",
   "schede": [
    {
     "tema": "mente",
@@ -1761,7 +1761,7 @@
    "accent": "#E09F3E",
    "text": "#F5F2EB"
   },
-  "copertina": "",
+  "copertina": "covers/04-abitudini/indistraibile.webp",
   "schede": [
    {
     "tema": "concentrazione",
@@ -1808,7 +1808,7 @@
    "accent": "#E09F3E",
    "text": "#F5F2EB"
   },
-  "copertina": "",
+  "copertina": "covers/04-abitudini/una-cosa-sola.webp",
   "schede": [
    {
     "tema": "lavoro",
@@ -1855,7 +1855,7 @@
    "accent": "#E09F3E",
    "text": "#F5F2EB"
   },
-  "copertina": "",
+  "copertina": "covers/04-abitudini/perche-dormiamo.webp",
   "schede": [
    {
     "tema": "sonno",
@@ -1949,7 +1949,7 @@
    "accent": "#E07A5F",
    "text": "#F5F3EE"
   },
-  "copertina": "",
+  "copertina": "covers/05-psicologia/l-uomo-alla-ricerca-di-un-senso.webp",
   "schede": [
    {
     "tema": "senso",
@@ -1996,7 +1996,7 @@
    "accent": "#E07A5F",
    "text": "#F5F3EE"
   },
-  "copertina": "",
+  "copertina": "covers/05-psicologia/mindset.webp",
   "schede": [
    {
     "tema": "mente",
@@ -2043,7 +2043,7 @@
    "accent": "#E07A5F",
    "text": "#F5F3EE"
   },
-  "copertina": "",
+  "copertina": "covers/05-psicologia/flow.webp",
   "schede": [
    {
     "tema": "concentrazione",
@@ -2090,7 +2090,7 @@
    "accent": "#E07A5F",
    "text": "#F5F3EE"
   },
-  "copertina": "",
+  "copertina": "covers/05-psicologia/prevedibilmente-irrazionale.webp",
   "schede": [
    {
     "tema": "decisioni",
@@ -2137,7 +2137,7 @@
    "accent": "#E07A5F",
    "text": "#F5F3EE"
   },
-  "copertina": "",
+  "copertina": "covers/05-psicologia/il-corpo-accusa-il-colpo.webp",
   "schede": [
    {
     "tema": "salute mentale",
@@ -2184,7 +2184,7 @@
    "accent": "#E07A5F",
    "text": "#F5F3EE"
   },
-  "copertina": "",
+  "copertina": "covers/05-psicologia/felicita-un-ipotesi.webp",
   "schede": [
    {
     "tema": "mente",
@@ -2231,7 +2231,7 @@
    "accent": "#E07A5F",
    "text": "#F5F3EE"
   },
-  "copertina": "",
+  "copertina": "covers/05-psicologia/incognito.webp",
   "schede": [
    {
     "tema": "mente",
@@ -2278,7 +2278,7 @@
    "accent": "#E07A5F",
    "text": "#F5F3EE"
   },
-  "copertina": "",
+  "copertina": "covers/05-psicologia/il-paradosso-della-scelta.webp",
   "schede": [
    {
     "tema": "decisioni",
@@ -2325,7 +2325,7 @@
    "accent": "#E07A5F",
    "text": "#F5F3EE"
   },
-  "copertina": "",
+  "copertina": "covers/05-psicologia/inciampare-nella-felicita.webp",
   "schede": [
    {
     "tema": "felicità",
@@ -2429,7 +2429,7 @@
    "accent": "#C59B43",
    "text": "#F6F3EB"
   },
-  "copertina": "",
+  "copertina": "covers/06-finanza/a-spasso-per-wall-street.webp",
   "schede": [
    {
     "tema": "investimenti",
@@ -2476,7 +2476,7 @@
    "accent": "#C59B43",
    "text": "#F6F3EB"
   },
-  "copertina": "",
+  "copertina": "covers/06-finanza/il-piccolo-libro-dell-investimento.webp",
   "schede": [
    {
     "tema": "investimenti",
@@ -2523,7 +2523,7 @@
    "accent": "#C59B43",
    "text": "#F6F3EB"
   },
-  "copertina": "",
+  "copertina": "covers/06-finanza/l-investitore-intelligente.webp",
   "schede": [
    {
     "tema": "investimenti",
@@ -2570,7 +2570,7 @@
    "accent": "#C59B43",
    "text": "#F6F3EB"
   },
-  "copertina": "",
+  "copertina": "covers/06-finanza/i-will-teach-you-to-be-rich.webp",
   "schede": [
    {
     "tema": "soldi",
@@ -2617,7 +2617,7 @@
    "accent": "#C59B43",
    "text": "#F6F3EB"
   },
-  "copertina": "",
+  "copertina": "covers/06-finanza/the-simple-path-to-wealth.webp",
   "schede": [
    {
     "tema": "soldi",
@@ -2664,7 +2664,7 @@
    "accent": "#C59B43",
    "text": "#F6F3EB"
   },
-  "copertina": "",
+  "copertina": "covers/06-finanza/i-quattro-pilastri-dell-investimento.webp",
   "schede": [
    {
     "tema": "investimenti",
@@ -2711,7 +2711,7 @@
    "accent": "#C59B43",
    "text": "#F6F3EB"
   },
-  "copertina": "",
+  "copertina": "covers/06-finanza/padre-ricco-padre-povero.webp",
   "schede": [
    {
     "tema": "soldi",
@@ -2758,7 +2758,7 @@
    "accent": "#C59B43",
    "text": "#F6F3EB"
   },
-  "copertina": "",
+  "copertina": "covers/06-finanza/just-keep-buying.webp",
   "schede": [
    {
     "tema": "soldi",
@@ -2805,7 +2805,7 @@
    "accent": "#C59B43",
    "text": "#F6F3EB"
   },
-  "copertina": "",
+  "copertina": "covers/06-finanza/l-uomo-piu-ricco-di-babilonia.webp",
   "schede": [
    {
     "tema": "soldi",
@@ -2852,7 +2852,7 @@
    "accent": "#D4A03D",
    "text": "#F6F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/07-crescita-personale/le-7-regole-per-avere-successo.webp",
   "schede": [
    {
     "tema": "crescita",
@@ -2899,7 +2899,7 @@
    "accent": "#D4A03D",
    "text": "#F6F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/07-crescita-personale/colloqui-con-se-stesso.webp",
   "schede": [
    {
     "tema": "stoicismo",
@@ -2946,7 +2946,7 @@
    "accent": "#D4A03D",
    "text": "#F6F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/07-crescita-personale/lettere-a-lucilio.webp",
   "schede": [
    {
     "tema": "tempo",
@@ -2993,7 +2993,7 @@
    "accent": "#D4A03D",
    "text": "#F6F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/07-crescita-personale/grit.webp",
   "schede": [
    {
     "tema": "crescita",
@@ -3040,7 +3040,7 @@
    "accent": "#D4A03D",
    "text": "#F6F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/07-crescita-personale/l-ostacolo-e-la-via.webp",
   "schede": [
    {
     "tema": "stoicismo",
@@ -3087,7 +3087,7 @@
    "accent": "#D4A03D",
    "text": "#F6F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/07-crescita-personale/la-sottile-arte.webp",
   "schede": [
    {
     "tema": "crescita",
@@ -3134,7 +3134,7 @@
    "accent": "#D4A03D",
    "text": "#F6F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/07-crescita-personale/antifragile.webp",
   "schede": [
    {
     "tema": "rischio",
@@ -3181,7 +3181,7 @@
    "accent": "#D4A03D",
    "text": "#F6F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/07-crescita-personale/l-almanacco-di-naval-ravikant.webp",
   "schede": [
    {
     "tema": "lavoro",
@@ -3228,7 +3228,7 @@
    "accent": "#D4A03D",
    "text": "#F6F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/07-crescita-personale/so-good-they-cant-ignore-you.webp",
   "schede": [
    {
     "tema": "lavoro",
@@ -3275,7 +3275,7 @@
    "accent": "#D4A03D",
    "text": "#F6F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/07-crescita-personale/range.webp",
   "schede": [
    {
     "tema": "crescita",
@@ -3322,7 +3322,7 @@
    "accent": "#D95D39",
    "text": "#F4F4F0"
   },
-  "copertina": "",
+  "copertina": "covers/08-produttivita/deep-work.webp",
   "schede": [
    {
     "tema": "concentrazione",
@@ -3369,7 +3369,7 @@
    "accent": "#D95D39",
    "text": "#F4F4F0"
   },
-  "copertina": "",
+  "copertina": "covers/08-produttivita/detto-fatto.webp",
   "schede": [
    {
     "tema": "organizzazione",
@@ -3416,7 +3416,7 @@
    "accent": "#D95D39",
    "text": "#F4F4F0"
   },
-  "copertina": "",
+  "copertina": "covers/08-produttivita/essentialism.webp",
   "schede": [
    {
     "tema": "lavoro",
@@ -3463,7 +3463,7 @@
    "accent": "#D95D39",
    "text": "#F4F4F0"
   },
-  "copertina": "",
+  "copertina": "covers/08-produttivita/quattromila-settimane.webp",
   "schede": [
    {
     "tema": "tempo",
@@ -3510,7 +3510,7 @@
    "accent": "#D95D39",
    "text": "#F4F4F0"
   },
-  "copertina": "",
+  "copertina": "covers/08-produttivita/il-principio-80-20.webp",
   "schede": [
    {
     "tema": "lavoro",
@@ -3557,7 +3557,7 @@
    "accent": "#D95D39",
    "text": "#F4F4F0"
   },
-  "copertina": "",
+  "copertina": "covers/08-produttivita/make-time.webp",
   "schede": [
    {
     "tema": "tempo",
@@ -3604,7 +3604,7 @@
    "accent": "#D95D39",
    "text": "#F4F4F0"
   },
-  "copertina": "",
+  "copertina": "covers/08-produttivita/crea-il-tuo-secondo-cervello.webp",
   "schede": [
    {
     "tema": "organizzazione",
@@ -3651,7 +3651,7 @@
    "accent": "#D95D39",
    "text": "#F4F4F0"
   },
-  "copertina": "",
+  "copertina": "covers/08-produttivita/ultralearning.webp",
   "schede": [
    {
     "tema": "apprendimento",
@@ -3698,7 +3698,7 @@
    "accent": "#D95D39",
    "text": "#F4F4F0"
   },
-  "copertina": "",
+  "copertina": "covers/08-produttivita/ingoia-il-rospo.webp",
   "schede": [
    {
     "tema": "lavoro",
@@ -3755,7 +3755,7 @@
    "accent": "#D95D39",
    "text": "#F4F4F0"
   },
-  "copertina": "",
+  "copertina": "covers/08-produttivita/peak.webp",
   "schede": [
    {
     "tema": "apprendimento",
@@ -3802,7 +3802,7 @@
    "accent": "#D9A441",
    "text": "#F5F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/09-pensiero-critico/l-arte-della-guerra.webp",
   "schede": [
    {
     "tema": "strategia",
@@ -3849,7 +3849,7 @@
    "accent": "#D9A441",
    "text": "#F5F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/09-pensiero-critico/thinking-in-bets.webp",
   "schede": [
    {
     "tema": "decisioni",
@@ -3896,7 +3896,7 @@
    "accent": "#D9A441",
    "text": "#F5F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/09-pensiero-critico/factfulness.webp",
   "schede": [
    {
     "tema": "pensiero critico",
@@ -3943,7 +3943,7 @@
    "accent": "#D9A441",
    "text": "#F5F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/09-pensiero-critico/il-cigno-nero.webp",
   "schede": [
    {
     "tema": "rischio",
@@ -3990,7 +3990,7 @@
    "accent": "#D9A441",
    "text": "#F5F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/09-pensiero-critico/good-strategy-bad-strategy.webp",
   "schede": [
    {
     "tema": "strategia",
@@ -4037,7 +4037,7 @@
    "accent": "#D9A441",
    "text": "#F5F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/09-pensiero-critico/superforecasting.webp",
   "schede": [
    {
     "tema": "decisioni",
@@ -4084,7 +4084,7 @@
    "accent": "#D9A441",
    "text": "#F5F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/09-pensiero-critico/l-arte-di-pensare-chiaramente.webp",
   "schede": [
    {
     "tema": "pensiero critico",
@@ -4131,7 +4131,7 @@
    "accent": "#D9A441",
    "text": "#F5F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/09-pensiero-critico/pensare-per-sistemi.webp",
   "schede": [
    {
     "tema": "sistemi",
@@ -4178,7 +4178,7 @@
    "accent": "#D9A441",
    "text": "#F5F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/09-pensiero-critico/decisive.webp",
   "schede": [
    {
     "tema": "decisioni",
@@ -4225,7 +4225,7 @@
    "accent": "#D9A441",
    "text": "#F5F3EC"
   },
-  "copertina": "",
+  "copertina": "covers/09-pensiero-critico/il-mondo-infestato-dai-demoni.webp",
   "schede": [
    {
     "tema": "pensiero critico",

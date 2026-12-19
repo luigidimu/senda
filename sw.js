@@ -1,6 +1,6 @@
 // Rete prima, cache come riserva: in metro senza campo l'app funziona lo stesso.
-const CACHE = 'senda-v5';
-const FILE = ['./', 'index.html', 'style.css', 'app.js', 'i18n.js', 'livelli.js', 'libri-it.json', 'manifest.json', 'icon-192.png', 'icon-512.png'];
+const CACHE = 'senda-v6';
+const FILE = ['./', 'index.html', 'style.css', 'app.js', 'i18n.js', 'livelli.js', 'home.js', 'libri-it.json', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILE))); self.skipWaiting(); });
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));

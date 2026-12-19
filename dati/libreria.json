@@ -81,7 +81,7 @@
       "author": "Marshall B. Rosenberg",
       "summary": "Metodo pratico (Comunicazione non violenta) per esprimere bisogni e ascoltare senza giudizio né aggressività.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/01-comunicazione/le-parole-sono-finestre.webp"
     },
     {
@@ -91,7 +91,7 @@
       "author": "Douglas Stone, Bruce Patton, Sheila Heen",
       "summary": "Guida nata ad Harvard per affrontare dialoghi tesi trasformandoli in confronti costruttivi.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/01-comunicazione/conversazioni-difficili.webp"
     },
     {
@@ -101,7 +101,7 @@
       "author": "Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler",
       "summary": "Strumenti per gestire discussioni ad alta posta in gioco quando le emozioni salgono.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/01-comunicazione/conversazioni-cruciali.webp"
     },
     {
@@ -111,7 +111,7 @@
       "author": "Chris Anderson",
       "summary": "Come strutturare interventi e discorsi in pubblico chiari, sintetici e memorabili.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/01-comunicazione/ted-talks.webp"
     },
     {
@@ -121,7 +121,7 @@
       "author": "Kate Murphy",
       "summary": "L'arte concreta dell'ascolto profondo e del fare le domande giuste (titolo originale: You're Not Listening).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/01-comunicazione/non-siamo-piu-capaci-di-ascoltare.webp"
     },
     {
@@ -131,7 +131,7 @@
       "author": "Charles Duhigg",
       "summary": "Come riconoscere che tipo di conversazione è in corso (pratica, emotiva o sociale) per entrare subito in sintonia.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/01-comunicazione/supercommunicators.webp"
     },
     {
@@ -141,7 +141,7 @@
       "author": "Barbara Minto",
       "summary": "Il riferimento per organizzare idee, email e presentazioni partendo dalla conclusione (The Pyramid Principle).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/01-comunicazione/il-principio-della-piramide.webp"
     },
     {
@@ -151,7 +151,7 @@
       "author": "Edgar H. Schein",
       "summary": "Come costruire fiducia e ottenere informazioni reali chiedendo con umiltà invece di impartire direttive (Humble Inquiry).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/01-comunicazione/l-arte-di-fare-domande.webp"
     },
     {
@@ -161,7 +161,7 @@
       "author": "William Zinsser",
       "summary": "Il classico sulla scrittura chiara, diretta e priva di fronzoli, utilissimo anche in ambito lavorativo.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/01-comunicazione/on-writing-well.webp"
     },
     {
@@ -171,7 +171,7 @@
       "author": "Chip Heath & Dan Heath",
       "summary": "I 6 principi che rendono un messaggio chiaro, credibile e difficile da dimenticare (Made to Stick).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/01-comunicazione/idee-che-restano.webp"
     },
     {
@@ -191,7 +191,7 @@
       "author": "Chris Voss",
       "summary": "Tecniche di negoziazione quotidiana basate su empatia tattica, rispecchiamento ed etichettatura emotiva (Never Split the Difference).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/02-relazioni/non-dividere-mai-la-differenza.webp"
     },
     {
@@ -201,7 +201,7 @@
       "author": "Roger Fisher, William Ury, Bruce Patton",
       "summary": "Negoziare in modo collaborativo partendo dagli interessi comuni invece che dalle posizioni rigide (Getting to Yes).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/02-relazioni/l-arte-del-negoziato.webp"
     },
     {
@@ -211,7 +211,7 @@
       "author": "Daniel Goleman",
       "summary": "Capire e gestire le emozioni proprie e altrui per migliorare ogni tipo di interazione.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/02-relazioni/intelligenza-emotiva.webp"
     },
     {
@@ -221,7 +221,7 @@
       "author": "Ichiro Kishimi & Fumitake Koga",
       "summary": "Psicologia adleriana per liberarsi dal bisogno di approvazione e costruire rapporti alla pari.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/02-relazioni/il-coraggio-di-non-piacere.webp"
     },
     {
@@ -231,7 +231,7 @@
       "author": "Nedra Glover Tawwab",
       "summary": "Guida diretta su come porre confini sani, dire di no senza sensi di colpa e tutelare il proprio equilibrio.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/02-relazioni/set-boundaries-find-peace.webp"
     },
     {
@@ -241,7 +241,7 @@
       "author": "Adam Grant",
       "summary": "Perché aiutare gli altri con intelligenza e confini chiari porta i risultati migliori nel lungo periodo (Give and Take).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/02-relazioni/dare-e-avere.webp"
     },
     {
@@ -251,7 +251,7 @@
       "author": "Kim Scott",
       "summary": "Come dare feedback onesti e diretti prendendosi al tempo stesso cura della persona.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/02-relazioni/radical-candor.webp"
     },
     {
@@ -261,7 +261,7 @@
       "author": "Amir Levine & Rachel Heller",
       "summary": "Comprendere gli stili di attaccamento per migliorare drasticamente le relazioni affettive.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/02-relazioni/attached.webp"
     },
     {
@@ -271,7 +271,7 @@
       "author": "Erich Fromm",
       "summary": "Un classico profondo sull'amore inteso non come semplice sentimento, ma come pratica di cura, rispetto e responsabilità.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/02-relazioni/l-arte-di-amare.webp"
     },
     {
@@ -291,7 +291,7 @@
       "author": "Neil Rackham",
       "summary": "Ricerca empirica su come convincere in trattative complesse guidando l'interlocutore tramite domande mirate.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/03-persuasione/spin-selling.webp"
     },
     {
@@ -301,7 +301,7 @@
       "author": "Richard H. Thaler & Cass R. Sunstein",
       "summary": "Come il modo in cui presentiamo le opzioni orienta le decisioni delle persone.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/03-persuasione/nudge.webp"
     },
     {
@@ -311,7 +311,7 @@
       "author": "Arthur Schopenhauer",
       "summary": "I 38 stratagemmi retorici usati nelle discussioni e come smascherarli quando vengono usati contro di te.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/03-persuasione/l-arte-di-avere-ragione.webp"
     },
     {
@@ -321,7 +321,7 @@
       "author": "Jay Heinrichs",
       "summary": "La retorica classica (ethos, pathos, logos) tradotta in esempi pratici per la vita quotidiana.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/03-persuasione/thank-you-for-arguing.webp"
     },
     {
@@ -331,7 +331,7 @@
       "author": "Oren Klaff",
       "summary": "Come presentare un'idea o una proposta mantenendo il controllo del contesto (frame) e dell'attenzione.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/03-persuasione/pitch-anything.webp"
     },
     {
@@ -341,7 +341,7 @@
       "author": "Seth Godin",
       "summary": "Persuadere creando fiducia, status e valore reale per un pubblico preciso (This Is Marketing).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/03-persuasione/questo-e-il-marketing.webp"
     },
     {
@@ -351,7 +351,7 @@
       "author": "Daniel H. Pink",
       "summary": "Perché ogni giorno \"vendiamo\" idee e come farlo oggi in modo etico ed efficace (To Sell Is Human).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/03-persuasione/vendere-e-umano.webp"
     },
     {
@@ -361,7 +361,7 @@
       "author": "Donald Miller",
       "summary": "Usare la struttura narrativa per rendere chiara, semplice e convincente qualsiasi proposta o comunicazione.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/03-persuasione/building-a-storybrand.webp"
     },
     {
@@ -371,7 +371,7 @@
       "author": "Jonah Berger",
       "summary": "Come far cambiare idea alle persone rimuovendo gli ostacoli e le resistenze invece di insistere di più.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/03-persuasione/the-catalyst.webp"
     },
     {
@@ -391,7 +391,7 @@
       "author": "Charles Duhigg",
       "summary": "Come funziona il ciclo segnale-routine-ricompensa negli individui e nelle aziende (The Power of Habit).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/04-abitudini/la-dittatura-delle-abitudini.webp"
     },
     {
@@ -401,7 +401,7 @@
       "author": "BJ Fogg",
       "summary": "Cambiare comportamento partendo da gesti minuscoli agganciati a routine già esistenti, senza affidarsi alla motivazione.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/04-abitudini/tiny-habits.webp"
     },
     {
@@ -411,7 +411,7 @@
       "author": "Wendy Wood",
       "summary": "La ricerca scientifica sull'automatismo e sul ruolo decisivo dell'ambiente rispetto alla forza di volontà.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/04-abitudini/good-habits-bad-habits.webp"
     },
     {
@@ -421,7 +421,7 @@
       "author": "Darren Hardy",
       "summary": "Come micro-scelte quotidiane apparentemente banali si accumulino producendo risultati enormi (The Compound Effect).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/04-abitudini/l-effetto-composto.webp"
     },
     {
@@ -431,7 +431,7 @@
       "author": "Gretchen Rubin",
       "summary": "Come adattare le strategie di formazione delle abitudini al proprio tipo di personalità.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/04-abitudini/better-than-before.webp"
     },
     {
@@ -441,7 +441,7 @@
       "author": "Kelly McGonigal",
       "summary": "Psicologia e neuroscienze dell'autocontrollo, perché cede e come allenarlo (The Willpower Instinct).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/04-abitudini/la-forza-di-volonta.webp"
     },
     {
@@ -451,7 +451,7 @@
       "author": "Nir Eyal",
       "summary": "Gestire i trigger interni ed esterni per riprendere il controllo delle proprie abitudini digitali e mentali (Indistractable).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/04-abitudini/indistraibile.webp"
     },
     {
@@ -461,7 +461,7 @@
       "author": "Gary Keller & Jay Papasan",
       "summary": "Costruire l'abitudine di concentrarsi sull'unica leva a maggiore impatto (The One Thing).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/04-abitudini/una-cosa-sola.webp"
     },
     {
@@ -471,7 +471,7 @@
       "author": "Matthew Walker",
       "summary": "Il pilastro biologico che sostiene memoria, lucidità, umore e forza di volontà per tutte le altre abitudini (Why We Sleep).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/04-abitudini/perche-dormiamo.webp"
     },
     {
@@ -491,7 +491,7 @@
       "author": "Viktor E. Frankl",
       "summary": "La forza del significato e della libertà interiore anche nelle condizioni più estreme.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/05-psicologia/l-uomo-alla-ricerca-di-un-senso.webp"
     },
     {
@@ -501,7 +501,7 @@
       "author": "Carol S. Dweck",
       "summary": "La differenza tra mentalità fissa e mentalità di crescita nell'apprendimento, nel lavoro e nelle relazioni.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/05-psicologia/mindset.webp"
     },
     {
@@ -511,7 +511,7 @@
       "author": "Mihaly Csikszentmihalyi",
       "summary": "Come raggiungere lo stato di concentrazione profonda e gratificazione autentica.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/05-psicologia/flow.webp"
     },
     {
@@ -521,7 +521,7 @@
       "author": "Dan Ariely",
       "summary": "Economia comportamentale spiegata attraverso esperimenti sorprendenti sui nostri errori ricorrenti.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/05-psicologia/prevedibilmente-irrazionale.webp"
     },
     {
@@ -531,7 +531,7 @@
       "author": "Bessel van der Kolk",
       "summary": "Come stress cronico e traumi modificano mente e corpo e come si affrontano (The Body Keeps the Score).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/05-psicologia/il-corpo-accusa-il-colpo.webp"
     },
     {
@@ -541,7 +541,7 @@
       "author": "Jonathan Haidt",
       "summary": "La celebre metafora dell'elefante (emozioni) e del cavaliere (ragione) tra psicologia moderna e saggezza antica.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/05-psicologia/felicita-un-ipotesi.webp"
     },
     {
@@ -551,7 +551,7 @@
       "author": "David Eagleman",
       "summary": "Neuroscienze accessibili per capire quanto del nostro agire avvenga sotto la soglia della coscienza.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/05-psicologia/incognito.webp"
     },
     {
@@ -561,7 +561,7 @@
       "author": "Barry Schwartz",
       "summary": "Perché avere troppe opzioni paralizza le decisioni e riduce la soddisfazione.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/05-psicologia/il-paradosso-della-scelta.webp"
     },
     {
@@ -571,7 +571,7 @@
       "author": "Daniel Gilbert",
       "summary": "Perché siamo pessimi nel prevedere cosa ci renderà davvero felici in futuro (Stumbling on Happiness).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/05-psicologia/inciampare-nella-felicita.webp"
     },
     {
@@ -591,7 +591,7 @@
       "author": "Burton G. Malkiel",
       "summary": "Il classico su mercati finanziari, diversificazione e superiorità dei fondi indicizzati (A Random Walk Down Wall Street).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/06-finanza/a-spasso-per-wall-street.webp"
     },
     {
@@ -601,7 +601,7 @@
       "author": "John C. Bogle",
       "summary": "La filosofia semplice e vincente dell'investimento passivo a basso costo (ETF/fondi indice).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/06-finanza/il-piccolo-libro-dell-investimento.webp"
     },
     {
@@ -611,7 +611,7 @@
       "author": "Benjamin Graham",
       "summary": "I fondamenti del value investing, il margine di sicurezza e la gestione dell'emotività sui mercati.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/06-finanza/l-investitore-intelligente.webp"
     },
     {
@@ -621,7 +621,7 @@
       "author": "Ramit Sethi",
       "summary": "Sistema pratico e automatizzato per gestire stipendio, risparmi, investimenti e spese senza privazioni inutili.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/06-finanza/i-will-teach-you-to-be-rich.webp"
     },
     {
@@ -631,7 +631,7 @@
       "author": "JL Collins",
       "summary": "Strategia lineare, chiara e senza gergo per costruire l'indipendenza finanziaria nel tempo.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/06-finanza/the-simple-path-to-wealth.webp"
     },
     {
@@ -641,7 +641,7 @@
       "author": "William J. Bernstein",
       "summary": "Teoria, storia, psicologia e meccanismi dell'industria finanziaria per evitare errori costosi.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/06-finanza/i-quattro-pilastri-dell-investimento.webp"
     },
     {
@@ -651,7 +651,7 @@
       "author": "Robert T. Kiyosaki",
       "summary": "Utile come scossa iniziale sulla differenza tra attivi e passivi (da leggere con senso critico, non come manuale tecnico).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/06-finanza/padre-ricco-padre-povero.webp"
     },
     {
@@ -661,7 +661,7 @@
       "author": "Nick Maggiulli",
       "summary": "Risposte basate su dati reali alle domande pratiche su risparmio, investimenti periodici, debiti e casa.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/06-finanza/just-keep-buying.webp"
     },
     {
@@ -671,7 +671,7 @@
       "author": "George S. Clason",
       "summary": "Parabole brevissime ma efficaci su risparmio sistematico, controllo delle spese e interesse composto.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/06-finanza/l-uomo-piu-ricco-di-babilonia.webp"
     },
     {
@@ -681,7 +681,7 @@
       "author": "Stephen R. Covey",
       "summary": "Una struttura solida di efficacia personale fondata su proattività, valori e gestione delle priorità.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/07-crescita-personale/le-7-regole-per-avere-successo.webp"
     },
     {
@@ -691,7 +691,7 @@
       "author": "Marco Aurelio",
       "summary": "Stoicismo pratico per coltivare lucidità, autocontrollo e serenità davanti a ciò che non dipende da noi (Pensieri).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/07-crescita-personale/colloqui-con-se-stesso.webp"
     },
     {
@@ -701,7 +701,7 @@
       "author": "Seneca",
       "summary": "Riflessioni ancora attualissime sull'uso del tempo, la gestione delle paure e la qualità della vita.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/07-crescita-personale/lettere-a-lucilio.webp"
     },
     {
@@ -711,7 +711,7 @@
       "author": "Angela Duckworth",
       "summary": "Perché costanza e direzione nel lungo periodo battono il talento puro.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/07-crescita-personale/grit.webp"
     },
     {
@@ -721,7 +721,7 @@
       "author": "Ryan Holiday",
       "summary": "Trasformare imprevisti, fallimenti e vincoli in occasioni di miglioramento concreto.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/07-crescita-personale/l-ostacolo-e-la-via.webp"
     },
     {
@@ -731,7 +731,7 @@
       "author": "Mark Manson",
       "summary": "Selezionare con lucidità i problemi e i valori a cui vale davvero la pena dedicare energia.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/07-crescita-personale/la-sottile-arte.webp"
     },
     {
@@ -741,7 +741,7 @@
       "author": "Nassim Nicholas Taleb",
       "summary": "Come costruire abitudini, carriere e scelte che non solo resistono agli imprevisti, ma migliorano sotto stress.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/07-crescita-personale/antifragile.webp"
     },
     {
@@ -751,7 +751,7 @@
       "author": "Eric Jorgenson",
       "summary": "Distillato moderno su creazione di valore, leva personale, capacità di giudizio e felicità.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/07-crescita-personale/l-almanacco-di-naval-ravikant.webp"
     },
     {
@@ -761,7 +761,7 @@
       "author": "Cal Newport",
       "summary": "Perché \"seguire la passione\" spesso fuorvia e conviene costruire competenze rare e richieste.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/07-crescita-personale/so-good-they-cant-ignore-you.webp"
     },
     {
@@ -771,7 +771,7 @@
       "author": "David Epstein",
       "summary": "Il valore delle esperienze trasversali e dell'esplorazione ampia nello sviluppo personale.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/07-crescita-personale/range.webp"
     },
     {
@@ -781,7 +781,7 @@
       "author": "Cal Newport",
       "summary": "Come coltivare il lavoro profondo senza distrazioni, oggi una delle competenze più rare e redditizie.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/08-produttivita/deep-work.webp"
     },
     {
@@ -791,7 +791,7 @@
       "author": "David Allen",
       "summary": "Il metodo più noto per liberare la mente organizzando compiti e progetti in un sistema affidabile (Getting Things Done).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/08-produttivita/detto-fatto.webp"
     },
     {
@@ -801,7 +801,7 @@
       "author": "Greg McKeown",
       "summary": "Eliminare sistematicamente il superfluo per concentrarsi solo su ciò che produce valore reale.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/08-produttivita/essentialism.webp"
     },
     {
@@ -811,7 +811,7 @@
       "author": "Oliver Burkeman",
       "summary": "Gestione del tempo matura e anti-ansia, basata sull'accettazione dei nostri limiti umani.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/08-produttivita/quattromila-settimane.webp"
     },
     {
@@ -821,7 +821,7 @@
       "author": "Richard Koch",
       "summary": "Riconoscere e sfruttare la minoranza di cause e azioni che genera la maggioranza dei risultati.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/08-produttivita/il-principio-80-20.webp"
     },
     {
@@ -831,7 +831,7 @@
       "author": "Jake Knapp & John Zeratsky",
       "summary": "Tattiche giornaliere flessibili per proteggere tempo ed energia per una priorità al giorno.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/08-produttivita/make-time.webp"
     },
     {
@@ -841,7 +841,7 @@
       "author": "Tiago Forte",
       "summary": "Organizzare appunti, letture e conoscenze digitali in modo da ritrovarle e usarle davvero (Building a Second Brain).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/08-produttivita/crea-il-tuo-secondo-cervello.webp"
     },
     {
@@ -851,7 +851,7 @@
       "author": "Scott H. Young",
       "summary": "Strategie intensive e strutturate per apprendere abilità complesse in tempi molto più brevi.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/08-produttivita/ultralearning.webp"
     },
     {
@@ -861,7 +861,7 @@
       "author": "Brian Tracy",
       "summary": "Manuale breve e pratico per sconfiggere la procrastinazione affrontando per primo il compito più importante (Eat That Frog!).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/08-produttivita/ingoia-il-rospo.webp"
     },
     {
@@ -871,7 +871,7 @@
       "author": "Anders Ericsson & Robert Pool",
       "summary": "Come funziona la \"pratica deliberata\", il vero motore dell'eccellenza in qualsiasi disciplina.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/08-produttivita/peak.webp"
     },
     {
@@ -881,7 +881,7 @@
       "author": "Sun Tzu",
       "summary": "Principi strategici millenari su preparazione, tempismo, conoscenza del contesto e gestione dei conflitti.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/09-pensiero-critico/l-arte-della-guerra.webp"
     },
     {
@@ -891,7 +891,7 @@
       "author": "Annie Duke",
       "summary": "Valutare le proprie decisioni dalla qualità del ragionamento, senza confondere abilità e fortuna.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/09-pensiero-critico/thinking-in-bets.webp"
     },
     {
@@ -901,7 +901,7 @@
       "author": "Hans Rosling, Ola Rosling, Anna Rosling Rönnlund",
       "summary": "I 10 istinti che distorcono la nostra lettura del mondo e come guardare ai dati con oggettività.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/09-pensiero-critico/factfulness.webp"
     },
     {
@@ -911,7 +911,7 @@
       "author": "Nassim Nicholas Taleb",
       "summary": "Comprendere il peso enorme degli eventi rari e i limiti delle previsioni tradizionali.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/09-pensiero-critico/il-cigno-nero.webp"
     },
     {
@@ -921,7 +921,7 @@
       "author": "Richard Rumelt",
       "summary": "Distinguere una vera strategia (diagnosi, linea guida, azioni coerenti) da una semplice lista di desideri.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/09-pensiero-critico/good-strategy-bad-strategy.webp"
     },
     {
@@ -931,7 +931,7 @@
       "author": "Philip E. Tetlock & Dan Gardner",
       "summary": "Come ragionano le persone più accurate nel fare previsioni e come adottarne il metodo.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/09-pensiero-critico/superforecasting.webp"
     },
     {
@@ -941,7 +941,7 @@
       "author": "Rolf Dobelli",
       "summary": "Catalogo agile e diretto di 99 bias cognitivi da riconoscere nella vita di tutti i giorni.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/09-pensiero-critico/l-arte-di-pensare-chiaramente.webp"
     },
     {
@@ -951,7 +951,7 @@
       "author": "Donella H. Meadows",
       "summary": "Leggere circoli viziosi, incentivi e dinamiche complesse per agire sulle cause profonde (Thinking in Systems).",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/09-pensiero-critico/pensare-per-sistemi.webp"
     },
     {
@@ -961,7 +961,7 @@
       "author": "Chip Heath & Dan Heath",
       "summary": "Un metodo concreto in 4 passi per prendere scelte migliori evitando le trappole emotive più comuni.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/09-pensiero-critico/decisive.webp"
     },
     {
@@ -971,7 +971,7 @@
       "author": "Carl Sagan",
       "summary": "Il \"kit del perfetto scettico\" per allenare il pensiero scientifico e difendersi da manipolazioni e bufale.",
       "starterPack": false,
-      "hasCover": false,
+      "hasCover": true,
       "coverPath": "covers/09-pensiero-critico/il-mondo-infestato-dai-demoni.webp"
     }
   ]

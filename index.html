@@ -13,18 +13,19 @@
 <body>
 <header id="top">
   <div class="brand"><span id="brand"></span><span id="testa-livello"></span></div>
-  <div id="settimana"></div>
+  <div class="testa-destra"><div id="settimana"></div><button id="apri-io" aria-label="Io">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+  </button></div>
 </header>
 
 <main>
-  <section id="v-feed" class="view attiva">
-    <div id="filtri"></div>
-    <div id="feed"></div>
+  <section id="v-home" class="view attiva">
+    <div id="home"></div>
   </section>
 
-  <section id="v-libreria" class="view">
-    <div class="lib-testa"><button id="lib-indietro" data-t="indietro"></button><h1 data-t="libreria"></h1></div>
-    <div id="libreria"></div>
+  <section id="v-feed" class="view">
+    <div id="filtri"></div>
+    <div id="feed"></div>
   </section>
 
   <section id="v-ripasso" class="view">
@@ -85,11 +86,11 @@
 </main>
 
 <nav id="tabs">
-  <button data-v="feed" class="attiva" data-t="tabFeed"></button>
-  <button data-v="ripasso"><span data-t="tabRipasso"></span> <span id="badge-ripasso" class="badge"></span></button>
-  <button data-v="sentiero" data-t="tabSentiero"></button>
-  <button data-v="salvati" data-t="tabSalvati"></button>
-  <button data-v="io" data-t="tabIo"></button>
+  <button data-v="home" class="attiva"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span data-t="tabHome"></span></button>
+  <button data-v="feed"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><span data-t="tabFeed"></span></button>
+  <button data-v="ripasso"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg><span data-t="tabRipasso"></span><span id="badge-ripasso" class="badge"></span></button>
+  <button data-v="sentiero"><svg viewBox="0 0 24 24"><path d="m3 20 6-11 4 6 3-4 5 9z"/><circle cx="16" cy="5" r="1.6"/></svg><span data-t="tabSentiero"></span></button>
+  <button data-v="salvati"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span data-t="tabSalvati"></span></button>
 </nav>
 
 <dialog id="dlg-salva">
@@ -104,9 +105,13 @@
   </form>
 </dialog>
 
+<dialog id="dlg-libro"></dialog>
+<canvas id="coriandoli"></canvas>
+<div id="festa"></div>
 <div id="toast"></div>
 <script src="i18n.js"></script>
 <script src="livelli.js"></script>
+<script src="home.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

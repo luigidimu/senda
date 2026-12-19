@@ -168,3 +168,108 @@ nav#tabs button { font-size: 13px; }
 .lib-griglia { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 10px; }
 .lib-voce { background: none; border: 0; padding: 0; min-width: 0; width: 100%; text-align: center; cursor: pointer; }
 .lib-stato { font-size: 11px; color: var(--grigio); margin-top: 5px; }
+
+/* ===== TESTA E SCHEDE IN BASSO ===== */
+.testa-destra { display: flex; align-items: center; gap: 10px; }
+#apri-io { background: none; border: 0; padding: 6px; color: var(--grigio); display: grid; place-items: center; border-radius: 50%; }
+#apri-io:active { background: var(--navy-3); }
+nav#tabs button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-size: 11px; position: relative; transition: color .2s; }
+nav#tabs svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform .25s cubic-bezier(.3,1.6,.5,1); }
+nav#tabs button.attiva svg { transform: translateY(-2px) scale(1.12); }
+nav#tabs button.attiva::after { content: ""; position: absolute; top: 0; left: 30%; right: 30%; height: 2px; background: var(--oro); border-radius: 2px; animation: barretta-tab .3s ease; }
+nav#tabs .badge { position: absolute; top: 6px; left: calc(50% + 6px); }
+@keyframes barretta-tab { from { transform: scaleX(0); } }
+#testa-livello.pulsa { animation: pulsa .5s ease; }
+@keyframes pulsa { 40% { transform: scale(1.25); box-shadow: 0 0 0 6px rgba(212,179,107,.25); } }
+.punti-volano { position: fixed; z-index: 30; transform: translate(-50%, 0); color: var(--oro); font-weight: 800; font-size: 15px; pointer-events: none; animation: vola 1.1s ease-out forwards; text-shadow: 0 2px 6px rgba(0,0,0,.5); }
+@keyframes vola { from { opacity: 0; transform: translate(-50%, 6px); } 20% { opacity: 1; } to { opacity: 0; transform: translate(-50%, 40px); } }
+
+/* ===== CAMBIO SCHERMATA ===== */
+.view.attiva { animation: schermata .32s cubic-bezier(.2,.8,.2,1); }
+@keyframes schermata { from { opacity: 0; transform: translateY(10px); } }
+
+/* ===== SCHEDE DEL FEED: entrano quando arrivano a schermo ===== */
+.scheda .carta > * { transition: opacity .45s ease, transform .5s cubic-bezier(.2,.8,.2,1); }
+.scheda:not(.dentro) .carta > * { opacity: 0; transform: translateY(16px); }
+.scheda.dentro .carta > :nth-child(2) { transition-delay: .06s; }
+.scheda.dentro .carta > :nth-child(3) { transition-delay: .14s; }
+.scheda.dentro .carta > :nth-child(5) { transition-delay: .22s; }
+.carta { position: relative; overflow: hidden; }
+.carta::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--ac, var(--oro)); opacity: .9; }
+.ico.pop { animation: pop .45s cubic-bezier(.3,1.8,.5,1); }
+@keyframes pop { 40% { transform: scale(1.25); } }
+
+/* ===== HOME ===== */
+#v-home { padding: 0 16px 28px; }
+#home { display: flex; flex-direction: column; gap: 18px; }
+.entra { animation: entra .5s cubic-bezier(.2,.8,.2,1) both; }
+.entra:nth-child(2) { animation-delay: .06s; } .entra:nth-child(3) { animation-delay: .12s; } .entra:nth-child(4) { animation-delay: .18s; } .entra:nth-child(n+5) { animation-delay: .24s; }
+@keyframes entra { from { opacity: 0; transform: translateY(14px); } }
+.home-hero { display: grid; grid-template-columns: 84px 1fr; gap: 6px 14px; align-items: center; position: relative;
+  background: radial-gradient(120% 140% at 0% 0%, #22304a 0%, var(--navy-2) 60%); border: 1px solid var(--navy-3); border-radius: 22px; padding: 16px; }
+.anello { width: 84px; height: 84px; transform: rotate(-90deg); grid-row: 1; }
+.anello circle { fill: none; stroke-width: 7; }
+.anello .fondo { stroke: var(--navy); }
+.anello .pieno { stroke: var(--oro); stroke-linecap: round; transition: stroke-dashoffset 1.1s cubic-bezier(.2,.8,.2,1) .15s; }
+.anello .pieno.fatto { stroke: #f0d79a; filter: drop-shadow(0 0 6px rgba(212,179,107,.6)); }
+.anello-num { position: absolute; left: 16px; top: 16px; width: 84px; height: 84px; display: grid; place-items: center; font-size: 24px; font-weight: 800; color: var(--crema); }
+.anello-num small { font-size: 13px; color: var(--grigio); font-weight: 600; }
+.hero-testo { display: flex; flex-direction: column; gap: 3px; }
+.hero-giorno { font-size: 12px; color: var(--grigio); text-transform: capitalize; }
+.hero-testo b { font-size: 17px; } .hero-testo span { font-size: 12px; color: var(--oro); }
+.hero-vai { grid-column: 1 / -1; margin-top: 6px; }
+.home-numeri { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.home-numeri > div { background: var(--navy-2); border: 1px solid var(--navy-3); border-radius: 16px; padding: 12px 10px; display: flex; flex-direction: column; gap: 2px; }
+.home-numeri b { font-size: 22px; color: var(--oro); } .home-numeri span { font-size: 11px; color: var(--grigio); }
+.home-numeri .barra { height: 5px; margin-top: 6px; }
+.barra i { transition: width 1s cubic-bezier(.2,.8,.2,1) .2s; }
+.home-riga h2 { display: flex; align-items: center; gap: 8px; font-size: 16px; margin: 0 0 10px; }
+.home-riga h2 i { width: 12px; height: 12px; border-radius: 3px; border: 2px solid; flex: none; }
+.home-riga h2 em { margin-left: auto; font-style: normal; font-size: 12px; color: var(--grigio); font-weight: 500; }
+.home-scorre { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x proximity; margin: 0 -16px; padding: 4px 16px 8px; scrollbar-width: none; }
+.home-scorre::-webkit-scrollbar { display: none; }
+.tessera { flex: none; width: 108px; background: none; border: 0; padding: 0; scroll-snap-align: start; text-align: left; animation: entra .5s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--i) * 45ms + .15s); }
+.tessera:active .tessera-cop { transform: scale(.95); }
+.tessera-cop { position: relative; transition: transform .2s; }
+.tessera.fatto .tessera-cop .copertina { box-shadow: 0 0 0 2px var(--oro), 0 8px 20px rgba(212,179,107,.25); }
+.timbro { position: absolute; top: -6px; right: -6px; width: 26px; height: 26px; border-radius: 50%; background: var(--oro); color: var(--navy); font-weight: 900; display: grid; place-items: center; font-size: 14px; box-shadow: 0 3px 8px rgba(0,0,0,.4); animation: timbro .5s cubic-bezier(.3,1.8,.5,1) both; animation-delay: calc(var(--i) * 45ms + .5s); }
+@keyframes timbro { from { transform: scale(0) rotate(-30deg); } }
+.barretta { height: 4px; background: var(--navy-3); border-radius: 4px; margin-top: 8px; overflow: hidden; }
+.barretta i { display: block; height: 100%; width: 0; background: var(--ac, var(--oro)); border-radius: 4px; transition: width .9s cubic-bezier(.2,.8,.2,1); transition-delay: calc(var(--i) * 45ms + .3s); }
+.tessera.fatto .barretta i { background: var(--oro); }
+.tessera-num { font-size: 11px; color: var(--grigio); margin-top: 4px; }
+
+/* ===== SCHEDA DEL LIBRO (sale dal basso) ===== */
+#dlg-libro { margin: auto 0 0; width: 100%; max-width: 100%; max-height: 88vh; border-radius: 24px 24px 0 0; border: 0; padding: 20px 18px calc(18px + env(safe-area-inset-bottom));
+  background: linear-gradient(180deg, color-mix(in srgb, var(--bg) 55%, var(--navy-2)) 0%, var(--navy-2) 45%); color: var(--crema); overflow-y: auto; }
+#dlg-libro[open] { animation: sale .38s cubic-bezier(.2,.9,.2,1); }
+@keyframes sale { from { transform: translateY(100%); } }
+#dlg-libro::backdrop { background: rgba(5,10,18,.6); backdrop-filter: blur(2px); }
+.libro-chiudi { position: absolute; top: 10px; right: 12px; background: none; border: 0; font-size: 26px; color: var(--crema); padding: 4px 10px; }
+.libro-testa { display: grid; grid-template-columns: 116px 1fr; gap: 16px; align-items: end; }
+.libro-cop .copertina { animation: copertina-entra .6s cubic-bezier(.2,.9,.2,1) both; }
+@keyframes copertina-entra { from { opacity: 0; transform: translateY(20px) rotate(-4deg) scale(.9); } }
+.libro-info { display: flex; flex-direction: column; gap: 4px; }
+.libro-cat { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--ac); }
+.libro-info h2 { margin: 0; font-size: 20px; line-height: 1.2; } .libro-info p { margin: 0; color: var(--grigio); font-size: 13px; }
+.libro-info .barra { height: 6px; margin-top: 8px; } .libro-info small { color: var(--grigio); font-size: 12px; }
+.libro-somm { color: #d7dbd0; font-size: 15px; line-height: 1.5; margin: 16px 0 6px; }
+.libro-lista { list-style: none; padding: 0; margin: 10px 0 16px; display: flex; flex-direction: column; gap: 6px; }
+.libro-lista li { display: flex; gap: 10px; align-items: center; background: var(--navy); border-radius: 12px; padding: 10px 12px; font-size: 14px; animation: entra .4s ease both; animation-delay: calc(var(--i) * 50ms + .2s); }
+.libro-lista li span { width: 24px; height: 24px; flex: none; border-radius: 50%; border: 1.5px solid var(--grigio); display: grid; place-items: center; font-size: 11px; color: var(--grigio); }
+.libro-lista li.vista span { background: var(--oro); border-color: var(--oro); color: var(--navy); font-weight: 800; }
+.libro-lista li.vista { color: var(--grigio); }
+.libro-leggi { width: 100%; }
+
+/* ===== FESTEGGIAMENTI ===== */
+#coriandoli { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 41; }
+#festa { position: fixed; inset: 0; z-index: 40; display: grid; place-items: center; background: rgba(5,10,18,.8); backdrop-filter: blur(3px); opacity: 0; pointer-events: none; transition: opacity .3s; }
+#festa.su { opacity: 1; pointer-events: auto; }
+.festa-card { display: flex; flex-direction: column; align-items: center; gap: 14px; transform: scale(.7); transition: transform .45s cubic-bezier(.3,1.6,.5,1); }
+#festa.su .festa-card { transform: scale(1); }
+.festa-emoji { font-size: 64px; filter: drop-shadow(0 6px 16px rgba(0,0,0,.4)); }
+.festa-cop { width: 140px; animation: gira 1s cubic-bezier(.2,.9,.2,1); }
+@keyframes gira { from { transform: rotateY(90deg) scale(.8); } }
+.festa-testo { font-size: 24px; font-weight: 800; color: var(--oro); text-align: center; max-width: 80vw; text-shadow: 0 2px 10px rgba(0,0,0,.5); }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .scheda:not(.dentro) .carta > * { opacity: 1; transform: none; } }

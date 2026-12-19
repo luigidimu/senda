@@ -52,14 +52,15 @@ function aggiornaGiorno() {
   const w = chiaveSettimana(d); const lu = new Date(w + 'T12:00'); let giorni = 0;
   for (let i = 0; i < 7; i++) { const x = new Date(lu); x.setDate(lu.getDate() + i); if (giornoFatto(dataLocale(x))) giorni++; }
   const bonus = S.eventi.some((e) => e.t === 'settimana' && e.r === w);
-  if (giorni >= 5 && !bonus) { S.eventi.push({ d, t: 'settimana', p: PUNTI.settimana, r: w }); toast(T('settimanaChiusa')); }
+  if (giorni >= 5 && !bonus) { S.eventi.push({ d, t: 'settimana', p: PUNTI.settimana, r: w }); setTimeout(() => festa(T('settimanaChiusa'), '🏁'), 900); }
   if (giorni < 5 && bonus) S.eventi = S.eventi.filter((e) => !(e.t === 'settimana' && e.r === w));
   dopoPunti(prima);
 }
 
 function dopoPunti(livelloPrima) {
   const l = livelloDa(xpTotale());
-  if (l > livelloPrima) setTimeout(() => toast(T('nuovoLivello', l, T('tappe')[l - 1])), 400);
+  if (l > livelloPrima) setTimeout(() => festa(T('nuovoLivello', l, T('tappe')[l - 1]), '⛰️'), 400);
+  puntiVolanti();
   controllaBadge(); salva(); disegnaTesta();
 }
 
@@ -93,7 +94,7 @@ const BADGE = [
 ];
 function controllaBadge() {
   for (const [id, prova] of BADGE) {
-    if (!S.badge[id] && prova()) { S.badge[id] = oggi(); setTimeout(() => toast(T('badgeNuovo', T('badge')[id][0])), 900); }
+    if (!S.badge[id] && prova()) { S.badge[id] = oggi(); setTimeout(() => festa(T('badgeNuovo', T('badge')[id][0]), '★'), 1400); }
   }
 }
 

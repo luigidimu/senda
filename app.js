@@ -106,11 +106,14 @@ function disegnaStorico() {
 function segnaVista(id) {
   const d = oggi();
   if (S.visti[id] === d) return;
+  const primaVolta = !S.visti[id];
   S.visti[id] = d;
   S.lettura[d] = S.lettura[d] || { n: 0, man: false };
   S.lettura[d].n++;
   premia('vista', id);
-  if (S.lettura[d].n === SCHEDE_PER_GIORNO) { aggiornaGiorno(); disegnaSettimana(); toast(T('giornoFatto')); }
+  if (S.lettura[d].n === SCHEDE_PER_GIORNO) { aggiornaGiorno(); disegnaSettimana(); festa(T('giornoFatto'), '📖'); }
+  const c = perId(id);
+  if (c && primaVolta) { const ids = tutte().filter((x) => x.libro === c.libro).map((x) => x.id); if (ids.length > 1 && ids.every((i) => S.visti[i])) festa(T('libroCompletato'), null, c.libro); }
 }
 
 // ---------- feed ----------
@@ -134,10 +137,7 @@ function disegnaFiltri() {
   const voci = [[null, T('tutti')], ...categorie.map((c) => [c, c])];
   if (tutteC.some((c) => c.origine === 'mia')) voci.push([MIE, T('leMie')]);
   const box = $('#filtri'); box.innerHTML = '';
-  const prima = riga(voci, filtroCat, (v) => { filtroCat = v; filtro = null; });
-  const lib = el('button', 'chip chip-lib', `▦ ${T('libreria')}`); lib.onclick = () => mostra('libreria');
-  prima.prepend(lib);
-  box.append(prima);
+  box.append(riga(voci, filtroCat, (v) => { filtroCat = v; filtro = null; }));
   // seconda riga: i libri della categoria scelta (o tutti, se i libri sono pochi e senza categoria)
   const libriDi = [...new Set(tutteC.filter((c) => filtroCat && filtroCat !== MIE ? c.categoria === filtroCat : !c.categoria && c.origine !== 'mia').map((c) => c.libro))];
   if (libriDi.length > 1 || (filtroCat && filtroCat !== MIE)) box.append(riga([[null, T('tutti')], ...libriDi.map((l) => [l, l])], filtro, (v) => { filtro = v; }));
@@ -182,39 +182,19 @@ function carta(c) {
   return w;
 }
 
-// ---------- libreria: tutte le copertine per categoria ----------
-function disegnaLibreria() {
-  const box = $('#libreria'); box.innerHTML = '';
-  const per = {};
-  for (const c of tutte()) { const k = c.categoria || T('leMie'); (per[k] = per[k] || {}); (per[k][c.libro] = per[k][c.libro] || []).push(c.id); }
-  for (const [cat, libri] of Object.entries(per)) {
-    const m0 = metaDi(Object.keys(libri)[0]);
-    const sez = el('section', 'lib-sez');
-    sez.innerHTML = `<h2><i style="background:${esc(m0.colori.bg)};border-color:${esc(m0.colori.accent)}"></i>${esc(cat)}</h2>`;
-    const griglia = el('div', 'lib-griglia');
-    for (const [libro, ids] of Object.entries(libri)) {
-      const viste = ids.filter((i) => S.visti[i]).length;
-      const v = el('button', 'lib-voce');
-      v.append(copertina(libro, false));
-      v.append(el('div', 'lib-stato', `${viste}/${ids.length}${viste === ids.length ? ' ✓' : ''}`));
-      v.onclick = () => { filtroCat = metaDi(libro).categoria || null; filtro = libro; mostra('feed'); disegnaFiltri(); disegnaFeed(); };
-      griglia.append(v);
-    }
-    sez.append(griglia); box.append(sez);
-  }
-}
-
 let osservatore;
 function disegnaFeed() {
   let lista = tutte();
   if (filtroCat === MIE) lista = lista.filter((c) => c.origine === 'mia');
   else if (filtroCat) lista = lista.filter((c) => c.categoria === filtroCat);
   if (filtro) lista = lista.filter((c) => c.libro === filtro);
-  const ordine = [...mescola(lista.filter((c) => !S.visti[c.id])), ...mescola(lista.filter((c) => S.visti[c.id]))];
+  // un libro solo: nell'ordine del libro (prima quelle da leggere); altrimenti mescolato
+  const ord = (a) => (filtro ? a : mescola(a));
+  const ordine = [...ord(lista.filter((c) => !S.visti[c.id])), ...ord(lista.filter((c) => S.visti[c.id]))];
   const feed = $('#feed'); feed.innerHTML = ''; feed.scrollTop = 0;
   osservatore?.disconnect();
   osservatore = new IntersectionObserver((voci) => {
-    for (const v of voci) if (v.isIntersecting) segnaVista(v.target.dataset.id);
+    for (const v of voci) if (v.isIntersecting) { v.target.classList.add('dentro'); segnaVista(v.target.dataset.id); }
   }, { root: feed, threshold: 0.7 });
   // le schede si aggiungono a blocchi di 20 mentre scorri, così il feed resta leggero anche con centinaia di schede
   let fatte = 0;
@@ -254,7 +234,7 @@ function toggleSalva(id, bottone) {
     if (!S.raccolte.includes(scelta)) S.raccolte.push(scelta);
     S.salvati[id] = { raccolta: scelta, liv: 0, prossimo: piuGiorni(INTERVALLI[0]), quando: oggi() };
     salva(); aggiornaBadge();
-    if (bottone) { bottone.classList.add('on'); bottone.textContent = T('salvata'); }
+    if (bottone) { bottone.classList.add('on'); bottone.textContent = T('salvata'); bottone.classList.remove('pop'); void bottone.offsetWidth; bottone.classList.add('pop'); }
     toast(T('salvataIn', scelta));
   };
   dlg.showModal();
@@ -362,15 +342,15 @@ $('#ripristina').onchange = async (e) => {
 // ---------- navigazione ----------
 function mostra(v) {
   document.querySelectorAll('.view').forEach((x) => x.classList.toggle('attiva', x.id === 'v-' + v));
-  document.querySelectorAll('#tabs button').forEach((b) => b.classList.toggle('attiva', b.dataset.v === (v === 'libreria' ? 'feed' : v)));
-  if (v === 'libreria') disegnaLibreria();
+  document.querySelectorAll('#tabs button').forEach((b) => b.classList.toggle('attiva', b.dataset.v === v));
+  if (v === 'home') disegnaHome();
   if (v === 'ripasso') disegnaRipasso();
   if (v === 'salvati') disegnaSalvati();
   if (v === 'io') disegnaStorico();
   if (v === 'sentiero') disegnaSentiero();
 }
 document.querySelectorAll('#tabs button').forEach((b) => (b.onclick = () => mostra(b.dataset.v)));
-$('#lib-indietro').onclick = () => mostra('feed');
+$('#apri-io').onclick = () => mostra('io');
 
 let timerToast;
 function toast(t) { const x = $('#toast'); x.textContent = t; x.classList.add('su'); clearTimeout(timerToast); timerToast = setTimeout(() => x.classList.remove('su'), 2200); }
@@ -381,6 +361,8 @@ async function avvia() {
   try { LIBRERIA = normalizza(await (await fetch(`libri-${S.lingua}.json`, { cache: 'no-cache' })).json(), 'libreria', S.lingua); }
   catch { LIBRERIA = []; }
   disegnaFiltri(); disegnaFeed(); disegnaSettimana(); aggiornaBadge(); disegnaTesta();
+  xpMostrati = xpTotale();
+  if ($('#v-home').classList.contains('attiva')) disegnaHome();
 }
 avvia();
 
