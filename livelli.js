@@ -69,10 +69,11 @@ function dopoPunti(livelloPrima) {
 function attivitaIniziali() {
   return T('attivitaBase').map(([nome, obiettivo], i) => ({ id: 'a' + i, nome, obiettivo }));
 }
+let appenaSpuntata = null; // la spunta appena messa si disegna, le altre restano ferme
 function toggleAttivita(id) {
   const d = oggi(); const lista = (S.fatte[d] = S.fatte[d] || []); const prima = livelloDa(xpTotale());
   if (lista.includes(id)) { S.fatte[d] = lista.filter((x) => x !== id); togliEvento(d, 'att', id); }
-  else { lista.push(id); S.eventi.push({ d, t: 'att', p: PUNTI.att, r: id }); }
+  else { lista.push(id); S.eventi.push({ d, t: 'att', p: PUNTI.att, r: id }); appenaSpuntata = id; }
   dopoPunti(prima); disegnaSentiero();
 }
 function fatteSettimana(id) {
@@ -105,44 +106,99 @@ function disegnaTesta() {
   $('#testa-livello').innerHTML = `${esc(T('liv'))} ${l}` + (s ? `<span class="testa-serie">${ICONE.fiamma}${s}</span>` : '');
 }
 
+// ---------- la montagna ----------
+// Profilo della montagna (viewBox 360×300): il sentiero sale a tornanti sul suo fianco e la tappa 10 è la vetta.
+const MONTE = [[0, 300], [0, 268], [34, 256], [66, 232], [100, 200], [128, 180], [152, 134], [176, 98], [198, 40],
+  [212, 60], [228, 52], [256, 110], [286, 148], [316, 202], [344, 228], [360, 240], [360, 300]];
+const CRESTA = [[0, 300], [0, 214], [40, 190], [78, 160], [104, 172], [134, 118], [160, 132], [188, 104], [250, 70],
+  [286, 102], [314, 96], [360, 150], [360, 300]];
+const VETTA = [198, 44];
+
+// larghezza della montagna all'altezza y: il bordo sinistro e destro del profilo
+function bordiMonte(y) {
+  const xs = [];
+  for (let i = 0; i < MONTE.length - 1; i++) {
+    const [x1, y1] = MONTE[i], [x2, y2] = MONTE[i + 1];
+    if ((y1 - y) * (y2 - y) <= 0 && y1 !== y2) xs.push(x1 + ((y - y1) / (y2 - y1)) * (x2 - x1));
+  }
+  return [Math.min(...xs), Math.max(...xs)];
+}
+function tappeMonte() {
+  const pts = [];
+  for (let i = 0; i < 9; i++) {
+    const y = 282 - i * ((282 - VETTA[1]) / 9);
+    const [xl, xr] = bordiMonte(y); const w = xr - xl;
+    const quota = 0.24 + Math.min(0.1, i * 0.012); // più in alto i tornanti si stringono verso il centro
+    pts.push([Math.round(i % 2 ? xr - w * quota : xl + w * quota), Math.round(y)]);
+  }
+  pts.push(VETTA);
+  return pts;
+}
+// tratto a tornante: parte e arriva in orizzontale, come un sentiero che taglia il pendio
+const tornanti = (pts) => pts.map((q, i) => {
+  if (!i) return `M${q[0]} ${q[1]}`;
+  const [px, py] = pts[i - 1]; const dx = (q[0] - px) * 0.55;
+  return `C${(px + dx).toFixed(1)} ${py} ${(q[0] - dx).toFixed(1)} ${q[1]} ${q[0]} ${q[1]}`;
+}).join(' ');
+
 function sentieroSvg(l) {
-  // 10 tappe su un sentiero a zig-zag che sale da sinistra in basso a destra in alto
-  const p = Array.from({ length: 10 }, (_, i) => [Math.round(180 + 95 * Math.sin(i * 1.05)), 296 - i * 29]);
-  // curva morbida: ogni tratto è una curva di Bézier con i controlli in verticale
-  const curva = (pts) => pts.map((q, i) => i ? `C${pts[i - 1][0]} ${pts[i - 1][1] - 15} ${q[0]} ${q[1] + 15} ${q[0]} ${q[1]}` : `M${q[0]} ${q[1]}`).join(' ');
-  const linea = curva(p); const fatta = curva(p.slice(0, l));
+  const p = tappeMonte();
+  const poli = (pts) => pts.map(([x, y]) => `${x},${y}`).join(' ');
   const [qx, qy] = p[l - 1];
-  const punti = p.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="${i === l - 1 ? 9 : 5}" class="${i < l ? 'su' : 'giu'}${i === l - 1 ? ' qui' : ''}"/>` +
-    (i === l - 1 ? `<text x="${x > 180 ? x - 16 : x + 16}" y="${y + 5}" text-anchor="${x > 180 ? 'end' : 'start'}">${esc(T('tappe')[i])}</text>` : '')).join('');
-  return `<svg viewBox="0 0 360 320" class="sentiero-svg"><path d="M150 320 L250 40 L340 320 Z" class="monte"/><path d="M200 320 L290 120 L360 320 Z" class="monte2"/>
-    <path d="${linea}" class="traccia"/><path d="${fatta}" class="traccia-fatta"/><circle cx="${qx}" cy="${qy}" r="14" class="qui-alone"/>${punti}</svg>`;
+  const lab = T('tappe')[l - 1];
+  const destra = qx > 200;
+  const tappe = p.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="${i === 9 ? 6 : 4.5}" class="tappa ${i < l ? 'su' : 'giu'}" style="--i:${i}"/>`).join('');
+  return `<svg viewBox="0 0 360 300" class="sentiero-svg" role="img" aria-label="${esc(T('liv'))} ${l}: ${esc(lab)}">
+    <polygon points="${poli(CRESTA)}" class="cresta"/>
+    <g class="nuvola"><ellipse cx="0" cy="0" rx="34" ry="7"/><ellipse cx="18" cy="-5" rx="18" ry="6"/></g>
+    <polygon points="${poli(MONTE)}" class="monte"/>
+    <polygon points="176,98 198,40 212,60 228,52 244,84 232,80 222,92 210,78 198,94 188,86" class="neve"/>
+    <path d="${tornanti(p)}" class="traccia"/>
+    <path d="${tornanti(p.slice(0, l))}" class="traccia-fatta"/>
+    ${tappe}
+    <g class="escursionista" transform="translate(${qx} ${qy})"><circle r="9" class="esc-anello"/><circle r="5" class="esc-punto"/></g>
+    <text x="${destra ? qx - 16 : qx + 16}" y="${qy + 5}" text-anchor="${destra ? 'end' : 'start'}" class="qui-testo">${esc(lab)}</text>
+  </svg>`;
 }
 
-function disegnaSentiero() {
+// Il segnalino sale lungo il tratto fatto fino alla tappa di oggi; la traccia si disegna con lui.
+function animaSentiero(svg, l) {
+  if (riduciMovimento() || l < 2) return;
+  const fatta = svg.querySelector('.traccia-fatta'); const omino = svg.querySelector('.escursionista');
+  const len = fatta.getTotalLength(); if (!len) return;
+  const dur = 700 + l * 140;
+  fatta.style.transition = 'none'; fatta.style.strokeDasharray = len; fatta.style.strokeDashoffset = len;
+  const ease = (t) => 1 - Math.pow(1 - t, 3);
+  const inizio = performance.now() + 250;
+  const passo = (ora) => {
+    const k = Math.max(0, Math.min(1, (ora - inizio) / dur)); const e = ease(k);
+    const pt = fatta.getPointAtLength(len * e);
+    omino.setAttribute('transform', `translate(${pt.x.toFixed(1)} ${pt.y.toFixed(1)})`);
+    fatta.style.strokeDashoffset = String(len * (1 - e));
+    if (k < 1) requestAnimationFrame(passo); else svg.classList.add('arrivato');
+  };
+  svg.classList.add('in-salita');
+  requestAnimationFrame(passo);
+}
+
+function disegnaSentiero(anima = false) {
   const xp = xpTotale(); const l = livelloDa(xp); const { n, riposoQuesta } = serie();
   const base = SOGLIE[l - 1]; const prossima = SOGLIE[l];
   const perc = prossima ? Math.round(((xp - base) / (prossima - base)) * 100) : 100;
-  const box = $('#sentiero'); box.innerHTML = '';
+  const box = $('#sentiero'); box.innerHTML = ''; box.classList.toggle('anima', anima && !riduciMovimento());
 
   const top = el('div', 'pannello livello');
   top.innerHTML = `
     ${sentieroSvg(l)}
     <div class="liv-riga"><div><div class="liv-n">${T('liv')} ${l}</div><div class="liv-nome">${esc(T('tappe')[l - 1])}</div></div>
       <div class="liv-xp">${xp} ${T('punti')}</div></div>
-    <div class="barra"><i style="width:${perc}%"></i></div>
+    <div class="barra"><i data-perc="${perc}" style="width:${anima ? 0 : perc}%"></i></div>
     <p class="nota">${prossima ? T('mancano', prossima - xp, T('tappe')[l]) : T('vetta')}</p>
     <div class="serie"><b>${n}</b> ${T('giorniFila', n)} · ×${moltiplicatore(n).toFixed(1)} ${riposoQuesta ? '· ' + T('riposoUsato') : ''}</div>
     <p class="nota">${T('comePunti')}</p>`;
   box.append(top);
-  const traccia = top.querySelector('.traccia-fatta');
-  if (traccia && typeof traccia.getTotalLength === 'function' && !riduciMovimento()) {
-    const len = traccia.getTotalLength();
-    if (len > 0) {
-      traccia.style.strokeDasharray = String(len);
-      traccia.style.strokeDashoffset = String(len);
-      requestAnimationFrame(() => requestAnimationFrame(() => { traccia.style.strokeDashoffset = '0'; }));
-    }
-  }
+  if (anima) animaSentiero(top.querySelector('.sentiero-svg'), l);
+  animaRiempimenti(top);
 
   // attività
   const att = el('div', 'pannello');
@@ -150,7 +206,7 @@ function disegnaSentiero() {
   const fatteOggi = S.fatte[oggi()] || [];
   for (const a of S.attivita) {
     const fatte = fatteSettimana(a.id); const ok = fatteOggi.includes(a.id);
-    const r = el('div', 'att' + (ok ? ' fatta' : ''), `
+    const r = el('div', 'att' + (ok ? ' fatta' : '') + (ok && a.id === appenaSpuntata ? ' appena' : ''), `
       <button class="spunta" aria-label="${esc(a.nome)}">${ok ? ICONE.spunta : ''}</button>
       <div class="att-testo"><b>${esc(a.nome)}</b><span>${T('settimanaConta', fatte, a.obiettivo)}${fatte >= a.obiettivo ? ' ' + ICONE.spunta : ''}</span></div>
       <button class="x" title="${T('togli')}" aria-label="${T('togli')}">${ICONE.chiudi}</button>`);
@@ -159,6 +215,7 @@ function disegnaSentiero() {
     att.append(r);
   }
   const f = el('form', 'riga-att', `<input name="nome" placeholder="${T('phAttivita')}" required maxlength="40"><input name="ob" type="number" min="1" max="7" value="3" title="${T('volteSett')}"><button class="primario">+</button>`);
+  appenaSpuntata = null;
   f.onsubmit = (e) => { e.preventDefault(); S.attivita.push({ id: 'a' + Date.now().toString(36), nome: f.nome.value.trim(), obiettivo: +f.ob.value || 3 }); salva(); disegnaSentiero(); };
   att.append(f); box.append(att);
 
@@ -166,10 +223,11 @@ function disegnaSentiero() {
   const bd = el('div', 'pannello');
   bd.innerHTML = `<h2>${T('badgeTitolo')}</h2>`;
   const griglia = el('div', 'badge-griglia');
-  for (const [id] of BADGE) {
+  BADGE.forEach(([id], i) => {
     const [nome, desc] = T('badge')[id]; const preso = S.badge[id];
-    griglia.append(el('div', 'bdg' + (preso ? ' preso' : ''), `<div class="bdg-ico">${preso ? ICONE.stella : ICONE.stellaVuota}</div><b>${esc(nome)}</b><span>${esc(desc)}</span>`));
-  }
+    const b = el('div', 'bdg' + (preso ? ' preso' : ''), `<div class="bdg-ico">${preso ? ICONE.stella : ICONE.stellaVuota}</div><b>${esc(nome)}</b><span>${esc(desc)}</span>`);
+    b.style.setProperty('--i', i); griglia.append(b);
+  });
   bd.append(griglia); box.append(bd);
 
   // statistiche: punti delle ultime 8 settimane
@@ -180,7 +238,7 @@ function disegnaSentiero() {
   const max = Math.max(50, ...perSett);
   const conta = (t) => S.eventi.filter((e) => e.t === t).length;
   st.innerHTML = `<h2>${T('statistiche')}</h2>
-    <div class="grafico">${perSett.map((v, i) => `<div class="col"><span>${v || ''}</span><i style="height:${(v / max) * 100}%"></i><em>${new Date(sett[i] + 'T12:00').getDate()}/${new Date(sett[i] + 'T12:00').getMonth() + 1}</em></div>`).join('')}</div>
+    <div class="grafico">${perSett.map((v, i) => `<div class="col" style="--i:${i}"><span>${v || ''}</span><i style="height:${(v / max) * 100}%"></i><em>${new Date(sett[i] + 'T12:00').getDate()}/${new Date(sett[i] + 'T12:00').getMonth() + 1}</em></div>`).join('')}</div>
     <p class="nota">${T('puntiSettimana')}</p>
     <div class="numeri">
       <div><b>${conta('giorno')}</b><span>${T('stGiorni')}</span></div>

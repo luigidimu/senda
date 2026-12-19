@@ -212,7 +212,7 @@ function coriandoli(extra) {
   if (riduciMovimento()) return;
   const cv = $('#coriandoli'); const ctx = cv.getContext('2d');
   const dpr = devicePixelRatio || 1; cv.width = innerWidth * dpr; cv.height = innerHeight * dpr; ctx.scale(dpr, dpr);
-  const colori = ['#D4B36B', '#EDEFE4', '#f0d79a', extra].filter(Boolean);
+  const colori = ['#24b3a7', '#f2a03d', '#d9efea', extra].filter(Boolean);
   const pezzi = Array.from({ length: 48 }, () => ({
     x: innerWidth / 2 + (Math.random() - 0.5) * 60, y: innerHeight * 0.42,
     vx: (Math.random() - 0.5) * 10, vy: -Math.random() * 11 - 4, r: Math.random() * Math.PI,

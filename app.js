@@ -39,7 +39,7 @@ let filtroRaccolta = null;
 
 // Dati di ogni libro (copertina, colori della categoria, sommario), per titolo.
 const META = {};
-const COLORI_BASE = { bg: '#172235', accent: '#D4B36B', coverAccent: '#D4B36B', text: '#EDEFE4' };
+const COLORI_BASE = { bg: '#184b46', accent: '#24b3a7', coverAccent: '#24b3a7', text: '#d9efea' };
 const metaDi = (libro) => META[libro] || { libro, autore: '', categoria: '', colori: COLORI_BASE, copertina: '', starterPack: false };
 const vibra = (ms = 12) => { if (navigator.vibrate && !riduciMovimento()) navigator.vibrate(ms); };
 
@@ -656,7 +656,7 @@ function mostra(v) {
   if (v === 'ripasso') disegnaRipasso();
   if (v === 'salvati') disegnaSalvati();
   if (v === 'io') disegnaStorico();
-  if (v === 'sentiero') disegnaSentiero();
+  if (v === 'sentiero') disegnaSentiero(true);
 }
 addEventListener('resize', () => { muoviIndicatoreTab(); if ($('#v-feed').classList.contains('attiva')) aggiornaProfonditaFeed(); });
 document.querySelectorAll('#tabs button').forEach((b) => (b.onclick = () => mostra(b.dataset.v)));
