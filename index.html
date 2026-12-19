@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E1624">
+<title>Senda</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <div class="brand"><span id="brand"></span><span id="testa-livello"></span></div>
+  <div id="settimana"></div>
+</header>
+
+<main>
+  <section id="v-feed" class="view attiva">
+    <div id="filtri"></div>
+    <div id="feed"></div>
+  </section>
+
+  <section id="v-libreria" class="view">
+    <div class="lib-testa"><button id="lib-indietro" data-t="indietro"></button><h1 data-t="libreria"></h1></div>
+    <div id="libreria"></div>
+  </section>
+
+  <section id="v-ripasso" class="view">
+    <div id="ripasso"></div>
+  </section>
+
+  <section id="v-salvati" class="view">
+    <div id="raccolte" class="chips"></div>
+    <div id="salvati" class="lista"></div>
+  </section>
+
+  <section id="v-sentiero" class="view">
+    <div id="sentiero"></div>
+  </section>
+
+  <section id="v-io" class="view">
+    <div class="pannello">
+      <h2 data-t="lingua"></h2>
+      <div id="lingue" class="chips"></div>
+    </div>
+
+    <div class="pannello">
+      <h2 data-t="lettura"></h2>
+      <p class="nota" data-t="letturaNota"></p>
+      <button id="ho-letto" class="primario"></button>
+      <div id="storico"></div>
+    </div>
+
+    <div class="pannello">
+      <h2 data-t="aggiungi"></h2>
+      <form id="form-nota">
+        <input name="libro" data-tp="phLibro" required list="elenco-libri">
+        <datalist id="elenco-libri"></datalist>
+        <input name="titolo" data-tp="phTitolo" required maxlength="90">
+        <textarea name="testo" data-tp="phTesto" rows="4" required></textarea>
+        <input name="tema" data-tp="phTema">
+        <button class="primario" data-t="salvaScheda"></button>
+      </form>
+    </div>
+
+    <div class="pannello">
+      <h2 data-t="nuovoLibro"></h2>
+      <p class="nota" data-t="nuovoLibroNota"></p>
+      <button id="copia-prompt" data-t="copiaPrompt"></button>
+      <textarea id="import-testo" rows="4" data-tp="phImport"></textarea>
+      <button id="importa" class="primario" data-t="importa"></button>
+    </div>
+
+    <div class="pannello">
+      <h2 data-t="backup"></h2>
+      <p class="nota" data-t="backupNota"></p>
+      <div class="riga">
+        <button id="esporta" data-t="esporta"></button>
+        <label class="bottone"><span data-t="ripristina"></span><input type="file" id="ripristina" accept=".json" hidden></label>
+      </div>
+    </div>
+  </section>
+</main>
+
+<nav id="tabs">
+  <button data-v="feed" class="attiva" data-t="tabFeed"></button>
+  <button data-v="ripasso"><span data-t="tabRipasso"></span> <span id="badge-ripasso" class="badge"></span></button>
+  <button data-v="sentiero" data-t="tabSentiero"></button>
+  <button data-v="salvati" data-t="tabSalvati"></button>
+  <button data-v="io" data-t="tabIo"></button>
+</nav>
+
+<dialog id="dlg-salva">
+  <form method="dialog">
+    <h3 data-t="salvaIn"></h3>
+    <div id="dlg-raccolte" class="chips"></div>
+    <input id="nuova-raccolta" data-tp="phRaccolta">
+    <div class="riga">
+      <button value="annulla" data-t="annulla"></button>
+      <button value="ok" class="primario" data-t="salva"></button>
+    </div>
+  </form>
+</dialog>
+
+<div id="toast"></div>
+<script src="i18n.js"></script>
+<script src="livelli.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

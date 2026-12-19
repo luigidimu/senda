@@ -1,0 +1,4262 @@
+[
+ {
+  "id": 1,
+  "lingua": "it",
+  "libro": "Le parole sono finestre (oppure muri)",
+  "autore": "Marshall B. Rosenberg",
+  "sommario": "Metodo pratico (Comunicazione non violenta) per esprimere bisogni e ascoltare senza giudizio né aggressività.",
+  "categoria": "Comunicazione",
+  "cat": "01-comunicazione",
+  "colori": {
+   "bg": "#1E3A5F",
+   "accent": "#D96B43",
+   "text": "#F6F2EA"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "comunicazione",
+    "titolo": "Quattro passi: osserva, senti, bisogno, richiesta",
+    "testo": "La comunicazione non violenta ha quattro componenti: descrivi cosa osservi, dici cosa provi, nomini il bisogno che c'è dietro e fai una richiesta concreta. Es.: \"Quando arrivi alle 9:20 a una riunione delle 9, mi sento teso, perché ho bisogno di rispettare i tempi. Puoi avvisarmi se tardi?\""
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Osservare senza giudicare",
+    "testo": "\"Sei sempre in ritardo\" è un giudizio, \"Questa settimana sei arrivato tardi tre volte\" è un'osservazione. Quando mescoli le due cose, l'altro sente una critica e si difende invece di ascoltare."
+   },
+   {
+    "tema": "emozioni",
+    "titolo": "\"Mi sento ignorato\" non è un sentimento",
+    "testo": "Molte frasi che iniziano con \"mi sento\" sono interpretazioni di cosa fa l'altro: ignorato, manipolato, tradito. I sentimenti veri descrivono te: triste, preoccupato, irritato. Nominarli così abbassa la tensione."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Dietro ogni critica c'è un bisogno",
+    "testo": "Una critica o una lamentela è spesso un bisogno espresso male. Invece di rispondere all'attacco, chiediti quale bisogno non è soddisfatto: rispetto, sicurezza, riconoscimento. Rispondere al bisogno sblocca la conversazione."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Richiesta, non pretesa",
+    "testo": "Una richiesta è chiara, concreta e accetta un no. Se un no porta a colpe o punizioni, era una pretesa. Le richieste formulate in positivo (\"puoi fare X\") funzionano meglio di quelle in negativo (\"smetti di fare Y\")."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Ascolto empatico",
+    "testo": "Ascoltare con empatia vuol dire cercare i sentimenti e i bisogni dell'altro, senza consigliare, consolare o correggere subito. Una domanda utile: \"Ti senti frustrato perché avresti voluto più aiuto?\""
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "lingua": "it",
+  "libro": "Conversazioni difficili",
+  "autore": "Douglas Stone, Bruce Patton, Sheila Heen",
+  "sommario": "Guida nata ad Harvard per affrontare dialoghi tesi trasformandoli in confronti costruttivi.",
+  "categoria": "Comunicazione",
+  "cat": "01-comunicazione",
+  "colori": {
+   "bg": "#1E3A5F",
+   "accent": "#D96B43",
+   "text": "#F6F2EA"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "comunicazione",
+    "titolo": "Ogni conversazione difficile ne contiene tre",
+    "testo": "C'è la conversazione su cosa è successo, quella sui sentimenti e quella sull'identità (cosa dice di me questa situazione). Gestirla bene vuol dire accorgersi di tutte e tre, non solo dei fatti."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Smetti di cercare chi ha ragione",
+    "testo": "Spesso ognuno ha una storia diversa perché ha informazioni e interpretazioni diverse. Invece di dimostrare la tua versione, chiedi da dove nasce la sua: è il primo passo per capire il problema vero."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Intenzioni e impatto sono due cose",
+    "testo": "Tendiamo a giudicare le intenzioni degli altri dall'impatto che hanno su di noi. Ma l'impatto è un fatto, l'intenzione è un'ipotesi. Puoi dire \"questo mi ha ferito\" senza accusare l'altro di averlo voluto."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Contributo, non colpa",
+    "testo": "La colpa guarda indietro e cerca un responsabile. Il contributo chiede cosa ha fatto ciascuno per arrivare fin qui, te compreso. È più onesto e permette di cambiare le cose la prossima volta."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Parti dalla terza storia",
+    "testo": "Apri la conversazione come la racconterebbe un osservatore neutro: \"Mi sembra che vediamo la cosa in modo diverso, vorrei capire il tuo punto di vista e spiegarti il mio.\" Così l'altro non si sente accusato dalla prima frase."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Da messaggio a conversazione di apprendimento",
+    "testo": "Se entri con un messaggio da consegnare, l'altro si chiude. Se entri per capire cosa è successo e cosa prova lui, ottieni informazioni nuove. Usa \"e\" al posto di \"ma\": \"Capisco il tuo punto e io la vedo così\"."
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "lingua": "it",
+  "libro": "Conversazioni cruciali",
+  "autore": "Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler",
+  "sommario": "Strumenti per gestire discussioni ad alta posta in gioco quando le emozioni salgono.",
+  "categoria": "Comunicazione",
+  "cat": "01-comunicazione",
+  "colori": {
+   "bg": "#1E3A5F",
+   "accent": "#D96B43",
+   "text": "#F6F2EA"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "comunicazione",
+    "titolo": "Quando una conversazione è cruciale",
+    "testo": "Una conversazione diventa cruciale quando la posta in gioco è alta, le opinioni sono diverse e le emozioni salgono. Proprio lì tendiamo a fare peggio: o evitiamo il tema o lo affrontiamo male."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Il bacino di significato condiviso",
+    "testo": "Ogni persona porta nella conversazione fatti, opinioni e sentimenti. Più cose finiscono nel \"bacino\" comune, migliori sono le decisioni. Il tuo compito è far sentire tutti liberi di aggiungerci la propria parte."
+   },
+   {
+    "tema": "emozioni",
+    "titolo": "Silenzio e aggressività sono segnali",
+    "testo": "Quando qualcuno tace, cambia argomento o al contrario alza la voce, sta dicendo che non si sente al sicuro. Non rispondere al contenuto: prima ricrea sicurezza, poi torna al tema."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Parti dal cuore",
+    "testo": "Prima di parlare chiediti: cosa voglio davvero per me, per l'altro e per il rapporto? Questa domanda ti impedisce di scivolare nel voler vincere o nel voler punire."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Come dire una cosa scomoda",
+    "testo": "Condividi prima i fatti, poi la tua interpretazione detta in modo provvisorio (\"sto iniziando a pensare che…\"). Poi chiedi la versione dell'altro e invitalo a contraddirti. Sicuro sui fatti, aperto sulle conclusioni."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Chiudi con chi fa cosa entro quando",
+    "testo": "Molte buone conversazioni finiscono nel nulla perché non si decide niente. Chiudi sempre con le azioni: chi fa cosa, entro quando, e come ci si aggiorna."
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "lingua": "it",
+  "libro": "TED Talks",
+  "autore": "Chris Anderson",
+  "sommario": "Come strutturare interventi e discorsi in pubblico chiari, sintetici e memorabili.",
+  "categoria": "Comunicazione",
+  "cat": "01-comunicazione",
+  "colori": {
+   "bg": "#1E3A5F",
+   "accent": "#D96B43",
+   "text": "#F6F2EA"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "parlare in pubblico",
+    "titolo": "Un discorso è il regalo di un'idea",
+    "testo": "Lo scopo di un intervento non è mostrare quanto sei bravo, ma lasciare nella testa del pubblico un'idea che prima non c'era. Ogni parte del discorso dovrebbe servire a costruire quell'idea."
+   },
+   {
+    "tema": "parlare in pubblico",
+    "titolo": "Trova il filo conduttore",
+    "testo": "Prima di scrivere, riassumi il discorso in una frase di circa 15 parole. Se non ci riesci, l'idea non è ancora chiara a te. Tutto ciò che non sostiene quella frase va tagliato."
+   },
+   {
+    "tema": "parlare in pubblico",
+    "titolo": "Parti da ciò che il pubblico sa già",
+    "testo": "Un'idea nuova si costruisce un mattone alla volta, partendo da concetti che il pubblico conosce. Gli esempi concreti e le metafore sono i ponti tra quello che sanno e quello che vuoi spiegare."
+   },
+   {
+    "tema": "parlare in pubblico",
+    "titolo": "Crea un legame prima di spiegare",
+    "testo": "Nei primi minuti il pubblico decide se fidarsi di te. Guardare le persone, essere un po' vulnerabili, raccontare un episodio vero funzionano meglio di un elenco di credenziali."
+   },
+   {
+    "tema": "parlare in pubblico",
+    "titolo": "Niente vendita dal palco",
+    "testo": "Il pubblico si accorge subito quando un discorso è una pubblicità travestita e smette di ascoltare. Paradossalmente, chi dà valore senza chiedere niente ottiene più fiducia e più contatti."
+   },
+   {
+    "tema": "parlare in pubblico",
+    "titolo": "Prova ad alta voce, tante volte",
+    "testo": "I discorsi che sembrano spontanei sono quasi sempre provati molte volte. Prova davanti a qualcuno e chiedi dove si è perso: è lì che devi semplificare."
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "lingua": "it",
+  "libro": "Non siamo più capaci di ascoltare",
+  "autore": "Kate Murphy",
+  "sommario": "L'arte concreta dell'ascolto profondo e del fare le domande giuste (titolo originale: You're Not Listening).",
+  "categoria": "Comunicazione",
+  "cat": "01-comunicazione",
+  "colori": {
+   "bg": "#1E3A5F",
+   "accent": "#D96B43",
+   "text": "#F6F2EA"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "ascolto",
+    "titolo": "Ascoltare è un'abilità attiva",
+    "testo": "Ascoltare non è stare zitti aspettando il proprio turno. È prestare attenzione a cosa dice l'altro, a come lo dice e a cosa non dice. Come ogni abilità, migliora con la pratica."
+   },
+   {
+    "tema": "ascolto",
+    "titolo": "Smetti di preparare la risposta",
+    "testo": "Mentre l'altro parla, spesso stiamo già pensando a cosa dire. Così perdiamo metà del messaggio. Prova a lasciar finire la frase prima di decidere come rispondere."
+   },
+   {
+    "tema": "ascolto",
+    "titolo": "Domande per curiosità, non per controllo",
+    "testo": "Le domande migliori nascono dalla curiosità vera: \"com'è andata?\", \"cosa ti ha colpito?\". Le domande che contengono già la risposta o servono a correggere l'altro chiudono la conversazione."
+   },
+   {
+    "tema": "ascolto",
+    "titolo": "Il silenzio fa spazio",
+    "testo": "Una breve pausa dopo che l'altro ha finito di parlare spesso lo spinge ad aggiungere la parte più importante. Non avere fretta di riempire ogni silenzio."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Sentirsi ascoltati crea il legame",
+    "testo": "Le persone si sentono vicine a chi le ascolta davvero, più che a chi parla bene. Ascoltare è uno dei modi più semplici per far sentire qualcuno importante."
+   },
+   {
+    "tema": "ascolto",
+    "titolo": "Ascolta anche chi la pensa diversamente",
+    "testo": "Tendiamo ad ascoltare solo chi conferma le nostre idee. Ascoltare chi non è d'accordo non vuol dire cambiare idea, ma capire meglio il mondo e le persone."
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "lingua": "it",
+  "libro": "Supercommunicators",
+  "autore": "Charles Duhigg",
+  "sommario": "Come riconoscere che tipo di conversazione è in corso (pratica, emotiva o sociale) per entrare subito in sintonia.",
+  "categoria": "Comunicazione",
+  "cat": "01-comunicazione",
+  "colori": {
+   "bg": "#1E3A5F",
+   "accent": "#D96B43",
+   "text": "#F6F2EA"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "comunicazione",
+    "titolo": "Tre tipi di conversazione",
+    "testo": "Ogni conversazione è soprattutto di uno di tre tipi: pratica (cosa facciamo?), emotiva (come ci sentiamo?) o sociale (chi siamo?). Molte incomprensioni nascono quando uno parla di fatti e l'altro di emozioni."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Il principio della corrispondenza",
+    "testo": "Ci si capisce quando si fa lo stesso tipo di conversazione. Se l'altro racconta un problema per sfogarsi e tu gli dai soluzioni, non vi incontrate. Prima capisci che conversazione sta facendo."
+   },
+   {
+    "tema": "ascolto",
+    "titolo": "Ripeti per verificare",
+    "testo": "Fai una domanda, ascolta, ripeti con parole tue cosa hai capito e chiedi se è giusto. Questo ciclo dimostra che vuoi capire davvero, ed è utile soprattutto nei disaccordi."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Le domande profonde",
+    "testo": "Le domande su valori, esperienze e sentimenti (\"cosa ti è piaciuto di quel lavoro?\") creano legami molto più delle domande sui fatti (\"dove lavori?\"). E costano poco: basta farle."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Nei conflitti c'entra l'identità",
+    "testo": "Molti scontri sembrano sui fatti ma riguardano chi siamo: il gruppo, i valori, il ruolo. Riconoscere l'identità dell'altro abbassa la difesa e rende possibile parlare del merito."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Fai notare gli obiettivi di ciascuno",
+    "testo": "All'inizio di una conversazione importante chiarisci cosa cerca ognuno. Molti dialoghi falliscono solo perché uno vuole decidere e l'altro vuole essere ascoltato."
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "lingua": "it",
+  "libro": "Il principio della piramide",
+  "autore": "Barbara Minto",
+  "sommario": "Il riferimento per organizzare idee, email e presentazioni partendo dalla conclusione (The Pyramid Principle).",
+  "categoria": "Comunicazione",
+  "cat": "01-comunicazione",
+  "colori": {
+   "bg": "#1E3A5F",
+   "accent": "#D96B43",
+   "text": "#F6F2EA"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "scrittura",
+    "titolo": "Parti dalla conclusione",
+    "testo": "In una email o una presentazione di lavoro, metti prima la risposta, poi le ragioni. Chi legge capisce subito il punto e può decidere quanto approfondire."
+   },
+   {
+    "tema": "scrittura",
+    "titolo": "Ogni livello riassume quello sotto",
+    "testo": "Organizza le idee come una piramide: in cima il messaggio principale, sotto i punti che lo sostengono, sotto ancora i dettagli. Ogni idea deve essere il riassunto di quelle sotto di lei."
+   },
+   {
+    "tema": "scrittura",
+    "titolo": "Raggruppa in pochi punti",
+    "testo": "La mente regge bene da 3 a 5 elementi alla volta. Se hai 12 ragioni, raggruppale in 3 categorie. È più facile da ricordare e mostra che hai pensato alla struttura."
+   },
+   {
+    "tema": "scrittura",
+    "titolo": "Gruppi senza sovrapposizioni né buchi",
+    "testo": "I punti dello stesso livello non devono sovrapporsi e insieme devono coprire tutto l'argomento. Se due punti dicono la stessa cosa, uniscili; se manca un pezzo, il ragionamento non regge."
+   },
+   {
+    "tema": "scrittura",
+    "titolo": "Introduzione: situazione, complicazione, domanda",
+    "testo": "Apri con la situazione che il lettore conosce, poi con la complicazione che la cambia, che fa nascere una domanda. Il resto del documento è la risposta. Es.: \"Il budget era fissato. I costi sono saliti del 15%. Come restiamo nei conti?\""
+   },
+   {
+    "tema": "scrittura",
+    "titolo": "Sotto il titolo, frasi che dicono qualcosa",
+    "testo": "Titoli come \"Analisi dei costi\" non dicono niente. Titoli come \"I costi di trasporto spiegano metà dell'aumento\" danno il messaggio anche a chi legge solo quelli."
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "lingua": "it",
+  "libro": "L'arte di fare domande",
+  "autore": "Edgar H. Schein",
+  "sommario": "Come costruire fiducia e ottenere informazioni reali chiedendo con umiltà invece di impartire direttive (Humble Inquiry).",
+  "categoria": "Comunicazione",
+  "cat": "01-comunicazione",
+  "colori": {
+   "bg": "#1E3A5F",
+   "accent": "#D96B43",
+   "text": "#F6F2EA"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "comunicazione",
+    "titolo": "Chiedere invece di dire",
+    "testo": "Nella nostra cultura del lavoro si premia chi parla e dà risposte. Ma dire mette l'altro in posizione inferiore, chiedere lo coinvolge. Spesso la domanda giusta vale più del consiglio giusto."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Umiltà del qui e ora",
+    "testo": "In molte situazioni dipendi da qualcuno che sa cose che tu non sai, anche se ha un ruolo inferiore. Riconoscerlo e chiedere apertamente è la base di questa umiltà, che non ha niente a che fare con la debolezza."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Domande che non contengono la risposta",
+    "testo": "\"Non pensi che dovresti…?\" è un consiglio travestito da domanda. Le domande umili sono aperte: \"Cosa sta succedendo?\", \"Come la vedi tu?\". Lasciano all'altro lo spazio per dire cose che non ti aspetti."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Chi comanda deve chiedere di più",
+    "testo": "Più sei in alto, meno le persone ti dicono le cose scomode. Se non chiedi attivamente, scopri i problemi troppo tardi. In settori come la sanità o l'aviazione questo silenzio causa incidenti."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Relazioni personali, non solo di ruolo",
+    "testo": "Un rapporto solo di ruolo (\"tu fai questo, io quello\") regge finché va tutto bene. Un rapporto in cui ci si conosce un po' come persone permette di dirsi la verità quando serve."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Fiducia prima delle informazioni",
+    "testo": "Le persone dicono le cose importanti solo a chi si fidano. Fare domande sincere, ascoltare le risposte e non usarle contro chi parla è il modo più rapido per costruire quella fiducia."
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "lingua": "it",
+  "libro": "On Writing Well",
+  "autore": "William Zinsser",
+  "sommario": "Il classico sulla scrittura chiara, diretta e priva di fronzoli, utilissimo anche in ambito lavorativo.",
+  "categoria": "Comunicazione",
+  "cat": "01-comunicazione",
+  "colori": {
+   "bg": "#1E3A5F",
+   "accent": "#D96B43",
+   "text": "#F6F2EA"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "scrittura",
+    "titolo": "Taglia le parole inutili",
+    "testo": "La scrittura confusa è piena di parole che non servono: \"al fine di\" invece di \"per\", \"in questo momento\" invece di \"ora\". Rileggi e togli tutto ciò che non aggiunge significato."
+   },
+   {
+    "tema": "scrittura",
+    "titolo": "Scrittura chiara, pensiero chiaro",
+    "testo": "Se non riesci a scrivere una cosa in modo semplice, di solito non l'hai ancora capita. Prima di scrivere chiediti: cosa voglio dire, esattamente? Poi scrivilo."
+   },
+   {
+    "tema": "scrittura",
+    "titolo": "Verbi attivi e parole concrete",
+    "testo": "\"Il cliente ha firmato\" è più forte di \"è stata effettuata la firma da parte del cliente\". I verbi attivi e le parole concrete fanno vedere le cose; il gergo e le forme passive le nascondono."
+   },
+   {
+    "tema": "scrittura",
+    "titolo": "Riscrivere è scrivere",
+    "testo": "La prima stesura non è mai quella buona, nemmeno per i professionisti. Il lavoro vero è rileggere, tagliare e riscrivere finché ogni frase fa il suo lavoro."
+   },
+   {
+    "tema": "scrittura",
+    "titolo": "Scrivi come parli a una persona",
+    "testo": "Il tono migliore è quello di una persona che parla a un'altra, non di un ufficio che scrive a un pubblico. Usa \"io\" e \"tu\" quando puoi: rende il testo umano e leggibile."
+   },
+   {
+    "tema": "scrittura",
+    "titolo": "Inizio che aggancia, fine che si ferma",
+    "testo": "La prima frase deve far venire voglia di leggere la seconda. E quando hai detto quello che dovevi, smetti: le conclusioni lunghe e i riassunti finali indeboliscono il testo."
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "lingua": "it",
+  "libro": "Idee che restano",
+  "autore": "Chip Heath & Dan Heath",
+  "sommario": "I 6 principi che rendono un messaggio chiaro, credibile e difficile da dimenticare (Made to Stick).",
+  "categoria": "Comunicazione",
+  "cat": "01-comunicazione",
+  "colori": {
+   "bg": "#1E3A5F",
+   "accent": "#D96B43",
+   "text": "#F6F2EA"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "comunicazione",
+    "titolo": "La maledizione della conoscenza",
+    "testo": "Quando sai una cosa, non riesci più a immaginare come sia non saperla. Per questo gli esperti spiegano male: saltano passaggi che per loro sono ovvi. Spiega come se l'altro partisse da zero."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Semplice: trova il nucleo",
+    "testo": "Un messaggio semplice non è un messaggio banale, è un messaggio ridotto all'essenziale. Chiediti: se le persone ricordassero una sola cosa, quale dovrebbe essere?"
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Inaspettato: apri un vuoto",
+    "testo": "Le persone prestano attenzione quando qualcosa rompe le loro aspettative e restano attente se apri una domanda a cui vogliono una risposta. La curiosità nasce da un vuoto di conoscenza."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Concreto: fai vedere",
+    "testo": "\"Ottimizzare le risorse\" non si ricorda, \"un panino da 3 € al giorno sono 750 € l'anno\" sì. Le immagini concrete si attaccano alla memoria come il velcro, le astrazioni scivolano via."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Credibile ed emotivo",
+    "testo": "Un dettaglio vivido o un dato che si può verificare rendono un messaggio credibile. E le persone si muovono per una persona, non per una statistica: raccontare un caso concreto smuove più di un numero."
+   },
+   {
+    "tema": "comunicazione",
+    "titolo": "Le storie insegnano cosa fare",
+    "testo": "Una storia funziona come una simulazione: chi ascolta si immagina nella situazione e impara come comportarsi. Per questo le storie restano molto più a lungo delle regole."
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "lingua": "it",
+  "libro": "Come trattare gli altri e farseli amici",
+  "autore": "Dale Carnegie",
+  "sommario": "Il manuale intramontabile su empatia, tatto, interesse sincero e gestione delle relazioni.",
+  "categoria": "Come trattare gli altri",
+  "cat": "02-relazioni",
+  "colori": {
+   "bg": "#B8503A",
+   "accent": "#1E242B",
+   "text": "#F7F3EC"
+  },
+  "copertina": "covers/02-relazioni/come-trattare-gli-altri.webp",
+  "schede": [
+   {
+    "tema": "relazioni",
+    "titolo": "Non criticare, non condannare, non lamentarti",
+    "testo": "La critica mette l'altro sulla difensiva e quasi mai lo cambia. Prima di criticare, prova a capire perché si comporta così: di solito ha delle ragioni, almeno ai suoi occhi."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Apprezzamento sincero",
+    "testo": "Le persone hanno un bisogno profondo di sentirsi importanti. Un apprezzamento onesto e specifico (non una lusinga) è uno dei modi più semplici e rari per conquistare qualcuno."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Interessati davvero agli altri",
+    "testo": "Ti fai più amici in due mesi interessandoti agli altri che in due anni cercando di farli interessare a te. Fai domande, ricorda cosa ti hanno detto, chiedi come è andata."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Il nome è il suono più dolce",
+    "testo": "Per ognuno di noi il proprio nome è importante. Ricordarlo e usarlo fa sentire la persona riconosciuta. Se lo dimentichi, chiedilo di nuovo: è meglio di evitarlo."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Fai parlare l'altro di sé",
+    "testo": "Un buon conversatore è soprattutto un buon ascoltatore. Incoraggia l'altro a parlare delle sue cose: uscirà dalla conversazione pensando che sei una persona piacevole."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Una discussione non si vince",
+    "testo": "Anche se hai ragione, se umili l'altro lui non cambierà idea e ti porterà rancore. Evita il \"hai torto\" diretto; se sbagli tu, ammettilo subito e senza giri di parole."
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "lingua": "it",
+  "libro": "Non dividere mai la differenza",
+  "autore": "Chris Voss",
+  "sommario": "Tecniche di negoziazione quotidiana basate su empatia tattica, rispecchiamento ed etichettatura emotiva (Never Split the Difference).",
+  "categoria": "Come trattare gli altri",
+  "cat": "02-relazioni",
+  "colori": {
+   "bg": "#B8503A",
+   "accent": "#1E242B",
+   "text": "#F7F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "negoziazione",
+    "titolo": "Empatia tattica",
+    "testo": "Negoziare bene non vuol dire essere duri, ma capire cosa prova e vuole l'altro e dirglielo. Non devi essere d'accordo con lui: devi fargli vedere che hai capito."
+   },
+   {
+    "tema": "negoziazione",
+    "titolo": "Il rispecchiamento",
+    "testo": "Ripeti in tono interrogativo le ultime una-tre parole dell'altro (\"…troppo caro?\"). È semplicissimo, crea sintonia e lo spinge a spiegare di più senza che tu debba fare domande."
+   },
+   {
+    "tema": "negoziazione",
+    "titolo": "Dai un nome alle emozioni",
+    "testo": "Frasi come \"Sembra che tu sia preoccupato per…\" o \"Ho l'impressione che…\" etichettano l'emozione dell'altro. Nominarla la ridimensiona e gli fa capire che lo stai ascoltando."
+   },
+   {
+    "tema": "negoziazione",
+    "titolo": "Cerca il no, non il sì",
+    "testo": "Un \"sì\" ottenuto con la pressione spesso è falso. Il \"no\" fa sentire l'altro al sicuro e in controllo. Domande come \"È una cattiva idea se…?\" aprono più porte di \"Sei d'accordo che…?\"."
+   },
+   {
+    "tema": "negoziazione",
+    "titolo": "Domande che iniziano con \"come\" e \"cosa\"",
+    "testo": "\"Come posso farlo con questo budget?\" fa lavorare l'altro sul tuo problema senza che si senta attaccato. Evita i \"perché\", che suonano come un'accusa."
+   },
+   {
+    "tema": "negoziazione",
+    "titolo": "Anticipa le accuse",
+    "testo": "Prima di una richiesta difficile, elenca tu le cose negative che l'altro potrebbe pensare: \"Probabilmente penserai che sono pazzo a chiederlo…\". Dette da te, perdono forza."
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "lingua": "it",
+  "libro": "L'arte del negoziato",
+  "autore": "Roger Fisher, William Ury, Bruce Patton",
+  "sommario": "Negoziare in modo collaborativo partendo dagli interessi comuni invece che dalle posizioni rigide (Getting to Yes).",
+  "categoria": "Come trattare gli altri",
+  "cat": "02-relazioni",
+  "colori": {
+   "bg": "#B8503A",
+   "accent": "#1E242B",
+   "text": "#F7F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "negoziazione",
+    "titolo": "Separa le persone dal problema",
+    "testo": "In una trattativa ci sono sempre due cose: il rapporto e il merito. Sii morbido con le persone e fermo sul problema: puoi rispettare l'altro e allo stesso tempo non cedere."
+   },
+   {
+    "tema": "negoziazione",
+    "titolo": "Interessi, non posizioni",
+    "testo": "Due persone litigano su una finestra: uno la vuole aperta, l'altro chiusa. Chiedendo perché, scopri che uno vuole aria fresca e l'altro non vuole correnti. Si apre la finestra della stanza accanto."
+   },
+   {
+    "tema": "negoziazione",
+    "titolo": "Crea opzioni prima di decidere",
+    "testo": "Prima di dividere la torta, prova a ingrandirla. Cerca più soluzioni possibili, in cui entrambi guadagnano qualcosa, e solo dopo scegli."
+   },
+   {
+    "tema": "negoziazione",
+    "titolo": "Usa criteri oggettivi",
+    "testo": "Invece di scontrarvi su chi la spunta, mettetevi d'accordo su un criterio esterno: prezzo di mercato, perizia, precedenti. Un criterio giusto rende accettabile anche una concessione."
+   },
+   {
+    "tema": "negoziazione",
+    "titolo": "Conosci la tua alternativa migliore",
+    "testo": "Prima di negoziare chiediti cosa farai se non trovate un accordo. Più è buona la tua alternativa, più sei forte al tavolo. E non accettare mai un accordo peggiore di quella."
+   },
+   {
+    "tema": "negoziazione",
+    "titolo": "Non mercanteggiare sulle posizioni",
+    "testo": "Se ognuno parte da una posizione e cede poco alla volta, vince chi è più testardo e il rapporto ne esce rovinato. Parlare di interessi porta ad accordi migliori e più stabili."
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "lingua": "it",
+  "libro": "Intelligenza emotiva",
+  "autore": "Daniel Goleman",
+  "sommario": "Capire e gestire le emozioni proprie e altrui per migliorare ogni tipo di interazione.",
+  "categoria": "Come trattare gli altri",
+  "cat": "02-relazioni",
+  "colori": {
+   "bg": "#B8503A",
+   "accent": "#1E242B",
+   "text": "#F7F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "emozioni",
+    "titolo": "Le cinque capacità",
+    "testo": "Secondo Goleman l'intelligenza emotiva ha cinque parti: conoscere le proprie emozioni, gestirle, motivarsi, riconoscere le emozioni degli altri e gestire le relazioni. Si possono allenare tutte."
+   },
+   {
+    "tema": "emozioni",
+    "titolo": "Il sequestro emotivo",
+    "testo": "Quando un'emozione forte scatta, la parte più antica del cervello può prendere il comando prima che la ragione intervenga. Riconoscere questo momento è il primo passo per non dire o fare cose di cui ci si pente."
+   },
+   {
+    "tema": "emozioni",
+    "titolo": "Nominare le emozioni",
+    "testo": "Chi riesce a dire con precisione cosa prova (\"sono deluso\", non solo \"sto male\") le gestisce meglio. La consapevolezza di sé è la base di tutte le altre capacità emotive."
+   },
+   {
+    "tema": "emozioni",
+    "titolo": "Saper rimandare la ricompensa",
+    "testo": "Nel famoso esperimento del marshmallow, i bambini che riuscivano ad aspettare per avere due dolcetti invece di uno, da grandi avevano in media risultati migliori. La capacità di rimandare si può costruire."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "L'empatia si legge nel non detto",
+    "testo": "La maggior parte delle emozioni passa dal tono di voce, dalle espressioni e dai gesti, non dalle parole. L'empatia nasce dall'attenzione a questi segnali."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Contano quanto le competenze tecniche",
+    "testo": "Secondo Goleman, a parità di preparazione tecnica, chi gestisce bene emozioni e relazioni fa più strada nel lavoro. Le competenze emotive diventano più importanti salendo di responsabilità."
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "lingua": "it",
+  "libro": "Il coraggio di non piacere",
+  "autore": "Ichiro Kishimi & Fumitake Koga",
+  "sommario": "Psicologia adleriana per liberarsi dal bisogno di approvazione e costruire rapporti alla pari.",
+  "categoria": "Come trattare gli altri",
+  "cat": "02-relazioni",
+  "colori": {
+   "bg": "#B8503A",
+   "accent": "#1E242B",
+   "text": "#F7F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "mente",
+    "titolo": "Non sei il tuo passato",
+    "testo": "Secondo la psicologia di Adler, non è il passato a determinarci, ma il significato che gli diamo e gli scopi che perseguiamo oggi. Questo vuol dire che puoi cambiare, anche se non è facile."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Tutti i problemi sono relazionali",
+    "testo": "Per Adler quasi ogni sofferenza nasce dal confronto con gli altri: sentirsi inferiori, voler essere approvati, competere. Capirlo aiuta a guardare i problemi da un'altra prospettiva."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Separa i compiti",
+    "testo": "Chiediti: di chi sono le conseguenze di questa scelta? Se sono dell'altro, è un suo compito e non devi intrometterti. Il tuo compito è fare la tua parte, non controllare come gli altri ti giudicano."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Il coraggio di non piacere",
+    "testo": "Se vivi per essere approvato, vivi la vita che gli altri si aspettano da te. Essere liberi comporta accettare che a qualcuno non piacerai. Non è cercare il conflitto, è smettere di temerlo."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Rapporti alla pari",
+    "testo": "Lodare e rimproverare creano un rapporto verticale, da superiore a inferiore. Ringraziare e incoraggiare creano un rapporto orizzontale. \"Grazie per l'aiuto\" vale più di \"bravo\"."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Contribuire dà valore",
+    "testo": "Ci sentiamo di valere quando sentiamo di essere utili a qualcuno. Non serve un grande gesto: conta la sensazione di contribuire, anche in piccolo, alla vita degli altri."
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "lingua": "it",
+  "libro": "Set Boundaries, Find Peace",
+  "autore": "Nedra Glover Tawwab",
+  "sommario": "Guida diretta su come porre confini sani, dire di no senza sensi di colpa e tutelare il proprio equilibrio.",
+  "categoria": "Come trattare gli altri",
+  "cat": "02-relazioni",
+  "colori": {
+   "bg": "#B8503A",
+   "accent": "#1E242B",
+   "text": "#F7F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "relazioni",
+    "titolo": "Un confine è un'aspettativa detta",
+    "testo": "Un confine è una regola su come vuoi essere trattato, comunicata in modo chiaro. Se non lo dici, gli altri non possono saperlo: aspettarsi che lo intuiscano porta a risentimento."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Confini troppo deboli o troppo rigidi",
+    "testo": "Confini troppo deboli: dici sempre sì e ti senti sfruttato. Troppo rigidi: tieni tutti a distanza. I confini sani stanno nel mezzo e cambiano a seconda della persona e della situazione."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Il senso di colpa non vuol dire che sbagli",
+    "testo": "Quando inizi a dire di no, è normale sentirsi in colpa. Non è il segnale che stai facendo qualcosa di sbagliato, ma che stai cambiando un'abitudine."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Un no non richiede un discorso",
+    "testo": "Più giustificazioni dai, più l'altro trova appigli per insistere. Una risposta breve e gentile basta: \"No, questa volta non riesco.\""
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Il confine vale se lo mantieni",
+    "testo": "Dire il confine è metà del lavoro, l'altra metà è comportarsi di conseguenza quando non viene rispettato. Se lo dici e poi lasci correre, gli altri impareranno che non conta."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Ci sono confini di tanti tipi",
+    "testo": "Riguardano il corpo, il tempo, le emozioni, le idee, le cose e i soldi. Un amico che chiede sempre prestiti o un collega che chiama la sera toccano confini diversi, ma il principio è lo stesso."
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "lingua": "it",
+  "libro": "Dare e avere",
+  "autore": "Adam Grant",
+  "sommario": "Perché aiutare gli altri con intelligenza e confini chiari porta i risultati migliori nel lungo periodo (Give and Take).",
+  "categoria": "Come trattare gli altri",
+  "cat": "02-relazioni",
+  "colori": {
+   "bg": "#B8503A",
+   "accent": "#1E242B",
+   "text": "#F7F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "lavoro",
+    "titolo": "Chi dà, chi prende, chi pareggia",
+    "testo": "Grant divide le persone in tre stili: chi dà senza fare i conti, chi prende più che può, chi scambia alla pari. Lo stile con cui tratti gli altri influenza molto la carriera."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Chi dà sta in fondo e in cima",
+    "testo": "Chi dà è sovrarappresentato sia tra chi ottiene i risultati peggiori sia tra chi ottiene i migliori. La differenza non è quanto dai, ma come lo fai."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Dare con intelligenza",
+    "testo": "Chi dà e ha successo protegge il proprio tempo, aiuta in modo mirato e non si fa sfruttare. Si occupa degli altri senza dimenticare i propri obiettivi."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "I favori da cinque minuti",
+    "testo": "Molto aiuto prezioso costa pochissimo: una presentazione, un consiglio, un contatto. Fare spesso favori piccoli costruisce una rete di persone che si ricorderanno di te."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Riattiva i vecchi contatti",
+    "testo": "Le persone che non senti da anni sono una risorsa sottovalutata: ti conoscono e frequentano ambienti diversi dai tuoi. Un messaggio per ricontattarle spesso porta idee e occasioni nuove."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Riconosci chi prende",
+    "testo": "Chi prende è spesso gentile con chi sta sopra e sgarbato con chi sta sotto. Con loro passa a uno scambio alla pari: aiuta quando c'è reciprocità, non a fondo perduto."
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "lingua": "it",
+  "libro": "Radical Candor",
+  "autore": "Kim Scott",
+  "sommario": "Come dare feedback onesti e diretti prendendosi al tempo stesso cura della persona.",
+  "categoria": "Come trattare gli altri",
+  "cat": "02-relazioni",
+  "colori": {
+   "bg": "#B8503A",
+   "accent": "#1E242B",
+   "text": "#F7F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "lavoro",
+    "titolo": "Tenerci e sfidare insieme",
+    "testo": "Il buon feedback nasce da due cose: tenere davvero alla persona e avere il coraggio di dirle le cose in modo diretto. Servono entrambe, nello stesso momento."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "L'empatia che rovina",
+    "testo": "Il caso più frequente è tenere alla persona ma non dirle niente per non ferirla. Sembra gentile, ma la lascia sbagliare senza saperlo. È il modo più comune di fallire come capo o come collega."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Le altre due trappole",
+    "testo": "Sfidare senza tenere all'altro diventa aggressività. Non tenere all'altro e non sfidarlo diventa falsità: lodi vuote e critiche alle spalle. Entrambe distruggono la fiducia."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Chiedi un feedback prima di darlo",
+    "testo": "Se vuoi dare feedback sinceri, inizia chiedendoli: \"Cosa potrei fare meglio?\". E quando arrivano, ringrazia senza difenderti, altrimenti non arriveranno più."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Subito, breve, in privato",
+    "testo": "Il feedback funziona meglio subito dopo il fatto, in pochi minuti e a tu per tu quando è una critica. Le lodi invece si possono fare in pubblico."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Parla del comportamento, non della persona",
+    "testo": "\"La presentazione era confusa nella parte sui costi\" aiuta, \"sei disorganizzato\" no. Un feedback utile descrive cosa è successo e cosa si può fare diversamente."
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "lingua": "it",
+  "libro": "Attached",
+  "autore": "Amir Levine & Rachel Heller",
+  "sommario": "Comprendere gli stili di attaccamento per migliorare drasticamente le relazioni affettive.",
+  "categoria": "Come trattare gli altri",
+  "cat": "02-relazioni",
+  "colori": {
+   "bg": "#B8503A",
+   "accent": "#1E242B",
+   "text": "#F7F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "relazioni",
+    "titolo": "Tre stili di attaccamento",
+    "testo": "Nelle relazioni le persone tendono a uno di tre stili: sicuro (a proprio agio con la vicinanza), ansioso (teme di essere lasciato) o evitante (teme di perdere l'indipendenza). Lo stile influenza come reagiamo in coppia."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Il bisogno di vicinanza è biologico",
+    "testo": "Il bisogno di sentirsi vicini a qualcuno non è debolezza: è un meccanismo che abbiamo tutti. Negarlo non lo fa sparire, lo rende solo più confuso."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Il paradosso della dipendenza",
+    "testo": "Chi sa di poter contare sul partner si sente più sicuro e quindi più libero di esplorare il mondo. Dipendere in modo sano rende più indipendenti, non meno."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "La trappola ansioso-evitante",
+    "testo": "Ansiosi ed evitanti si attraggono spesso: uno cerca vicinanza, l'altro si allontana, e il primo si agita ancora di più. Riconoscere questo schema aiuta a uscirne o a scegliere diversamente."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Comunica i bisogni in modo diretto",
+    "testo": "Invece di comportamenti di protesta (non rispondere, provocare gelosia), dì chiaramente cosa ti serve: \"Mi tranquillizza se mi scrivi quando fai tardi.\" La risposta ti dice molto della compatibilità."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Gli stili si possono spostare",
+    "testo": "Lo stile non è una condanna. Stare con un partner sicuro e diventare consapevoli dei propri schemi aiuta a spostarsi, nel tempo, verso uno stile più sicuro."
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "lingua": "it",
+  "libro": "L'arte di amare",
+  "autore": "Erich Fromm",
+  "sommario": "Un classico profondo sull'amore inteso non come semplice sentimento, ma come pratica di cura, rispetto e responsabilità.",
+  "categoria": "Come trattare gli altri",
+  "cat": "02-relazioni",
+  "colori": {
+   "bg": "#B8503A",
+   "accent": "#1E242B",
+   "text": "#F7F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "relazioni",
+    "titolo": "Amare è un'arte, si impara",
+    "testo": "Spesso pensiamo che l'amore sia una cosa che capita. Per Fromm è un'arte, come la musica: richiede teoria, pratica, disciplina e pazienza."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Amare, non solo essere amati",
+    "testo": "Molti si chiedono come essere amati e lavorano per essere attraenti. Fromm sposta la domanda: come si diventa capaci di amare? È una capacità attiva, non un oggetto da trovare."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Dare non è perdere",
+    "testo": "Per chi è maturo dare non è un sacrificio ma un modo di esprimere la propria forza. Si dà tempo, attenzione, interesse, ciò che c'è di vivo in sé."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Quattro elementi dell'amore",
+    "testo": "Cura, responsabilità, rispetto e conoscenza. Rispettare vuol dire vedere l'altro per com'è e volere che cresca a modo suo, non come lo vorremmo noi."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Unione che lascia liberi",
+    "testo": "L'amore maturo unisce due persone senza annullarle: ognuno resta se stesso. Quando uno dei due si annulla o domina, non è amore ma dipendenza."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Volersi bene non è egoismo",
+    "testo": "Per Fromm chi non riesce a rispettare se stesso fatica a rispettare gli altri. L'egoista in realtà non si ama: cerca fuori quello che non trova dentro."
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "lingua": "it",
+  "libro": "Le armi della persuasione",
+  "autore": "Robert Cialdini",
+  "sommario": "La bibbia sui principi psicologici dell'influenza (reciprocità, riprova sociale, autorità, scarsità, ecc.) e su come difendersene.",
+  "categoria": "Persuasione",
+  "cat": "03-persuasione",
+  "colori": {
+   "bg": "#6E1F2D",
+   "accent": "#C89B3C",
+   "text": "#F4EFE6"
+  },
+  "copertina": "covers/03-persuasione/le-armi-della-persuasione.webp",
+  "schede": [
+   {
+    "tema": "persuasione",
+    "titolo": "Le scorciatoie automatiche",
+    "testo": "Per decidere in fretta usiamo regole automatiche: se è caro sarà buono, se lo fanno tutti sarà giusto. Di solito funzionano, ma chi le conosce può farle scattare a suo vantaggio."
+   },
+   {
+    "tema": "persuasione",
+    "titolo": "Reciprocità",
+    "testo": "Ci sentiamo obbligati a restituire ciò che riceviamo, anche un piccolo regalo non richiesto. Per questo un campione gratuito o un favore aumentano molto la probabilità di un sì dopo."
+   },
+   {
+    "tema": "persuasione",
+    "titolo": "Impegno e coerenza",
+    "testo": "Una volta presa una posizione, anche piccola, tendiamo a comportarci in modo coerente con essa. Un primo sì facile rende più probabile il secondo, più grande. Soprattutto se l'impegno è scritto e pubblico."
+   },
+   {
+    "tema": "persuasione",
+    "titolo": "Riprova sociale",
+    "testo": "Quando non sappiamo cosa fare, guardiamo cosa fanno gli altri, soprattutto quelli simili a noi. \"La maggior parte dei clienti come te sceglie…\" convince più di qualsiasi argomento tecnico."
+   },
+   {
+    "tema": "persuasione",
+    "titolo": "Simpatia e autorità",
+    "testo": "Diciamo più facilmente sì a chi ci piace, a chi ci somiglia e a chi ci fa complimenti. E seguiamo chi mostra segni di autorità: titoli, divise, competenza. Spesso anche quando non dovremmo."
+   },
+   {
+    "tema": "persuasione",
+    "titolo": "Scarsità",
+    "testo": "Le cose sembrano più preziose quando sono rare o stanno per finire. \"Ultimi posti\" e \"solo fino a venerdì\" funzionano per questo. Difesa: chiediti se lo vorresti anche senza la fretta."
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "lingua": "it",
+  "libro": "SPIN Selling",
+  "autore": "Neil Rackham",
+  "sommario": "Ricerca empirica su come convincere in trattative complesse guidando l'interlocutore tramite domande mirate.",
+  "categoria": "Persuasione",
+  "cat": "03-persuasione",
+  "colori": {
+   "bg": "#6E1F2D",
+   "accent": "#C89B3C",
+   "text": "#F4EFE6"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "vendita",
+    "titolo": "Le vendite grandi sono diverse",
+    "testo": "Analizzando migliaia di trattative, Rackham ha scoperto che le tecniche che funzionano per le vendite piccole (chiusure insistenti, pressione) peggiorano i risultati in quelle grandi, dove il cliente decide con calma."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "S: domande di situazione",
+    "testo": "Servono a capire il contesto del cliente: cosa ha, come lavora oggi. Sono necessarie ma annoiano: farne troppe è tipico dei venditori meno bravi. Preparati prima e fanne poche."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "P: domande sul problema",
+    "testo": "\"Cosa non ti soddisfa di come è gestito oggi?\" Fanno emergere difficoltà e insoddisfazioni. Sono il punto di partenza, ma da sole non bastano a far nascere il bisogno di cambiare."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "I: domande sulle implicazioni",
+    "testo": "\"Cosa comporta questo problema nel tempo?\" Aiutano il cliente a vedere quanto pesa davvero il problema. Sono le domande che distinguono di più i venditori migliori."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "N: domande sul vantaggio",
+    "testo": "\"Quanto ti sarebbe utile risolverlo?\" Fanno dire al cliente, con le sue parole, il valore della soluzione. Quando è lui a spiegare il beneficio, si convince da solo."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "Ogni incontro deve far avanzare",
+    "testo": "Un incontro va bene se il cliente si impegna a un passo concreto: un secondo appuntamento, l'invio di documenti, una prova. \"Ci sentiamo\" non è un progresso."
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "lingua": "it",
+  "libro": "Nudge. La spinta gentile",
+  "autore": "Richard H. Thaler & Cass R. Sunstein",
+  "sommario": "Come il modo in cui presentiamo le opzioni orienta le decisioni delle persone.",
+  "categoria": "Persuasione",
+  "cat": "03-persuasione",
+  "colori": {
+   "bg": "#6E1F2D",
+   "accent": "#C89B3C",
+   "text": "#F4EFE6"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "decisioni",
+    "titolo": "Ogni scelta ha un'architettura",
+    "testo": "Il modo in cui le opzioni sono presentate (ordine, predefinita, parole) cambia cosa scegliamo. Non esiste una presentazione neutra: chi la progetta influenza sempre."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "La forza dell'opzione predefinita",
+    "testo": "Tendiamo a lasciare le cose come sono. Quando l'iscrizione a un piano di risparmio è automatica (con possibilità di uscire), molte più persone risparmiano rispetto a quando devono iscriversi da sole."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Umani, non calcolatori",
+    "testo": "L'economia classica immagina persone perfettamente razionali. Le persone vere hanno poca attenzione, poca forza di volontà e molte abitudini. Le regole vanno pensate per loro."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Risparmiare domani",
+    "testo": "Chiedere di risparmiare di più oggi è difficile; chiedere di destinare al risparmio parte dei futuri aumenti è facile. Il programma \"Save More Tomorrow\" ha fatto crescere molto i risparmi così."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Paternalismo libertario",
+    "testo": "La spinta gentile orienta verso la scelta migliore senza vietare le altre. Tutti restano liberi di scegliere, ma il percorso più facile porta nella direzione giusta."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Le norme sociali spingono",
+    "testo": "Dire alle persone cosa fanno gli altri cambia il loro comportamento: sapere che la maggior parte dei vicini consuma meno energia fa ridurre i consumi. Funziona anche con le tasse e il riciclo."
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "lingua": "it",
+  "libro": "L'arte di avere ragione",
+  "autore": "Arthur Schopenhauer",
+  "sommario": "I 38 stratagemmi retorici usati nelle discussioni e come smascherarli quando vengono usati contro di te.",
+  "categoria": "Persuasione",
+  "cat": "03-persuasione",
+  "colori": {
+   "bg": "#6E1F2D",
+   "accent": "#C89B3C",
+   "text": "#F4EFE6"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "dialettica",
+    "titolo": "Avere ragione non è essere nel giusto",
+    "testo": "Schopenhauer distingue la ricerca della verità dall'arte di vincere una discussione. Nelle dispute spesso vince chi usa meglio i trucchi, non chi ha ragione. Conoscerli serve a difendersi."
+   },
+   {
+    "tema": "dialettica",
+    "titolo": "L'ampliamento",
+    "testo": "Uno stratagemma classico: estendere l'affermazione dell'avversario oltre quello che ha detto, così da renderla più facile da attaccare. Difesa: riporta sempre la discussione a cosa hai detto davvero."
+   },
+   {
+    "tema": "dialettica",
+    "titolo": "Le ammissioni sparse",
+    "testo": "Si fanno accettare singole premesse in ordine sparso, così l'altro non vede dove si vuole arrivare. Poi si tira la conclusione. Difesa: chiedi dove porta la domanda prima di rispondere."
+   },
+   {
+    "tema": "dialettica",
+    "titolo": "Far arrabbiare l'avversario",
+    "testo": "Chi è arrabbiato ragiona peggio e sbaglia. Provocare l'altro è uno stratagemma per vincere senza argomenti. Difesa: se senti salire la rabbia, rallenta e torna ai fatti."
+   },
+   {
+    "tema": "dialettica",
+    "titolo": "L'ultimo trucco: l'attacco personale",
+    "testo": "Quando non ha più argomenti, chi vuole vincere attacca la persona invece della tesi. È il segnale che la discussione sul merito è finita: non serve seguirla su quel piano."
+   },
+   {
+    "tema": "dialettica",
+    "titolo": "Discuti solo con chi ascolta",
+    "testo": "Il consiglio finale di Schopenhauer: discutere solo con chi accetta le buone ragioni e sa riconoscere un torto. Con gli altri la discussione è tempo perso."
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "lingua": "it",
+  "libro": "Thank You for Arguing",
+  "autore": "Jay Heinrichs",
+  "sommario": "La retorica classica (ethos, pathos, logos) tradotta in esempi pratici per la vita quotidiana.",
+  "categoria": "Persuasione",
+  "cat": "03-persuasione",
+  "colori": {
+   "bg": "#6E1F2D",
+   "accent": "#C89B3C",
+   "text": "#F4EFE6"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "persuasione",
+    "titolo": "Carattere, emozione, logica",
+    "testo": "La retorica classica individua tre leve: ethos (la credibilità di chi parla), pathos (le emozioni) e logos (gli argomenti). Una persuasione efficace le usa tutte e tre."
+   },
+   {
+    "tema": "persuasione",
+    "titolo": "L'obiettivo è una decisione",
+    "testo": "Litigare vuol dire voler vincere, argomentare vuol dire voler ottenere qualcosa. Prima di discutere chiediti cosa vuoi che l'altro pensi o faccia alla fine."
+   },
+   {
+    "tema": "persuasione",
+    "titolo": "Parla al futuro",
+    "testo": "Il passato porta alle colpe (\"chi ha sbagliato?\"), il presente ai valori (\"cosa è giusto?\"). Il futuro porta alle scelte (\"cosa facciamo?\"). Per arrivare a un accordo, sposta la discussione sul futuro."
+   },
+   {
+    "tema": "persuasione",
+    "titolo": "Concedi per guadagnare",
+    "testo": "Dare ragione all'altro su un punto ti rende più credibile e lo rende più disposto ad ascoltare. \"Hai ragione che costa di più, ed è per questo che…\""
+   },
+   {
+    "tema": "persuasione",
+    "titolo": "Il decoro",
+    "testo": "Si convince di più chi si comporta come il pubblico si aspetta da una persona affidabile in quel contesto. Tono, parole e aspetto devono adattarsi a chi hai davanti."
+   },
+   {
+    "tema": "persuasione",
+    "titolo": "Definisci tu i termini",
+    "testo": "Chi sceglie le parole controlla la discussione: \"investimento\" o \"spesa\", \"prudenza\" o \"paura\". Cambiare la definizione cambia spesso il giudizio."
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "lingua": "it",
+  "libro": "Pitch Anything",
+  "autore": "Oren Klaff",
+  "sommario": "Come presentare un'idea o una proposta mantenendo il controllo del contesto (frame) e dell'attenzione.",
+  "categoria": "Persuasione",
+  "cat": "03-persuasione",
+  "colori": {
+   "bg": "#6E1F2D",
+   "accent": "#C89B3C",
+   "text": "#F4EFE6"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "vendita",
+    "titolo": "Il cervello che decide è primitivo",
+    "testo": "Secondo Klaff, la prima reazione a una proposta arriva dalla parte più istintiva del cervello: cerca pericoli, si annoia presto, vuole cose semplici. Se una proposta è complicata, viene scartata prima di essere capita."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "Chi controlla la cornice",
+    "testo": "Ogni incontro ha una cornice, cioè un modo di leggere la situazione (chi ha potere, cosa conta). Quando due cornici si scontrano, ne vince una sola. Vincere la cornice viene prima di presentare l'idea."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "Sei tu il premio",
+    "testo": "Se ti comporti come chi ha bisogno dell'accordo, perdi valore. Comportarti come qualcuno che sceglie con chi lavorare ribalta il rapporto: è il cliente a dover meritare."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "L'attenzione dura poco",
+    "testo": "Klaff consiglia presentazioni brevi, circa 20 minuti. Oltre, l'attenzione cala. Meglio fermarsi quando l'interesse è alto che spiegare tutto."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "Crea curiosità",
+    "testo": "Una piccola storia con tensione e una decisione aperta tiene alta l'attenzione molto più di un elenco di caratteristiche. La curiosità tiene sveglio chi ascolta."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "Attenzione al bisogno di approvazione",
+    "testo": "Cercare segni di approvazione (\"ha senso?\", \"le piace?\") comunica debolezza. Presenta con sicurezza e lascia all'altro il tempo di decidere."
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "lingua": "it",
+  "libro": "Questo è il marketing",
+  "autore": "Seth Godin",
+  "sommario": "Persuadere creando fiducia, status e valore reale per un pubblico preciso (This Is Marketing).",
+  "categoria": "Persuasione",
+  "cat": "03-persuasione",
+  "colori": {
+   "bg": "#6E1F2D",
+   "accent": "#C89B3C",
+   "text": "#F4EFE6"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "marketing",
+    "titolo": "Il marketing è un cambiamento",
+    "testo": "Per Godin fare marketing non è urlare più forte, ma aiutare le persone a diventare chi vogliono essere. La domanda giusta è: che cambiamento voglio produrre, e per chi?"
+   },
+   {
+    "tema": "marketing",
+    "titolo": "Il pubblico minimo",
+    "testo": "Non cercare di piacere a tutti. Trova il gruppo più piccolo di persone per cui sei la scelta perfetta. Se loro ti amano, parleranno di te agli altri."
+   },
+   {
+    "tema": "marketing",
+    "titolo": "Persone come noi",
+    "testo": "\"Le persone come noi fanno cose come questa.\" Scegliamo molto per appartenenza: compriamo ciò che comprano quelli a cui vogliamo assomigliare."
+   },
+   {
+    "tema": "marketing",
+    "titolo": "Lo status muove le scelte",
+    "testo": "Molte decisioni dipendono da come cambiano la nostra posizione rispetto agli altri. Capire come il tuo cliente vede il proprio status ti dice cosa gli importa davvero."
+   },
+   {
+    "tema": "marketing",
+    "titolo": "Crea una tensione",
+    "testo": "Le persone cambiano quando sentono la distanza tra dove sono e dove vorrebbero essere. Il buon marketing rende visibile questa distanza e offre un modo onesto per colmarla."
+   },
+   {
+    "tema": "marketing",
+    "titolo": "La fiducia si costruisce con la costanza",
+    "testo": "Si diventa credibili mantenendo le promesse più e più volte, nel tempo. Un messaggio ripetuto con coerenza vale più di una campagna brillante una volta sola."
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "lingua": "it",
+  "libro": "Vendere è umano",
+  "autore": "Daniel H. Pink",
+  "sommario": "Perché ogni giorno \"vendiamo\" idee e come farlo oggi in modo etico ed efficace (To Sell Is Human).",
+  "categoria": "Persuasione",
+  "cat": "03-persuasione",
+  "colori": {
+   "bg": "#6E1F2D",
+   "accent": "#C89B3C",
+   "text": "#F4EFE6"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "vendita",
+    "titolo": "Vendiamo tutti, ogni giorno",
+    "testo": "Anche chi non fa il venditore passa molto tempo a convincere gli altri: un'idea al capo, un progetto a un collega, una regola ai figli. Saper persuadere è una competenza di tutti."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "Sintonia",
+    "testo": "Mettersi nei panni dell'altro, capire i suoi interessi e adattarsi un po' al suo modo di parlare. Chi ha meno potere nella situazione spesso lo fa meglio, perché è costretto a osservare."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "Gli ambiversi vendono meglio",
+    "testo": "Non sono gli estroversi puri a vendere di più, ma chi sta nel mezzo: sa parlare e sa ascoltare. Troppa insistenza allontana, troppo silenzio non convince."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "Galleggiare tra i no",
+    "testo": "Chi vende riceve molti rifiuti. Aiuta spiegarli in modo non personale e non permanente: \"oggi non era il momento per lui\", non \"non sono capace\". E prima di un incontro chiedersi \"posso farcela?\" funziona meglio di \"ce la farò!\"."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "Chiarezza: trovare il problema giusto",
+    "testo": "Oggi le informazioni sono ovunque, quindi conta meno risolvere i problemi e più aiutare a capire quale sia il problema vero. Fare buone domande vale più di avere tutte le risposte."
+   },
+   {
+    "tema": "vendita",
+    "titolo": "Servire, non manipolare",
+    "testo": "Prima di convincere qualcuno chiediti: se accetta, la sua vita migliorerà? Quando la vendita finisce, il mondo è meglio di prima? Se la risposta è no, stai manipolando."
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "lingua": "it",
+  "libro": "Building a StoryBrand",
+  "autore": "Donald Miller",
+  "sommario": "Usare la struttura narrativa per rendere chiara, semplice e convincente qualsiasi proposta o comunicazione.",
+  "categoria": "Persuasione",
+  "cat": "03-persuasione",
+  "colori": {
+   "bg": "#6E1F2D",
+   "accent": "#C89B3C",
+   "text": "#F4EFE6"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "marketing",
+    "titolo": "Il cliente è l'eroe",
+    "testo": "Molte aziende si raccontano come protagoniste della storia. Ma il cliente si interessa solo alla propria storia. Il tuo ruolo è quello della guida che aiuta l'eroe a vincere."
+   },
+   {
+    "tema": "marketing",
+    "titolo": "Se confondi, perdi",
+    "testo": "Il cervello cerca di risparmiare energia: se un messaggio è complicato, lo ignora. Meglio un messaggio chiaro e semplice di uno brillante e confuso."
+   },
+   {
+    "tema": "marketing",
+    "titolo": "Il problema ha tre livelli",
+    "testo": "C'è il problema esterno (i soldi fermi), quello interno (la sensazione di non avere il controllo) e quello di principio (non è giusto lavorare tanto e non far crescere i risparmi). Le persone comprano per risolvere quello interno."
+   },
+   {
+    "tema": "marketing",
+    "titolo": "La guida ha empatia e autorità",
+    "testo": "Per fidarsi della guida, il cliente deve sentire che lo capisci (\"so com'è frustrante…\") e che sai cosa fare (esperienza, risultati, testimonianze)."
+   },
+   {
+    "tema": "marketing",
+    "titolo": "Dai un piano e un invito chiaro",
+    "testo": "Un piano in pochi passi semplici riduce la paura di sbagliare. Poi serve un invito diretto all'azione: \"prenota una chiamata\". Senza invito, il cliente non si muove."
+   },
+   {
+    "tema": "marketing",
+    "titolo": "Mostra la posta in gioco",
+    "testo": "Racconta sia cosa succede se il cliente agisce (il successo) sia cosa rischia se non fa niente. Senza qualcosa in gioco la storia non interessa."
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "lingua": "it",
+  "libro": "The Catalyst",
+  "autore": "Jonah Berger",
+  "sommario": "Come far cambiare idea alle persone rimuovendo gli ostacoli e le resistenze invece di insistere di più.",
+  "categoria": "Persuasione",
+  "cat": "03-persuasione",
+  "colori": {
+   "bg": "#6E1F2D",
+   "accent": "#C89B3C",
+   "text": "#F4EFE6"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "persuasione",
+    "titolo": "Togli gli ostacoli invece di spingere",
+    "testo": "Quando qualcuno non cambia idea, la tentazione è insistere con più argomenti. Berger propone di fare come un catalizzatore in chimica: togliere ciò che blocca il cambiamento."
+   },
+   {
+    "tema": "persuasione",
+    "titolo": "Reattanza: nessuno vuole essere spinto",
+    "testo": "Quando sentiamo che qualcuno vuole convincerci, ci difendiamo. Dare un menu di opzioni o fare domande invece di dare ordini lascia all'altro la sensazione di decidere."
+   },
+   {
+    "tema": "persuasione",
+    "titolo": "Il peso di ciò che si ha già",
+    "testo": "Siamo legati a quello che facciamo già, anche se non funziona. Mostrare il costo di restare fermi rende il cambiamento meno spaventoso del non cambiare."
+   },
+   {
+    "tema": "persuasione",
+    "titolo": "Distanza: chiedi meno",
+    "testo": "Se la richiesta è troppo lontana dalle idee dell'altro, la rifiuta senza pensarci. Meglio partire da un passo vicino a dove si trova e poi avanzare poco alla volta."
+   },
+   {
+    "tema": "persuasione",
+    "titolo": "Incertezza: fai provare",
+    "testo": "Le persone rimandano ciò che non conoscono. Una prova gratuita, un piccolo esperimento o una garanzia abbassano il rischio percepito e sbloccano la decisione."
+   },
+   {
+    "tema": "persuasione",
+    "titolo": "Prove da più fonti",
+    "testo": "Per i cambiamenti grandi una sola voce non basta. Sentirlo da più persone diverse, in tempi vicini, rende il messaggio credibile e fa cambiare idea."
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "lingua": "it",
+  "libro": "Piccole abitudini per grandi cambiamenti",
+  "autore": "James Clear",
+  "sommario": "Il manuale operativo più completo per costruire sistemi efficaci e smontare abitudini nocive (Atomic Habits).",
+  "categoria": "Abitudini",
+  "cat": "04-abitudini",
+  "colori": {
+   "bg": "#1F4E46",
+   "accent": "#E09F3E",
+   "text": "#F5F2EB"
+  },
+  "copertina": "covers/04-abitudini/atomic-habits.webp",
+  "schede": [
+   {
+    "tema": "abitudini",
+    "titolo": "L'1% al giorno fa la differenza",
+    "testo": "Migliorare dell'1% al giorno non si nota per settimane, poi i risultati si sommano come gli interessi composti. Vale anche al contrario: un piccolo peggioramento ripetuto ogni giorno pesa tanto alla fine dell'anno."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Contano i sistemi, non gli obiettivi",
+    "testo": "Chi vince e chi perde hanno spesso lo stesso obiettivo. Cambia il sistema, cioè quello che fai ogni giorno. L'obiettivo ti dà la direzione, il sistema ti fa andare avanti."
+   },
+   {
+    "tema": "identità",
+    "titolo": "Parti da chi vuoi essere",
+    "testo": "Le abitudini più solide si costruiscono sull'identità, non sul risultato. Non \"voglio leggere un libro\", ma \"sono uno che legge\". Ogni volta che lo fai è un voto per quella persona."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Le quattro leggi",
+    "testo": "Per creare un'abitudine rendila ovvia, attraente, facile e appagante. Per toglierne una fai il contrario: invisibile, poco attraente, difficile e insoddisfacente."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Aggancia l'abitudine nuova a una vecchia",
+    "testo": "Usa la formula: \"Dopo [abitudine che hai già], farò [abitudine nuova]\". Per esempio: dopo essermi seduto in metro, apro il libro. Quella vecchia fa da promemoria."
+   },
+   {
+    "tema": "ambiente",
+    "titolo": "L'ambiente batte la motivazione",
+    "testo": "Quello che vedi guida quello che fai. Se vuoi leggere di più, tieni il libro dove cade l'occhio e il telefono lontano. Cambiare l'ambiente costa meno che contare sulla forza di volontà."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "La regola dei due minuti",
+    "testo": "Ogni abitudine nuova deve partire da una versione che dura due minuti: \"leggere una pagina\", non \"leggere trenta pagine\". Prima ti abitui a presentarti, poi aumenti."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Mai saltare due volte",
+    "testo": "Saltare un giorno capita a tutti. Il problema è il secondo giorno, perché lì inizia un'abitudine nuova al contrario. Se salti oggi, la priorità di domani è solo ricominciare."
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "lingua": "it",
+  "libro": "La dittatura delle abitudini",
+  "autore": "Charles Duhigg",
+  "sommario": "Come funziona il ciclo segnale-routine-ricompensa negli individui e nelle aziende (The Power of Habit).",
+  "categoria": "Abitudini",
+  "cat": "04-abitudini",
+  "colori": {
+   "bg": "#1F4E46",
+   "accent": "#E09F3E",
+   "text": "#F5F2EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "abitudini",
+    "titolo": "Segnale, routine, ricompensa",
+    "testo": "Ogni abitudine è un ciclo: un segnale fa partire una routine, che porta una ricompensa. Ripetuto abbastanza, il ciclo diventa automatico e il cervello smette di decidere."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "È il desiderio a muovere l'abitudine",
+    "testo": "Il ciclo diventa forte quando il cervello inizia a desiderare la ricompensa già al segnale. È per questo che senti voglia di controllare il telefono appena vibra."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "La regola d'oro",
+    "testo": "Un'abitudine non si cancella, si sostituisce. Tieni lo stesso segnale e la stessa ricompensa e cambia solo la routine in mezzo. Se lo spuntino delle 16 serve a staccare, una passeggiata può dare lo stesso effetto."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Le abitudini chiave",
+    "testo": "Alcune abitudini ne trascinano altre. Iniziare a fare esercizio spesso porta a mangiare meglio, dormire di più e spendere meno. Conviene partire da una di queste."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Pianifica i momenti difficili",
+    "testo": "La forza di volontà cede nei momenti di stanchezza o stress. Decidere prima cosa farai in quei momenti (\"se mi viene voglia di X, faccio Y\") rende molto più facile resistere."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Il gruppo aiuta a credere",
+    "testo": "Il cambiamento regge meglio quando si crede di potercela fare, e questa fiducia nasce spesso in un gruppo. Vedere altri che ci sono riusciti rende credibile anche il proprio cambiamento."
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "lingua": "it",
+  "libro": "Tiny Habits",
+  "autore": "BJ Fogg",
+  "sommario": "Cambiare comportamento partendo da gesti minuscoli agganciati a routine già esistenti, senza affidarsi alla motivazione.",
+  "categoria": "Abitudini",
+  "cat": "04-abitudini",
+  "colori": {
+   "bg": "#1F4E46",
+   "accent": "#E09F3E",
+   "text": "#F5F2EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "abitudini",
+    "titolo": "Comportamento = motivazione, capacità, spinta",
+    "testo": "Un comportamento avviene quando nello stesso momento ci sono motivazione, capacità di farlo e un segnale che lo fa partire. Se ne manca uno, non succede niente."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Non contare sulla motivazione",
+    "testo": "La motivazione va e viene, non si può controllare. Conviene invece rendere il comportamento così facile da farlo anche nelle giornate in cui la motivazione è a zero."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Parti minuscolo",
+    "testo": "Invece di \"fare 30 minuti di esercizio\", inizia con due flessioni. Un'abitudine minuscola si fa sempre, e una volta radicata cresce da sola."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "La formula dell'ancora",
+    "testo": "\"Dopo che [cosa che faccio già], farò [nuova abitudine minuscola].\" Per esempio: dopo aver acceso la macchinetta del caffè, scrivo le tre cose da fare oggi. Quella vecchia fa da promemoria."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Festeggia subito",
+    "testo": "Subito dopo aver fatto la nuova abitudine, festeggia: un \"bravo!\" detto a te stesso, un gesto, un sorriso. L'emozione positiva immediata è ciò che fissa l'abitudine nel cervello."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Se non funziona, cambia il piano",
+    "testo": "Se un'abitudine non attacca, non è colpa tua: è il piano che va rivisto. Rendila più piccola, cambia l'ancora o scegline un'altra. Niente sensi di colpa, solo aggiustamenti."
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "lingua": "it",
+  "libro": "Good Habits, Bad Habits",
+  "autore": "Wendy Wood",
+  "sommario": "La ricerca scientifica sull'automatismo e sul ruolo decisivo dell'ambiente rispetto alla forza di volontà.",
+  "categoria": "Abitudini",
+  "cat": "04-abitudini",
+  "colori": {
+   "bg": "#1F4E46",
+   "accent": "#E09F3E",
+   "text": "#F5F2EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "abitudini",
+    "titolo": "Una buona parte della giornata va in automatico",
+    "testo": "Le ricerche di Wood indicano che circa il 40% di ciò che facciamo ogni giorno è abitudine: lo facciamo nello stesso posto, quasi senza pensarci. Cambiare vuol dire lavorare su questa parte nascosta."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "La forza di volontà è sopravvalutata",
+    "testo": "Chi sembra avere tanto autocontrollo in realtà resiste poco alle tentazioni: ha costruito abitudini e ambienti in cui le tentazioni compaiono raramente."
+   },
+   {
+    "tema": "ambiente",
+    "titolo": "L'attrito decide",
+    "testo": "Piccoli ostacoli cambiano molto il comportamento. Se le scale sono più vicine dell'ascensore, più persone le usano. Aggiungi attrito alle cattive abitudini e toglilo alle buone."
+   },
+   {
+    "tema": "ambiente",
+    "titolo": "Il contesto fa partire l'abitudine",
+    "testo": "Luogo, ora, persone e azione precedente fanno scattare le abitudini. Per questo cambiare casa o lavoro è un ottimo momento per cambiare abitudini: i vecchi segnali spariscono."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Ripetere, sempre allo stesso modo",
+    "testo": "Un'abitudine si forma ripetendo la stessa azione nello stesso contesto. Fare esercizio sempre alla stessa ora attacca più in fretta che farlo quando capita."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Ricompensa subito",
+    "testo": "Il cervello impara da ciò che è gratificante subito, non da benefici lontani. Rendi piacevole il momento: musica preferita in palestra, un podcast solo mentre cammini."
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "lingua": "it",
+  "libro": "L'effetto composto",
+  "autore": "Darren Hardy",
+  "sommario": "Come micro-scelte quotidiane apparentemente banali si accumulino producendo risultati enormi (The Compound Effect).",
+  "categoria": "Abitudini",
+  "cat": "04-abitudini",
+  "colori": {
+   "bg": "#1F4E46",
+   "accent": "#E09F3E",
+   "text": "#F5F2EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "abitudini",
+    "titolo": "Piccole scelte, risultati grandi",
+    "testo": "Scelte piccole + costanza + tempo = risultati enormi. Non si vede subito la differenza tra chi legge 10 pagine al giorno e chi no, ma dopo cinque anni è enorme."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Il centesimo che raddoppia",
+    "testo": "Un centesimo che raddoppia ogni giorno per un mese diventa più di 5 milioni. Per settimane sembra niente, poi esplode. Le abitudini funzionano così: il grosso del risultato arriva tardi."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Traccia quello che vuoi cambiare",
+    "testo": "Scrivere ogni spesa o ogni cosa che mangi per qualche settimana rende visibili le abitudini che non vedi. È difficile cambiare ciò che non misuri."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Lo slancio",
+    "testo": "Partire è la parte più faticosa, come spingere una macchina ferma. Una volta preso il ritmo, mantenerlo costa molto meno. Per questo interrompere una buona abitudine costa caro."
+   },
+   {
+    "tema": "ambiente",
+    "titolo": "Le influenze contano",
+    "testo": "Cosa leggi e ascolti, con chi passi il tempo e in che ambiente vivi orientano le tue scelte quotidiane. Scegli queste influenze con la stessa cura con cui scegli gli obiettivi."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Le routine all'inizio e alla fine",
+    "testo": "Mattina e sera sono i momenti più facili da controllare. Una routine fissa all'inizio e alla fine della giornata dà ordine a tutto il resto."
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "lingua": "it",
+  "libro": "Better Than Before",
+  "autore": "Gretchen Rubin",
+  "sommario": "Come adattare le strategie di formazione delle abitudini al proprio tipo di personalità.",
+  "categoria": "Abitudini",
+  "cat": "04-abitudini",
+  "colori": {
+   "bg": "#1F4E46",
+   "accent": "#E09F3E",
+   "text": "#F5F2EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "abitudini",
+    "titolo": "Le quattro tendenze",
+    "testo": "Rubin divide le persone in base a come rispondono alle aspettative: chi rispetta sia quelle interne sia quelle esterne, chi le mette in discussione, chi rispetta solo quelle degli altri, chi si ribella a tutte. La strategia giusta dipende dal tipo."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Chi rispetta solo gli impegni con gli altri",
+    "testo": "Se mantieni sempre le promesse agli altri ma non a te stesso, ti serve qualcuno che ti aspetti: un amico in palestra, un gruppo, una scadenza esterna. Non è debolezza, è il tuo modo di funzionare."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Astinenti e moderati",
+    "testo": "Alcune persone fanno meglio a eliminare del tutto una tentazione (mai dolci), altre a concedersene un po' (un dolce la domenica). Sapere quale sei evita molte lotte inutili."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Le fondamenta",
+    "testo": "Sonno, movimento, alimentazione e ordine sono abitudini di base: quando vanno male, peggiora tutto il resto. Conviene sistemare prima queste."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Attento alle scappatoie",
+    "testo": "\"Oggi non conta, è un giorno speciale\", \"domani recupero\". Riconoscere le scuse che ti racconti è il modo più semplice per non caderci."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "I nuovi inizi",
+    "testo": "Un trasloco, un nuovo lavoro, l'inizio dell'anno: ogni nuovo inizio è un'occasione per partire con abitudini diverse, perché le vecchie non hanno ancora i loro segnali."
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "lingua": "it",
+  "libro": "La forza di volontà",
+  "autore": "Kelly McGonigal",
+  "sommario": "Psicologia e neuroscienze dell'autocontrollo, perché cede e come allenarlo (The Willpower Instinct).",
+  "categoria": "Abitudini",
+  "cat": "04-abitudini",
+  "colori": {
+   "bg": "#1F4E46",
+   "accent": "#E09F3E",
+   "text": "#F5F2EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "mente",
+    "titolo": "Tre poteri: farò, non farò, voglio",
+    "testo": "La forza di volontà serve a fare cose difficili (farò), a resistere alle tentazioni (non farò) e a ricordare cosa vuoi davvero nel lungo periodo (voglio). Tenere a mente il terzo aiuta gli altri due."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Pausa e pianifica",
+    "testo": "Davanti a una tentazione, rallenta: respira piano per qualche istante prima di agire. Il corpo passa dalla reazione impulsiva a uno stato più calmo, in cui scegliere è più facile."
+   },
+   {
+    "tema": "salute",
+    "titolo": "Il corpo sostiene l'autocontrollo",
+    "testo": "Dormire abbastanza, muoversi e respirare lentamente migliorano la capacità di autocontrollo. Quando sei stanco, la forza di volontà è più debole: non è un difetto di carattere."
+   },
+   {
+    "tema": "mente",
+    "titolo": "La licenza morale",
+    "testo": "Dopo aver fatto una cosa buona tendiamo a concederci una cosa cattiva (\"sono andato in palestra, mi merito la pizza\"). Pensare agli obiettivi come parte di chi sei, non come meriti, evita questo effetto."
+   },
+   {
+    "tema": "mente",
+    "titolo": "L'effetto \"ormai è andata\"",
+    "testo": "Dopo un piccolo sgarro molti pensano \"ormai è rovinato\" e esagerano. Trattarsi con comprensione invece che con durezza riduce questo effetto: chi si perdona ricade meno."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Il te del futuro sembra un estraneo",
+    "testo": "Tendiamo a vedere il nostro futuro come un'altra persona, a cui lasciamo i compiti difficili. Immaginarlo in modo concreto, magari scrivergli, aiuta a fare scelte migliori oggi."
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "lingua": "it",
+  "libro": "Indistraibile",
+  "autore": "Nir Eyal",
+  "sommario": "Gestire i trigger interni ed esterni per riprendere il controllo delle proprie abitudini digitali e mentali (Indistractable).",
+  "categoria": "Abitudini",
+  "cat": "04-abitudini",
+  "colori": {
+   "bg": "#1F4E46",
+   "accent": "#E09F3E",
+   "text": "#F5F2EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "concentrazione",
+    "titolo": "La distrazione nasce dentro",
+    "testo": "Non è il telefono a distrarci: usiamo il telefono per scappare da noia, ansia o fatica. Per gestire la distrazione bisogna prima riconoscere il disagio che stiamo evitando."
+   },
+   {
+    "tema": "concentrazione",
+    "titolo": "Trazione e distrazione",
+    "testo": "Trazione è tutto ciò che ti avvicina ai tuoi obiettivi, distrazione è tutto ciò che te ne allontana. Anche controllare la posta può essere distrazione, se non era ciò che avevi deciso di fare."
+   },
+   {
+    "tema": "concentrazione",
+    "titolo": "Metti tutto in agenda",
+    "testo": "Non puoi dire di esserti distratto se non sai da cosa. Pianifica il tempo in blocchi, compresi quelli per riposare e per i social. Così ogni momento ha un'intenzione."
+   },
+   {
+    "tema": "concentrazione",
+    "titolo": "La regola dei 10 minuti",
+    "testo": "Quando senti l'impulso di distrarti, aspetta 10 minuti. Spesso l'impulso passa da solo, come un'onda. Se dopo 10 minuti lo vuoi ancora, decidi con calma."
+   },
+   {
+    "tema": "concentrazione",
+    "titolo": "Taglia i segnali esterni",
+    "testo": "Notifiche, chat e riunioni inutili sono segnali esterni. Chiediti di ognuno: mi serve o mi usa? Disattiva tutto ciò che non ti serve."
+   },
+   {
+    "tema": "concentrazione",
+    "titolo": "Gli impegni presi in anticipo",
+    "testo": "Decidere prima rende più difficile cedere: un blocco delle app, un appuntamento con un amico in palestra, dire agli altri cosa vuoi fare. Funzionano perché agiscono prima della tentazione."
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "lingua": "it",
+  "libro": "Una cosa sola",
+  "autore": "Gary Keller & Jay Papasan",
+  "sommario": "Costruire l'abitudine di concentrarsi sull'unica leva a maggiore impatto (The One Thing).",
+  "categoria": "Abitudini",
+  "cat": "04-abitudini",
+  "colori": {
+   "bg": "#1F4E46",
+   "accent": "#E09F3E",
+   "text": "#F5F2EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "lavoro",
+    "titolo": "La domanda che focalizza",
+    "testo": "\"Qual è l'unica cosa che posso fare, tale che facendola tutto il resto diventi più facile o inutile?\" Fattela ogni mattina, per la giornata e per ogni obiettivo."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "L'effetto domino",
+    "testo": "Un tessera del domino può farne cadere una più grande della metà. Fare la cosa giusta per prima mette in moto una catena di risultati sempre più grandi."
+   },
+   {
+    "tema": "concentrazione",
+    "titolo": "Il multitasking è un mito",
+    "testo": "Quando passiamo da un compito all'altro, perdiamo tempo e qualità a ogni cambio. Fare due cose importanti insieme vuol dire farle entrambe peggio."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Blocca il tempo per la cosa importante",
+    "testo": "Riserva ogni giorno un blocco di tempo, gli autori suggeriscono fino a 4 ore, solo per la tua attività più importante. Proteggilo come un appuntamento con un cliente."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Dire sì a una cosa è dire no alle altre",
+    "testo": "Ogni sì toglie tempo a qualcos'altro. Per proteggere la cosa importante bisogna imparare a dire molti no, anche a cose buone."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Dal grande obiettivo al passo di oggi",
+    "testo": "Parti dall'obiettivo per la vita e scendi: cosa devo fare quest'anno, questo mese, questa settimana, oggi, adesso? Così l'azione di adesso è collegata a ciò che conta."
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "lingua": "it",
+  "libro": "Perché dormiamo",
+  "autore": "Matthew Walker",
+  "sommario": "Il pilastro biologico che sostiene memoria, lucidità, umore e forza di volontà per tutte le altre abitudini (Why We Sleep).",
+  "categoria": "Abitudini",
+  "cat": "04-abitudini",
+  "colori": {
+   "bg": "#1F4E46",
+   "accent": "#E09F3E",
+   "text": "#F5F2EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "sonno",
+    "titolo": "Il sonno non si recupera",
+    "testo": "Per Walker un adulto ha bisogno in genere di 7-9 ore. Dormire poco nei giorni feriali e tanto nel weekend non compensa del tutto il debito accumulato."
+   },
+   {
+    "tema": "sonno",
+    "titolo": "Il sonno fissa la memoria",
+    "testo": "Dormire prima di studiare prepara il cervello a imparare, dormire dopo fissa ciò che hai imparato. Una notte corta prima di un esame o di un incontro importante peggiora la prestazione."
+   },
+   {
+    "tema": "sonno",
+    "titolo": "La fase REM regola le emozioni",
+    "testo": "Nella fase dei sogni il cervello rielabora le esperienze emotive e ne attenua il peso. Chi dorme poco è più irritabile e reagisce in modo più forte alle cose negative."
+   },
+   {
+    "tema": "sonno",
+    "titolo": "La caffeina resta a lungo",
+    "testo": "La caffeina resta in circolo per molte ore: metà di quella di un caffè del pomeriggio è ancora attiva la sera. Anche se ti addormenti, il sonno profondo può essere più leggero."
+   },
+   {
+    "tema": "sonno",
+    "titolo": "L'alcol non fa dormire bene",
+    "testo": "L'alcol aiuta ad addormentarsi ma frammenta il sonno e riduce la fase dei sogni. Ci si sveglia più stanchi anche dopo molte ore a letto."
+   },
+   {
+    "tema": "sonno",
+    "titolo": "Le regole semplici",
+    "testo": "Andare a letto e alzarsi alla stessa ora (anche nel weekend), camera fresca e buia, poca luce forte la sera. La regolarità è il consiglio che Walker considera più importante."
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "lingua": "it",
+  "libro": "Pensieri lenti e veloci",
+  "autore": "Daniel Kahneman",
+  "sommario": "Come funzionano intuizione e ragione (Sistema 1 e Sistema 2) e quali bias deformano i nostri giudizi (Thinking, Fast and Slow).",
+  "categoria": "Psicologia",
+  "cat": "05-psicologia",
+  "colori": {
+   "bg": "#2D2A4A",
+   "accent": "#E07A5F",
+   "text": "#F5F3EE"
+  },
+  "copertina": "covers/05-psicologia/pensieri-lenti-e-veloci.webp",
+  "schede": [
+   {
+    "tema": "mente",
+    "titolo": "Sistema 1 e Sistema 2",
+    "testo": "Il Sistema 1 pensa in modo veloce, automatico e intuitivo; il Sistema 2 è lento, faticoso e ragionato. Usiamo quasi sempre il primo, che funziona bene ma cade in errori prevedibili."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Quello che vedi è tutto quello che c'è",
+    "testo": "La mente costruisce una storia coerente con le poche informazioni che ha e non si chiede cosa manca. Per questo ci sentiamo sicuri anche quando sappiamo pochissimo."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "L'ancoraggio",
+    "testo": "Un numero visto prima, anche casuale, influenza le stime successive. Se un prezzo parte da 1.000 €, 700 sembrano un affare, anche se il valore vero è 400."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Le perdite pesano di più",
+    "testo": "Perdere 100 € ci fa soffrire più di quanto ci faccia piacere guadagnarne 100: secondo le ricerche, circa il doppio. Questo ci rende prudenti nelle scelte e restii a chiudere una posizione in perdita."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "La fallacia della pianificazione",
+    "testo": "Sottovalutiamo quasi sempre tempi e costi dei nostri progetti, perché immaginiamo lo scenario migliore. Rimedio: guarda quanto ci hanno messo progetti simili, non solo il tuo piano."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Il sé che ricorda",
+    "testo": "Ricordiamo un'esperienza soprattutto per il momento più intenso e per come finisce, non per la durata. Un finale piacevole può migliorare il ricordo di tutta l'esperienza."
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "lingua": "it",
+  "libro": "L'uomo alla ricerca di un senso",
+  "autore": "Viktor E. Frankl",
+  "sommario": "La forza del significato e della libertà interiore anche nelle condizioni più estreme.",
+  "categoria": "Psicologia",
+  "cat": "05-psicologia",
+  "colori": {
+   "bg": "#2D2A4A",
+   "accent": "#E07A5F",
+   "text": "#F5F3EE"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "senso",
+    "titolo": "L'ultima libertà",
+    "testo": "Frankl, sopravvissuto ai campi di concentramento, racconta che si può togliere tutto a un uomo tranne una cosa: la libertà di scegliere con quale atteggiamento affrontare ciò che gli accade."
+   },
+   {
+    "tema": "senso",
+    "titolo": "Chi ha un perché",
+    "testo": "Nei campi resistevano meglio quelli che avevano un motivo per vivere: una persona da ritrovare, un lavoro da finire. Un perché rende sopportabile quasi ogni come."
+   },
+   {
+    "tema": "senso",
+    "titolo": "Tre fonti di senso",
+    "testo": "Per Frankl il senso si trova in tre modi: creando qualcosa o facendo un lavoro, amando qualcuno o vivendo un'esperienza, e scegliendo come affrontare una sofferenza inevitabile."
+   },
+   {
+    "tema": "senso",
+    "titolo": "La felicità non si insegue",
+    "testo": "Più si mira direttamente alla felicità, più sfugge. Arriva come effetto collaterale quando ci si dedica a qualcosa o a qualcuno più grande di sé."
+   },
+   {
+    "tema": "senso",
+    "titolo": "La vita ci fa domande",
+    "testo": "Invece di chiedersi cosa ci aspettiamo dalla vita, Frankl propone di chiedersi cosa la vita si aspetta da noi, oggi. Il senso è concreto e cambia da persona a persona e da momento a momento."
+   },
+   {
+    "tema": "senso",
+    "titolo": "Il vuoto di senso",
+    "testo": "Frankl osserva che molte persone soffrono di un senso di vuoto e lo riempiono con distrazioni, consumo o ricerca di potere. Trovare uno scopo è il rimedio più profondo."
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "lingua": "it",
+  "libro": "Mindset",
+  "autore": "Carol S. Dweck",
+  "sommario": "La differenza tra mentalità fissa e mentalità di crescita nell'apprendimento, nel lavoro e nelle relazioni.",
+  "categoria": "Psicologia",
+  "cat": "05-psicologia",
+  "colori": {
+   "bg": "#2D2A4A",
+   "accent": "#E07A5F",
+   "text": "#F5F3EE"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "mente",
+    "titolo": "Mentalità fissa e di crescita",
+    "testo": "Chi ha una mentalità fissa pensa che talento e intelligenza siano dati una volta per tutte. Chi ha una mentalità di crescita pensa che si possano sviluppare con impegno e strategie. Questa convinzione cambia come affronti le sfide."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Il fallimento come informazione",
+    "testo": "Con la mentalità fissa un errore dice \"non sono capace\". Con quella di crescita dice \"questo metodo non ha funzionato\". La seconda lettura ti fa riprovare, la prima ti fa smettere."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Il potere di \"non ancora\"",
+    "testo": "\"Non so farlo\" chiude, \"non so farlo ancora\" apre. Una parola sola trasforma un limite in un punto del percorso."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Loda l'impegno, non il talento",
+    "testo": "Nelle ricerche di Dweck, i bambini lodati per l'intelligenza evitavano le sfide per non sembrare meno bravi. Quelli lodati per l'impegno sceglievano compiti più difficili e miglioravano."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Lo sforzo non è una vergogna",
+    "testo": "Con la mentalità fissa, dover faticare sembra la prova di non essere portati. Con quella di crescita, la fatica è proprio ciò che ti rende bravo."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Vale anche nelle relazioni",
+    "testo": "Chi pensa che una relazione funzioni solo se è perfetta fin dall'inizio vive i problemi come una condanna. Chi pensa che si possa costruire li vive come qualcosa su cui lavorare insieme."
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "lingua": "it",
+  "libro": "Flow. Psicologia dell'esperienza ottimale",
+  "autore": "Mihaly Csikszentmihalyi",
+  "sommario": "Come raggiungere lo stato di concentrazione profonda e gratificazione autentica.",
+  "categoria": "Psicologia",
+  "cat": "05-psicologia",
+  "colori": {
+   "bg": "#2D2A4A",
+   "accent": "#E07A5F",
+   "text": "#F5F3EE"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "concentrazione",
+    "titolo": "Cos'è il flusso",
+    "testo": "Il flusso è lo stato in cui sei così assorbito da quello che fai che perdi la nozione del tempo e smetti di pensare a te stesso. Sono i momenti che le persone ricordano come i più soddisfacenti."
+   },
+   {
+    "tema": "concentrazione",
+    "titolo": "Sfida e capacità in equilibrio",
+    "testo": "Il flusso arriva quando la difficoltà è appena sopra le tue capacità. Troppo facile porta noia, troppo difficile porta ansia. Regola la sfida per stare in mezzo."
+   },
+   {
+    "tema": "concentrazione",
+    "titolo": "Obiettivi chiari e riscontro immediato",
+    "testo": "Serve sapere cosa stai cercando di fare e capire subito se sta andando bene. Per questo giochi e sport generano il flusso così facilmente: le regole e il punteggio sono chiari."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Il paradosso del lavoro",
+    "testo": "Nelle ricerche di Csikszentmihalyi le persone vivevano più momenti di flusso al lavoro che nel tempo libero, ma dicevano di preferire il tempo libero. Il riposo passivo, come la TV, raramente dà soddisfazione."
+   },
+   {
+    "tema": "senso",
+    "titolo": "Attività che valgono di per sé",
+    "testo": "Le esperienze migliori sono quelle che facciamo per il piacere di farle, non per un premio esterno. Trasformare parte del lavoro in qualcosa che ci interessa per sé lo rende più leggero."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Mettere ordine nella mente",
+    "testo": "Quando la mente non ha niente su cui concentrarsi, tende a riempirsi di preoccupazioni. Dare all'attenzione un obiettivo è uno dei modi più efficaci per stare bene."
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "lingua": "it",
+  "libro": "Prevedibilmente irrazionale",
+  "autore": "Dan Ariely",
+  "sommario": "Economia comportamentale spiegata attraverso esperimenti sorprendenti sui nostri errori ricorrenti.",
+  "categoria": "Psicologia",
+  "cat": "05-psicologia",
+  "colori": {
+   "bg": "#2D2A4A",
+   "accent": "#E07A5F",
+   "text": "#F5F3EE"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "decisioni",
+    "titolo": "Tutto è relativo",
+    "testo": "Giudichiamo le cose confrontandole con quello che c'è vicino. Un'opzione \"esca\" poco conveniente fa sembrare un affare quella accanto: per questo gli abbonamenti hanno spesso un'opzione intermedia che nessuno sceglie."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "La magia del gratis",
+    "testo": "\"Gratis\" non è solo un prezzo basso, cambia il modo in cui decidiamo. Scegliamo spesso un'opzione gratuita peggiore rispetto a una quasi gratuita molto migliore."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Norme sociali e norme di mercato",
+    "testo": "Aiutiamo volentieri un amico a traslocare, ma se ci offre pochi euro ci sentiamo offesi. Quando entrano i soldi, le relazioni passano dalle regole sociali a quelle di mercato, ed è difficile tornare indietro."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Ancore arbitrarie",
+    "testo": "In un esperimento, le persone che scrivevano le ultime cifre di un numero personale erano poi disposte a pagare di più per gli stessi oggetti se le cifre erano alte. Un numero qualsiasi orienta il prezzo che sembra giusto."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Sopravvalutiamo ciò che possediamo",
+    "testo": "Quando una cosa è nostra le diamo più valore di quanto ne daremmo comprandola. Chi vende chiede quasi sempre più di quanto chi compra è disposto a pagare."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Scadenze per battere la procrastinazione",
+    "testo": "Negli esperimenti di Ariely, gli studenti con scadenze fissate da altri lavoravano meglio di quelli liberi di organizzarsi. Chi si fissava scadenze da solo stava nel mezzo: meglio di niente."
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "lingua": "it",
+  "libro": "Il corpo accusa il colpo",
+  "autore": "Bessel van der Kolk",
+  "sommario": "Come stress cronico e traumi modificano mente e corpo e come si affrontano (The Body Keeps the Score).",
+  "categoria": "Psicologia",
+  "cat": "05-psicologia",
+  "colori": {
+   "bg": "#2D2A4A",
+   "accent": "#E07A5F",
+   "text": "#F5F3EE"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "salute mentale",
+    "titolo": "Lo stress resta nel corpo",
+    "testo": "Per van der Kolk le esperienze molto dolorose non restano solo nei ricordi: lasciano il corpo in uno stato di allarme, con tensione, insonnia e reazioni forti anche a stimoli piccoli."
+   },
+   {
+    "tema": "salute mentale",
+    "titolo": "L'allarme che non si spegne",
+    "testo": "Dopo un trauma, il sistema che segnala il pericolo può restare acceso. Il corpo reagisce come se la minaccia fosse ancora presente, anche quando la mente sa che è passata."
+   },
+   {
+    "tema": "salute mentale",
+    "titolo": "Le parole non bastano sempre",
+    "testo": "Raccontare cosa è successo aiuta, ma spesso non è sufficiente, perché la memoria del trauma è anche fisica. Per questo l'autore dà importanza agli approcci che coinvolgono il corpo."
+   },
+   {
+    "tema": "salute mentale",
+    "titolo": "Ritrovare la sicurezza nel corpo",
+    "testo": "Pratiche come il respiro, lo yoga, il movimento e la consapevolezza delle sensazioni aiutano a sentirsi di nuovo al sicuro nel proprio corpo. Sono strumenti da affiancare, non da sostituire, all'aiuto professionale."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Le relazioni curano",
+    "testo": "Sentirsi visti e al sicuro con altre persone è uno dei fattori più protettivi. Il sostegno di chi ci sta vicino aiuta il sistema nervoso a calmarsi."
+   },
+   {
+    "tema": "salute mentale",
+    "titolo": "Si può guarire",
+    "testo": "Il messaggio del libro è che gli effetti del trauma non sono permanenti: con l'aiuto giusto il cervello e il corpo possono ritrovare equilibrio. Chiedere aiuto a un professionista è il primo passo."
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "lingua": "it",
+  "libro": "Felicità: un'ipotesi",
+  "autore": "Jonathan Haidt",
+  "sommario": "La celebre metafora dell'elefante (emozioni) e del cavaliere (ragione) tra psicologia moderna e saggezza antica.",
+  "categoria": "Psicologia",
+  "cat": "05-psicologia",
+  "colori": {
+   "bg": "#2D2A4A",
+   "accent": "#E07A5F",
+   "text": "#F5F3EE"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "mente",
+    "titolo": "L'elefante e il cavaliere",
+    "testo": "La mente è come un cavaliere (la ragione) su un elefante (le emozioni e gli automatismi). Il cavaliere può guidare, ma se l'elefante vuole andare altrove vince lui. Cambiare vuol dire convincere l'elefante, non solo il cavaliere."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Il negativo pesa di più",
+    "testo": "La mente reagisce più forte alle cose negative che a quelle positive. Per questo una critica ci rimane in testa più di dieci complimenti."
+   },
+   {
+    "tema": "felicità",
+    "titolo": "Ci si abitua a tutto",
+    "testo": "Dopo un miglioramento (un aumento, una casa nuova) torniamo presto al nostro livello di felicità di prima. Inseguire sempre la cosa successiva non porta a una felicità stabile."
+   },
+   {
+    "tema": "felicità",
+    "titolo": "La formula della felicità",
+    "testo": "Haidt riassume così: la felicità dipende da una base personale, dalle condizioni di vita e dalle attività che scegli. Alcune condizioni contano davvero: relazioni, controllo sul proprio tempo, evitare rumore e lunghi spostamenti."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Le difficoltà possono far crescere",
+    "testo": "Molte persone, dopo un periodo difficile, dicono di aver scoperto forze che non sapevano di avere e di aver cambiato le priorità. L'avversità non è mai desiderabile, ma può insegnare."
+   },
+   {
+    "tema": "felicità",
+    "titolo": "La felicità sta nel mezzo",
+    "testo": "La felicità non si trova solo dentro di sé né solo fuori: nasce dal rapporto giusto con le persone, con il lavoro e con qualcosa di più grande di sé."
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "lingua": "it",
+  "libro": "Incognito. La vita segreta della mente",
+  "autore": "David Eagleman",
+  "sommario": "Neuroscienze accessibili per capire quanto del nostro agire avvenga sotto la soglia della coscienza.",
+  "categoria": "Psicologia",
+  "cat": "05-psicologia",
+  "colori": {
+   "bg": "#2D2A4A",
+   "accent": "#E07A5F",
+   "text": "#F5F3EE"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "mente",
+    "titolo": "La coscienza è la punta dell'iceberg",
+    "testo": "Gran parte di ciò che il cervello fa avviene senza che ce ne accorgiamo. La parte cosciente è piccola e spesso arriva dopo che le decisioni sono già state prese."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Il cervello è una squadra di rivali",
+    "testo": "Dentro di noi ci sono sistemi diversi che vogliono cose diverse: il dolce subito e la linea domani. Le scelte nascono da questa competizione interna."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Gli automatismi sono una risorsa",
+    "testo": "Guidare, scrivere sulla tastiera, giocare a tennis: quando un'abilità diventa automatica, la eseguiamo meglio senza pensarci. Pensarci troppo può addirittura peggiorarla."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Vediamo ciò che il cervello costruisce",
+    "testo": "La percezione non è una fotografia del mondo, ma una ricostruzione del cervello basata su aspettative ed esperienze. Per questo le illusioni ottiche ci ingannano anche quando sappiamo che lo sono."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Ciò che non sappiamo di noi",
+    "testo": "Spesso diamo spiegazioni ragionevoli di scelte che sono nate altrove. Essere consapevoli di questo invita a un po' di umiltà nel giudicare noi stessi e gli altri."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Una domanda per la giustizia",
+    "testo": "Se molti comportamenti dipendono da come è fatto il cervello, Eagleman propone di pensare la giustizia guardando più alla prevenzione e alla riabilitazione che alla sola punizione."
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "lingua": "it",
+  "libro": "Il paradosso della scelta",
+  "autore": "Barry Schwartz",
+  "sommario": "Perché avere troppe opzioni paralizza le decisioni e riduce la soddisfazione.",
+  "categoria": "Psicologia",
+  "cat": "05-psicologia",
+  "colori": {
+   "bg": "#2D2A4A",
+   "accent": "#E07A5F",
+   "text": "#F5F3EE"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "decisioni",
+    "titolo": "Troppe opzioni paralizzano",
+    "testo": "Avere qualche scelta è un bene, ma oltre una certa soglia più opzioni portano a decidere peggio, a rimandare o a non scegliere affatto."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Chi massimizza e chi si accontenta",
+    "testo": "Chi vuole sempre la scelta migliore (massimizzatore) spesso ottiene risultati un po' migliori ma è meno soddisfatto. Chi cerca una scelta abbastanza buona vive meglio la decisione."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Il costo delle alternative scartate",
+    "testo": "Più opzioni hai, più pensi a quelle che hai lasciato. Ogni alternativa scartata toglie un po' di piacere a quella scelta."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Le aspettative alzano l'asticella",
+    "testo": "Con tante opzioni ci aspettiamo di trovare quella perfetta. Quando la realtà è normale, ci delude. Aspettative ragionevoli rendono più felici."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Le scelte definitive soddisfano di più",
+    "testo": "Sembra strano, ma siamo più contenti delle scelte che non possiamo cambiare: smettiamo di confrontare e ci godiamo quello che abbiamo."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Scegli quando scegliere",
+    "testo": "Non tutte le decisioni meritano la stessa fatica. Concentra la ricerca su quelle importanti e per il resto usa regole semplici o abitudini."
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "lingua": "it",
+  "libro": "Inciampare nella felicità",
+  "autore": "Daniel Gilbert",
+  "sommario": "Perché siamo pessimi nel prevedere cosa ci renderà davvero felici in futuro (Stumbling on Happiness).",
+  "categoria": "Psicologia",
+  "cat": "05-psicologia",
+  "colori": {
+   "bg": "#2D2A4A",
+   "accent": "#E07A5F",
+   "text": "#F5F3EE"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "felicità",
+    "titolo": "Siamo pessimi profeti di noi stessi",
+    "testo": "Siamo bravi a immaginare il futuro, ma sbagliamo spesso nel prevedere come ci sentiremo. Sopravvalutiamo quanto ci renderà felici un successo o infelici un fallimento."
+   },
+   {
+    "tema": "mente",
+    "titolo": "L'immaginazione riempie i vuoti",
+    "testo": "Quando immaginiamo il futuro, la mente aggiunge dettagli inventati e ne toglie altri importanti. Immaginiamo la vacanza al mare, non le code in autostrada."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Il presente colora il futuro",
+    "testo": "Immaginiamo il futuro con le emozioni di oggi: a stomaco pieno facciamo la spesa per la settimana pensando di non avere fame. Per questo le decisioni prese in uno stato emotivo forte vanno rimandate."
+   },
+   {
+    "tema": "mente",
+    "titolo": "Il sistema immunitario della mente",
+    "testo": "Quando succede qualcosa di brutto, la mente trova rapidamente modi per dargli un senso e stare meglio. Per questo ci riprendiamo dai colpi più in fretta di quanto pensiamo."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Chiedi a chi c'è già passato",
+    "testo": "Il modo migliore per sapere come ti sentirai è chiedere a chi sta già vivendo quella situazione. Funziona meglio che immaginarla, anche se ci fidiamo poco delle esperienze altrui."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Poter cambiare idea rende meno felici",
+    "testo": "Negli esperimenti di Gilbert, chi poteva cambiare la propria scelta ne era meno soddisfatto di chi non poteva. Una scelta definitiva mette in moto la mente per apprezzarla."
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "lingua": "it",
+  "libro": "La psicologia dei soldi",
+  "autore": "Morgan Housel",
+  "sommario": "Il miglior punto di partenza per capire che il comportamento conta più della tecnica negli investimenti (The Psychology of Money).",
+  "categoria": "Finanza",
+  "cat": "06-finanza",
+  "colori": {
+   "bg": "#162A3A",
+   "accent": "#C59B43",
+   "text": "#F6F3EB"
+  },
+  "copertina": "covers/06-finanza/la-psicologia-dei-soldi.webp",
+  "schede": [
+   {
+    "tema": "soldi",
+    "titolo": "Nessuno è pazzo con i soldi",
+    "testo": "Ognuno decide sui soldi in base a quello che ha vissuto: chi è cresciuto con l'inflazione alta ragiona in modo diverso da chi ha visto solo borse in salita. Scelte che sembrano assurde hanno spesso una storia dietro."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Fortuna e rischio sono gemelli",
+    "testo": "Dietro ogni grande successo e ogni grande fallimento c'è anche una parte di caso. Per questo è meglio studiare gli schemi generali che copiare le singole storie."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Sapere cos'è abbastanza",
+    "testo": "Il rischio più grande è non fermarsi mai: rischiare ciò che hai e che ti serve per ottenere ciò che non hai e non ti serve. Se l'asticella sale sempre, nessun traguardo basta."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Il tempo è il vero motore",
+    "testo": "Gran parte del patrimonio di Warren Buffett è arrivata dopo i 65 anni. Il segreto non sono solo i rendimenti, ma averli mantenuti per decenni. Il composto ha bisogno di tempo e di non essere interrotto."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "La ricchezza è quello che non vedi",
+    "testo": "Un'auto costosa mostra soldi spesi, non soldi posseduti. La ricchezza vera sono i soldi non spesi: restano invisibili e danno possibilità future."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Risparmia anche senza un motivo",
+    "testo": "Non serve un obiettivo preciso per mettere da parte. Il risparmio compra flessibilità: tempo per aspettare, la possibilità di cambiare lavoro, la calma davanti a un imprevisto."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "La volatilità è il prezzo del biglietto",
+    "testo": "I rendimenti delle azioni non sono gratis: si pagano con i periodi di ribasso e l'incertezza. Chi vede la volatilità come una multa scappa; chi la vede come il prezzo d'ingresso resta."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Il dividendo più alto è il controllo del tempo",
+    "testo": "Poter decidere cosa fare, quando e con chi rende più felici di quasi tutto ciò che i soldi comprano. Usa i soldi per comprarti libertà, non solo cose."
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "lingua": "it",
+  "libro": "A spasso per Wall Street",
+  "autore": "Burton G. Malkiel",
+  "sommario": "Il classico su mercati finanziari, diversificazione e superiorità dei fondi indicizzati (A Random Walk Down Wall Street).",
+  "categoria": "Finanza",
+  "cat": "06-finanza",
+  "colori": {
+   "bg": "#162A3A",
+   "accent": "#C59B43",
+   "text": "#F6F3EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "investimenti",
+    "titolo": "Il cammino casuale",
+    "testo": "Nel breve periodo i prezzi delle azioni si muovono in modo quasi imprevedibile, perché le notizie nuove arrivano a caso. Per questo è molto difficile guadagnare cercando di anticipare i movimenti."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Pochi battono il mercato a lungo",
+    "testo": "Malkiel mostra che, su periodi lunghi, la maggior parte dei gestori attivi ottiene rendimenti inferiori all'indice di riferimento, soprattutto dopo i costi. E chi lo batte in un periodo raramente lo ribatte nel successivo."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Le bolle si ripetono",
+    "testo": "Dai tulipani olandesi alle aziende internet degli anni '90, la storia è piena di prezzi saliti per l'entusiasmo e poi crollati. Quando tutti dicono che \"questa volta è diverso\", conviene essere prudenti."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Diversificare riduce il rischio",
+    "testo": "Distribuire i soldi su molte aziende, settori e paesi riduce l'effetto di un singolo errore. È uno dei pochi modi per abbassare il rischio senza rinunciare al rendimento atteso."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "L'età decide il mix",
+    "testo": "Più tempo hai davanti, più puoi tenere azioni, perché hai tempo di superare i ribassi. Avvicinandoti al momento in cui ti servono i soldi, conviene aumentare la parte più stabile."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Ribilanciare con regolarità",
+    "testo": "Ogni tanto riporta il portafoglio alle proporzioni scelte: vendi un po' di ciò che è salito e compra ciò che è sceso. Ti costringe a comprare basso e vendere alto senza dover indovinare."
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "lingua": "it",
+  "libro": "Il piccolo libro dell'investimento",
+  "autore": "John C. Bogle",
+  "sommario": "La filosofia semplice e vincente dell'investimento passivo a basso costo (ETF/fondi indice).",
+  "categoria": "Finanza",
+  "cat": "06-finanza",
+  "colori": {
+   "bg": "#162A3A",
+   "accent": "#C59B43",
+   "text": "#F6F3EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "investimenti",
+    "titolo": "Non cercare l'ago, compra il pagliaio",
+    "testo": "Invece di cercare le poche aziende vincenti, Bogle propone di comprare tutto il mercato con un fondo indice. Così ottieni il rendimento del mercato, senza rischiare di scegliere male."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "I costi si mangiano il rendimento",
+    "testo": "Il rendimento che ti resta è quello del mercato meno i costi. Un punto percentuale di costi all'anno, su 30 anni, può portarsi via una parte molto grande del risultato finale."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "La matematica è semplice",
+    "testo": "Tutti gli investitori insieme ottengono il rendimento del mercato prima dei costi. Dopo i costi, la media fa per forza peggio del mercato. Chi spende meno parte avvantaggiato."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Il tempo lavora per te",
+    "testo": "Lasciare i soldi investiti a lungo permette all'interesse composto di fare il suo lavoro. Entrare e uscire dal mercato di solito riduce il risultato."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Chi ha vinto ieri non vince domani",
+    "testo": "I fondi con i risultati migliori in un periodo tendono a tornare nella media nei periodi successivi. Scegliere in base ai rendimenti passati è un criterio debole."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Guarda il rendimento reale",
+    "testo": "Conta quanto cresce il tuo potere d'acquisto, cioè il rendimento meno l'inflazione, le tasse e i costi. È quello il numero che cambia la tua vita."
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "lingua": "it",
+  "libro": "L'investitore intelligente",
+  "autore": "Benjamin Graham",
+  "sommario": "I fondamenti del value investing, il margine di sicurezza e la gestione dell'emotività sui mercati.",
+  "categoria": "Finanza",
+  "cat": "06-finanza",
+  "colori": {
+   "bg": "#162A3A",
+   "accent": "#C59B43",
+   "text": "#F6F3EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "investimenti",
+    "titolo": "Il signor Mercato",
+    "testo": "Immagina un socio lunatico che ogni giorno ti offre un prezzo per la tua quota: a volte euforico, a volte disperato. Non devi seguirne l'umore: puoi approfittarne quando esagera, o ignorarlo."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Il margine di sicurezza",
+    "testo": "Compra solo quando il prezzo è nettamente inferiore al valore che stimi. La differenza ti protegge dagli errori di valutazione e dalla sfortuna."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Investire non è speculare",
+    "testo": "Per Graham un investimento si basa su un'analisi seria, protegge il capitale e promette un rendimento adeguato. Tutto il resto è speculazione, anche quando sembra un investimento."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Difensivo o intraprendente",
+    "testo": "L'investitore difensivo cerca semplicità e sicurezza con poco lavoro. Quello intraprendente dedica molto tempo all'analisi. Entrambi vanno bene; il problema è fare l'intraprendente con il tempo del difensivo."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Il nemico sei tu",
+    "testo": "Il rischio più grande per un investitore spesso non è il mercato, ma il suo comportamento: comprare per euforia e vendere per paura."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Non serve prevedere",
+    "testo": "Graham non chiede di indovinare dove andrà il mercato, ma di valutare se un prezzo è ragionevole oggi. Il valore si può stimare; il futuro dei prezzi no."
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "lingua": "it",
+  "libro": "I Will Teach You to Be Rich",
+  "autore": "Ramit Sethi",
+  "sommario": "Sistema pratico e automatizzato per gestire stipendio, risparmi, investimenti e spese senza privazioni inutili.",
+  "categoria": "Finanza",
+  "cat": "06-finanza",
+  "colori": {
+   "bg": "#162A3A",
+   "accent": "#C59B43",
+   "text": "#F6F3EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "soldi",
+    "titolo": "Spendi tanto su ciò che ami",
+    "testo": "Invece di tagliare un po' su tutto, scegli le cose a cui tieni davvero e spendici senza sensi di colpa. Poi taglia senza pietà su quelle che non ti importano."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Contano le grandi voci",
+    "testo": "Il caffè al bar non cambia la tua vita finanziaria. Contano casa, auto, investimenti e stipendio. Concentrati su poche decisioni grandi invece che su mille piccole."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Automatizza tutto",
+    "testo": "Fai partire in automatico, appena arriva lo stipendio, i bonifici per risparmio e investimenti. Così non devi decidere ogni mese, e quello che resta è tuo da spendere."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Un piano di spesa consapevole",
+    "testo": "Sethi suggerisce di dividere il reddito netto in quattro parti: costi fissi (circa 50-60%), investimenti (circa 10%), risparmi per obiettivi (5-10%) e spese libere (il resto). Le percentuali sono un punto di partenza da adattare."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Inizia ora, anche con poco",
+    "testo": "Il tempo vale più della cifra: chi investe poco ma presto spesso finisce con più di chi investe tanto ma tardi. Non aspettare di sapere tutto."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Negozia",
+    "testo": "Stipendio, abbonamenti, commissioni: molte cifre si possono trattare. Una telefonata o una richiesta di aumento preparata bene possono valere più di anni di piccoli risparmi."
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "lingua": "it",
+  "libro": "The Simple Path to Wealth",
+  "autore": "JL Collins",
+  "sommario": "Strategia lineare, chiara e senza gergo per costruire l'indipendenza finanziaria nel tempo.",
+  "categoria": "Finanza",
+  "cat": "06-finanza",
+  "colori": {
+   "bg": "#162A3A",
+   "accent": "#C59B43",
+   "text": "#F6F3EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "soldi",
+    "titolo": "Tre regole",
+    "testo": "Spendi meno di quanto guadagni, investi la differenza, evita i debiti. Secondo Collins è quasi tutto quello che serve per costruire ricchezza nel tempo."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "I soldi della libertà",
+    "testo": "Avere risparmi a sufficienza ti permette di dire no a un lavoro o a una situazione che non ti va. È la libertà, più che il lusso, il vero valore del denaro."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Semplice è meglio",
+    "testo": "Collins propone un portafoglio molto semplice basato su un fondo indice ampio e a basso costo. Meno parti mobili vuol dire meno errori e meno tentazioni di intervenire."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Il mercato sale, ma crolla",
+    "testo": "Nel lungo periodo il mercato azionario è salito, ma lungo la strada ci sono stati crolli anche del 40-50%. Saperlo in anticipo è ciò che permette di non vendere nel momento peggiore."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Non vendere nel panico",
+    "testo": "I crolli sono normali e temporanei per chi resta investito. Il danno vero lo fa chi vende spaventato e trasforma una perdita temporanea in una definitiva."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "La regola del 4%",
+    "testo": "Secondo uno studio molto citato, prelevare ogni anno circa il 4% di un portafoglio ben diversificato ha storicamente permesso di farlo durare a lungo. È una stima utile per capire quanto serve, non una garanzia."
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "lingua": "it",
+  "libro": "I quattro pilastri dell'investimento",
+  "autore": "William J. Bernstein",
+  "sommario": "Teoria, storia, psicologia e meccanismi dell'industria finanziaria per evitare errori costosi.",
+  "categoria": "Finanza",
+  "cat": "06-finanza",
+  "colori": {
+   "bg": "#162A3A",
+   "accent": "#C59B43",
+   "text": "#F6F3EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "investimenti",
+    "titolo": "Quattro cose da conoscere",
+    "testo": "Per Bernstein un buon investitore deve capire quattro pilastri: la teoria (rischio e rendimento), la storia dei mercati, la psicologia (i propri errori) e il funzionamento dell'industria finanziaria."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Rischio e rendimento vanno insieme",
+    "testo": "Non esiste un rendimento alto senza rischio. Se qualcuno promette tanto e senza rischi, o non ha capito o non te la sta dicendo giusta."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "La storia insegna l'umiltà",
+    "testo": "Ogni generazione crede di vivere un'epoca speciale. Studiare le bolle e i crolli del passato aiuta a non farsi trascinare dall'entusiasmo o dalla paura del momento."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "I nostri errori prevedibili",
+    "testo": "Sopravvalutiamo le nostre capacità, seguiamo la folla e diamo troppo peso agli ultimi anni. Riconoscere questi errori è parte integrante dell'investire bene."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Conosci i costi del sistema",
+    "testo": "Bernstein invita a capire chi guadagna e come in ogni prodotto finanziario. Commissioni e costi nascosti pesano molto sul risultato nel lungo periodo."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Decidi il mix e tienilo",
+    "testo": "La scelta più importante è come dividere i soldi tra azioni, obbligazioni e liquidità. Una volta scelta in base al rischio che sopporti, mantenerla nel tempo conta più che cambiarla spesso."
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "lingua": "it",
+  "libro": "Padre ricco, padre povero",
+  "autore": "Robert T. Kiyosaki",
+  "sommario": "Utile come scossa iniziale sulla differenza tra attivi e passivi (da leggere con senso critico, non come manuale tecnico).",
+  "categoria": "Finanza",
+  "cat": "06-finanza",
+  "colori": {
+   "bg": "#162A3A",
+   "accent": "#C59B43",
+   "text": "#F6F3EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "soldi",
+    "titolo": "Attivi e passivi",
+    "testo": "Per Kiyosaki un attivo è qualcosa che ti mette soldi in tasca, un passivo qualcosa che te li toglie. La sua definizione è semplificata, ma aiuta a guardare le spese in modo diverso."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "La corsa del topo",
+    "testo": "Molti guadagnano di più e spendono di più, restando sempre allo stesso punto. Uscirne vuol dire usare parte delle entrate per costruire fonti di reddito che non dipendono solo dal proprio lavoro."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Lavora per imparare",
+    "testo": "Kiyosaki consiglia, all'inizio della carriera, di scegliere i lavori per le competenze che insegnano, come vendere o gestire, non solo per lo stipendio."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "L'educazione finanziaria non si fa a scuola",
+    "testo": "Secondo l'autore la scuola insegna a lavorare per i soldi ma non a far lavorare i soldi. Imparare a leggere un bilancio personale è una competenza che va cercata da soli."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "La casa non è sempre un investimento",
+    "testo": "Kiyosaki provoca: la casa in cui vivi costa ogni mese (mutuo, tasse, manutenzione) e quindi non produce reddito. È un punto discusso, ma invita a non dare per scontato che sia un investimento."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Leggilo con spirito critico",
+    "testo": "Il libro è utile come scossa per cambiare mentalità, ma molti suoi consigli sono generici o rischiosi e diverse affermazioni sono state contestate. Prendi l'idea, non il manuale."
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "lingua": "it",
+  "libro": "Just Keep Buying",
+  "autore": "Nick Maggiulli",
+  "sommario": "Risposte basate su dati reali alle domande pratiche su risparmio, investimenti periodici, debiti e casa.",
+  "categoria": "Finanza",
+  "cat": "06-finanza",
+  "colori": {
+   "bg": "#162A3A",
+   "accent": "#C59B43",
+   "text": "#F6F3EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "soldi",
+    "titolo": "Risparmiare o investire?",
+    "testo": "Se hai pochi risparmi, conta soprattutto quanto metti da parte. Se ne hai tanti, conta soprattutto come li investi. Concentra le energie dove pesano di più nella tua fase."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "La regola del doppio",
+    "testo": "Maggiulli propone: prima di comprare qualcosa di superfluo, investi la stessa cifra. Se non te la senti di mettere da parte il doppio, forse non vale la spesa."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Tutto subito o un po' alla volta",
+    "testo": "I dati storici mostrano che investire subito una somma ha battuto l'ingresso graduale circa due volte su tre, perché i mercati più spesso salgono. Entrare a rate però riduce il rimpianto se arriva un ribasso."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Aspettare il calo non conviene",
+    "testo": "Aspettare un ribasso per comprare sembra furbo, ma spesso il ribasso arriva dopo che i prezzi sono già saliti di più. Nella maggior parte dei casi, comprare con regolarità ha funzionato meglio."
+   },
+   {
+    "tema": "investimenti",
+    "titolo": "Continua a comprare",
+    "testo": "Il titolo è il consiglio: investi con costanza, in ogni fase del mercato. Il tempo nel mercato conta più del momento giusto per entrare."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Quando la spesa è giusta",
+    "testo": "Maggiulli suggerisce di non sentirsi in colpa per le spese, purché il risparmio sia già garantito. Spendere ciò che resta dopo aver risparmiato è libertà, non spreco."
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "lingua": "it",
+  "libro": "L'uomo più ricco di Babilonia",
+  "autore": "George S. Clason",
+  "sommario": "Parabole brevissime ma efficaci su risparmio sistematico, controllo delle spese e interesse composto.",
+  "categoria": "Finanza",
+  "cat": "06-finanza",
+  "colori": {
+   "bg": "#162A3A",
+   "accent": "#C59B43",
+   "text": "#F6F3EB"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "soldi",
+    "titolo": "Paga prima te stesso",
+    "testo": "Di tutto ciò che guadagni, tieni per te almeno un decimo prima di pagare qualsiasi altra cosa. È la regola principale del libro, e funziona proprio perché è semplice."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Controlla le spese",
+    "testo": "Le spese tendono a crescere fino a eguagliare le entrate. Distinguere bisogni e desideri impedisce che ogni aumento venga assorbito."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Fai lavorare i soldi",
+    "testo": "I soldi risparmiati devono produrre altro denaro, e quello che producono deve produrne altro ancora. È l'interesse composto spiegato con una parabola antica."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Proteggi il capitale",
+    "testo": "Non affidare i risparmi a chi non conosce il campo e diffida delle promesse di guadagni facili. Perdere il capitale è peggio che guadagnare poco."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Assicura il futuro",
+    "testo": "Pensa in anticipo a quando non potrai lavorare e a chi dipende da te. Proteggere il reddito futuro è parte della ricchezza, non un dettaglio."
+   },
+   {
+    "tema": "soldi",
+    "titolo": "Aumenta la tua capacità di guadagnare",
+    "testo": "Più impari e migliori nel tuo lavoro, più cresce il tuo reddito. Investire su se stessi è il primo investimento."
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "lingua": "it",
+  "libro": "Le 7 regole per avere successo",
+  "autore": "Stephen R. Covey",
+  "sommario": "Una struttura solida di efficacia personale fondata su proattività, valori e gestione delle priorità.",
+  "categoria": "Crescita personale",
+  "cat": "07-crescita-personale",
+  "colori": {
+   "bg": "#3E5641",
+   "accent": "#D4A03D",
+   "text": "#F6F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "crescita",
+    "titolo": "Sii proattivo",
+    "testo": "Tra ciò che succede e la tua risposta c'è uno spazio in cui scegli. Chi è proattivo si concentra su ciò che può cambiare, invece di lamentarsi di ciò che non dipende da lui."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "Cerchio di influenza",
+    "testo": "Disegna due cerchi: le cose che ti preoccupano e, dentro, quelle su cui puoi agire. Più energia metti sulle seconde, più il cerchio di influenza si allarga."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "Inizia con la fine in mente",
+    "testo": "Prima di agire chiediti dove vuoi arrivare. Covey suggerisce di immaginare cosa vorresti che le persone dicessero di te alla fine della vita: le priorità diventano chiare."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Prima le cose importanti",
+    "testo": "Dividi le attività in urgenti e importanti. Le più trascurate sono quelle importanti ma non urgenti: formazione, relazioni, prevenzione. Sono proprio quelle che cambiano il futuro."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Cerca prima di capire",
+    "testo": "Di solito ascoltiamo per rispondere, non per capire. Ascoltare davvero prima di parlare rende l'altro disposto ad ascoltare te."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "Affila la sega",
+    "testo": "Un boscaiolo che non si ferma mai ad affilare la sega taglia sempre più lentamente. Prendersi cura di corpo, mente, relazioni e senso non è tempo perso: mantiene efficace tutto il resto."
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "lingua": "it",
+  "libro": "Colloqui con sé stesso",
+  "autore": "Marco Aurelio",
+  "sommario": "Stoicismo pratico per coltivare lucidità, autocontrollo e serenità davanti a ciò che non dipende da noi (Pensieri).",
+  "categoria": "Crescita personale",
+  "cat": "07-crescita-personale",
+  "colori": {
+   "bg": "#3E5641",
+   "accent": "#D4A03D",
+   "text": "#F6F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "stoicismo",
+    "titolo": "Ciò che dipende da te",
+    "testo": "Molte cose non dipendono da noi: gli altri, gli eventi, la fortuna. Dipende da noi come giudichiamo e come agiamo. Concentrare lì l'energia porta serenità."
+   },
+   {
+    "tema": "stoicismo",
+    "titolo": "Preparati al mattino",
+    "testo": "Marco Aurelio si ricordava ogni mattina che avrebbe incontrato persone ingrate, arroganti o scortesi. Aspettarselo non lo rendeva cinico, ma gli evitava di esserne travolto."
+   },
+   {
+    "tema": "stoicismo",
+    "titolo": "È il giudizio che ferisce",
+    "testo": "Non sono le cose a turbarci, ma l'opinione che ne abbiamo. Cambiare il giudizio su un fatto cambia quanto ci fa soffrire."
+   },
+   {
+    "tema": "stoicismo",
+    "titolo": "Tutto passa",
+    "testo": "Ricordare che tutto è temporaneo, i problemi come i successi, aiuta a dare il giusto peso alle cose e a godersi quelle buone mentre ci sono."
+   },
+   {
+    "tema": "stoicismo",
+    "titolo": "L'ostacolo diventa la strada",
+    "testo": "Ciò che impedisce l'azione può diventare un modo di agire. Un ostacolo è un'occasione per esercitare pazienza, coraggio o ingegno."
+   },
+   {
+    "tema": "stoicismo",
+    "titolo": "Fai ciò che va fatto",
+    "testo": "Non perdere tempo a discutere su come dovrebbe essere una persona buona: siilo. Fai il tuo dovere qui e ora, come se fosse l'ultima cosa che fai."
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "lingua": "it",
+  "libro": "Lettere a Lucilio",
+  "autore": "Seneca",
+  "sommario": "Riflessioni ancora attualissime sull'uso del tempo, la gestione delle paure e la qualità della vita.",
+  "categoria": "Crescita personale",
+  "cat": "07-crescita-personale",
+  "colori": {
+   "bg": "#3E5641",
+   "accent": "#D4A03D",
+   "text": "#F6F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "tempo",
+    "titolo": "La vita non è breve, la sprechiamo",
+    "testo": "Seneca osserva che il tempo è l'unica cosa davvero nostra, eppure lo regaliamo a chiunque. Riprendersi il proprio tempo è il primo passo per vivere bene."
+   },
+   {
+    "tema": "stoicismo",
+    "titolo": "Soffriamo più nella fantasia",
+    "testo": "Molte paure non si realizzano mai, eppure soffriamo per esse in anticipo. Chiediti se ciò che temi sta accadendo davvero o solo nella tua testa."
+   },
+   {
+    "tema": "stoicismo",
+    "titolo": "Allenati alla difficoltà",
+    "testo": "Seneca consiglia di vivere ogni tanto qualche giorno con poco, cibo semplice e vestiti modesti. Scoprire che si sta bene lo stesso toglie la paura di perdere le comodità."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "Pochi libri, letti a fondo",
+    "testo": "Leggere tutto in fretta non nutre: è come assaggiare cento piatti senza mangiarne uno. Meglio pochi autori, riletti e meditati."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Scegli gli amici con cura",
+    "testo": "Si diventa simili a chi si frequenta. Prima di diventare amico di qualcuno, valutalo; dopo, fidati di lui fino in fondo."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "L'esame della sera",
+    "testo": "Ogni sera Seneca ripercorreva la giornata: cosa ho fatto bene, dove ho sbagliato, cosa posso migliorare. Pochi minuti che trasformano l'esperienza in miglioramento."
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "lingua": "it",
+  "libro": "Grit. Il potere della passione e della perseveranza",
+  "autore": "Angela Duckworth",
+  "sommario": "Perché costanza e direzione nel lungo periodo battono il talento puro.",
+  "categoria": "Crescita personale",
+  "cat": "07-crescita-personale",
+  "colori": {
+   "bg": "#3E5641",
+   "accent": "#D4A03D",
+   "text": "#F6F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "crescita",
+    "titolo": "Passione e perseveranza",
+    "testo": "Duckworth chiama grit l'unione di passione e perseveranza per obiettivi di lungo periodo. Nelle sue ricerche predice il successo spesso più del talento."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "Lo sforzo conta due volte",
+    "testo": "Talento per sforzo dà abilità; abilità per sforzo dà risultati. Lo sforzo compare due volte: chi ha meno talento ma lavora di più può superare chi ne ha di più."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "L'interesse viene prima",
+    "testo": "La passione non nasce all'improvviso: si sviluppa esplorando, poi approfondendo. Prima di decidere che qualcosa non fa per te, dagli il tempo di diventare interessante."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "Pratica con intenzione",
+    "testo": "Chi ha grit non si limita a ripetere: si concentra sui punti deboli, cerca riscontri e corregge. Ogni giorno un po' meglio di ieri."
+   },
+   {
+    "tema": "senso",
+    "titolo": "Uno scopo più grande",
+    "testo": "La perseveranza regge meglio quando ciò che fai aiuta anche gli altri. Sentire che il proprio lavoro conta per qualcuno dà forza nei momenti difficili."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "La regola della cosa difficile",
+    "testo": "Nella famiglia di Duckworth ognuno sceglie un'attività impegnativa e non può smettere a metà: si finisce la stagione o il corso. Si impara a non mollare quando arriva la fatica."
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "lingua": "it",
+  "libro": "L'ostacolo è la via",
+  "autore": "Ryan Holiday",
+  "sommario": "Trasformare imprevisti, fallimenti e vincoli in occasioni di miglioramento concreto.",
+  "categoria": "Crescita personale",
+  "cat": "07-crescita-personale",
+  "colori": {
+   "bg": "#3E5641",
+   "accent": "#D4A03D",
+   "text": "#F6F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "stoicismo",
+    "titolo": "Tre passaggi",
+    "testo": "Holiday riprende gli stoici: per affrontare un ostacolo servono la giusta percezione (vedere le cose come sono), l'azione (fare ciò che si può) e la volontà (accettare ciò che non si può cambiare)."
+   },
+   {
+    "tema": "stoicismo",
+    "titolo": "Guarda senza drammi",
+    "testo": "Il primo passo è vedere la situazione senza aggiungere paura o rabbia. \"Il cliente ha detto no\" è un fatto; \"sono un fallito\" è un'aggiunta."
+   },
+   {
+    "tema": "stoicismo",
+    "titolo": "Un passo alla volta",
+    "testo": "Davanti a un problema grande, concentrati sul prossimo passo, fatto bene. Il processo, ripetuto, porta più lontano di qualsiasi piano perfetto."
+   },
+   {
+    "tema": "stoicismo",
+    "titolo": "L'ostacolo come allenamento",
+    "testo": "Ogni difficoltà è un'occasione per sviluppare una qualità: pazienza, creatività, coraggio. Chiediti cosa può insegnarti, non solo come evitarla."
+   },
+   {
+    "tema": "stoicismo",
+    "titolo": "Pensa a cosa può andare storto",
+    "testo": "Immaginare in anticipo i problemi possibili non è pessimismo: ti prepara e ti toglie lo shock quando arrivano."
+   },
+   {
+    "tema": "stoicismo",
+    "titolo": "Ama ciò che accade",
+    "testo": "Accettare anche le cose che non hai scelto, invece di combatterle, libera energia per agire. Non è rassegnazione, è partire dalla realtà."
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "lingua": "it",
+  "libro": "La sottile arte di fare quello che c***o ti pare",
+  "autore": "Mark Manson",
+  "sommario": "Selezionare con lucidità i problemi e i valori a cui vale davvero la pena dedicare energia.",
+  "categoria": "Crescita personale",
+  "cat": "07-crescita-personale",
+  "colori": {
+   "bg": "#3E5641",
+   "accent": "#D4A03D",
+   "text": "#F6F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "crescita",
+    "titolo": "Non puoi interessarti a tutto",
+    "testo": "L'energia e l'attenzione sono limitate. Vivere bene vuol dire scegliere con cura poche cose a cui tenere davvero e lasciar andare il resto."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "La felicità è risolvere problemi",
+    "testo": "Una vita senza problemi non esiste. La differenza è avere problemi che ti piace risolvere. Scegli i problemi per cui vale la pena faticare."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "Più cerchi di stare bene, peggio stai",
+    "testo": "Il desiderio continuo di sentirsi sempre positivi è esso stesso fonte di ansia. Accettare le emozioni negative le rende più leggere."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "Responsabilità non è colpa",
+    "testo": "Non è colpa tua tutto ciò che ti succede, ma è tua responsabilità come rispondi. Prendersi questa responsabilità è il modo per riprendersi il controllo."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "Valori buoni e valori cattivi",
+    "testo": "Valori come \"essere popolare\" o \"vincere sempre\" dipendono da cose fuori controllo. Valori come onestà, crescita e cura degli altri dipendono da te e reggono nel tempo."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "Sii meno sicuro di te",
+    "testo": "Molti problemi nascono dall'essere certi di avere ragione. Mettere in dubbio le proprie convinzioni apre a cambiare e a crescere."
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "lingua": "it",
+  "libro": "Antifragile",
+  "autore": "Nassim Nicholas Taleb",
+  "sommario": "Come costruire abitudini, carriere e scelte che non solo resistono agli imprevisti, ma migliorano sotto stress.",
+  "categoria": "Crescita personale",
+  "cat": "07-crescita-personale",
+  "colori": {
+   "bg": "#3E5641",
+   "accent": "#D4A03D",
+   "text": "#F6F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "rischio",
+    "titolo": "Oltre il robusto",
+    "testo": "Ciò che è fragile si rompe con gli urti, ciò che è robusto resiste. Ciò che è antifragile migliora con gli urti, come i muscoli che si rafforzano sotto sforzo."
+   },
+   {
+    "tema": "rischio",
+    "titolo": "La strategia del bilanciere",
+    "testo": "Metti gran parte delle risorse in qualcosa di molto sicuro e una piccola parte in scommesse con molto potenziale. Eviti la zona di mezzo, che sembra prudente ma nasconde rischi."
+   },
+   {
+    "tema": "rischio",
+    "titolo": "Togliere invece di aggiungere",
+    "testo": "Spesso si migliora eliminando: abitudini dannose, debiti, persone tossiche, complicazioni. Ciò che togli funziona in modo più affidabile di ciò che aggiungi."
+   },
+   {
+    "tema": "rischio",
+    "titolo": "Pelle in gioco",
+    "testo": "Fidati di chi paga di persona le conseguenze dei propri consigli. Chi guadagna se va bene e non perde niente se va male ha incentivi diversi dai tuoi."
+   },
+   {
+    "tema": "rischio",
+    "titolo": "Tieni aperte le opzioni",
+    "testo": "Avere molte possibilità a basso costo, da sfruttare se le cose vanno bene, rende antifragili. Non serve prevedere il futuro se puoi approfittare di ciò che arriva."
+   },
+   {
+    "tema": "rischio",
+    "titolo": "Piccoli stress fanno bene",
+    "testo": "Piccole dosi di difficoltà, come il digiuno, l'esercizio o un errore che costa poco, rafforzano il sistema. Eliminare ogni stress rende fragili."
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "lingua": "it",
+  "libro": "L'almanacco di Naval Ravikant",
+  "autore": "Eric Jorgenson",
+  "sommario": "Distillato moderno su creazione di valore, leva personale, capacità di giudizio e felicità.",
+  "categoria": "Crescita personale",
+  "cat": "07-crescita-personale",
+  "colori": {
+   "bg": "#3E5641",
+   "accent": "#D4A03D",
+   "text": "#F6F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "lavoro",
+    "titolo": "Ricchezza, non solo soldi",
+    "testo": "Per Naval la ricchezza sono beni che producono valore mentre dormi: un'azienda, un software, dei contenuti. I soldi sono il modo di scambiarla, lo status è un'altra cosa ancora."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "La conoscenza specifica",
+    "testo": "È ciò che sai fare in modo unico, spesso nato dalla tua curiosità, che non si impara in un corso. È difficile da insegnare e quindi difficile da sostituire."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "La leva",
+    "testo": "Esistono tre forme di leva: le persone, il capitale e la tecnologia o i contenuti. L'ultima è la più nuova e non chiede il permesso a nessuno: un video o un programma lavorano per te infinite volte."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Giochi lunghi con persone lunghe",
+    "testo": "I guadagni più grandi, nei soldi, nelle relazioni e nella conoscenza, vengono dall'interesse composto. Lavora a lungo con persone affidabili e lascia che la fiducia si accumuli."
+   },
+   {
+    "tema": "felicità",
+    "titolo": "La felicità è un'abilità",
+    "testo": "Per Naval la felicità si può allenare, come la forma fisica: con scelte, abitudini e attenzione a ciò che si desidera. Non è qualcosa che arriva da fuori."
+   },
+   {
+    "tema": "felicità",
+    "titolo": "Ogni desiderio è un contratto",
+    "testo": "Desiderare qualcosa vuol dire accettare di essere insoddisfatto finché non lo ottieni. Scegli con cura pochi desideri, e il resto lascialo andare."
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "lingua": "it",
+  "libro": "So Good They Can't Ignore You",
+  "autore": "Cal Newport",
+  "sommario": "Perché \"seguire la passione\" spesso fuorvia e conviene costruire competenze rare e richieste.",
+  "categoria": "Crescita personale",
+  "cat": "07-crescita-personale",
+  "colori": {
+   "bg": "#3E5641",
+   "accent": "#D4A03D",
+   "text": "#F6F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "lavoro",
+    "titolo": "Segui la passione? Non proprio",
+    "testo": "Newport osserva che poche persone hanno una passione chiara prima di iniziare. Più spesso la passione arriva dopo, quando diventi bravo in qualcosa."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Mentalità da artigiano",
+    "testo": "Invece di chiederti cosa il lavoro può darti, chiediti cosa puoi dare tu, cioè quanto puoi diventare bravo. Concentrarsi sulla qualità del proprio lavoro porta soddisfazione."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Il capitale di carriera",
+    "testo": "Le competenze rare e preziose sono come un capitale. Più ne accumuli, più puoi ottenere ciò che rende un lavoro bello: autonomia, impatto, riconoscimento."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Allenarsi dove è scomodo",
+    "testo": "Per diventare davvero bravi serve pratica mirata, che spinge oltre ciò che si sa già fare. È scomoda per definizione: se è comoda, non stai crescendo."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Il controllo va guadagnato",
+    "testo": "Chiedere autonomia prima di avere competenze rare spesso fallisce. Quando invece hai un valore riconosciuto, ottenere libertà diventa molto più facile."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Piccole scommesse",
+    "testo": "Una missione chiara nasce spesso da piccoli progetti che ricevono un riscontro concreto. Prova in piccolo, guarda cosa funziona, poi investi di più."
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "lingua": "it",
+  "libro": "Range. Perché i generalisti trionfano in un mondo di specialisti",
+  "autore": "David Epstein",
+  "sommario": "Il valore delle esperienze trasversali e dell'esplorazione ampia nello sviluppo personale.",
+  "categoria": "Crescita personale",
+  "cat": "07-crescita-personale",
+  "colori": {
+   "bg": "#3E5641",
+   "accent": "#D4A03D",
+   "text": "#F6F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "crescita",
+    "titolo": "Tiger o Roger",
+    "testo": "Tiger Woods ha iniziato il golf da piccolissimo; Roger Federer ha praticato molti sport prima di scegliere il tennis. Epstein mostra che il percorso di Federer, ampio prima di specializzarsi, è il più comune tra chi eccelle."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "Ambienti gentili e ambienti difficili",
+    "testo": "Negli ambienti con regole chiare e riscontri immediati, come gli scacchi, la specializzazione precoce funziona. Nella maggior parte dei lavori le regole cambiano e serve una mente ampia."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "Il periodo di prova",
+    "testo": "Provare cose diverse prima di scegliere non è tempo perso: aiuta a trovare ciò in cui si è più adatti. Chi cambia strada spesso ottiene una corrispondenza migliore."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "Ragionare per analogia",
+    "testo": "Chi conosce campi diversi riesce a usare idee di un settore per risolvere problemi di un altro. Molte innovazioni nascono così."
+   },
+   {
+    "tema": "crescita",
+    "titolo": "Gli esterni risolvono problemi",
+    "testo": "Problemi bloccati da anni sono stati risolti da persone di altri campi, che li guardavano senza i preconcetti degli esperti."
+   },
+   {
+    "tema": "apprendimento",
+    "titolo": "Imparare lento, ricordare meglio",
+    "testo": "Le difficoltà nell'apprendere, come provare a rispondere prima di sapere o mescolare argomenti diversi, rallentano all'inizio ma rendono la conoscenza più solida."
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "lingua": "it",
+  "libro": "Deep Work. Concentrati al massimo",
+  "autore": "Cal Newport",
+  "sommario": "Come coltivare il lavoro profondo senza distrazioni, oggi una delle competenze più rare e redditizie.",
+  "categoria": "Produttività e Focus",
+  "cat": "08-produttivita",
+  "colori": {
+   "bg": "#252A30",
+   "accent": "#D95D39",
+   "text": "#F4F4F0"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "concentrazione",
+    "titolo": "Lavoro profondo e lavoro superficiale",
+    "testo": "Il lavoro profondo richiede concentrazione senza distrazioni e produce valore difficile da copiare. Quello superficiale (email, riunioni, chat) è necessario ma facile da sostituire. Il primo è sempre più raro e prezioso."
+   },
+   {
+    "tema": "concentrazione",
+    "titolo": "Il residuo di attenzione",
+    "testo": "Quando passi da un'attività all'altra, una parte della mente resta sulla precedente. Anche un'occhiata veloce alla posta abbassa la qualità di ciò che fai dopo."
+   },
+   {
+    "tema": "concentrazione",
+    "titolo": "Scegli il tuo modo di concentrarti",
+    "testo": "C'è chi si isola per mesi, chi alterna giorni profondi a giorni normali, chi riserva ogni giorno le stesse ore e chi sfrutta i momenti liberi. Conta trovare un ritmo e rispettarlo."
+   },
+   {
+    "tema": "concentrazione",
+    "titolo": "Allenati alla noia",
+    "testo": "Se prendi il telefono a ogni attesa, il cervello disimpara a stare concentrato. Restare qualche minuto annoiati, in fila o in metro, allena l'attenzione."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Dai un compito a ogni minuto",
+    "testo": "Newport suggerisce di pianificare la giornata in blocchi, sapendo che il piano cambierà. L'obiettivo non è la rigidità, ma decidere con intenzione cosa fare del tempo."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Il rituale di chiusura",
+    "testo": "A fine giornata controlla cosa resta da fare, scrivilo e dichiara chiuso il lavoro. Il cervello smette di rimuginare e la sera torna a essere riposo."
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "lingua": "it",
+  "libro": "Detto, fatto!",
+  "autore": "David Allen",
+  "sommario": "Il metodo più noto per liberare la mente organizzando compiti e progetti in un sistema affidabile (Getting Things Done).",
+  "categoria": "Produttività e Focus",
+  "cat": "08-produttivita",
+  "colori": {
+   "bg": "#252A30",
+   "accent": "#D95D39",
+   "text": "#F4F4F0"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "organizzazione",
+    "titolo": "La mente serve per pensare, non per ricordare",
+    "testo": "Ogni cosa da fare che tieni a mente consuma attenzione e crea ansia. Scriverla in un sistema di cui ti fidi libera la testa per pensare."
+   },
+   {
+    "tema": "organizzazione",
+    "titolo": "Cattura tutto",
+    "testo": "Annota ogni impegno, idea o cosa in sospeso in un unico posto, appena ti viene in mente. Non decidere ancora cosa farne: raccogli e basta."
+   },
+   {
+    "tema": "organizzazione",
+    "titolo": "Qual è la prossima azione?",
+    "testo": "\"Preparare la proposta\" non si fa. \"Chiamare Marco per chiedere i dati\" sì. Per ogni impegno, decidi la prossima azione fisica concreta."
+   },
+   {
+    "tema": "organizzazione",
+    "titolo": "La regola dei due minuti",
+    "testo": "Se una cosa richiede meno di due minuti, falla subito. Organizzarla ti costerebbe più tempo che farla."
+   },
+   {
+    "tema": "organizzazione",
+    "titolo": "Cinque fasi",
+    "testo": "Il metodo ha cinque passi: raccogliere, chiarire cosa vuol dire ogni cosa, organizzarla nelle liste giuste, rivederla e infine fare. Saltarne uno fa perdere fiducia nel sistema."
+   },
+   {
+    "tema": "organizzazione",
+    "titolo": "La revisione settimanale",
+    "testo": "Una volta a settimana svuota le note, aggiorna le liste e guarda i progetti aperti. È il momento che tiene vivo il sistema: senza, le liste diventano vecchie e smetti di usarle."
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "lingua": "it",
+  "libro": "Essentialism",
+  "autore": "Greg McKeown",
+  "sommario": "Eliminare sistematicamente il superfluo per concentrarsi solo su ciò che produce valore reale.",
+  "categoria": "Produttività e Focus",
+  "cat": "08-produttivita",
+  "colori": {
+   "bg": "#252A30",
+   "accent": "#D95D39",
+   "text": "#F4F4F0"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "lavoro",
+    "titolo": "Meno, ma meglio",
+    "testo": "Fare un po' di tutto porta a fare progressi minimi in molte direzioni. Concentrare l'energia su poche cose importanti porta progressi veri in quelle che contano."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Ogni sì è una rinuncia",
+    "testo": "Non puoi avere tutto: ogni scelta comporta rinunciare a qualcos'altro. Se non scegli tu le priorità, qualcun altro le sceglierà per te."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "La regola del 90%",
+    "testo": "Valuta un'opportunità da 0 a 100. Se non arriva almeno a 90, consideralo un no. Così lasci spazio alle cose davvero importanti quando arrivano."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Dire no con eleganza",
+    "testo": "Si può rifiutare con gentilezza: \"Mi piacerebbe, ma ora non riesco a farlo bene\". Le persone rispettano chi sa dire di no più di quanto pensiamo."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Lascia un margine",
+    "testo": "Le cose richiedono quasi sempre più tempo del previsto. Aggiungere un margine del 50% ai tempi stimati evita la corsa continua e i ritardi a catena."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Rendi automatico l'essenziale",
+    "testo": "Trasforma le attività importanti in routine, così non devi decidere ogni volta. La routine rende facile ciò che altrimenti richiederebbe forza di volontà."
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "lingua": "it",
+  "libro": "Quattromila settimane",
+  "autore": "Oliver Burkeman",
+  "sommario": "Gestione del tempo matura e anti-ansia, basata sull'accettazione dei nostri limiti umani.",
+  "categoria": "Produttività e Focus",
+  "cat": "08-produttivita",
+  "colori": {
+   "bg": "#252A30",
+   "accent": "#D95D39",
+   "text": "#F4F4F0"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "tempo",
+    "titolo": "Circa quattromila settimane",
+    "testo": "Una vita di circa 80 anni dura più o meno quattromila settimane. Ricordarlo non è triste: aiuta a scegliere con più cura cosa fare del tempo."
+   },
+   {
+    "tema": "tempo",
+    "titolo": "Non finirai mai tutto",
+    "testo": "Le cose da fare saranno sempre più del tempo disponibile. Più diventi efficiente, più arrivano richieste. Accettarlo toglie molta ansia."
+   },
+   {
+    "tema": "tempo",
+    "titolo": "Scegli cosa trascurare",
+    "testo": "Visto che non puoi fare tutto, la domanda giusta è cosa lasciare indietro. Decidere consapevolmente cosa trascurare è meglio che trascurare a caso."
+   },
+   {
+    "tema": "tempo",
+    "titolo": "Pochi progetti alla volta",
+    "testo": "Burkeman suggerisce di tenere al massimo tre progetti in corso e di aggiungerne uno solo quando un altro è finito. Così le cose si concludono davvero."
+   },
+   {
+    "tema": "tempo",
+    "titolo": "Il valore della pazienza",
+    "testo": "Le cose importanti richiedono tempo e non si possono accelerare. Accettare di avanzare lentamente è spesso il modo più rapido di arrivare."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Il tempo condiviso",
+    "testo": "Il tempo vale di più quando è sincronizzato con quello degli altri: una cena, una partita, un rito. Avere più libertà ma da soli può rendere meno felici."
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "lingua": "it",
+  "libro": "Il principio 80/20",
+  "autore": "Richard Koch",
+  "sommario": "Riconoscere e sfruttare la minoranza di cause e azioni che genera la maggioranza dei risultati.",
+  "categoria": "Produttività e Focus",
+  "cat": "08-produttivita",
+  "colori": {
+   "bg": "#252A30",
+   "accent": "#D95D39",
+   "text": "#F4F4F0"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "lavoro",
+    "titolo": "Pochi fattori fanno quasi tutto",
+    "testo": "In molti campi una minoranza delle cause produce la maggior parte dei risultati: pochi clienti fanno gran parte del fatturato, pochi errori causano gran parte dei problemi."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Trova il tuo 20%",
+    "testo": "Guarda quali attività, clienti o abitudini producono la maggior parte dei risultati. Spesso sono meno di quanto pensi. Dedica a loro più tempo."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Fai meno, ottieni di più",
+    "testo": "Tagliare le attività a basso rendimento libera tempo per quelle ad alto rendimento. Il risultato non cala, spesso aumenta."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "I clienti non sono tutti uguali",
+    "testo": "Pochi clienti generano gran parte del valore e pochi altri gran parte dei problemi. Riconoscere i primi e curarli meglio cambia i risultati."
+   },
+   {
+    "tema": "relazioni",
+    "titolo": "Anche nelle relazioni",
+    "testo": "Poche persone ci danno gran parte del sostegno e della gioia. Koch suggerisce di investire su queste relazioni più che su una rete ampia e superficiale."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Non è una regola esatta",
+    "testo": "L'80/20 è un'indicazione, non una legge matematica: a volte è 70/30, a volte 90/10. Conta l'idea che i risultati non sono distribuiti in modo uniforme."
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "lingua": "it",
+  "libro": "Make Time",
+  "autore": "Jake Knapp & John Zeratsky",
+  "sommario": "Tattiche giornaliere flessibili per proteggere tempo ed energia per una priorità al giorno.",
+  "categoria": "Produttività e Focus",
+  "cat": "08-produttivita",
+  "colori": {
+   "bg": "#252A30",
+   "accent": "#D95D39",
+   "text": "#F4F4F0"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "tempo",
+    "titolo": "Un punto forte al giorno",
+    "testo": "Ogni mattina scegli una sola attività a cui dare priorità: urgente, che ti dà soddisfazione o che ti rende felice. È il momento della giornata che proteggi."
+   },
+   {
+    "tema": "concentrazione",
+    "titolo": "Laser: proteggi l'attenzione",
+    "testo": "Togli dal telefono le app che ti risucchiano senza fine, disattiva le notifiche, esci dalla posta quando non serve. Più attrito metti alle distrazioni, più facile è concentrarsi."
+   },
+   {
+    "tema": "concentrazione",
+    "titolo": "Le piscine infinite",
+    "testo": "Social, notizie e video in streaming non finiscono mai: sono progettati per farti restare. Riconoscerli è il primo passo per scegliere quando usarli."
+   },
+   {
+    "tema": "salute",
+    "titolo": "Energia: muoviti e mangia bene",
+    "testo": "Senza energia anche il tempo libero non basta. Piccole abitudini come camminare ogni giorno, mangiare cibo vero e dormire bene sostengono la concentrazione."
+   },
+   {
+    "tema": "tempo",
+    "titolo": "Metti in agenda la priorità",
+    "testo": "Se l'attività importante non ha un orario, la giornata la mangia. Bloccare un'ora in agenda la rende reale."
+   },
+   {
+    "tema": "abitudini",
+    "titolo": "Rifletti ogni sera",
+    "testo": "A fine giornata annota cosa ha funzionato e cosa no. È un esperimento continuo: tieni le tattiche che funzionano per te e scarta le altre."
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "lingua": "it",
+  "libro": "Crea il tuo secondo cervello",
+  "autore": "Tiago Forte",
+  "sommario": "Organizzare appunti, letture e conoscenze digitali in modo da ritrovarle e usarle davvero (Building a Second Brain).",
+  "categoria": "Produttività e Focus",
+  "cat": "08-produttivita",
+  "colori": {
+   "bg": "#252A30",
+   "accent": "#D95D39",
+   "text": "#F4F4F0"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "organizzazione",
+    "titolo": "Un secondo cervello digitale",
+    "testo": "La mente non è fatta per conservare tutto ciò che leggiamo e pensiamo. Un sistema digitale di note fidato ricorda per te, così la testa resta libera di creare."
+   },
+   {
+    "tema": "organizzazione",
+    "titolo": "Cattura solo ciò che risuona",
+    "testo": "Non salvare tutto: salva ciò che ti colpisce, ti sorprende o ti sarà utile. Meno note ma buone valgono più di un archivio enorme che non riapri."
+   },
+   {
+    "tema": "organizzazione",
+    "titolo": "Organizza per azione, non per argomento",
+    "testo": "Il metodo PARA divide le note in Progetti (con scadenza), Aree (responsabilità continue), Risorse (temi di interesse) e Archivio. Una nota va dove ti servirà prima."
+   },
+   {
+    "tema": "organizzazione",
+    "titolo": "Distilla a strati",
+    "testo": "Ogni volta che rileggi una nota, evidenzia la parte più importante, poi la più importante di quella. Così la volta dopo trovi l'essenza in pochi secondi."
+   },
+   {
+    "tema": "organizzazione",
+    "titolo": "Produci qualcosa",
+    "testo": "Le note servono se diventano qualcosa: un progetto, un post, una presentazione. Usare ciò che hai raccolto è il passo che dà valore a tutto il resto."
+   },
+   {
+    "tema": "organizzazione",
+    "titolo": "Pezzi riutilizzabili",
+    "testo": "Ogni lavoro produce pezzi riutilizzabili: una slide, una bozza, una lista. Conservarli ti permette di non ripartire mai da zero."
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "lingua": "it",
+  "libro": "Ultralearning",
+  "autore": "Scott H. Young",
+  "sommario": "Strategie intensive e strutturate per apprendere abilità complesse in tempi molto più brevi.",
+  "categoria": "Produttività e Focus",
+  "cat": "08-produttivita",
+  "colori": {
+   "bg": "#252A30",
+   "accent": "#D95D39",
+   "text": "#F4F4F0"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "apprendimento",
+    "titolo": "Imparare come progetto",
+    "testo": "Young ha studiato da solo, in circa un anno, i contenuti di quattro anni di informatica del MIT usando i materiali gratuiti online. Imparare in modo intenso e organizzato è possibile per chiunque."
+   },
+   {
+    "tema": "apprendimento",
+    "titolo": "Prima studia come imparare",
+    "testo": "Prima di iniziare, capisci com'è fatta la materia: cosa bisogna sapere, come lo imparano gli altri, quali risorse esistono. Poche ore spese così ne fanno risparmiare molte."
+   },
+   {
+    "tema": "apprendimento",
+    "titolo": "Impara facendo la cosa vera",
+    "testo": "Il modo migliore per imparare una lingua è parlarla, per imparare a vendere è vendere. Lo studio teorico aiuta, ma l'abilità si forma nella pratica reale."
+   },
+   {
+    "tema": "apprendimento",
+    "titolo": "Allena il punto debole",
+    "testo": "Isola la parte più difficile di un'abilità e allenala da sola, come un tennista che ripete solo il rovescio. Poi rimettila nel tutto."
+   },
+   {
+    "tema": "apprendimento",
+    "titolo": "Interrogati invece di rileggere",
+    "testo": "Rileggere dà l'impressione di sapere. Provare a ricordare senza guardare, anche sbagliando, fissa davvero le cose. È lo stesso principio del ripasso di questa app."
+   },
+   {
+    "tema": "apprendimento",
+    "titolo": "Cerca il riscontro",
+    "testo": "Un riscontro chiaro e veloce, anche se scomodo, mostra cosa correggere. Chi impara velocemente cerca i propri errori invece di evitarli."
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "lingua": "it",
+  "libro": "Ingoia il rospo!",
+  "autore": "Brian Tracy",
+  "sommario": "Manuale breve e pratico per sconfiggere la procrastinazione affrontando per primo il compito più importante (Eat That Frog!).",
+  "categoria": "Produttività e Focus",
+  "cat": "08-produttivita",
+  "colori": {
+   "bg": "#252A30",
+   "accent": "#D95D39",
+   "text": "#F4F4F0"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "lavoro",
+    "titolo": "Il rospo va mangiato per primo",
+    "testo": "Il rospo è il compito più importante e più fastidioso della giornata, quello che tendi a rimandare. Fallo per primo: il resto della giornata pesa meno e hai già portato a casa la cosa che conta."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Se i rospi sono due, prima il più brutto",
+    "testo": "Tra due compiti difficili, inizia da quello più grande e sgradevole. Partire dal più facile ti dà l'illusione di avanzare mentre il problema vero resta lì."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Pianifica la sera prima",
+    "testo": "Scrivi la lista del giorno dopo la sera prima. Al mattino non perdi energie a decidere da dove partire, e la mente ci lavora mentre dormi."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "La regola dell'80/20",
+    "testo": "Spesso il 20% delle attività porta l'80% dei risultati. Su una lista di dieci cose, due valgono più delle altre otto insieme: trovale e falle prima."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Il metodo ABCDE",
+    "testo": "Dai una lettera a ogni attività. A: conseguenze serie se non la fai. B: dovresti farla. C: sarebbe bello. D: delegala. E: eliminala. Non si passa a una B finché c'è una A aperta."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Pensa alle conseguenze",
+    "testo": "Un compito è importante quando farlo o non farlo cambia molto il futuro. Chiediti: cosa succede tra un mese se oggi non lo faccio?"
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Rimanda le cose giuste",
+    "testo": "Non puoi fare tutto, quindi rimandare è inevitabile. La differenza è scegliere cosa rimandare: le attività a basso valore, non il rospo."
+   },
+   {
+    "tema": "lavoro",
+    "titolo": "Una cosa alla volta, fino in fondo",
+    "testo": "Quando inizi un compito importante, portalo a termine senza saltare ad altro. Ogni volta che interrompi e riprendi perdi tempo per ritrovare il filo."
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "lingua": "it",
+  "libro": "Peak. La scienza della performance",
+  "autore": "Anders Ericsson & Robert Pool",
+  "sommario": "Come funziona la \"pratica deliberata\", il vero motore dell'eccellenza in qualsiasi disciplina.",
+  "categoria": "Produttività e Focus",
+  "cat": "08-produttivita",
+  "colori": {
+   "bg": "#252A30",
+   "accent": "#D95D39",
+   "text": "#F4F4F0"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "apprendimento",
+    "titolo": "La pratica deliberata",
+    "testo": "Ripetere una cosa per anni non basta a migliorare. Serve una pratica con obiettivi precisi, concentrazione, riscontri e uscita costante dalla zona di comfort."
+   },
+   {
+    "tema": "apprendimento",
+    "titolo": "Dopo un po' ci si ferma",
+    "testo": "Quando un'abilità diventa automatica, smettiamo di migliorare, anche continuando a usarla. Per questo molti professionisti con tanti anni di esperienza non sono più bravi di quelli con pochi."
+   },
+   {
+    "tema": "apprendimento",
+    "titolo": "Le rappresentazioni mentali",
+    "testo": "Gli esperti vedono schemi che gli altri non vedono: uno scacchista riconosce posizioni, un medico combinazioni di sintomi. La pratica serve a costruire questi schemi."
+   },
+   {
+    "tema": "apprendimento",
+    "titolo": "Le 10.000 ore, fraintese",
+    "testo": "Ericsson ha studiato i violinisti che arrivavano all'eccellenza, ma il numero delle 10.000 ore è diventato una regola che non ha mai proposto. Conta il tipo di pratica, non solo la quantità."
+   },
+   {
+    "tema": "apprendimento",
+    "titolo": "Il talento conta meno di quanto pensiamo",
+    "testo": "Molte abilità che sembrano doni innati, come l'orecchio assoluto, si sviluppano con l'allenamento giusto al momento giusto. Il talento spesso è il risultato, non il punto di partenza."
+   },
+   {
+    "tema": "apprendimento",
+    "titolo": "Trova un buon maestro",
+    "testo": "Un insegnante esperto sa quali esercizi fare e vede gli errori che tu non vedi. È uno dei modi più rapidi per migliorare."
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "lingua": "it",
+  "libro": "L'arte della guerra",
+  "autore": "Sun Tzu",
+  "sommario": "Principi strategici millenari su preparazione, tempismo, conoscenza del contesto e gestione dei conflitti.",
+  "categoria": "Pensiero Critico e Strategia",
+  "cat": "09-pensiero-critico",
+  "colori": {
+   "bg": "#1A4B5C",
+   "accent": "#D9A441",
+   "text": "#F5F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "strategia",
+    "titolo": "Vincere senza combattere",
+    "testo": "La vittoria migliore è quella ottenuta senza scontro: con la preparazione, la posizione e l'intelligenza. Combattere è l'ultima risorsa, non la prima."
+   },
+   {
+    "tema": "strategia",
+    "titolo": "Conosci te stesso e l'altro",
+    "testo": "Se conosci te stesso e l'avversario, non temere cento battaglie. Se conosci solo te stesso, a volte vincerai e a volte perderai. Se non conosci nessuno dei due, perderai."
+   },
+   {
+    "tema": "strategia",
+    "titolo": "La vittoria si prepara prima",
+    "testo": "Chi vince ha già creato le condizioni per vincere prima dello scontro. Chi entra nella battaglia sperando di vincere strada facendo, di solito perde."
+   },
+   {
+    "tema": "strategia",
+    "titolo": "Colpisci i punti deboli",
+    "testo": "Come l'acqua evita le alture e scorre verso il basso, la strategia evita i punti forti e si concentra sui punti deboli."
+   },
+   {
+    "tema": "strategia",
+    "titolo": "Scegli il terreno",
+    "testo": "Chi sceglie dove e quando affrontare una situazione ha un vantaggio enorme. Non accettare lo scontro alle condizioni dell'altro, se puoi stabilire le tue."
+   },
+   {
+    "tema": "strategia",
+    "titolo": "La rapidità",
+    "testo": "Le campagne lunghe consumano risorse ed energie. Una volta deciso, agire in modo rapido e deciso è spesso la scelta migliore."
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "lingua": "it",
+  "libro": "Thinking in Bets",
+  "autore": "Annie Duke",
+  "sommario": "Valutare le proprie decisioni dalla qualità del ragionamento, senza confondere abilità e fortuna.",
+  "categoria": "Pensiero Critico e Strategia",
+  "cat": "09-pensiero-critico",
+  "colori": {
+   "bg": "#1A4B5C",
+   "accent": "#D9A441",
+   "text": "#F5F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "decisioni",
+    "titolo": "Non giudicare dal risultato",
+    "testo": "Una buona decisione può finire male per sfortuna, una cattiva finire bene per fortuna. Giudicare le scelte solo dal risultato porta a imparare le lezioni sbagliate."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Ogni decisione è una scommessa",
+    "testo": "Decidere vuol dire scommettere su un futuro incerto con informazioni incomplete. Pensarla così aiuta ad accettare l'incertezza invece di fingere di non vederla."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Quanto ne sei sicuro?",
+    "testo": "Invece di \"è così\", prova a dire \"ne sono sicuro al 70%\". Esprimere la fiducia in percentuale ti rende più aperto a cambiare idea e più onesto con te stesso."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Fortuna o abilità?",
+    "testo": "Tendiamo ad attribuire i successi alla nostra abilità e gli insuccessi alla sfortuna. Chiederti onestamente quanta parte è dovuta all'una e all'altra migliora le decisioni successive."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Un gruppo che cerca la verità",
+    "testo": "Circondati di persone che ti dicono la verità sulle tue decisioni e che premiano l'onestà più del sentirsi dare ragione. Da soli vediamo i nostri errori molto male."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Viaggia nel tempo",
+    "testo": "Prima di decidere, chiediti come ti sentirai tra 10 minuti, 10 mesi e 10 anni. La prospettiva lunga ridimensiona le emozioni del momento."
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "lingua": "it",
+  "libro": "Factfulness",
+  "autore": "Hans Rosling, Ola Rosling, Anna Rosling Rönnlund",
+  "sommario": "I 10 istinti che distorcono la nostra lettura del mondo e come guardare ai dati con oggettività.",
+  "categoria": "Pensiero Critico e Strategia",
+  "cat": "09-pensiero-critico",
+  "colori": {
+   "bg": "#1A4B5C",
+   "accent": "#D9A441",
+   "text": "#F5F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "pensiero critico",
+    "titolo": "Il mondo va meglio di quanto pensiamo",
+    "testo": "Nei test di Rosling la maggior parte delle persone, anche istruite, sbaglia le domande sullo stato del mondo in modo più pessimista della realtà. Per esempio, la quota di persone in povertà estrema si è ridotta molto negli ultimi decenni."
+   },
+   {
+    "tema": "pensiero critico",
+    "titolo": "L'istinto del divario",
+    "testo": "Tendiamo a dividere il mondo in due gruppi, ricchi e poveri, noi e loro. In realtà la maggior parte delle persone sta nel mezzo. Guarda la distribuzione, non solo gli estremi."
+   },
+   {
+    "tema": "pensiero critico",
+    "titolo": "L'istinto negativo",
+    "testo": "Le cattive notizie fanno più rumore dei lenti miglioramenti. Una cosa può essere ancora grave e migliorare allo stesso tempo: le due cose non si escludono."
+   },
+   {
+    "tema": "pensiero critico",
+    "titolo": "Le linee non sono sempre dritte",
+    "testo": "Molte tendenze non continuano all'infinito nella stessa direzione: rallentano, si fermano o curvano. Prima di proiettare una linea nel futuro, chiediti che forma ha davvero."
+   },
+   {
+    "tema": "pensiero critico",
+    "titolo": "Metti i numeri in proporzione",
+    "testo": "Un numero da solo inganna. Confrontalo con qualcos'altro, dividilo per la popolazione, guardalo nel tempo. \"Mille casi\" su quanti?"
+   },
+   {
+    "tema": "pensiero critico",
+    "titolo": "L'urgenza fa decidere male",
+    "testo": "\"Bisogna agire subito\" spinge a decisioni affrettate. Davanti alla pressione, chiedi i dati e prenditi un momento: quasi nulla è così urgente da non poter pensare."
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "lingua": "it",
+  "libro": "Il cigno nero",
+  "autore": "Nassim Nicholas Taleb",
+  "sommario": "Comprendere il peso enorme degli eventi rari e i limiti delle previsioni tradizionali.",
+  "categoria": "Pensiero Critico e Strategia",
+  "cat": "09-pensiero-critico",
+  "colori": {
+   "bg": "#1A4B5C",
+   "accent": "#D9A441",
+   "text": "#F5F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "rischio",
+    "titolo": "Cos'è un cigno nero",
+    "testo": "Un evento raro, con un impatto enorme, che dopo spieghiamo come se fosse prevedibile. Taleb sostiene che questi eventi pesano sulla storia più di tutti quelli normali messi insieme."
+   },
+   {
+    "tema": "rischio",
+    "titolo": "Il tacchino",
+    "testo": "Un tacchino viene nutrito ogni giorno per mille giorni e diventa sempre più sicuro che l'allevatore gli voglia bene. Il giorno prima del Ringraziamento la sua fiducia è massima. Il passato non garantisce il futuro."
+   },
+   {
+    "tema": "rischio",
+    "titolo": "Due mondi",
+    "testo": "In alcuni campi nessun caso singolo cambia la media, come l'altezza delle persone. In altri un solo caso può dominare tutto, come la ricchezza o le vendite dei libri. Nel secondo tipo le previsioni sono molto più fragili."
+   },
+   {
+    "tema": "pensiero critico",
+    "titolo": "La trappola delle storie",
+    "testo": "Ci piace spiegare i fatti con storie semplici di causa ed effetto. Ma le storie ci danno l'illusione di capire anche ciò che è avvenuto per caso."
+   },
+   {
+    "tema": "pensiero critico",
+    "titolo": "Le prove che non vediamo",
+    "testo": "Vediamo i vincitori e non i molti che hanno fatto le stesse cose e hanno perso. Guardare solo chi ce l'ha fatta porta conclusioni sbagliate."
+   },
+   {
+    "tema": "rischio",
+    "titolo": "Preparati invece di prevedere",
+    "testo": "Visto che i cigni neri non si prevedono, conviene essere robusti a quelli negativi e aperti a quelli positivi: limitare le perdite possibili e tenersi esposti a occasioni inaspettate."
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "lingua": "it",
+  "libro": "Good Strategy Bad Strategy",
+  "autore": "Richard Rumelt",
+  "sommario": "Distinguere una vera strategia (diagnosi, linea guida, azioni coerenti) da una semplice lista di desideri.",
+  "categoria": "Pensiero Critico e Strategia",
+  "cat": "09-pensiero-critico",
+  "colori": {
+   "bg": "#1A4B5C",
+   "accent": "#D9A441",
+   "text": "#F5F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "strategia",
+    "titolo": "Il nucleo di una strategia",
+    "testo": "Una buona strategia ha tre parti: una diagnosi di cosa sta succedendo, una linea guida per affrontarlo e azioni coerenti tra loro. Se ne manca una, non è una strategia."
+   },
+   {
+    "tema": "strategia",
+    "titolo": "Un obiettivo non è una strategia",
+    "testo": "\"Crescere del 20%\" è un desiderio, non un piano. La strategia spiega come, affrontando l'ostacolo principale."
+   },
+   {
+    "tema": "strategia",
+    "titolo": "Attenti alle parole vuote",
+    "testo": "Frasi altisonanti piene di parole come \"eccellenza\" e \"sinergia\" spesso nascondono l'assenza di scelte. Una strategia vera si capisce in parole semplici."
+   },
+   {
+    "tema": "strategia",
+    "titolo": "Scegliere vuol dire rinunciare",
+    "testo": "La cattiva strategia cerca di accontentare tutti e fare tutto. La buona concentra le risorse su poche cose e accetta di trascurarne altre."
+   },
+   {
+    "tema": "strategia",
+    "titolo": "Trova la leva",
+    "testo": "Una buona strategia individua il punto in cui uno sforzo concentrato produce l'effetto più grande. È lì che vanno messe le energie."
+   },
+   {
+    "tema": "strategia",
+    "titolo": "Parti dalla diagnosi",
+    "testo": "Molti piani falliscono perché saltano il primo passo: capire bene il problema. Una diagnosi chiara semplifica tutte le decisioni successive."
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "lingua": "it",
+  "libro": "Superforecasting",
+  "autore": "Philip E. Tetlock & Dan Gardner",
+  "sommario": "Come ragionano le persone più accurate nel fare previsioni e come adottarne il metodo.",
+  "categoria": "Pensiero Critico e Strategia",
+  "cat": "09-pensiero-critico",
+  "colori": {
+   "bg": "#1A4B5C",
+   "accent": "#D9A441",
+   "text": "#F5F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "decisioni",
+    "titolo": "Alcuni prevedono meglio",
+    "testo": "In un grande torneo di previsioni, alcune persone comuni hanno battuto in modo costante esperti e analisti. Non erano geni: avevano un metodo e un atteggiamento."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Volpi e ricci",
+    "testo": "Il riccio ha una grande idea e la applica a tutto; la volpe sa molte cose piccole e cambia approccio. Nelle previsioni le volpi fanno meglio."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Parti dalla media",
+    "testo": "Prima di guardare il caso specifico, chiediti quanto spesso succede in generale. \"Quante nuove attività superano i primi tre anni?\" è un punto di partenza migliore della tua impressione."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Scomponi il problema",
+    "testo": "Una domanda impossibile diventa gestibile se la dividi in pezzi più piccoli che puoi stimare. Gli errori dei singoli pezzi tendono a compensarsi."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Aggiorna spesso, a piccoli passi",
+    "testo": "I migliori previsori cambiano idea spesso, ma di poco, quando arrivano nuove informazioni. Non restano fermi e non saltano da un estremo all'altro."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Misura le tue previsioni",
+    "testo": "Annotare le previsioni con una percentuale e controllare dopo come sono andate è l'unico modo per capire se sei bravo. Senza misura, ci ricordiamo solo dei colpi giusti."
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "lingua": "it",
+  "libro": "L'arte di pensare chiaramente",
+  "autore": "Rolf Dobelli",
+  "sommario": "Catalogo agile e diretto di 99 bias cognitivi da riconoscere nella vita di tutti i giorni.",
+  "categoria": "Pensiero Critico e Strategia",
+  "cat": "09-pensiero-critico",
+  "colori": {
+   "bg": "#1A4B5C",
+   "accent": "#D9A441",
+   "text": "#F5F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "pensiero critico",
+    "titolo": "I sopravvissuti",
+    "testo": "Vediamo le storie di chi ce l'ha fatta e non quelle dei tanti che hanno fallito facendo le stesse cose. Questo ci fa sopravvalutare le probabilità di successo."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "I costi già spesi",
+    "testo": "Continuiamo un progetto sbagliato perché ci abbiamo già messo soldi e tempo. Ma ciò che hai speso non torna: conta solo se da qui in poi conviene continuare."
+   },
+   {
+    "tema": "pensiero critico",
+    "titolo": "Cerchiamo conferme",
+    "testo": "Tendiamo a notare le informazioni che confermano ciò che pensiamo già e a ignorare le altre. Cerca attivamente le prove contrarie alla tua idea."
+   },
+   {
+    "tema": "pensiero critico",
+    "titolo": "Il ritorno alla media",
+    "testo": "Dopo un periodo eccezionale, buono o cattivo, le cose tendono a tornare normali da sole. Attenzione ad attribuire quel ritorno a ciò che hai fatto nel frattempo."
+   },
+   {
+    "tema": "pensiero critico",
+    "titolo": "Ciò che viene in mente non è ciò che è frequente",
+    "testo": "Giudichiamo probabili le cose che ricordiamo facilmente, come un incidente aereo visto in TV. La facilità di ricordo non dice quanto spesso una cosa accade."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Evitare gli errori è già molto",
+    "testo": "Dobelli suggerisce che spesso si vive meglio evitando le trappole più comuni che cercando la mossa geniale. Togliere gli errori è più affidabile che aggiungere brillantezza."
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "lingua": "it",
+  "libro": "Pensare per sistemi",
+  "autore": "Donella H. Meadows",
+  "sommario": "Leggere circoli viziosi, incentivi e dinamiche complesse per agire sulle cause profonde (Thinking in Systems).",
+  "categoria": "Pensiero Critico e Strategia",
+  "cat": "09-pensiero-critico",
+  "colori": {
+   "bg": "#1A4B5C",
+   "accent": "#D9A441",
+   "text": "#F5F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "sistemi",
+    "titolo": "Stock e flussi",
+    "testo": "Un sistema si capisce guardando ciò che si accumula (stock) e ciò che entra ed esce (flussi). Un conto in banca è uno stock; stipendio e spese sono i flussi."
+   },
+   {
+    "tema": "sistemi",
+    "titolo": "Circoli che rinforzano",
+    "testo": "Alcuni circoli spingono sempre nella stessa direzione: più risparmi, più interessi, più risparmi. Possono portare a crescite enormi o a crolli, a seconda del verso."
+   },
+   {
+    "tema": "sistemi",
+    "titolo": "Circoli che bilanciano",
+    "testo": "Altri circoli riportano il sistema verso un equilibrio, come il termostato che accende e spegne il riscaldamento. Spiegano perché molte cose resistono al cambiamento."
+   },
+   {
+    "tema": "sistemi",
+    "titolo": "I ritardi ingannano",
+    "testo": "Quando l'effetto arriva molto dopo la causa, tendiamo a esagerare le correzioni. Come sotto una doccia che risponde lenta: giri troppo e passi dal freddo al bollente."
+   },
+   {
+    "tema": "sistemi",
+    "titolo": "I punti di leva",
+    "testo": "Alcuni punti di un sistema cambiano molto con poco sforzo. I più potenti non sono i numeri ma le regole, gli obiettivi e il modo di pensare di chi partecipa."
+   },
+   {
+    "tema": "sistemi",
+    "titolo": "Le trappole tipiche",
+    "testo": "Risorse comuni sfruttate finché finiscono, escalation in cui ognuno risponde alzando la posta, regole aggirate: sono schemi che si ripetono. Riconoscerli è il primo passo per uscirne."
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "lingua": "it",
+  "libro": "Decisive",
+  "autore": "Chip Heath & Dan Heath",
+  "sommario": "Un metodo concreto in 4 passi per prendere scelte migliori evitando le trappole emotive più comuni.",
+  "categoria": "Pensiero Critico e Strategia",
+  "cat": "09-pensiero-critico",
+  "colori": {
+   "bg": "#1A4B5C",
+   "accent": "#D9A441",
+   "text": "#F5F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "decisioni",
+    "titolo": "Quattro nemici delle decisioni",
+    "testo": "Decidiamo male per quattro motivi: vediamo poche opzioni, cerchiamo conferme, ci facciamo guidare dall'emozione del momento e siamo troppo sicuri del futuro. Il metodo dei fratelli Heath ha un rimedio per ognuno."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Allarga le opzioni",
+    "testo": "\"Lo faccio o no?\" è una scelta troppo stretta. Chiediti: cosa farei se questa opzione non esistesse? Spesso appaiono alternative migliori."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Metti alla prova le idee",
+    "testo": "Cerca chi la pensa diversamente e chiedi cosa dovrebbe succedere perché la tua idea sia sbagliata. Meglio ancora: fai un piccolo esperimento prima di impegnarti del tutto."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Prendi le distanze",
+    "testo": "Chiediti cosa consiglieresti a un amico nella tua situazione. Il consiglio che daresti a lui è spesso più lucido di quello che dai a te stesso."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Preparati a sbagliare",
+    "testo": "Immagina che la decisione sia andata male tra un anno: perché? Poi stabilisci in anticipo un segnale che ti farà fermare e riconsiderare."
+   },
+   {
+    "tema": "decisioni",
+    "titolo": "Piccoli passi di prova",
+    "testo": "Invece di buttarti, prova in piccolo: un mese di prova, un progetto pilota, una giornata nel nuovo ruolo. Ti dà informazioni vere a basso costo."
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "lingua": "it",
+  "libro": "Il mondo infestato dai demoni",
+  "autore": "Carl Sagan",
+  "sommario": "Il \"kit del perfetto scettico\" per allenare il pensiero scientifico e difendersi da manipolazioni e bufale.",
+  "categoria": "Pensiero Critico e Strategia",
+  "cat": "09-pensiero-critico",
+  "colori": {
+   "bg": "#1A4B5C",
+   "accent": "#D9A441",
+   "text": "#F5F3EC"
+  },
+  "copertina": "",
+  "schede": [
+   {
+    "tema": "pensiero critico",
+    "titolo": "La scienza è un metodo",
+    "testo": "Per Sagan la scienza non è un insieme di nozioni, ma un modo di pensare: fare ipotesi, controllarle con i fatti e cambiare idea quando i fatti lo chiedono."
+   },
+   {
+    "tema": "pensiero critico",
+    "titolo": "Il kit dello scettico",
+    "testo": "Davanti a un'affermazione, chiedi conferme indipendenti, ascolta chi la pensa diversamente e non fidarti solo dell'autorità di chi parla. Gli esperti si sbagliano anche loro."
+   },
+   {
+    "tema": "pensiero critico",
+    "titolo": "Considera più ipotesi",
+    "testo": "Prima di accettare una spiegazione, pensa a tutte le altre possibili e chiediti come potresti escluderle. Quella che resta è più affidabile."
+   },
+   {
+    "tema": "pensiero critico",
+    "titolo": "Quantifica",
+    "testo": "Quando è possibile, misura. I numeri permettono di distinguere tra spiegazioni diverse molto meglio delle impressioni."
+   },
+   {
+    "tema": "pensiero critico",
+    "titolo": "La spiegazione più semplice",
+    "testo": "Tra due spiegazioni che spiegano ugualmente i fatti, scegli la più semplice. Le affermazioni straordinarie richiedono prove straordinarie."
+   },
+   {
+    "tema": "pensiero critico",
+    "titolo": "Deve poter essere smentita",
+    "testo": "Un'idea che non può essere messa alla prova in nessun modo non vale molto. Chiediti: quale fatto mi farebbe cambiare idea? Se non esiste, c'è un problema."
+   }
+  ]
+ }
+]
