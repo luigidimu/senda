@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s128-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s128-7-sfondo)"/><g class="opera">
+      <!-- Capsule pill splitting at left -->
+      <g transform="translate(152, 168) rotate(-26)">
+        <rect x="-58" y="-26" width="60" height="52" rx="26" fill="#f9f2eb"/>
+        <rect x="2" y="-26" width="60" height="52" rx="26" fill="#0ec7de"/>
+        <line x1="2" y1="-26" x2="2" y2="26" stroke="#472f05" stroke-width="4"/>
+      </g>
+      <!-- Sweeping shockwave clearing middle colony -->
+      <path d="M 248 106 A 92 128 0 0 1 248 294" fill="none" stroke="#0ec7de" stroke-width="5" opacity="0.8"/>
+      <path d="M 284 86 A 112 148 0 0 1 284 314" fill="none" stroke="#0ec7de" stroke-width="3" stroke-dasharray="7 7" opacity="0.5"/>
+      <!-- Cleared dim empty patch representing killed good bacteria -->
+      <circle cx="348" cy="238" r="18" fill="none" stroke="#ab9571" stroke-width="2" stroke-dasharray="4 5" opacity="0.55"/>
+      <circle cx="406" cy="274" r="14" fill="none" stroke="#ab9571" stroke-width="2" stroke-dasharray="4 5" opacity="0.45"/>
+      <circle cx="384" cy="186" r="15" fill="none" stroke="#ab9571" stroke-width="2" stroke-dasharray="4 5" opacity="0.5"/>
+      <!-- Gradual recovery arc rising toward right -->
+      <path d="M 332 336 Q 504 338 666 232" fill="none" stroke="#f9f2eb" stroke-width="3.5" stroke-dasharray="7 6"/>
+      <polygon points="682,222 652,224 666,246" fill="#f9f2eb"/>
+      <!-- Regrowing thriving colony on right -->
+      <circle cx="618" cy="174" r="78" fill="#0ec7de" opacity="0.14"/><circle cx="618" cy="174" r="56.2" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.42"/>
+      <rect x="556" y="138" width="52" height="22" rx="11" fill="#0ec7de" transform="rotate(-14 582 149)"/>
+      <circle cx="628" cy="186" r="18" fill="#f9f2eb"/>
+      <rect x="582" y="204" width="44" height="20" rx="10" fill="#348a7b" stroke="#f9f2eb" stroke-width="2"/>
+      <circle cx="668" cy="142" r="12" fill="#0ec7de"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

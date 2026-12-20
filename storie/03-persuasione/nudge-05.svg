@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s23-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s23-5-sfondo)"/><g class="opera">
+      <rect x="0" y="384" width="800" height="66" fill="#32131b" opacity="0.5"/><line x1="0" y1="384" x2="800" y2="384" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Smooth luminous ceramic basin oval -->
+      <ellipse cx="400" cy="212" rx="224" ry="152" fill="#32131b" stroke="#F4EFE6" stroke-width="5"/>
+      <ellipse cx="400" cy="212" rx="184" ry="120" fill="#6E1F2D" stroke="#F4EFE6" stroke-width="2" opacity="0.5"/>
+      <!-- Concentric gentle aiming ripples -->
+      <circle cx="386" cy="236" r="96" fill="none" stroke="#C89B3C" stroke-width="2" stroke-dasharray="6 8" opacity="0.4"/>
+      <circle cx="386" cy="236" r="56" fill="none" stroke="#C89B3C" stroke-width="2.5" opacity="0.65"/>
+      <circle cx="386" cy="236" r="44" fill="#C89B3C" opacity="0.2"/><circle cx="386" cy="236" r="31.7" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.55"/>
+      <!-- Tiny crisp etched fly silhouette -->
+      <g transform="translate(386, 236)">
+        <ellipse cx="-11" cy="-6" rx="12" ry="6" transform="rotate(-30 -11 -6)" fill="#F4EFE6" opacity="0.88"/>
+        <ellipse cx="11" cy="-6" rx="12" ry="6" transform="rotate(30 11 -6)" fill="#F4EFE6" opacity="0.88"/>
+        <ellipse cx="0" cy="2" rx="6" ry="11" fill="#32131b"/>
+        <circle cx="0" cy="-10" r="4.5" fill="#32131b"/>
+      </g>
+      <!-- Gentle dotted guide arc curving toward the dot -->
+      <path d="M 118 88 Q 260 120 354 212" fill="none" stroke="#C89B3C" stroke-width="4" stroke-dasharray="8 8"/>
+      <polygon points="362,220 340,214 354,198" fill="#C89B3C"/>
+      <!-- Sparkles showing clean outcome -->
+      <polygon points="588,99 592.2,109.8 603,114 592.2,118.2 588,129 583.8,118.2 573,114 583.8,109.8" fill="#C89B3C"/>
+      <polygon points="626,138 628.8,145.2 636,148 628.8,150.8 626,158 623.2,150.8 616,148 623.2,145.2" fill="#F4EFE6"/>
+      <polygon points="188,292 191.36,300.64 200,304 191.36,307.36 188,316 184.64,307.36 176,304 184.64,300.64" fill="#F4EFE6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

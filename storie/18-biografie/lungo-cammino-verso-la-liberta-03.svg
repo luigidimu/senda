@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s177-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s177-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321d16" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: Stark cell window with vertical bars casting crisp angled rays -->
+      <rect x="116" y="76" width="212" height="196" rx="10" fill="#6d3622" stroke="#fbf1ed" stroke-width="5"/>
+      <line x1="168" y1="76" x2="168" y2="272" stroke="#321d16" stroke-width="10"/>
+      <line x1="222" y1="76" x2="222" y2="272" stroke="#321d16" stroke-width="10"/>
+      <line x1="276" y1="76" x2="276" y2="272" stroke="#321d16" stroke-width="10"/>
+      <!-- Sunlight shaft sweeping down to the glowing book -->
+      <polygon points="116,272 328,272 642,376 346,376" fill="#31ccb0" opacity="0.16"/>
+
+      <!-- Right: Open illuminated book ("the university") radiating ideas -->
+      <g transform="translate(416, 224)">
+        <circle cx="132" cy="34" r="128" fill="#31ccb0" opacity="0.16"/><circle cx="132" cy="34" r="92.2" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.45"/>
+        <polygon points="0,48 132,6 132,126 0,148" fill="#fbf1ed"/>
+        <polygon points="264,48 132,6 132,126 264,148" fill="#8f6353"/>
+        <line x1="132" y1="6" x2="132" y2="126" stroke="#31ccb0" stroke-width="5"/>
+        <line x1="28" y1="72" x2="108" y2="48" stroke="#321d16" stroke-width="4" opacity="0.5"/>
+        <line x1="28" y1="102" x2="108" y2="78" stroke="#321d16" stroke-width="4" opacity="0.5"/>
+        <line x1="156" y1="48" x2="236" y2="72" stroke="#321d16" stroke-width="4" opacity="0.5"/>
+        <line x1="156" y1="78" x2="236" y2="102" stroke="#321d16" stroke-width="4" opacity="0.5"/>
+        <polygon points="132,-54 136.48,-42.480000000000004 148,-38 136.48,-33.519999999999996 132,-22 127.52,-33.519999999999996 116,-38 127.52,-42.480000000000004" fill="#31ccb0"/>
+        <polygon points="66,-21 68.52,-14.52 75,-12 68.52,-9.48 66,-3 63.48,-9.48 57,-12 63.48,-14.52" fill="#fbf1ed"/>
+        <polygon points="198,-21 200.52,-14.52 207,-12 200.52,-9.48 198,-3 195.48,-9.48 189,-12 195.48,-14.52" fill="#fbf1ed"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

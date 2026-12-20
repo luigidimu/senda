@@ -124,7 +124,7 @@ def main() -> None:
             for fut in as_completed(futs):
                 msg = fut.result()
                 done += 1
-                if done % 20 == 0 or done == len(tasks):
+                if done % 40 == 0 or done == len(tasks):
                     print(f"  [{done}/{len(tasks)}] {msg}")
 
     # Verify all generated WebPs across all registered batch books
@@ -174,17 +174,17 @@ def main() -> None:
     illustrated_books = [b for b in rebuilt if any(s.get("immagine") for s in b["schede"])]
     all_imgs = [s["immagine"] for b in rebuilt for s in b["schede"] if s.get("immagine")]
     missing = [rel for rel in all_imgs if not (SENDA_DIR / rel).exists()]
-    assert len(illustrated_books) == 37, f"Expected 37 illustrated books, got {len(illustrated_books)}"
-    assert len(all_imgs) == 323, f"Expected 323 illustrated schede, got {len(all_imgs)}"
+    assert len(illustrated_books) == 180, f"Expected 180 illustrated books, got {len(illustrated_books)}"
+    assert len(all_imgs) == 1493, f"Expected 1493 illustrated schede, got {len(all_imgs)}"
     assert not missing, f"Missing files: {missing[:5]}"
     print(f"Verified libri-it.json: {len(illustrated_books)} books, {len(all_imgs)} illustrated schede, 0 missing files.")
 
-    # Bump Service Worker cache version to senda-v19
+    # Bump Service Worker cache version to senda-v22
     sw_text = SW_JS.read_text(encoding="utf-8")
-    new_sw = re.sub(r"const CACHE = 'senda-v\d+';", "const CACHE = 'senda-v19';", sw_text)
+    new_sw = re.sub(r"const CACHE = 'senda-v\d+';", "const CACHE = 'senda-v22';", sw_text)
     if new_sw != sw_text:
         SW_JS.write_text(new_sw, encoding="utf-8")
-        print("Bumped sw.js cache to senda-v19.")
+        print("Bumped sw.js cache to senda-v22.")
 
 
 if __name__ == "__main__":

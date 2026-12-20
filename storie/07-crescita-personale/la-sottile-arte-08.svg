@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s66-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s66-8-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#1e2a23" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F6F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: crammed suffocating schedule grid -->
+      <rect x="78" y="96" width="268" height="258" rx="12" fill="#1e2a23" stroke="#96a193" stroke-width="3"/>
+      <rect x="78" y="96" width="268" height="28" rx="8" fill="#96a193" opacity="0.48"/>
+      <rect x="96" y="134" width="48" height="44" rx="5" fill="#96a193" opacity="0.42"/><rect x="154" y="134" width="48" height="44" rx="5" fill="#96a193" opacity="0.56"/><rect x="212" y="134" width="48" height="44" rx="5" fill="#96a193" opacity="0.7"/><rect x="270" y="134" width="48" height="44" rx="5" fill="#96a193" opacity="0.42"/><rect x="96" y="188" width="48" height="44" rx="5" fill="#96a193" opacity="0.56"/><rect x="154" y="188" width="48" height="44" rx="5" fill="#96a193" opacity="0.7"/><rect x="212" y="188" width="48" height="44" rx="5" fill="#96a193" opacity="0.42"/><rect x="270" y="188" width="48" height="44" rx="5" fill="#96a193" opacity="0.56"/><rect x="96" y="242" width="48" height="44" rx="5" fill="#96a193" opacity="0.7"/><rect x="154" y="242" width="48" height="44" rx="5" fill="#96a193" opacity="0.42"/><rect x="212" y="242" width="48" height="44" rx="5" fill="#96a193" opacity="0.56"/><rect x="270" y="242" width="48" height="44" rx="5" fill="#96a193" opacity="0.7"/><rect x="96" y="296" width="48" height="44" rx="5" fill="#96a193" opacity="0.42"/><rect x="154" y="296" width="48" height="44" rx="5" fill="#96a193" opacity="0.56"/><rect x="212" y="296" width="48" height="44" rx="5" fill="#96a193" opacity="0.7"/><rect x="270" y="296" width="48" height="44" rx="5" fill="#96a193" opacity="0.42"/>
+      <!-- RIGHT: open airy calendar with two glowing blocks + deflecting gate bar -->
+      <circle cx="592" cy="224" r="134" fill="#D4A03D" opacity="0.12"/><circle cx="592" cy="224" r="96.5" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.34"/>
+      <rect x="458" y="96" width="268" height="258" rx="12" fill="#1e2a23" stroke="#F6F3EC" stroke-width="3"/>
+      <rect x="458" y="96" width="268" height="28" rx="8" fill="#D4A03D" opacity="0.88"/>
+      <!-- Subtle empty grid slots -->
+      <line x1="478" y1="180" x2="706" y2="180" stroke="#96a193" stroke-width="1.2" opacity="0.24"/><line x1="478" y1="232" x2="706" y2="232" stroke="#96a193" stroke-width="1.2" opacity="0.24"/><line x1="478" y1="284" x2="706" y2="284" stroke="#96a193" stroke-width="1.2" opacity="0.24"/><line x1="478" y1="336" x2="706" y2="336" stroke="#96a193" stroke-width="1.2" opacity="0.24"/>
+      <!-- Two intentional chosen focus blocks -->
+      <rect x="484" y="144" width="102" height="58" rx="10" fill="#D4A03D"/>
+      <circle cx="562" cy="173" r="14" fill="#F6F3EC"/><polyline points="555.3,173.6 560.3,178.9 569.3,168.0" fill="none" stroke="#D4A03D" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="598" y="256" width="102" height="58" rx="10" fill="#F6F3EC"/>
+      <polygon points="649,269 653.48,280.52 665,285 653.48,289.48 649,301 644.52,289.48 633,285 644.52,280.52" fill="#D4A03D"/>
+      <!-- Calm boundary barrier deflecting stray block -->
+      <line x1="432" y1="186" x2="432" y2="288" stroke="#D4A03D" stroke-width="7" stroke-linecap="round"/>
+      <rect x="380" y="218" width="38" height="32" rx="6" fill="#96a193" opacity="0.52" transform="rotate(-14 399 234)"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s17-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s17-6-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#512820" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: Tall elevated VIP pedestal -->
+      <rect x="64" y="218" width="128" height="160" rx="8" fill="#512820" stroke="#F7F3EC" stroke-width="2.5"/>
+      <g opacity="1.0"><circle cx="128" cy="112" r="15.8" fill="#F7F3EC"/><path d="M 106.4 186.9 L 106.4 155.2 A 21.6 21.6 0 0 1 149.6 155.2 L 149.6 186.9 Z" fill="#F7F3EC"/><rect x="112.2" y="184.9" width="13.0" height="49.0" rx="3.6" fill="#F7F3EC"/><rect x="130.9" y="184.9" width="13.0" height="49.0" rx="3.6" fill="#F7F3EC"/></g>
+      <polygon points="104,76 112,52 128,68 144,52 152,76" fill="#E8846B"/>
+      <!-- Center: Two-faced taker figure -->
+      <g opacity="1.0"><circle cx="400" cy="186" r="18.7" fill="#c77765"/><path d="M 374.5 274.4 L 374.5 237.0 A 25.5 25.5 0 0 1 425.5 237.0 L 425.5 274.4 Z" fill="#c77765"/><rect x="381.3" y="272.4" width="15.3" height="57.8" rx="4.2" fill="#c77765"/><rect x="403.4" y="272.4" width="15.3" height="57.8" rx="4.2" fill="#c77765"/></g>
+      <!-- Warm flattering rays pointing UP-LEFT to VIP -->
+      <path d="M 358 178 Q 272 106 196 122" fill="none" stroke="#E8846B" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="282" cy="118" r="18" fill="#E8846B"/>
+      <path d="M 272 120 Q 282 130 292 120" fill="none" stroke="#F7F3EC" stroke-width="3" stroke-linecap="round"/>
+      <!-- Harsh jagged dismissal bolts pointing RIGHT to server/intern -->
+      <polyline points="444,218 486,204 476,232 528,218 518,242 562,232" fill="none" stroke="#E8846B" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <!-- Right: Lower humble server carrying tray -->
+      <g opacity="1.0"><circle cx="656" cy="206" r="15.8" fill="#d69e8f"/><path d="M 634.4 280.9 L 634.4 249.2 A 21.6 21.6 0 0 1 677.6 249.2 L 677.6 280.9 Z" fill="#d69e8f"/><rect x="640.2" y="278.9" width="13.0" height="49.0" rx="3.6" fill="#d69e8f"/><rect x="658.9" y="278.9" width="13.0" height="49.0" rx="3.6" fill="#d69e8f"/></g>
+      <rect x="596" y="254" width="66" height="8" rx="4" fill="#F7F3EC"/>
+      <path d="M 610 254 Q 629 228 648 254 Z" fill="#F7F3EC" opacity="0.85"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

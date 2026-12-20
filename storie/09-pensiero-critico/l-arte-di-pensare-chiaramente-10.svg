@@ -1,0 +1,32 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s87-10-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s87-10-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0f262f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Clothes rack rail -->
+      <line x1="94" y1="86" x2="706" y2="86" stroke="#F5F3EC" stroke-width="7" stroke-linecap="round"/>
+      <!-- Minimalist hanging jacket -->
+      <g transform="translate(264, 86)">
+        <path d="M 0 0 L 0 28 L -48 64 L 48 64 L 0 28" fill="none" stroke="#F5F3EC" stroke-width="4"/>
+        <path d="M -52 64 L 52 64 L 96 154 L 64 166 L 44 120 L 44 254 L -44 254 L -44 120 L -64 166 L -96 154 Z" fill="#0f262f" stroke="#F5F3EC" stroke-width="3.5" stroke-linejoin="round"/>
+        <line x1="0" y1="64" x2="0" y2="254" stroke="#839ca1" stroke-width="2.5"/>
+      </g>
+      <!-- String pulling right to giant crossed-out anchor tag -->
+      <path d="M 308 164 Q 388 152 442 156" fill="none" stroke="#F5F3EC" stroke-width="3.5"/>
+      <!-- Big crossed-out price tag (high anchor) -->
+      <g transform="translate(514, 152)">
+        <polygon points="-72,0 -44,-34 78,-34 78,34 -44,34" fill="#0f262f" stroke="#839ca1" stroke-width="3.5"/>
+        <circle cx="-46" cy="0" r="6" fill="#143845"/>
+        <line x1="-18" y1="0" x2="56" y2="0" stroke="#839ca1" stroke-width="8" stroke-linecap="round"/>
+        <line x1="-26" y1="-22" x2="64" y2="22" stroke="#D9A441" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- Heavy iron anchor hanging down from high tag -->
+      <g transform="translate(514, 246)">
+        <line x1="0" y1="-60" x2="0" y2="88" stroke="#D9A441" stroke-width="8" stroke-linecap="round"/>
+        <line x1="-38" y1="-16" x2="38" y2="-16" stroke="#D9A441" stroke-width="8" stroke-linecap="round"/>
+        <path d="M -62 46 Q 0 112 62 46" fill="none" stroke="#D9A441" stroke-width="9" stroke-linecap="round"/>
+      </g>
+      <!-- Smaller glowing "discount" tag hanging beside it -->
+      <g transform="translate(656, 212) rotate(12)">
+        <circle cx="0" cy="0" r="52" fill="#D9A441" opacity="0.16"/><circle cx="0" cy="0" r="37.4" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.44"/>
+        <polygon points="-40,0 -22,-24 44,-24 44,24 -22,24" fill="#F5F3EC"/>
+        <line x1="-8" y1="0" x2="26" y2="0" stroke="#D9A441" stroke-width="6" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s99-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s99-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321c1e" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fcf0f0" stroke-width="1.6" opacity="0.2"/>
+      <line x1="400" y1="40" x2="400" y2="410" stroke="#fcf0f0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Top performer held inside luminous protective shield -->
+      <g transform="translate(216, 214)">
+        <circle cx="0" cy="0" r="128" fill="#60ca90" opacity="0.16"/><circle cx="0" cy="0" r="92.2" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.45"/>
+        <path d="M 0 -106 L 86 -72 V 12 C 86 68 48 106 0 124 C -48 106 -86 68 -86 12 V -72 Z"
+              fill="#321c1e" stroke="#60ca90" stroke-width="5"/>
+        <g opacity="1.0"><circle cx="0" cy="-34" r="16.7" fill="#fcf0f0"/><path d="M -22.8 45.0 L -22.8 11.6 A 22.8 22.8 0 0 1 22.8 11.6 L 22.8 45.0 Z" fill="#fcf0f0"/><rect x="-16.7" y="43.0" width="13.7" height="51.7" rx="3.8" fill="#fcf0f0"/><rect x="3.0" y="43.0" width="13.7" height="51.7" rx="3.8" fill="#fcf0f0"/></g>
+        <polygon points="0,-92 4.48,-80.48 16,-76 4.48,-71.52 0,-60 -4.48,-71.52 -16,-76 -4.48,-80.48" fill="#60ca90"/>
+      </g>
+      <!-- RIGHT: Calm open doorway with soft light path -->
+      <g transform="translate(584, 224)">
+        <rect x="-78" y="-128" width="156" height="280" rx="8" fill="#321c1e" stroke="#b28e8e" stroke-width="4"/>
+        <!-- Light beaming through open door -->
+        <polygon points="-74,-124 74,-124 74,152 -74,152" fill="#906061" opacity="0.18"/>
+        <!-- Partially swung door leaf -->
+        <polygon points="-74,-124 -8,-100 -8,132 -74,152" fill="#6e3334" stroke="#fcf0f0" stroke-width="3"/>
+        <circle cx="-22" cy="18" r="5" fill="#60ca90"/>
+        <!-- Figure stepping calmly outward with generous golden envelope -->
+        <g opacity="1.0"><circle cx="28" cy="-24" r="15.0" fill="#b28e8e"/><path d="M 7.6 46.7 L 7.6 16.8 A 20.4 20.4 0 0 1 48.4 16.8 L 48.4 46.7 Z" fill="#b28e8e"/><rect x="13.0" y="44.7" width="12.2" height="46.2" rx="3.4" fill="#b28e8e"/><rect x="30.7" y="44.7" width="12.2" height="46.2" rx="3.4" fill="#b28e8e"/></g>
+        <rect x="44" y="28" width="38" height="24" rx="3" fill="#60ca90"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

@@ -1,0 +1,32 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s14-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s14-8-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#512820" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#512820" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F7F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Night window moon + swirling worry spiral over pillow -->
+      <g transform="translate(96, 84)">
+        <rect x="0" y="0" width="94" height="106" rx="10" fill="#512820" stroke="#d69e8f" stroke-width="3"/>
+        <path d="M 56 26 A 24 24 0 1 0 56 74 A 18 18 0 1 1 56 26 Z" fill="#c77765"/>
+        <!-- Swirling dark worry loop -->
+        <path d="M 156 146 C 122 104 226 66 228 128 C 230 182 132 178 148 128 C 160 88 206 108 194 142"
+              fill="none" stroke="#d69e8f" stroke-width="4.5" stroke-linecap="round"/>
+        <!-- Pillow bed -->
+        <rect x="8" y="218" width="232" height="66" rx="12" fill="#512820" stroke="#d69e8f" stroke-width="3"/>
+        <rect x="26" y="198" width="76" height="30" rx="14" fill="#d69e8f" opacity="0.55"/>
+      </g>
+      <!-- RIGHT: Warm bedside lamp lighting a neat action notebook -->
+      <g transform="translate(474, 88)">
+        <!-- Lamp glow cone -->
+        <polygon points="126,64 16,280 236,280" fill="#E8846B" opacity="0.14"/>
+        <circle cx="126" cy="56" r="52" fill="#E8846B" opacity="0.16"/><circle cx="126" cy="56" r="37.4" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.4"/>
+        <!-- Lamp shade & stand -->
+        <polygon points="88,68 164,68 146,18 106,18" fill="#E8846B"/>
+        <rect x="120" y="68" width="12" height="104" fill="#F7F3EC"/>
+        <ellipse cx="126" cy="172" rx="44" ry="8" fill="#F7F3EC"/>
+        <!-- Neat open notebook with checkmark -->
+        <rect x="44" y="190" width="164" height="86" rx="8" fill="#F7F3EC"/>
+        <line x1="126" y1="194" x2="126" y2="272" stroke="#d69e8f" stroke-width="2" opacity="0.4"/>
+        <line x1="60" y1="216" x2="112" y2="216" stroke="#512820" stroke-width="5" stroke-linecap="round"/>
+        <line x1="60" y1="238" x2="104" y2="238" stroke="#512820" stroke-width="5" stroke-linecap="round"/>
+        <line x1="60" y1="258" x2="96" y2="258" stroke="#512820" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="168" cy="233" r="22" fill="#E8846B"/><polyline points="157.4,233.9 165.4,242.2 179.4,225.1" fill="none" stroke="#F7F3EC" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

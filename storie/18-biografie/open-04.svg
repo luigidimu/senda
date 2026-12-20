@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s174-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s174-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321d16" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <!-- Steep plunging ranking trajectory dropping to valley -->
+      <polyline points="96,86 214,132 304,118 432,262 548,342 688,354"
+                fill="none" stroke="#b19083" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="96" cy="86" r="12" fill="#fbf1ed"/>
+      <circle cx="548" cy="342" r="13" fill="#31ccb0"/>
+      <!-- Subtle cracked horizontal court lines underneath -->
+      <line x1="126" y1="312" x2="362" y2="312" stroke="#b19083" stroke-width="2" stroke-dasharray="6 8" opacity="0.4"/>
+      <!-- Discarded flat tennis racket resting on ground -->
+      <g transform="translate(274, 344) rotate(78)" opacity="0.78">
+        <ellipse cx="0" cy="-24" rx="28" ry="38" fill="none" stroke="#8f6353" stroke-width="6"/>
+        <rect x="-6" y="14" width="12" height="54" rx="4" fill="#8f6353"/>
+      </g>
+      <!-- Folded sealed letter envelope with dim single spotlight -->
+      <g transform="translate(492, 266)">
+        <circle cx="0" cy="0" r="62" fill="#31ccb0" opacity="0.14"/><circle cx="0" cy="0" r="44.6" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.36"/>
+        <rect x="-58" y="-38" width="116" height="76" rx="8" fill="#fbf1ed"/>
+        <polyline points="-54,-34 0,8 54,-34" fill="none" stroke="#321d16" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="0" cy="8" r="10" fill="#31ccb0"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

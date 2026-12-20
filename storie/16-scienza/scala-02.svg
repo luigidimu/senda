@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s159-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s159-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#1e2811" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f1f5ec" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: Fast dense mouse pulse wave -->
+      <rect x="64" y="138" width="234" height="176" rx="14" fill="#1e2811" stroke="#687749" stroke-width="2.5"/>
+      <polyline points="74,226 88,260 102,226 116,192 130,226 144,260 158,226 172,192 186,226 200,260 214,226 228,192 242,226 256,260 270,226 284,192" fill="none" stroke="#f1f5ec" stroke-width="3.2" stroke-linejoin="round"/>
+      <!-- Right: Slow wide elephant pulse wave -->
+      <rect x="502" y="138" width="234" height="176" rx="14" fill="#1e2811" stroke="#87b0ff" stroke-width="2.5"/>
+      <path d="M 514 226 L 548 226 L 568 174 L 592 278 L 614 226 L 672 226 L 692 174 L 714 278 L 728 226" fill="none" stroke="#87b0ff" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <!-- Center shared glowing heart emblem -->
+      <circle cx="400" cy="226" r="78" fill="#87b0ff" opacity="0.2"/><circle cx="400" cy="226" r="56.2" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.52"/>
+      <circle cx="400" cy="226" r="52" fill="#2d3b13" stroke="#f1f5ec" stroke-width="3.5"/>
+      <path d="M 400 256 C 364 232 362 198 384 192 C 394 189 398 197 400 204 C 402 197 406 189 416 192 C 438 198 436 232 400 256 Z"
+            fill="#87b0ff"/>
+      <!-- Equalizing links -->
+      <line x1="298" y1="226" x2="346" y2="226" stroke="#f1f5ec" stroke-width="2.5" stroke-dasharray="5 5"/>
+      <line x1="454" y1="226" x2="502" y2="226" stroke="#87b0ff" stroke-width="2.5" stroke-dasharray="5 5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

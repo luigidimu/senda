@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s45-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s45-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#171827" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Row 1: No deadlines — flat until panicked spike at the end -->
+      <g transform="translate(106, 118)" opacity="0.62">
+        <line x1="0" y1="24" x2="588" y2="24" stroke="#8d8a99" stroke-width="3"/>
+        <polyline points="0,24 468,24 516,-48 564,24" fill="none" stroke="#8d8a99" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <!-- Row 2: Self-imposed uneven markers -->
+      <g transform="translate(106, 218)" opacity="0.82">
+        <line x1="0" y1="24" x2="588" y2="24" stroke="#F5F3EE" stroke-width="3"/>
+        <polyline points="0,24 196,24 222,-18 248,24 446,24 486,-28 526,24" fill="none" stroke="#F5F3EE" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <!-- Row 3: Evenly spaced golden deadline gates with trophy checkmark -->
+      <g transform="translate(106, 318)">
+        <line x1="0" y1="24" x2="588" y2="24" stroke="#E07A5F" stroke-width="4"/>
+        <rect x="164" y="-22" width="16" height="46" rx="4" fill="#E07A5F"/>
+        <rect x="360" y="-22" width="16" height="46" rx="4" fill="#E07A5F"/>
+        <rect x="556" y="-22" width="16" height="46" rx="4" fill="#E07A5F"/>
+        <circle cx="172" cy="-34" r="14" fill="#F5F3EE"/>
+        <circle cx="368" cy="-34" r="14" fill="#F5F3EE"/>
+        <circle cx="564" cy="-34" r="20" fill="#E07A5F"/><polyline points="554.4,-33.2 561.6,-25.6 574.4,-41.2" fill="none" stroke="#F5F3EE" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

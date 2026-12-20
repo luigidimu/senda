@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s20-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s20-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="168" r="128" fill="#E8846B" opacity="0.12"/><circle cx="400" cy="168" r="92.2" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.34"/>
+      <!-- Subtle curved staff lines -->
+      <path d="M 88 128 Q 280 86 480 120 T 712 96" fill="none" stroke="#d69e8f" stroke-width="1.6" opacity="0.35"/>
+      <path d="M 88 144 Q 280 102 480 136 T 712 112" fill="none" stroke="#d69e8f" stroke-width="1.6" opacity="0.28"/>
+      <path d="M 88 160 Q 280 118 480 152 T 712 128" fill="none" stroke="#d69e8f" stroke-width="1.6" opacity="0.22"/>
+      <g fill="#E8846B"><ellipse cx="290" cy="148" rx="11" ry="8" transform="rotate(-18 290 148)"/><rect x="299" y="100" width="4" height="48" rx="2"/><ellipse cx="352" cy="128" rx="11" ry="8" transform="rotate(-18 352 128)"/><rect x="361" y="80" width="4" height="48" rx="2"/><path d="M 299 102 L 365 82 L 365 94 L 299 114 Z"/></g><g fill="#F7F3EC" opacity="0.82"><ellipse cx="478" cy="116" rx="10" ry="7" transform="rotate(-18 478 116)"/><rect x="486" y="72" width="3.5" height="44" rx="2"/><path d="M 488 72 Q 512 80 506 102 Q 500 88 488 84 Z"/></g>
+      <!-- Piano cabinet frame -->
+      <rect x="116" y="198" width="568" height="28" rx="8" fill="#512820" stroke="#F7F3EC" stroke-width="2.5"/>
+      <rect x="122" y="216" width="556" height="142" rx="8" fill="#512820"/>
+      <rect x="132" y="220" width="48" height="128" rx="6" fill="#F7F3EC" stroke="#512820" stroke-width="2.5"/><rect x="186" y="220" width="48" height="128" rx="6" fill="#F7F3EC" stroke="#512820" stroke-width="2.5"/><rect x="240" y="220" width="48" height="128" rx="6" fill="#F7F3EC" stroke="#512820" stroke-width="2.5"/><rect x="294" y="220" width="48" height="128" rx="6" fill="#F7F3EC" stroke="#512820" stroke-width="2.5"/><rect x="348" y="220" width="48" height="128" rx="6" fill="#F7F3EC" stroke="#512820" stroke-width="2.5"/><rect x="402" y="220" width="48" height="128" rx="6" fill="#E8846B" stroke="#512820" stroke-width="2.5"/><rect x="456" y="220" width="48" height="128" rx="6" fill="#F7F3EC" stroke="#512820" stroke-width="2.5"/><rect x="510" y="220" width="48" height="128" rx="6" fill="#F7F3EC" stroke="#512820" stroke-width="2.5"/><rect x="564" y="220" width="48" height="128" rx="6" fill="#F7F3EC" stroke="#512820" stroke-width="2.5"/><rect x="618" y="220" width="48" height="128" rx="6" fill="#F7F3EC" stroke="#512820" stroke-width="2.5"/>
+      <rect x="162" y="220" width="32" height="78" rx="4" fill="#512820" stroke="#d69e8f" stroke-width="1.5"/><rect x="216" y="220" width="32" height="78" rx="4" fill="#512820" stroke="#d69e8f" stroke-width="1.5"/><rect x="324" y="220" width="32" height="78" rx="4" fill="#512820" stroke="#d69e8f" stroke-width="1.5"/><rect x="378" y="220" width="32" height="78" rx="4" fill="#512820" stroke="#d69e8f" stroke-width="1.5"/><rect x="432" y="220" width="32" height="78" rx="4" fill="#512820" stroke="#d69e8f" stroke-width="1.5"/><rect x="540" y="220" width="32" height="78" rx="4" fill="#512820" stroke="#d69e8f" stroke-width="1.5"/><rect x="594" y="220" width="32" height="78" rx="4" fill="#512820" stroke="#d69e8f" stroke-width="1.5"/>
+      <!-- Metronome on right side of top -->
+      <g transform="translate(612, 198)">
+        <polygon points="-28,0 28,0 14,-86 -14,-86" fill="#512820" stroke="#F7F3EC" stroke-width="2.5"/>
+        <line x1="0" y1="-10" x2="22" y2="-74" stroke="#E8846B" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="14" cy="-50" r="7" fill="#E8846B"/>
+        <circle cx="0" cy="-10" r="4" fill="#F7F3EC"/>
+      </g>
+      <polygon points="426,194 429.36,202.64 438,206 429.36,209.36 426,218 422.64,209.36 414,206 422.64,202.64" fill="#E8846B"/>
+      <polygon points="236,105 238.52,111.48 245,114 238.52,116.52 236,123 233.48,116.52 227,114 233.48,111.48" fill="#F7F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

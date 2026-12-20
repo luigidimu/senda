@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s85-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s85-1-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#0f262f" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Train arrival arrow at far left -->
+      <rect x="64" y="196" width="146" height="84" rx="18" fill="#0f262f" stroke="#839ca1" stroke-width="3"/>
+      <rect x="86" y="216" width="44" height="30" rx="4" fill="#837c4d" opacity="0.65"/>
+      <rect x="142" y="216" width="44" height="30" rx="4" fill="#837c4d" opacity="0.65"/>
+      <circle cx="98" cy="286" r="10" fill="#839ca1"/>
+      <circle cx="176" cy="286" r="10" fill="#839ca1"/>
+      <!-- Center express espresso bar counter (the coherent action) -->
+      <circle cx="400" cy="186" r="98" fill="#D9A441" opacity="0.14"/><circle cx="400" cy="186" r="70.6" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.42"/>
+      <rect x="292" y="246" width="216" height="128" rx="10" fill="#0f262f" stroke="#F5F3EC" stroke-width="3"/>
+      <!-- Sleek espresso machine -->
+      <rect x="342" y="144" width="116" height="102" rx="10" fill="#F5F3EC"/>
+      <rect x="364" y="168" width="72" height="22" rx="4" fill="#0f262f"/>
+      <rect x="386" y="196" width="28" height="24" rx="3" fill="#D9A441"/>
+      <!-- Three swift aligned espresso cups flowing right onto express lane -->
+      <line x1="224" y1="304" x2="736" y2="304" stroke="#D9A441" stroke-width="4" stroke-dasharray="10 8"/>
+      <g transform="translate(556, 250)">
+        <rect x="0" y="0" width="42" height="44" rx="6" fill="#D9A441"/>
+        <rect x="64" y="0" width="42" height="44" rx="6" fill="#F5F3EC"/>
+        <rect x="128" y="0" width="42" height="44" rx="6" fill="#D9A441"/>
+      </g>
+      <polygon points="750,304 720,286 720,322" fill="#D9A441"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

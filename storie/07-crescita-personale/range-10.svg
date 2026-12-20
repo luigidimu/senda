@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s70-10-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s70-10-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Lab tabletop surface -->
+      <rect x="96" y="316" width="608" height="18" rx="6" fill="#F6F3EC" opacity="0.88"/>
+      <!-- Dark layered graphite block on table -->
+      <polygon points="184,264 334,264 366,294 216,294" fill="#96a193" opacity="0.65"/>
+      <rect x="184" y="294" width="150" height="22" fill="#1e2a23" stroke="#96a193" stroke-width="2"/>
+      <polygon points="334,264 366,294 366,316 334,316" fill="#2e4032"/>
+      <!-- Glowing floating hexagonal graphene honeycomb layer lifted upward -->
+      <circle cx="420" cy="174" r="114" fill="#D4A03D" opacity="0.14"/><circle cx="420" cy="174" r="82.1" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.44"/>
+      <g transform="rotate(-12 420 174)">
+        <polygon points="368,134 380,141 380,155 368,162 356,155 356,141" fill="none" stroke="#D4A03D" stroke-width="2.6"/><polygon points="402,134 414,141 414,155 402,162 390,155 390,141" fill="none" stroke="#D4A03D" stroke-width="2.6"/><polygon points="436,134 448,141 448,155 436,162 424,155 424,141" fill="none" stroke="#D4A03D" stroke-width="2.6"/><polygon points="470,134 482,141 482,155 470,162 458,155 458,141" fill="none" stroke="#D4A03D" stroke-width="2.6"/><polygon points="385,162 397,169 397,183 385,190 373,183 373,169" fill="none" stroke="#D4A03D" stroke-width="2.6"/><polygon points="419,162 431,169 431,183 419,190 407,183 407,169" fill="none" stroke="#D4A03D" stroke-width="2.6"/><polygon points="453,162 465,169 465,183 453,190 441,183 441,169" fill="none" stroke="#D4A03D" stroke-width="2.6"/><polygon points="487,162 499,169 499,183 487,190 475,183 475,169" fill="none" stroke="#D4A03D" stroke-width="2.6"/><polygon points="368,190 380,197 380,211 368,218 356,211 356,197" fill="none" stroke="#D4A03D" stroke-width="2.6"/><polygon points="402,190 414,197 414,211 402,218 390,211 390,197" fill="none" stroke="#D4A03D" stroke-width="2.6"/><polygon points="436,190 448,197 448,211 436,218 424,211 424,197" fill="none" stroke="#D4A03D" stroke-width="2.6"/><polygon points="470,190 482,197 482,211 470,218 458,211 458,197" fill="none" stroke="#D4A03D" stroke-width="2.6"/>
+      </g>
+      <!-- Playful adhesive tape strip arching over and lifting the sheet -->
+      <path d="M 272 280 Q 344 102 528 118 L 544 152 Q 368 136 296 286 Z"
+            fill="#F6F3EC" opacity="0.28" stroke="#F6F3EC" stroke-width="2.5"/>
+      <!-- Tape dispenser roll on right -->
+      <g transform="translate(612, 260)">
+        <circle cx="0" cy="0" r="52" fill="#1e2a23" stroke="#F6F3EC" stroke-width="4"/>
+        <circle cx="0" cy="0" r="22" fill="#3E5641" stroke="#96a193" stroke-width="3"/>
+        <line x1="-22" y1="-44" x2="-82" y2="-112" stroke="#F6F3EC" stroke-width="3" stroke-dasharray="5 5" opacity="0.6"/>
+      </g>
+      <!-- Nobel spark accents -->
+      <polygon points="420,52 424.48,63.519999999999996 436,68 424.48,72.48 420,84 415.52,72.48 404,68 415.52,63.519999999999996" fill="#D4A03D"/>
+      <polygon points="526,67 529.08,74.92 537,78 529.08,81.08 526,89 522.92,81.08 515,78 522.92,74.92" fill="#F6F3EC"/>
+      <polygon points="302,106 304.8,113.2 312,116 304.8,118.8 302,126 299.2,118.8 292,116 299.2,113.2" fill="#907f3f"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

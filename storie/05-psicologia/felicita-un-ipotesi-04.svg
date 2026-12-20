@@ -1,0 +1,28 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s47-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s47-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#171827" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#171827" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F5F3EE" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Comfortable sofa quickly fading into routine -->
+      <g transform="translate(96, 206)" opacity="0.56">
+        <rect x="0" y="34" width="208" height="68" rx="18" fill="#8d8a99"/>
+        <rect x="-12" y="64" width="38" height="68" rx="12" fill="#171827" stroke="#8d8a99" stroke-width="2.5"/>
+        <rect x="182" y="64" width="38" height="68" rx="12" fill="#171827" stroke="#8d8a99" stroke-width="2.5"/>
+        <rect x="14" y="102" width="180" height="32" rx="6" fill="#171827"/>
+        <circle cx="104" cy="-42" r="24" fill="none" stroke="#8d8a99" stroke-width="2.5" stroke-dasharray="5 5"/>
+      </g>
+      <!-- RIGHT: Relentless jagged traffic/noise wave cut cleanly by scissors -->
+      <g>
+        <!-- Brick / wall silhouette -->
+        <rect x="448" y="108" width="28" height="268" rx="4" fill="#171827" stroke="#8d8a99" stroke-width="2.5"/>
+        <!-- Sharp persistent noise waves -->
+        <polyline points="484,184 514,148 544,218 574,148 604,218 634,148"
+                  fill="none" stroke="#E07A5F" stroke-width="6" stroke-linejoin="round"/>
+        <polyline points="484,264 514,228 544,298 574,228 604,298 634,228"
+                  fill="none" stroke="#E07A5F" stroke-width="5" stroke-linejoin="round" opacity="0.72"/>
+        <!-- Scissors / clean cut badge breaking the noise -->
+        <circle cx="688" cy="224" r="52" fill="#E07A5F" opacity="0.16"/><circle cx="688" cy="224" r="37.4" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.45"/>
+        <circle cx="672" cy="202" r="14" fill="none" stroke="#F5F3EE" stroke-width="4"/>
+        <circle cx="672" cy="246" r="14" fill="none" stroke="#F5F3EE" stroke-width="4"/>
+        <line x1="684" y1="210" x2="730" y2="246" stroke="#F5F3EE" stroke-width="5" stroke-linecap="round"/>
+        <line x1="684" y1="238" x2="730" y2="202" stroke="#F5F3EE" stroke-width="5" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

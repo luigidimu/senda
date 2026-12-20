@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s90-13-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s90-13-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0f262f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Radiating light dome from central beacon -->
+      <polygon points="400,114 96,376 704,376" fill="#D9A441" opacity="0.1"/>
+      <circle cx="400" cy="114" r="102" fill="#D9A441" opacity="0.12"/>
+      <circle cx="400" cy="114" r="58" fill="#D9A441" opacity="0.22"/><circle cx="400" cy="114" r="41.8" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.55"/>
+      <!-- Central lighthouse / beacon tower -->
+      <polygon points="376,256 424,256 414,132 386,132" fill="#F5F3EC"/>
+      <rect x="380" y="102" width="40" height="30" rx="4" fill="#D9A441"/>
+      <polygon points="372,102 428,102 400,72" fill="#F5F3EC"/>
+      <!-- Connected citizens holding calm verification glow -->
+      <line x1="196" y1="292" x2="318" y2="256" stroke="#D9A441" stroke-width="2.8" opacity="0.58"/><line x1="318" y1="256" x2="400" y2="326" stroke="#D9A441" stroke-width="2.8" opacity="0.58"/><line x1="400" y1="326" x2="482" y2="256" stroke="#D9A441" stroke-width="2.8" opacity="0.58"/><line x1="482" y1="256" x2="604" y2="292" stroke="#D9A441" stroke-width="2.8" opacity="0.58"/><line x1="318" y1="256" x2="482" y2="256" stroke="#D9A441" stroke-width="2.8" opacity="0.58"/>
+      <g><circle cx="196" cy="292" r="22" fill="#143845" stroke="#F5F3EC" stroke-width="3"/><circle cx="196" cy="287" r="6.5" fill="#D9A441"/><path d="M 185 304 Q 196 294 207 304" fill="#F5F3EC"/></g><g><circle cx="318" cy="256" r="22" fill="#143845" stroke="#F5F3EC" stroke-width="3"/><circle cx="318" cy="251" r="6.5" fill="#D9A441"/><path d="M 307 268 Q 318 258 329 268" fill="#F5F3EC"/></g><g><circle cx="482" cy="256" r="22" fill="#143845" stroke="#F5F3EC" stroke-width="3"/><circle cx="482" cy="251" r="6.5" fill="#D9A441"/><path d="M 471 268 Q 482 258 493 268" fill="#F5F3EC"/></g><g><circle cx="604" cy="292" r="22" fill="#143845" stroke="#F5F3EC" stroke-width="3"/><circle cx="604" cy="287" r="6.5" fill="#D9A441"/><path d="M 593 304 Q 604 294 615 304" fill="#F5F3EC"/></g><g><circle cx="400" cy="326" r="22" fill="#143845" stroke="#F5F3EC" stroke-width="3"/><circle cx="400" cy="321" r="6.5" fill="#D9A441"/><path d="M 389 338 Q 400 328 411 338" fill="#F5F3EC"/></g>
+      <!-- Dim chaotic slogan waves deflected on far left & right -->
+      <g opacity="0.38">
+        <path d="M 78 148 Q 112 184 78 220" fill="none" stroke="#839ca1" stroke-width="4" stroke-linecap="round"/>
+        <path d="M 98 128 Q 144 184 98 240" fill="none" stroke="#839ca1" stroke-width="3" stroke-linecap="round"/>
+        <path d="M 722 148 Q 688 184 722 220" fill="none" stroke="#839ca1" stroke-width="4" stroke-linecap="round"/>
+        <path d="M 702 128 Q 656 184 702 240" fill="none" stroke="#839ca1" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

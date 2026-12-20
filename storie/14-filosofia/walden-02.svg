@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s138-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s138-2-sfondo)"/><g class="opera">
+      <circle cx="110" cy="108" r="8" fill="#71a0a7" opacity="0.38"/><circle cx="168" cy="72" r="8" fill="#71a0a7" opacity="0.38"/><circle cx="124" cy="214" r="8" fill="#71a0a7" opacity="0.38"/><circle cx="178" cy="340" r="8" fill="#71a0a7" opacity="0.38"/><circle cx="96" cy="312" r="8" fill="#71a0a7" opacity="0.38"/><circle cx="648" cy="86" r="8" fill="#71a0a7" opacity="0.38"/><circle cx="710" cy="148" r="8" fill="#71a0a7" opacity="0.38"/><circle cx="694" cy="274" r="8" fill="#71a0a7" opacity="0.38"/><circle cx="642" cy="356" r="8" fill="#71a0a7" opacity="0.38"/><circle cx="724" cy="346" r="8" fill="#71a0a7" opacity="0.38"/>
+      <!-- Focused circular clarity lens -->
+      <circle cx="400" cy="224" r="152" fill="#ed8ec0" opacity="0.14"/><circle cx="400" cy="224" r="109.4" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.42"/>
+      <circle cx="400" cy="224" r="132" fill="#04282f" stroke="#ebf6f8" stroke-width="6"/>
+      <!-- Essential crisp horizon & rising sun inside -->
+      <path d="M 278 242 L 522 242" stroke="#ebf6f8" stroke-width="4"/>
+      <path d="M 338 242 A 62 62 0 0 1 462 242 Z" fill="#ed8ec0"/>
+      <line x1="316" y1="276" x2="484" y2="276" stroke="#ebf6f8" stroke-width="3" opacity="0.65"/>
+      <line x1="348" y1="302" x2="452" y2="302" stroke="#ebf6f8" stroke-width="2.5" opacity="0.4"/>
+      <!-- Crosshair ticks -->
+      <line x1="400" y1="74" x2="400" y2="108" stroke="#ed8ec0" stroke-width="4"/>
+      <line x1="400" y1="340" x2="400" y2="374" stroke="#ed8ec0" stroke-width="4"/>
+      <line x1="250" y1="224" x2="284" y2="224" stroke="#ed8ec0" stroke-width="4"/>
+      <line x1="516" y1="224" x2="550" y2="224" stroke="#ed8ec0" stroke-width="4"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

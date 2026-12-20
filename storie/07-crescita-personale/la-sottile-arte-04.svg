@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s66-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s66-4-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Fading footsteps in shadow left (someone else's fault) -->
+      <g opacity="0.34">
+        <ellipse cx="92" cy="390" rx="14" ry="7" fill="#96a193"/>
+        <ellipse cx="144" cy="398" rx="14" ry="7" fill="#96a193"/>
+        <ellipse cx="198" cy="388" rx="14" ry="7" fill="#96a193"/>
+        <ellipse cx="252" cy="398" rx="14" ry="7" fill="#96a193"/>
+      </g>
+      <!-- Door frame & warm open doorway -->
+      <rect x="278" y="68" width="244" height="300" rx="10" fill="#1e2a23" stroke="#F6F3EC" stroke-width="4"/>
+      <polygon points="300,90 500,90 500,368 300,368" fill="#D4A03D" opacity="0.16"/>
+      <polygon points="300,90 388,128 388,368 300,368" fill="#3E5641" stroke="#F6F3EC" stroke-width="2.5"/>
+      <circle cx="370" cy="236" r="7" fill="#D4A03D"/>
+      <!-- Threshold light pool -->
+      <polygon points="388,368 500,368 634,424 274,424" fill="#D4A03D" opacity="0.18"/>
+      <!-- Basket / wrapped bundle on threshold -->
+      <circle cx="448" cy="326" r="62" fill="#D4A03D" opacity="0.18"/><circle cx="448" cy="326" r="44.6" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.48"/>
+      <path d="M 404 330 L 492 330 L 480 368 L 416 368 Z" fill="#D4A03D"/>
+      <rect x="418" y="302" width="60" height="32" rx="14" fill="#F6F3EC"/>
+      <circle cx="448" cy="312" r="14" fill="#F6F3EC" stroke="#907f3f" stroke-width="3"/>
+      <!-- Calm figure stepping forward from right to take responsibility -->
+      <g opacity="1.0"><circle cx="596" cy="152" r="21.1" fill="#F6F3EC"/><path d="M 567.2 251.8 L 567.2 209.6 A 28.8 28.8 0 0 1 624.8 209.6 L 624.8 251.8 Z" fill="#F6F3EC"/><rect x="574.9" y="249.8" width="17.3" height="65.3" rx="4.8" fill="#F6F3EC"/><rect x="599.8" y="249.8" width="17.3" height="65.3" rx="4.8" fill="#F6F3EC"/></g>
+      <!-- Subtle connecting arc from figure to bundle -->
+      <path d="M 556 264 Q 508 268 476 300" fill="none" stroke="#D4A03D" stroke-width="3.5" stroke-dasharray="6 6" stroke-linecap="round"/>
+      <polygon points="448,236 451.92,246.08 462,250 451.92,253.92 448,264 444.08,253.92 434,250 444.08,246.08" fill="#D4A03D"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

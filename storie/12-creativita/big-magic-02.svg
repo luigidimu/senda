@@ -1,0 +1,29 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s118-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s118-2-sfondo)"/><g class="opera">
+      <!-- Rolling night road hills -->
+      <path d="M 0 318 Q 220 264 460 312 T 800 296 L 800 450 L 0 450 Z" fill="#242037"/>
+      <path d="M 0 356 Q 260 318 520 356 T 800 342" fill="none" stroke="#f4f2fb" stroke-width="3" stroke-dasharray="18 16" opacity="0.45"/>
+      <!-- Minimalist car silhouette -->
+      <g transform="translate(178, 146)">
+        <!-- Headlight beam cone -->
+        <polygon points="432,126 620,66 620,194 432,154" fill="#e3a348" opacity="0.18"/>
+        <!-- Body -->
+        <path d="M 24 106 L 82 26 Q 94 12 118 12 L 296 12 Q 320 12 336 30 L 380 86 L 424 100 Q 438 106 438 124 L 438 162 L 10 162 L 10 126 Q 10 110 24 106 Z"
+              fill="#242037" stroke="#f4f2fb" stroke-width="4" stroke-linejoin="round"/>
+        <!-- Window frame -->
+        <path d="M 88 86 L 116 32 L 292 32 L 336 86 Z" fill="#4b3d70" stroke="#f4f2fb" stroke-width="2.5"/>
+        <!-- Divider pillar -->
+        <line x1="210" y1="32" x2="210" y2="86" stroke="#f4f2fb" stroke-width="4"/>
+        <!-- Backseat: small quiet muted Fear silhouette -->
+        <circle cx="152" cy="60" r="14" fill="#9c94b3" opacity="0.72"/>
+        <path d="M 134 86 A 18 18 0 0 1 170 86 Z" fill="#9c94b3" opacity="0.72"/>
+        <!-- Driver seat: bold glowing driver holding wheel -->
+        <circle cx="268" cy="58" r="16" fill="#e3a348"/>
+        <path d="M 248 86 A 20 20 0 0 1 288 86 Z" fill="#e3a348"/>
+        <line x1="306" y1="86" x2="322" y2="62" stroke="#f4f2fb" stroke-width="5" stroke-linecap="round"/>
+        <!-- Wheels -->
+        <circle cx="106" cy="164" r="36" fill="#372e53" stroke="#f4f2fb" stroke-width="5"/>
+        <circle cx="106" cy="164" r="14" fill="#e3a348"/>
+        <circle cx="342" cy="164" r="36" fill="#372e53" stroke="#f4f2fb" stroke-width="5"/>
+        <circle cx="342" cy="164" r="14" fill="#e3a348"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

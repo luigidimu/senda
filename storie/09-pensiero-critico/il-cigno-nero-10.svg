@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s84-10-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s84-10-sfondo)"/><g class="opera">
+      <circle cx="400" cy="226" r="172" fill="#0f262f" stroke="#F5F3EC" stroke-width="5"/>
+      <circle cx="400" cy="226" r="154" fill="#1A4B5C" stroke="#839ca1" stroke-width="1.8" opacity="0.5"/>
+      <!-- Clear protective halo created by unexpected discovery mold -->
+      <circle cx="392" cy="208" r="114" fill="#D9A441" opacity="0.18"/><circle cx="392" cy="208" r="82.1" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.55"/>
+      <path d="M 392 152 C 424 146 446 172 442 204 C 454 226 428 256 396 250 C 362 262 336 238 344 206 C 334 176 364 150 392 152 Z"
+            fill="#D9A441"/>
+      <circle cx="384" cy="196" r="18" fill="#F5F3EC" opacity="0.88"/>
+      <circle cx="412" cy="214" r="10" fill="#F5F3EC" opacity="0.65"/>
+      <circle cx="274" cy="186" r="10" fill="#839ca1" opacity="0.58"/><circle cx="262" cy="250" r="8" fill="#839ca1" opacity="0.58"/><circle cx="308" cy="296" r="11" fill="#839ca1" opacity="0.58"/><circle cx="364" cy="326" r="9" fill="#839ca1" opacity="0.58"/><circle cx="474" cy="308" r="10" fill="#839ca1" opacity="0.58"/><circle cx="528" cy="266" r="8" fill="#839ca1" opacity="0.58"/><circle cx="522" cy="188" r="12" fill="#839ca1" opacity="0.58"/><circle cx="464" cy="126" r="9" fill="#839ca1" opacity="0.58"/>
+      <!-- Floating serendipity sparkles -->
+      <polygon points="204,96 208.48,107.52 220,112 208.48,116.48 204,128 199.52,116.48 188,112 199.52,107.52" fill="#D9A441"/>
+      <polygon points="602,106 605.36,114.64 614,118 605.36,121.36 602,130 598.64,121.36 590,118 598.64,114.64" fill="#F5F3EC"/>
+      <polygon points="616,322 619.92,332.08 630,336 619.92,339.92 616,350 612.08,339.92 602,336 612.08,332.08" fill="#837c4d"/>
+      <polygon points="182,318 184.8,325.2 192,328 184.8,330.8 182,338 179.2,330.8 172,328 179.2,325.2" fill="#F5F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

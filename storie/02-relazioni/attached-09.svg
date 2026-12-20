@@ -1,0 +1,15 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s19-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s19-9-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Matching grounded pedestals -->
+      <rect x="136" y="330" width="164" height="46" rx="8" fill="#512820" stroke="#F7F3EC" stroke-width="2.5"/>
+      <rect x="500" y="330" width="164" height="46" rx="8" fill="#512820" stroke="#E8846B" stroke-width="2.5"/>
+      <g opacity="1.0"><circle cx="218" cy="144" r="19.8" fill="#F7F3EC"/><path d="M 191.0 237.6 L 191.0 198.0 A 27.0 27.0 0 0 1 245.0 198.0 L 245.0 237.6 Z" fill="#F7F3EC"/><rect x="198.2" y="235.6" width="16.2" height="61.2" rx="4.5" fill="#F7F3EC"/><rect x="221.6" y="235.6" width="16.2" height="61.2" rx="4.5" fill="#F7F3EC"/></g>
+      <g opacity="1.0"><circle cx="582" cy="144" r="19.8" fill="#E8846B"/><path d="M 555.0 237.6 L 555.0 198.0 A 27.0 27.0 0 0 1 609.0 198.0 L 609.0 237.6 Z" fill="#E8846B"/><rect x="562.2" y="235.6" width="16.2" height="61.2" rx="4.5" fill="#E8846B"/><rect x="585.6" y="235.6" width="16.2" height="61.2" rx="4.5" fill="#E8846B"/></g>
+      <!-- Consistent evenly spaced pulse dots connecting both -->
+      <circle cx="308" cy="228" r="8" fill="#E8846B"/><circle cx="340" cy="228" r="5" fill="#F7F3EC"/><circle cx="372" cy="228" r="8" fill="#E8846B"/><circle cx="404" cy="228" r="5" fill="#F7F3EC"/><circle cx="436" cy="228" r="8" fill="#E8846B"/><circle cx="468" cy="228" r="5" fill="#F7F3EC"/>
+      <!-- Luminous central star/compass emblem overhead -->
+      <circle cx="400" cy="118" r="72" fill="#E8846B" opacity="0.16"/><circle cx="400" cy="118" r="51.8" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="400" cy="118" r="38" fill="#512820" stroke="#E8846B" stroke-width="3.5"/>
+      <polygon points="400,90 407.84,110.16 428,118 407.84,125.84 400,146 392.16,125.84 372,118 392.16,110.16" fill="#F7F3EC"/>
+      <circle cx="400" cy="320" r="22" fill="#E8846B"/><polyline points="389.4,320.9 397.4,329.2 411.4,312.1" fill="none" stroke="#F7F3EC" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

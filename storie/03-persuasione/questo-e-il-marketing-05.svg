@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s27-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s27-5-sfondo)"/><g class="opera">
+      <!-- Left cliff (Today) -->
+      <polygon points="0,256 244,256 266,450 0,450" fill="#32131b" stroke="#F4EFE6" stroke-width="2.5"/>
+      <!-- Right cliff (Tomorrow) -->
+      <polygon points="536,192 800,192 800,450 510,450" fill="#32131b" stroke="#C89B3C" stroke-width="2.5"/>
+      <!-- Figure on left leaning forward -->
+      <g opacity="1.0"><circle cx="178" cy="128" r="15.8" fill="#F4EFE6"/><path d="M 156.4 202.9 L 156.4 171.2 A 21.6 21.6 0 0 1 199.6 171.2 L 199.6 202.9 Z" fill="#F4EFE6"/><rect x="162.2" y="200.9" width="13.0" height="49.0" rx="3.6" fill="#F4EFE6"/><rect x="180.9" y="200.9" width="13.0" height="49.0" rx="3.6" fill="#F4EFE6"/></g>
+      <!-- Glowing flag/destination summit on right -->
+      <circle cx="646" cy="114" r="72" fill="#C89B3C" opacity="0.16"/><circle cx="646" cy="114" r="51.8" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.48"/>
+      <line x1="646" y1="192" x2="646" y2="76" stroke="#F4EFE6" stroke-width="4.5" stroke-linecap="round"/>
+      <polygon points="646,76 714,98 646,120" fill="#C89B3C"/>
+      <!-- Taut luminous tension arc spanning the chasm -->
+      <path d="M 232 232 Q 400 72 562 178" fill="none" stroke="#C89B3C" stroke-width="6" stroke-dasharray="10 8" stroke-linecap="round"/>
+      <circle cx="232" cy="232" r="10" fill="#F4EFE6"/>
+      <circle cx="562" cy="178" r="12" fill="#C89B3C"/>
+      <polygon points="400,110 405.04,122.96 418,128 405.04,133.04 400,146 394.96,133.04 382,128 394.96,122.96" fill="#C89B3C"/>
+      <!-- Deep subtle chasm echoes -->
+      <line x1="330" y1="330" x2="466" y2="330" stroke="#ae8386" stroke-width="2" opacity="0.22"/>
+      <line x1="354" y1="364" x2="442" y2="364" stroke="#ae8386" stroke-width="2" opacity="0.16"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s82-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s82-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0f262f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle yard lines perspective -->
+      <line x1="120" y1="376" x2="22.0" y2="450" stroke="#F5F3EC" stroke-width="1.5" opacity="0.18"/><line x1="220" y1="376" x2="157.0" y2="450" stroke="#F5F3EC" stroke-width="1.5" opacity="0.18"/><line x1="320" y1="376" x2="292.0" y2="450" stroke="#F5F3EC" stroke-width="1.5" opacity="0.18"/><line x1="420" y1="376" x2="427.0" y2="450" stroke="#F5F3EC" stroke-width="1.5" opacity="0.18"/><line x1="520" y1="376" x2="562.0" y2="450" stroke="#F5F3EC" stroke-width="1.5" opacity="0.18"/><line x1="620" y1="376" x2="697.0" y2="450" stroke="#F5F3EC" stroke-width="1.5" opacity="0.18"/>
+      <!-- Goalpost arch right -->
+      <line x1="696" y1="376" x2="696" y2="232" stroke="#F5F3EC" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+      <line x1="646" y1="232" x2="746" y2="232" stroke="#F5F3EC" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+      <line x1="646" y1="232" x2="646" y2="96" stroke="#F5F3EC" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+      <line x1="746" y1="232" x2="746" y2="96" stroke="#F5F3EC" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+      <!-- Starting glowing GOOD DECISION node -->
+      <circle cx="172" cy="276" r="72" fill="#D9A441" opacity="0.22"/><circle cx="172" cy="276" r="51.8" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="172" cy="276" r="28" fill="#D9A441"/>
+      <circle cx="172" cy="276" r="28" fill="#D9A441"/><polyline points="158.6,277.1 168.6,287.8 186.6,265.9" fill="none" stroke="#F5F3EC" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Strong intended pass arc (high probability) -->
+      <path d="M 198 260 Q 396 86 626 168" fill="none" stroke="#F5F3EC" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/>
+      <!-- Deflected unexpected interception arc -->
+      <path d="M 426 168 Q 496 254 552 332" fill="none" stroke="#839ca1" stroke-width="4.5" stroke-linecap="round"/>
+      <circle cx="426" cy="168" r="14" fill="#F5F3EC"/>
+      <ellipse cx="556" cy="336" rx="22" ry="12" transform="rotate(-18 556 336)" fill="#0f262f" stroke="#839ca1" stroke-width="3"/>
+      <!-- Shield icon on decision emphasizing process > outcome -->
+      <circle cx="172" cy="276" r="52" fill="none" stroke="#F5F3EC" stroke-width="2" opacity="0.45"/>
+      <polygon points="298,115 301.64,124.36 311,128 301.64,131.64 298,141 294.36,131.64 285,128 294.36,124.36" fill="#D9A441"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

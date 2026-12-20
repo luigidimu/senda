@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s54-11-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s54-11-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#0d1820" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Noisy scattered candidate circles entering top -->
+      <circle cx="274" cy="72" r="11" fill="#828a8f" opacity="0.65"/><circle cx="318" cy="92" r="9" fill="#828a8f" opacity="0.65"/><circle cx="356" cy="62" r="13" fill="#828a8f" opacity="0.65"/><circle cx="402" cy="84" r="10" fill="#828a8f" opacity="0.65"/><circle cx="446" cy="68" r="12" fill="#828a8f" opacity="0.65"/><circle cx="488" cy="94" r="9" fill="#828a8f" opacity="0.65"/><circle cx="528" cy="70" r="11" fill="#828a8f" opacity="0.65"/>
+      <!-- Main architectural funnel -->
+      <polygon points="214,116 586,116 458,286 342,286" fill="#0d1820" stroke="#F6F3EB" stroke-width="4" stroke-linejoin="round"/>
+      <!-- 4 rigorous horizontal filter bars inside funnel -->
+      <line x1="252" y1="158" x2="548" y2="158" stroke="#C59B43" stroke-width="4"/>
+      <line x1="280" y1="196" x2="520" y2="196" stroke="#F6F3EB" stroke-width="3" opacity="0.65"/>
+      <line x1="308" y1="234" x2="492" y2="234" stroke="#C59B43" stroke-width="4"/>
+      <line x1="332" y1="270" x2="468" y2="270" stroke="#F6F3EB" stroke-width="3" opacity="0.65"/>
+      <!-- Discarded faint noise escaping sideways -->
+      <circle cx="176" cy="186" r="8" fill="#828a8f" opacity="0.35"/>
+      <circle cx="148" cy="224" r="6" fill="#828a8f" opacity="0.28"/>
+      <circle cx="628" cy="196" r="9" fill="#828a8f" opacity="0.35"/>
+      <circle cx="654" cy="238" r="7" fill="#828a8f" opacity="0.28"/>
+      <!-- Selected quality outputs dropping cleanly below -->
+      <circle cx="400" cy="336" r="68" fill="#C59B43" opacity="0.16"/><circle cx="400" cy="336" r="49.0" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.48"/>
+      <rect x="348" y="318" width="44" height="44" rx="10" fill="#C59B43"/>
+      <rect x="408" y="318" width="44" height="44" rx="10" fill="#F6F3EB"/>
+      <circle cx="370" cy="340" r="14" fill="#C59B43"/><polyline points="363.3,340.6 368.3,345.9 377.3,335.0" fill="none" stroke="#0d1820" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="430" cy="340" r="14" fill="#F6F3EB"/><polyline points="423.3,340.6 428.3,345.9 437.3,335.0" fill="none" stroke="#0d1820" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

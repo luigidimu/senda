@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s126-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s126-4-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#2e2109" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#2e2109" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#f9f2eb" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Calm tree / whole-food environment -->
+      <circle cx="146" cy="144" r="46" fill="#876a39" opacity="0.35"/>
+      <rect x="140" y="182" width="12" height="186" rx="4" fill="#876a39" opacity="0.45"/>
+      <circle cx="198" cy="116" r="24" fill="#f9f2eb" opacity="0.25"/>
+      <g opacity="1.0"><circle cx="238" cy="152" r="19.4" fill="#f9f2eb"/><path d="M 211.6 243.5 L 211.6 204.8 A 26.4 26.4 0 0 1 264.4 204.8 L 264.4 243.5 Z" fill="#f9f2eb"/><rect x="218.6" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#f9f2eb"/><rect x="241.5" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#f9f2eb"/></g>
+      <!-- RIGHT: Fast-food environment with striped neon sign -->
+      <rect x="616" y="96" width="102" height="62" rx="10" fill="#2e2109" stroke="#0ec7de" stroke-width="3.5"/>
+      <line x1="636" y1="118" x2="698" y2="118" stroke="#0ec7de" stroke-width="5" stroke-linecap="round"/>
+      <line x1="646" y1="138" x2="688" y2="138" stroke="#f9f2eb" stroke-width="4" stroke-linecap="round"/>
+      <rect x="662" y="158" width="10" height="210" fill="#ab9571" opacity="0.6"/>
+      <circle cx="562" cy="224" r="92" fill="#0ec7de" opacity="0.12"/><circle cx="562" cy="224" r="66.2" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.35"/>
+      <!-- Slightly wider silhouette scale to depict environmental weight divergence -->
+      <g transform="translate(562, 152) scale(1.18, 0.96) translate(-562, -152)">
+        <g opacity="1.0"><circle cx="562" cy="152" r="19.8" fill="#0ec7de"/><path d="M 535.0 245.6 L 535.0 206.0 A 27.0 27.0 0 0 1 589.0 206.0 L 589.0 245.6 Z" fill="#0ec7de"/><rect x="542.2" y="243.6" width="16.2" height="61.2" rx="4.5" fill="#0ec7de"/><rect x="565.6" y="243.6" width="16.2" height="61.2" rx="4.5" fill="#0ec7de"/></g>
+      </g>
+      <!-- Mirrored DNA dots connecting the two twins -->
+      <circle cx="378" cy="112" r="6" fill="#f9f2eb"/>
+      <circle cx="422" cy="112" r="6" fill="#0ec7de"/>
+      <line x1="384" y1="112" x2="416" y2="112" stroke="#f9f2eb" stroke-width="2" opacity="0.5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

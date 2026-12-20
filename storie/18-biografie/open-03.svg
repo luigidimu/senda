@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s174-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s174-3-sfondo)"/><g class="opera">
+      <!-- Dramatic arena spotlight cone -->
+      <polygon points="292,0 508,0 648,450 152,450" fill="#fbf1ed" opacity="0.09"/>
+      <!-- Blurred stadium crowd arcs behind -->
+      <path d="M 48 312 Q 400 228 752 312" fill="none" stroke="#b19083" stroke-width="14" opacity="0.24"/>
+      <path d="M 48 348 Q 400 264 752 348" fill="none" stroke="#b19083" stroke-width="14" opacity="0.18"/>
+      <!-- Center silhouette head -->
+      <g transform="translate(400, 246)">
+        <circle cx="0" cy="0" r="88" fill="#fbf1ed"/>
+        <!-- Tilted slipping wavy hairpiece/wig -->
+        <g transform="translate(8, -68) rotate(11)">
+          <path d="M -98 22 C -106 -52 -32 -78 24 -64 C 86 -52 112 -14 96 28 C 64 12 -46 8 -98 22 Z" fill="#321d16" stroke="#31ccb0" stroke-width="3.5"/>
+          <!-- Two tiny gleaming hairpins holding it desperately -->
+          <rect x="-54" y="-8" width="42" height="8" rx="4" fill="#31ccb0" transform="rotate(-14 -33 -4)"/>
+          <rect x="22" y="-12" width="42" height="8" rx="4" fill="#31ccb0" transform="rotate(16 43 -8)"/>
+        </g>
+        <!-- Worried simple curved brow/wind gusts -->
+        <path d="M -182 -56 Q -132 -72 -106 -44" fill="none" stroke="#31ccb0" stroke-width="4" stroke-linecap="round"/>
+        <path d="M 118 -82 Q 168 -96 206 -64" fill="none" stroke="#fbf1ed" stroke-width="3.5" stroke-dasharray="7 7" stroke-linecap="round"/>
+      </g>
+      <polygon points="236,122 239.36,130.64 248,134 239.36,137.36 236,146 232.64,137.36 224,134 232.64,130.64" fill="#31ccb0"/>
+      <polygon points="578,116 580.8,123.2 588,126 580.8,128.8 578,136 575.2,128.8 568,126 575.2,123.2" fill="#fbf1ed"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

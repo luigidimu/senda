@@ -1,0 +1,28 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s77-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s77-8-sfondo)"/><g class="opera">
+      <!-- Two day cliffs separated by gap -->
+      <path d="M 0 276 L 268 276 L 268 450 L 0 450 Z" fill="#14181c"/>
+      <path d="M 532 276 L 800 276 L 800 450 L 532 450 Z" fill="#14181c"/>
+      <line x1="0" y1="276" x2="268" y2="276" stroke="#F4F4F0" stroke-width="3" opacity="0.5"/>
+      <line x1="532" y1="276" x2="800" y2="276" stroke="#F4F4F0" stroke-width="3" opacity="0.5"/>
+      <!-- Warm desk lamp on Left (Day 1) -->
+      <g transform="translate(132, 276)">
+        <rect x="-32" y="-12" width="64" height="12" rx="4" fill="#F4F4F0"/>
+        <line x1="0" y1="-12" x2="-24" y2="-92" stroke="#F4F4F0" stroke-width="6" stroke-linecap="round"/>
+        <line x1="-24" y1="-92" x2="34" y2="-122" stroke="#F4F4F0" stroke-width="6" stroke-linecap="round"/>
+        <polygon points="16,-116 58,-132 68,-94 28,-88" fill="#D95D39"/>
+        <polygon points="28,-88 68,-94 128,0 -8,0" fill="#D95D39" opacity="0.14"/>
+      </g>
+      <!-- Luminous arched Hemingway bridge spanning the canyon -->
+      <path d="M 248 268 Q 400 132 552 268" fill="none" stroke="#D95D39" stroke-width="10" stroke-linecap="round"/>
+      <path d="M 248 268 Q 400 164 552 268" fill="none" stroke="#F4F4F0" stroke-width="2.5" stroke-dasharray="6 7" opacity="0.7"/>
+      <!-- Fountain pen nib waiting cleanly on Right (Day 2) -->
+      <g transform="translate(652, 232) rotate(-28)">
+        <circle cx="0" cy="0" r="56" fill="#D95D39" opacity="0.14"/><circle cx="0" cy="0" r="40.3" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.4"/>
+        <polygon points="-46,0 16,-18 28,0 16,18" fill="#F4F4F0"/>
+        <rect x="24" y="-16" width="76" height="32" rx="6" fill="#D95D39"/>
+        <circle cx="-4" cy="0" r="5" fill="#14181c"/>
+      </g>
+      <!-- Rising sun orb over Day 2 -->
+      <circle cx="644" cy="108" r="48" fill="#884635" opacity="0.16"/><circle cx="644" cy="108" r="34.6" fill="none" stroke="#884635" stroke-width="1.8" opacity="0.35"/>
+      <circle cx="644" cy="108" r="24" fill="#F4F4F0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

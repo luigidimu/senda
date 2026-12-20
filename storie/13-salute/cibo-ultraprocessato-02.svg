@@ -1,0 +1,33 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s126-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s126-2-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#2e2109" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Step 1: Whole natural apple -->
+      <g transform="translate(148, 368)">
+        <rect x="-56" y="-88" width="112" height="88" rx="8" fill="#2e2109" stroke="#f9f2eb" stroke-width="2.5"/>
+        <circle cx="0" cy="-126" r="28" fill="#f9f2eb"/>
+        <path d="M 0 -154 Q 16 -172 28 -164" fill="none" stroke="#0ec7de" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- Step 2: Culinary ingredient jar -->
+      <g transform="translate(316, 368)">
+        <rect x="-56" y="-134" width="112" height="134" rx="8" fill="#2e2109" stroke="#876a39" stroke-width="2.5"/>
+        <rect x="-20.5" y="-230" width="41.0" height="18" rx="6" fill="none" stroke="#f9f2eb" stroke-width="4"/><rect x="-32" y="-212" width="64" height="74" rx="20" fill="#876a39" fill-opacity="0.58" stroke="#f9f2eb" stroke-width="4"/><line x1="-16" y1="-188" x2="-16" y2="-162" stroke="#f9f2eb" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+      </g>
+      <!-- Step 3: Processed bread loaf -->
+      <g transform="translate(484, 368)">
+        <rect x="-56" y="-184" width="112" height="184" rx="8" fill="#2e2109" stroke="#ab9571" stroke-width="2.5"/>
+        <path d="M -38 -192 L -38 -226 Q -38 -254 0 -254 Q 38 -254 38 -226 L 38 -192 Z" fill="#876a39"/>
+        <line x1="-22" y1="-224" x2="-8" y2="-238" stroke="#472f05" stroke-width="3" opacity="0.5"/>
+        <line x1="8" y1="-224" x2="22" y2="-238" stroke="#472f05" stroke-width="3" opacity="0.5"/>
+      </g>
+      <!-- Step 4: Ultra-processed glowing carton + chemical flask -->
+      <g transform="translate(652, 368)">
+        <circle cx="0" cy="-288" r="68" fill="#0ec7de" opacity="0.16"/><circle cx="0" cy="-288" r="49.0" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.45"/>
+        <rect x="-56" y="-238" width="112" height="238" rx="8" fill="#2e2109" stroke="#0ec7de" stroke-width="3.5"/>
+        <rect x="-36" y="-330" width="72" height="84" rx="8" fill="#0ec7de"/>
+        <!-- Flask emblem on box -->
+        <path d="M -8 -314 L 8 -314 L 8 -296 L 22 -268 L -22 -268 L -8 -296 Z" fill="#472f05"/>
+        <circle cx="-4" cy="-278" r="3" fill="#f9f2eb"/>
+        <circle cx="8" cy="-282" r="2.5" fill="#f9f2eb"/>
+      </g>
+      <!-- Rising diagonal processing curve -->
+      <path d="M 96 254 Q 380 186 588 86" fill="none" stroke="#0ec7de" stroke-width="3" stroke-dasharray="7 7" opacity="0.55"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

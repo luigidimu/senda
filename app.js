@@ -76,7 +76,7 @@ function traduci() {
   const box = $('#lingue'); box.innerHTML = '';
   for (const [k, v] of Object.entries(LINGUE)) {
     const b = el('button', 'chip' + (k === S.lingua ? ' attiva' : ''), esc(v.nome));
-    b.onclick = () => { S.lingua = k; salva(); filtro = null; filtroCat = null; avvia(); mostra('io'); };
+    b.onclick = () => { S.lingua = k; salva(); filtro = null; filtroCat = filtroBase(); avvia(); mostra('io'); };
     box.append(b);
   }
 }
@@ -138,8 +138,11 @@ function segnaVista(id) {
 // ---------- feed ----------
 function mescola(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 const MIE = '__mie__';
+const PERTE = '__perte__'; // feed "Per te" (pertee.js): pesato sugli obiettivi e su cosa salvi
 
-let filtroCat = null; // null = tutte le categorie, MIE = solo le schede scritte da me
+let filtroCat = null; // null = tutte le categorie, MIE = solo le schede scritte da me, PERTE = per te
+// il filtro di partenza: "Per te" se gli obiettivi sono scelti
+const filtroBase = () => (S.obiettivi && S.obiettivi.length ? PERTE : null);
 
 function disegnaFiltri() {
   const tutteC = tutte();
@@ -153,13 +156,13 @@ function disegnaFiltri() {
     }
     return r;
   };
-  const voci = [[null, T('tutti')], ...categorie.map((c) => [c, c])];
+  const voci = [...(S.obiettivi && S.obiettivi.length ? [[PERTE, T('perTe')]] : []), [null, T('tutti')], ...categorie.map((c) => [c, c])];
   if (tutteC.some((c) => c.origine === 'mia')) voci.push([MIE, T('leMie')]);
   const box = $('#filtri'); box.innerHTML = '';
   box.append(riga(voci, filtroCat, (v) => { filtroCat = v; filtro = null; }));
   // seconda riga: i libri della categoria scelta (o tutti, se i libri sono pochi e senza categoria)
   const libriDi = [...new Set(tutteC.filter((c) => filtroCat && filtroCat !== MIE ? c.categoria === filtroCat : !c.categoria && c.origine !== 'mia').map((c) => c.libro))];
-  if (libriDi.length > 1 || (filtroCat && filtroCat !== MIE)) box.append(riga([[null, T('tutti')], ...libriDi.map((l) => [l, l])], filtro, (v) => { filtro = v; }));
+  if (filtroCat !== PERTE && (libriDi.length > 1 || (filtroCat && filtroCat !== MIE))) box.append(riga([[null, T('tutti')], ...libriDi.map((l) => [l, l])], filtro, (v) => { filtro = v; }));
   requestAnimationFrame(() => box.querySelectorAll('.chip.attiva').forEach((c) => c.scrollIntoView({ inline: 'center', block: 'nearest' })));
   $('#elenco-libri').innerHTML = [...new Set(tutteC.map((c) => c.libro))].map((l) => `<option value="${esc(l)}">`).join('');
 }
@@ -385,11 +388,13 @@ function aggiornaProfonditaFeed() {
 function disegnaFeed(vaiAId = null) {
   let lista = tutte();
   if (filtroCat === MIE) lista = lista.filter((c) => c.origine === 'mia');
-  else if (filtroCat) lista = lista.filter((c) => c.categoria === filtroCat);
+  else if (filtroCat && filtroCat !== PERTE) lista = lista.filter((c) => c.categoria === filtroCat);
   if (filtro) lista = lista.filter((c) => c.libro === filtro);
   // se si salta a una scheda precisa di un libro, si mantiene l'ordine naturale del libro
   const ordine = (filtro && vaiAId)
     ? lista
+    : filtroCat === PERTE && !filtro
+    ? [...ordinaPerTe(lista.filter((c) => !S.visti[c.id])), ...mescola(lista.filter((c) => S.visti[c.id]))]
     : [...(filtro ? lista.filter((c) => !S.visti[c.id]) : mescola(lista.filter((c) => !S.visti[c.id]))),
        ...(filtro ? lista.filter((c) => S.visti[c.id]) : mescola(lista.filter((c) => S.visti[c.id])))];
   const feed = $('#feed'); feed.innerHTML = ''; feed.scrollTop = 0;
@@ -730,6 +735,7 @@ async function avvia() {
   if (!S.attivita) { S.attivita = attivitaIniziali(); salva(); }
   try { LIBRERIA = normalizza(await (await fetch(`libri-${S.lingua}.json`, { cache: 'no-cache' })).json(), 'libreria', S.lingua); }
   catch { LIBRERIA = []; }
+  if (filtroCat === null && !filtro) filtroCat = filtroBase();
   disegnaFiltri(); disegnaFeed(); disegnaSettimana(); aggiornaBadge(); disegnaTesta(); aggiornaBarraFeed();
   requestAnimationFrame(muoviIndicatoreTab);
   xpMostrati = xpTotale();

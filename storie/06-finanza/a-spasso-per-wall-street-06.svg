@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s52-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s52-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0d1820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- LEFT: Unbalanced tilted pie -->
+      <g transform="translate(204, 214)">
+        <circle cx="0" cy="0" r="106" fill="#0d1820" stroke="#828a8f" stroke-width="2.5"/>
+        <!-- Giant swollen accent wedge -->
+        <path d="M 0 0 L 0 -106 A 106 106 0 1 1 -88 58 Z" fill="#C59B43" opacity="0.88"/>
+        <!-- Small squeezed slice -->
+        <path d="M 0 0 L -88 58 A 106 106 0 0 1 0 -106 Z" fill="#F6F3EB" opacity="0.88"/>
+        <circle cx="0" cy="0" r="24" fill="#12212d"/>
+        <!-- Warning tilt arc -->
+        <path d="M 92 -94 A 132 132 0 0 1 128 24" fill="none" stroke="#C59B43" stroke-width="3.5" stroke-dasharray="6 6"/>
+      </g>
+      <!-- Center rebalance arrows -->
+      <path d="M 342 192 Q 400 156 458 192" fill="none" stroke="#C59B43" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="470,198 446,198 456,178" fill="#C59B43"/>
+      <path d="M 458 244 Q 400 280 342 244" fill="none" stroke="#F6F3EB" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+      <!-- RIGHT: Balanced crisp 50/50 harmonic wheel -->
+      <g transform="translate(596, 214)">
+        <circle cx="0" cy="0" r="128" fill="#C59B43" opacity="0.12"/><circle cx="0" cy="0" r="92.2" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.35"/>
+        <path d="M 0 0 L 0 -106 A 106 106 0 0 1 0 106 Z" fill="#C59B43"/>
+        <path d="M 0 0 L 0 106 A 106 106 0 0 1 0 -106 Z" fill="#F6F3EB"/>
+        <line x1="0" y1="-108" x2="0" y2="108" stroke="#12212d" stroke-width="5"/>
+        <circle cx="0" cy="0" r="28" fill="#12212d"/>
+        <circle cx="0" cy="0" r="22" fill="#C59B43"/><polyline points="-10.6,0.9 -2.6,9.2 11.4,-7.9" fill="none" stroke="#F6F3EB" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

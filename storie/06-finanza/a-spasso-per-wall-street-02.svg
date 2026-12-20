@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s52-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s52-2-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#0d1820" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle chart grid -->
+      <line x1="76" y1="96" x2="724" y2="96" stroke="#828a8f" stroke-width="1" opacity="0.22"/><line x1="76" y1="162" x2="724" y2="162" stroke="#828a8f" stroke-width="1" opacity="0.22"/><line x1="76" y1="228" x2="724" y2="228" stroke="#828a8f" stroke-width="1" opacity="0.22"/><line x1="76" y1="294" x2="724" y2="294" stroke="#828a8f" stroke-width="1" opacity="0.22"/>
+      <line x1="140" y1="74" x2="140" y2="352" stroke="#828a8f" stroke-width="1" opacity="0.18"/><line x1="250" y1="74" x2="250" y2="352" stroke="#828a8f" stroke-width="1" opacity="0.18"/><line x1="360" y1="74" x2="360" y2="352" stroke="#828a8f" stroke-width="1" opacity="0.18"/><line x1="470" y1="74" x2="470" y2="352" stroke="#828a8f" stroke-width="1" opacity="0.18"/><line x1="580" y1="74" x2="580" y2="352" stroke="#828a8f" stroke-width="1" opacity="0.18"/><line x1="690" y1="74" x2="690" y2="352" stroke="#828a8f" stroke-width="1" opacity="0.18"/>
+      <!-- Fee barrier gates eroding active manager -->
+      <rect x="260" y="110" width="10" height="240" rx="4" fill="#0d1820" opacity="0.72" stroke="#828a8f" stroke-width="1.4"/><rect x="420" y="110" width="10" height="240" rx="4" fill="#0d1820" opacity="0.72" stroke="#828a8f" stroke-width="1.4"/><rect x="570" y="110" width="10" height="240" rx="4" fill="#0d1820" opacity="0.72" stroke="#828a8f" stroke-width="1.4"/>
+      <!-- Erratic active fund line peaking early then losing ground -->
+      <polyline points="92,318 164,200 226,126 266,184 328,242 384,158 426,216 492,268 576,294 648,256 710,278"
+                fill="none" stroke="#4c5a64" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.82"/>
+      <!-- Star icon on early peak -->
+      <polygon points="226,110 230.48,121.52 242,126 230.48,130.48 226,142 221.52,130.48 210,126 221.52,121.52" fill="#4c5a64"/>
+      <circle cx="710" cy="278" r="8" fill="#4c5a64"/>
+      <!-- Steady rising index line finishing calmly ahead -->
+      <circle cx="704" cy="112" r="48" fill="#C59B43" opacity="0.16"/><circle cx="704" cy="112" r="34.6" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.45"/>
+      <path d="M 92 318 C 260 284 480 204 704 112" fill="none" stroke="#C59B43" stroke-width="7" stroke-linecap="round"/>
+      <polygon points="718,106 690,104 700,128" fill="#C59B43"/>
+      <!-- Legend dots (pure visual) -->
+      <rect x="92" y="54" width="38" height="10" rx="5" fill="#C59B43"/>
+      <rect x="148" y="54" width="38" height="10" rx="5" fill="#4c5a64" opacity="0.7"/>
+      <!-- Small fee coins dropping at each gate -->
+      <circle cx="265" cy="344" r="6" fill="#828a8f" opacity="0.65"/><circle cx="265" cy="326" r="5" fill="#828a8f" opacity="0.4"/><circle cx="425" cy="344" r="6" fill="#828a8f" opacity="0.65"/><circle cx="425" cy="326" r="5" fill="#828a8f" opacity="0.4"/><circle cx="575" cy="344" r="6" fill="#828a8f" opacity="0.65"/><circle cx="575" cy="326" r="5" fill="#828a8f" opacity="0.4"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

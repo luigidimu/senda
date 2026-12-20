@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s23-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s23-8-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#32131b" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Baseline seismic timeline flowing left to right -->
+      <polyline points="68,284 118,284 146,162 176,348 206,120 238,318 268,236 296,284 368,284 468,284 568,284 732,284"
+                fill="none" stroke="#C89B3C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- LEFT: Giant protective insurance shield during vivid memory -->
+      <g transform="translate(206, 178)">
+        <circle cx="0" cy="-18" r="92" fill="#C89B3C" opacity="0.14"/><circle cx="0" cy="-18" r="66.2" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.42"/>
+        <path d="M -52 -66 L 0 -86 L 52 -66 L 52 -4 C 52 38 0 64 0 64 C 0 64 -52 38 -52 -4 Z"
+              fill="#F4EFE6" opacity="0.92"/>
+        <path d="M -28 -44 L 0 -56 L 28 -44 L 28 -6 C 28 20 0 38 0 38 C 0 38 -28 20 -28 -6 Z"
+              fill="#C89B3C"/>
+      </g>
+      <!-- MID: Smaller fading shield -->
+      <g transform="translate(466, 224)" opacity="0.58">
+        <path d="M -30 -38 L 0 -50 L 30 -38 L 30 -2 C 30 22 0 38 0 38 C 0 38 -30 22 -30 -2 Z"
+              fill="#8e5159"/>
+      </g>
+      <!-- RIGHT: Tiny faint forgotten shield -->
+      <g transform="translate(658, 250)" opacity="0.3">
+        <path d="M -18 -22 L 0 -28 L 18 -22 L 18 0 C 18 14 0 22 0 22 C 0 22 -18 14 -18 0 Z"
+              fill="#ae8386"/>
+      </g>
+      <!-- Fading arc -->
+      <path d="M 276 116 Q 486 106 664 214" fill="none" stroke="#ae8386" stroke-width="2.5" stroke-dasharray="6 8" opacity="0.55"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

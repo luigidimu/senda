@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s103-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s103-7-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Detached heavy services block settling calmly left -->
+      <rect x="86" y="222" width="218" height="156" rx="12" fill="#0c2a1e" stroke="#7ba28f" stroke-width="4"/>
+      <rect x="120" y="256" width="150" height="22" rx="4" fill="#7ba28f" opacity="0.5"/>
+      <rect x="120" y="294" width="110" height="22" rx="4" fill="#7ba28f" opacity="0.4"/>
+      <!-- Clean glowing separation cut -->
+      <line x1="336" y1="158" x2="336" y2="378" stroke="#b7a0fb" stroke-width="4" stroke-dasharray="10 8"/>
+      <!-- Nimble software rocket/wedge soaring sharply upward-right -->
+      <circle cx="576" cy="134" r="88" fill="#b7a0fb" opacity="0.16"/><circle cx="576" cy="134" r="63.4" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.48"/>
+      <path d="M 382 322 Q 486 246 576 134" fill="none" stroke="#edf6f0" stroke-width="5" stroke-dasharray="8 8"/>
+      <g transform="translate(592, 118) rotate(38)">
+        <polygon points="0,-52 28,24 0,10 -28,24" fill="#b7a0fb"/>
+        <circle cx="0" cy="-12" r="9" fill="#edf6f0"/>
+      </g>
+      <polygon points="664,70 667.92,80.08 678,84 667.92,87.92 664,98 660.08,87.92 650,84 660.08,80.08" fill="#edf6f0"/>
+      <polygon points="514,63 516.52,69.48 523,72 516.52,74.52 514,81 511.48,74.52 505,72 511.48,69.48" fill="#6d7ea2"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

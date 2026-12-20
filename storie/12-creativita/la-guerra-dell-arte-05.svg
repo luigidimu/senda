@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s115-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s115-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#242037" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Long track line -->
+      <line x1="68" y1="376" x2="732" y2="376" stroke="#f4f2fb" stroke-width="3" opacity="0.6"/>
+      <!-- Glowing finish posts & ribbon tape at far right -->
+      <circle cx="662" cy="224" r="96" fill="#e3a348" opacity="0.16"/><circle cx="662" cy="224" r="69.1" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.45"/>
+      <rect x="654" y="120" width="14" height="256" rx="4" fill="#f4f2fb"/>
+      <path d="M 654 218 Q 586 244 552 212" fill="none" stroke="#e3a348" stroke-width="9" stroke-linecap="round"/>
+      <!-- Tallest jagged dark resistance wall standing right before the finish -->
+      <polygon points="468,376 476,120 518,164 544,94 568,176 588,376" fill="#242037" stroke="#9c94b3" stroke-width="3"/>
+      <!-- Glowing crack bursting straight through the wall -->
+      <polyline points="484,264 516,246 544,274 584,250" fill="none" stroke="#e3a348" stroke-width="6" stroke-linecap="round"/>
+      <!-- Determined runner surging into the final yards -->
+      <g transform="translate(358, 232) rotate(16)">
+        <circle cx="0" cy="-28" r="18" fill="#f4f2fb"/>
+        <path d="M -18 -4 L 18 -4 L 14 58 L -14 58 Z" fill="#f4f2fb"/>
+        <line x1="-6" y1="56" x2="-38" y2="122" stroke="#f4f2fb" stroke-width="12" stroke-linecap="round"/>
+        <line x1="8" y1="56" x2="36" y2="112" stroke="#f4f2fb" stroke-width="12" stroke-linecap="round"/>
+        <line x1="12" y1="6" x2="48" y2="-10" stroke="#f4f2fb" stroke-width="10" stroke-linecap="round"/>
+      </g>
+      <!-- Speed streaks behind runner -->
+      <line x1="124" y1="224" x2="264" y2="224" stroke="#e3a348" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+      <line x1="168" y1="262" x2="284" y2="262" stroke="#f4f2fb" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+      <polygon points="662,76 666.48,87.52 678,92 666.48,96.48 662,108 657.52,96.48 646,92 657.52,87.52" fill="#e3a348"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

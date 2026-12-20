@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s100-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s100-5-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#321c1e" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#fcf0f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: Investor stepping gently back with open light arc -->
+      <g opacity="1.0"><circle cx="208" cy="166" r="19.4" fill="#60ca90"/><path d="M 181.6 257.5 L 181.6 218.8 A 26.4 26.4 0 0 1 234.4 218.8 L 234.4 257.5 Z" fill="#60ca90"/><rect x="188.6" y="255.5" width="15.8" height="59.8" rx="4.4" fill="#60ca90"/><rect x="211.5" y="255.5" width="15.8" height="59.8" rx="4.4" fill="#60ca90"/></g>
+      <!-- Right: Collaborator holding glowing ownership orb -->
+      <g opacity="1.0"><circle cx="568" cy="166" r="19.4" fill="#fcf0f0"/><path d="M 541.6 257.5 L 541.6 218.8 A 26.4 26.4 0 0 1 594.4 218.8 L 594.4 257.5 Z" fill="#fcf0f0"/><rect x="548.6" y="255.5" width="15.8" height="59.8" rx="4.4" fill="#fcf0f0"/><rect x="571.5" y="255.5" width="15.8" height="59.8" rx="4.4" fill="#fcf0f0"/></g>
+      <!-- Passing arc from investor back to collaborator -->
+      <path d="M 278 214 Q 400 108 506 202" fill="none" stroke="#60ca90" stroke-width="4" stroke-dasharray="7 7"/>
+      <polygon points="516,210 494,206 508,188" fill="#60ca90"/>
+      <!-- Glowing blueprint orb firmly in collaborator's ownership circle -->
+      <circle cx="474" cy="232" r="62" fill="#60ca90" opacity="0.2"/><circle cx="474" cy="232" r="44.6" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="474" cy="232" r="28" fill="#60ca90"/>
+      <circle cx="474" cy="232" r="16" fill="#fcf0f0"/><polyline points="466.3,232.6 472.1,238.7 482.3,226.2" fill="none" stroke="#60ca90" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Subtle dotted ring around collaborator space showing autonomy -->
+      <circle cx="568" cy="242" r="118" fill="none" stroke="#fcf0f0" stroke-width="2" stroke-dasharray="5 8" opacity="0.3"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

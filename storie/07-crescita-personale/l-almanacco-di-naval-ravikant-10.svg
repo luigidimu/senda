@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s68-10-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s68-10-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- LEFT: Heavy boring closed tome sitting stalled -->
+      <g transform="translate(114, 186)" opacity="0.62">
+        <rect x="0" y="0" width="144" height="186" rx="8" fill="#1e2a23" stroke="#96a193" stroke-width="4"/>
+        <rect x="18" y="0" width="16" height="186" fill="#96a193" opacity="0.4"/>
+        <rect x="56" y="42" width="60" height="14" rx="4" fill="#96a193"/>
+        <rect x="56" y="72" width="46" height="10" rx="4" fill="#96a193" opacity="0.65"/>
+        <rect x="56" y="132" width="60" height="8" rx="4" fill="#96a193" opacity="0.5"/>
+      </g>
+      <!-- RIGHT: Open luminous book fluttering pages into flight -->
+      <g transform="translate(568, 294)">
+        <circle cx="0" cy="-68" r="136" fill="#D4A03D" opacity="0.14"/><circle cx="0" cy="-68" r="97.9" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.36"/>
+        <path d="M 0 36 L -142 12 L -116 -46 Q -56 -32 0 -10 Z" fill="#F6F3EC"/>
+        <path d="M 0 36 L 142 12 L 116 -46 Q 56 -32 0 -10 Z" fill="#F6F3EC"/>
+        <path d="M 0 -10 Q -50 -46 -108 -62 L -94 -26 Q -42 -16 0 10 Z" fill="#D4A03D" opacity="0.88"/>
+        <path d="M 0 -10 Q 50 -46 108 -62 L 94 -26 Q 42 -16 0 10 Z" fill="#907f3f"/>
+        <line x1="0" y1="-10" x2="0" y2="38" stroke="#1e2a23" stroke-width="4"/>
+      </g>
+      <g transform="translate(560,134) scale(1.0)"><path d="M -24 6 Q -10 -14 0 0 Q 10 -14 24 6" fill="none" stroke="#D4A03D" stroke-width="4.5" stroke-linecap="round"/></g><g transform="translate(626,98) scale(0.85)"><path d="M -24 6 Q -10 -14 0 0 Q 10 -14 24 6" fill="none" stroke="#F6F3EC" stroke-width="4.5" stroke-linecap="round"/></g><g transform="translate(684,146) scale(0.72)"><path d="M -24 6 Q -10 -14 0 0 Q 10 -14 24 6" fill="none" stroke="#D4A03D" stroke-width="4.5" stroke-linecap="round"/></g><g transform="translate(512,92) scale(0.65)"><path d="M -24 6 Q -10 -14 0 0 Q 10 -14 24 6" fill="none" stroke="#F6F3EC" stroke-width="4.5" stroke-linecap="round"/></g>
+      <polygon points="606,166 609.36,174.64 618,178 609.36,181.36 606,190 602.64,181.36 594,178 602.64,174.64" fill="#F6F3EC"/>
+      <polygon points="484,157 486.52,163.48 493,166 486.52,168.52 484,175 481.48,168.52 475,166 481.48,163.48" fill="#D4A03D"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

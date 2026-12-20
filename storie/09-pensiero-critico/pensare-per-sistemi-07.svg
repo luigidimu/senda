@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s88-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s88-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0f262f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#0f262f" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F5F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Disassembled watch parts resting flat -->
+      <g opacity="0.72">
+        <rect x="82" y="294" width="236" height="14" rx="5" fill="#839ca1" opacity="0.45"/>
+        <polygon points="170.0,196.0 158.7,204.0 163.1,217.2 149.3,217.0 145.1,230.2 134.0,222.0 122.9,230.2 118.7,217.0 104.9,217.2 109.3,204.0 98.0,196.0 109.3,188.0 104.9,174.8 118.7,175.0 122.9,161.8 134.0,170.0 145.1,161.8 149.3,175.0 163.1,174.8 158.7,188.0" fill="#839ca1"/><circle cx="134" cy="196" r="11.4" fill="#143845"/>
+        <polygon points="262.0,250.0 252.5,257.7 253.8,269.8 241.7,268.5 234.0,278.0 226.3,268.5 214.2,269.8 215.5,257.7 206.0,250.0 215.5,242.3 214.2,230.2 226.3,231.5 234.0,222.0 241.7,231.5 253.8,230.2 252.5,242.3" fill="#4f737f"/><circle cx="234" cy="250" r="8.8" fill="#143845"/>
+        <polygon points="290.0,152.0 282.8,158.1 283.6,167.6 274.1,166.8 268.0,174.0 261.9,166.8 252.4,167.6 253.2,158.1 246.0,152.0 253.2,145.9 252.4,136.4 261.9,137.2 268.0,130.0 274.1,137.2 283.6,136.4 282.8,145.9" fill="#839ca1"/><circle cx="268" cy="152" r="7.0" fill="#143845"/>
+        <circle cx="152" cy="272" r="14" fill="none" stroke="#F5F3EC" stroke-width="3" opacity="0.5"/>
+        <path d="M 192 168 A 20 20 0 1 1 214 196 A 12 12 0 1 1 196 184" fill="none" stroke="#F5F3EC" stroke-width="2.5" opacity="0.55"/>
+      </g>
+      <!-- RIGHT: Interlocking assembled clock telling time -->
+      <g transform="translate(600, 210)">
+        <circle cx="0" cy="0" r="144" fill="#D9A441" opacity="0.14"/><circle cx="0" cy="0" r="103.7" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.42"/>
+        <circle cx="0" cy="0" r="118" fill="#0f262f" stroke="#F5F3EC" stroke-width="5"/>
+        <circle cx="0" cy="0" r="102" fill="none" stroke="#D9A441" stroke-width="2" opacity="0.6"/>
+        <!-- Interlocking internal gears -->
+        <polygon points="12.0,18.0 0.4,27.9 4.0,42.7 -11.2,43.9 -17.0,57.9 -30.0,50.0 -43.0,57.9 -48.8,43.9 -64.0,42.7 -60.4,27.9 -72.0,18.0 -60.4,8.1 -64.0,-6.7 -48.8,-7.9 -43.0,-21.9 -30.0,-14.0 -17.0,-21.9 -11.2,-7.9 4.0,-6.7 0.4,8.1" fill="#837c4d"/><circle cx="-30" cy="18" r="14.1" fill="#0f262f"/><circle cx="-30" cy="18" r="5.4" fill="#F5F3EC"/>
+        <polygon points="68.0,-18.0 57.1,-8.4 58.0,6.0 43.6,5.1 34.0,16.0 24.4,5.1 10.0,6.0 10.9,-8.4 0.0,-18.0 10.9,-27.6 10.0,-42.0 24.4,-41.1 34.0,-52.0 43.6,-41.1 58.0,-42.0 57.1,-27.6" fill="#839ca1"/><circle cx="34" cy="-18" r="11.0" fill="#0f262f"/><circle cx="34" cy="-18" r="4.2" fill="#D9A441"/>
+        <!-- Crisp clock hands -->
+        <line x1="0" y1="0" x2="0" y2="-70" stroke="#F5F3EC" stroke-width="6" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="48" y2="28" stroke="#D9A441" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="0" cy="0" r="9" fill="#F5F3EC"/>
+        <!-- Hour ticks -->
+        <circle cx="0" cy="-94" r="4" fill="#F5F3EC"/>
+        <circle cx="94" cy="0" r="4" fill="#F5F3EC"/>
+        <circle cx="0" cy="94" r="4" fill="#F5F3EC"/>
+        <circle cx="-94" cy="0" r="4" fill="#F5F3EC"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s114-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s114-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#242037" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Harsh giant corporate gears turning safely outside -->
+      <g opacity="0.45">
+        <polygon points="220.0,214.0 199.1,232.5 205.1,259.8 177.3,262.5 166.1,288.2 142.0,274.0 117.9,288.2 106.7,262.5 78.9,259.8 84.9,232.5 64.0,214.0 84.9,195.5 78.9,168.2 106.7,165.5 117.9,139.8 142.0,154.0 166.1,139.8 177.3,165.5 205.1,168.2 199.1,195.5" fill="#9c94b3"/><circle cx="142" cy="214" r="26.4" fill="#372e53"/>
+        <polygon points="738.0,236.0 716.7,254.5 721.2,282.3 693.0,282.8 678.5,306.9 656.6,289.2 630.0,298.4 624.6,270.7 598.3,260.6 612.0,236.0 598.3,211.4 624.6,201.3 630.0,173.6 656.6,182.8 678.5,165.1 693.0,189.2 721.2,189.7 716.7,217.5" fill="#9c94b3"/><circle cx="666" cy="236" r="23.8" fill="#372e53"/>
+        <polygon points="236.0,102.0 223.2,114.1 221.7,131.7 204.2,129.3 189.5,139.0 180.5,123.9 163.8,118.5 170.0,102.0 163.8,85.5 180.5,80.1 189.5,65.0 204.2,74.7 221.7,72.3 223.2,89.9" fill="#9c94b3"/><circle cx="198" cy="102" r="12.3" fill="#372e53"/>
+      </g>
+      <!-- Protective transparent dome shielding delicate seedling -->
+      <circle cx="400" cy="268" r="128" fill="#e3a348" opacity="0.14"/><circle cx="400" cy="268" r="92.2" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.38"/>
+      <path d="M 278 376 L 278 214 A 122 122 0 0 1 522 214 L 522 376 Z" fill="#f4f2fb" fill-opacity="0.09" stroke="#f4f2fb" stroke-width="4"/>
+      <circle cx="400" cy="78" r="11" fill="#f4f2fb"/>
+      <!-- Fragile glowing young sprout inside -->
+      <ellipse cx="400" cy="356" rx="58" ry="14" fill="#242037"/>
+      <path d="M 400 356 Q 396 274 400 218" fill="none" stroke="#f4f2fb" stroke-width="7" stroke-linecap="round"/>
+      <path d="M 400 282 Q 348 258 342 214 Q 388 228 400 282 Z" fill="#e3a348"/>
+      <path d="M 400 256 Q 452 232 458 188 Q 412 204 400 256 Z" fill="#f4f2fb"/>
+      <circle cx="400" cy="202" r="16" fill="#e3a348"/>
+      <polygon points="400,136 404.48,147.52 416,152 404.48,156.48 400,168 395.52,156.48 384,152 395.52,147.52" fill="#e3a348"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

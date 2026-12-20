@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s45-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s45-9-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#171827" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Tall lucrative golden door (best option) -->
+      <g transform="translate(118, 86)">
+        <circle cx="82" cy="142" r="118" fill="#E07A5F" opacity="0.14"/><circle cx="82" cy="142" r="85.0" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.45"/>
+        <rect x="0" y="0" width="164" height="284" rx="16" fill="#E07A5F"/>
+        <circle cx="132" cy="148" r="10" fill="#F5F3EE"/>
+        <polygon points="82,66 87.6,80.4 102,86 87.6,91.6 82,106 76.4,91.6 62,86 76.4,80.4" fill="#F5F3EE"/>
+      </g>
+      <!-- Two distracting smaller shrinking doors -->
+      <g transform="translate(394, 174)" opacity="0.72">
+        <rect x="0" y="0" width="96" height="196" rx="12" fill="#171827" stroke="#8d8a99" stroke-width="3.5"/>
+        <circle cx="72" cy="100" r="7" fill="#8d8a99"/>
+      </g>
+      <g transform="translate(576, 224)" opacity="0.52">
+        <rect x="0" y="0" width="76" height="146" rx="10" fill="#171827" stroke="#8d8a99" stroke-width="3"/>
+        <circle cx="58" cy="76" r="6" fill="#8d8a99"/>
+      </g>
+      <!-- Wasted bouncing jump arcs chasing shrinking doors -->
+      <path d="M 294 212 Q 368 120 434 166" fill="none" stroke="#F5F3EE" stroke-width="3.5" stroke-dasharray="6 6"/>
+      <path d="M 498 186 Q 556 142 606 212" fill="none" stroke="#F5F3EE" stroke-width="3.5" stroke-dasharray="6 6"/>
+      <circle cx="434" cy="166" r="9" fill="#F5F3EE"/>
+      <circle cx="606" cy="212" r="9" fill="#F5F3EE"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

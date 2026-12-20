@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s133-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s133-2-sfondo)"/><g class="opera">
+      <rect x="0" y="386" width="800" height="64" fill="#04282f" opacity="0.5"/><line x1="0" y1="386" x2="800" y2="386" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="212" r="166" fill="#ed8ec0" opacity="0.12"/><circle cx="400" cy="212" r="119.5" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.36"/>
+      <!-- Engraved medallion frame -->
+      <circle cx="400" cy="212" r="142" fill="#04282f" stroke="#ebf6f8" stroke-width="4"/>
+      <circle cx="400" cy="212" r="126" fill="none" stroke="#ed8ec0" stroke-width="2" stroke-dasharray="6 8" opacity="0.72"/>
+      <!-- Scale stand -->
+      <line x1="400" y1="112" x2="400" y2="306" stroke="#ebf6f8" stroke-width="6" stroke-linecap="round"/>
+      <rect x="352" y="296" width="96" height="14" rx="6" fill="#ebf6f8"/>
+      <!-- Balanced beam -->
+      <line x1="296" y1="146" x2="504" y2="146" stroke="#ed8ec0" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="400" cy="146" r="12" fill="#ed8ec0"/>
+      <!-- Left pan -->
+      <line x1="296" y1="146" x2="264" y2="232" stroke="#ebf6f8" stroke-width="2.5"/>
+      <line x1="296" y1="146" x2="328" y2="232" stroke="#ebf6f8" stroke-width="2.5"/>
+      <path d="M 254 232 Q 296 266 338 232 Z" fill="#ebf6f8"/>
+      <!-- Right pan -->
+      <line x1="504" y1="146" x2="472" y2="232" stroke="#ebf6f8" stroke-width="2.5"/>
+      <line x1="504" y1="146" x2="536" y2="232" stroke="#ebf6f8" stroke-width="2.5"/>
+      <path d="M 462 232 Q 504 266 546 232 Z" fill="#ed8ec0"/>
+      <polygon points="400,82 403.92,92.08 414,96 403.92,99.92 400,110 396.08,99.92 386,96 396.08,92.08" fill="#ed8ec0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

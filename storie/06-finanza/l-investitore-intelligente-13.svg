@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s54-13-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s54-13-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#0d1820" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- LEFT: Warm thriving real neighborhood bakery -->
+      <circle cx="258" cy="226" r="148" fill="#C59B43" opacity="0.14"/><circle cx="258" cy="226" r="106.6" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.42"/>
+      <g transform="translate(114, 128)">
+        <!-- Roof & awning -->
+        <polygon points="0,42 288,42 268,0 20,0" fill="#C59B43"/>
+        <path d="M -8 42 Q 18 76 44 42 Q 70 76 96 42 Q 122 76 148 42 Q 174 76 200 42 Q 226 76 252 42 Q 278 76 296 42"
+              fill="#F6F3EB" stroke="#0d1820" stroke-width="2"/>
+        <!-- Solid storefront body -->
+        <rect x="8" y="60" width="272" height="182" rx="4" fill="#0d1820" stroke="#F6F3EB" stroke-width="3.5"/>
+        <!-- Warm glowing bakery window -->
+        <rect x="34" y="102" width="118" height="86" rx="8" fill="#76683f" opacity="0.72"/>
+        <!-- Golden bread loaves inside window -->
+        <ellipse cx="70" cy="166" rx="22" ry="12" fill="#C59B43"/>
+        <ellipse cx="116" cy="166" rx="22" ry="12" fill="#C59B43"/>
+        <ellipse cx="92" cy="144" rx="20" ry="10" fill="#F6F3EB"/>
+        <!-- Welcoming arched door -->
+        <path d="M 182 242 L 182 146 A 36 36 0 0 1 254 146 L 254 242 Z" fill="#F6F3EB" opacity="0.9"/>
+        <circle cx="238" cy="196" r="5" fill="#C59B43"/>
+      </g>
+      <!-- RIGHT: Noisy flashing ticker screen detached from real bakery -->
+      <g transform="translate(502, 138)" opacity="0.75">
+        <rect x="0" y="0" width="198" height="134" rx="12" fill="#0d1820" stroke="#828a8f" stroke-width="3.5"/>
+        <polyline points="20,98 52,38 82,108 114,54 144,96 178,28"
+                  fill="none" stroke="#828a8f" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="178" cy="28" r="6" fill="#C59B43"/>
+        <!-- Unrelated dotted divider -->
+        <line x1="-44" y1="68" x2="-14" y2="68" stroke="#828a8f" stroke-width="2.5" stroke-dasharray="4 6"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

@@ -1,0 +1,13 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s46-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s46-8-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#171827" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Looming shadow wave from left -->
+      <path d="M 0 92 Q 168 122 256 266 Q 184 376 0 376 Z" fill="#171827" opacity="0.72"/>
+      <!-- Translucent hexagonal freeze-prism shield -->
+      <polygon points="400,72 528,144 528,302 400,374 272,302 272,144" fill="#F5F3EE" fill-opacity="0.14" stroke="#F5F3EE" stroke-width="3.5"/>
+      <polygon points="400,104 498,160 498,286 400,342 302,286 302,160" fill="none" stroke="#F5F3EE" stroke-width="1.5" opacity="0.35"/>
+      <!-- Calm still protected figure inside prism -->
+      <g opacity="0.92"><circle cx="400" cy="178" r="15.8" fill="#F5F3EE"/><path d="M 378.4 252.9 L 378.4 221.2 A 21.6 21.6 0 0 1 421.6 221.2 L 421.6 252.9 Z" fill="#F5F3EE"/><rect x="384.2" y="250.9" width="13.0" height="49.0" rx="3.6" fill="#F5F3EE"/><rect x="402.9" y="250.9" width="13.0" height="49.0" rx="3.6" fill="#F5F3EE"/></g>
+      <!-- Soft living pilot-light heart pulse inside -->
+      <circle cx="400" cy="240" r="32" fill="#E07A5F" opacity="0.24"/><circle cx="400" cy="240" r="23.0" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.65"/>
+      <circle cx="400" cy="240" r="10" fill="#E07A5F"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

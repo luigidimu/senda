@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s126-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s126-3-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#2e2109" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#2e2109" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#f9f2eb" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Unprocessed whole food plate + lower balanced bar -->
+      <circle cx="198" cy="284" r="68" fill="#2e2109" stroke="#f9f2eb" stroke-width="4"/>
+      <circle cx="198" cy="284" r="46" fill="none" stroke="#876a39" stroke-width="1.5"/>
+      <ellipse cx="182" cy="276" rx="22" ry="12" transform="rotate(-24 182 276)" fill="#f9f2eb"/>
+      <ellipse cx="216" cy="296" rx="18" ry="10" transform="rotate(20 216 296)" fill="#876a39"/>
+      <circle cx="216" cy="268" r="11" fill="#0ec7de"/>
+      <!-- Moderate energy bar -->
+      <rect x="158" y="136" width="80" height="58" rx="8" fill="#f9f2eb" opacity="0.9"/>
+      <line x1="124" y1="136" x2="274" y2="136" stroke="#ab9571" stroke-width="2" stroke-dasharray="5 5"/>
+      <!-- RIGHT: Ultra-processed tray + towering calorie surplus bar -->
+      <rect x="498" y="246" width="204" height="94" rx="12" fill="#2e2109" stroke="#0ec7de" stroke-width="3.5"/>
+      <circle cx="556" cy="294" r="24" fill="#0ec7de"/>
+      <circle cx="556" cy="294" r="9" fill="#2e2109"/>
+      <rect x="602" y="264" width="38" height="60" rx="6" fill="#f9f2eb"/>
+      <rect x="652" y="276" width="32" height="48" rx="6" fill="#876a39"/>
+      <!-- Towering overflowing calorie bar -->
+      <circle cx="600" cy="128" r="86" fill="#0ec7de" opacity="0.14"/><circle cx="600" cy="128" r="61.9" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.42"/>
+      <rect x="560" y="66" width="80" height="162" rx="8" fill="#0ec7de"/>
+      <rect x="560" y="136" width="80" height="92" rx="8" fill="#f9f2eb" opacity="0.28"/>
+      <line x1="518" y1="136" x2="682" y2="136" stroke="#f9f2eb" stroke-width="2" stroke-dasharray="5 5"/>
+      <!-- Upward delta arrow -->
+      <line x1="668" y1="130" x2="668" y2="74" stroke="#0ec7de" stroke-width="5" stroke-linecap="round"/>
+      <polygon points="668,60 656,82 680,82" fill="#0ec7de"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

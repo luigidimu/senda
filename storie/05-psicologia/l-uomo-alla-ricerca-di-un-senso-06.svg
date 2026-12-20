@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s42-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s42-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#171827" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Central serene existential hollow circle (quiet emptiness) -->
+      <circle cx="400" cy="218" r="118" fill="#171827" stroke="#F5F3EE" stroke-width="3.5" stroke-dasharray="10 8" opacity="0.72"/>
+      <circle cx="400" cy="218" r="68" fill="#222138" stroke="#8d8a99" stroke-width="2" opacity="0.5"/>
+      <!-- Small lonely calm chair inside the vast ring -->
+      <path d="M 374 232 L 374 256 L 426 256 L 426 232" fill="none" stroke="#F5F3EE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+      <line x1="382" y1="256" x2="382" y2="278" stroke="#F5F3EE" stroke-width="5" opacity="0.75"/>
+      <line x1="418" y1="256" x2="418" y2="278" stroke="#F5F3EE" stroke-width="5" opacity="0.75"/>
+      <!-- Small loud distractions orbiting outer rim trying to fill the void -->
+      <g>
+        <rect x="192" y="132" width="42" height="68" rx="8" fill="#E07A5F"/>
+        <circle cx="213" cy="186" r="4" fill="#F5F3EE"/>
+        <rect x="556" y="128" width="60" height="48" rx="8" fill="#F5F3EE"/>
+        <path d="M 572 128 A 14 14 0 0 1 600 128" fill="none" stroke="#F5F3EE" stroke-width="4"/>
+        <polygon points="592,292 612,324 572,324" fill="#E07A5F"/>
+        <circle cx="214" cy="296" r="20" fill="#8d8a99" opacity="0.72"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

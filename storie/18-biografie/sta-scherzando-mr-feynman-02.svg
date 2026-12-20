@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s178-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s178-2-sfondo)"/><g class="opera">
+      <rect x="0" y="384" width="800" height="66" fill="#321d16" opacity="0.5"/><line x1="0" y1="384" x2="800" y2="384" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <!-- Upward playful launch arc -->
+      <path d="M 192 384 Q 214 274 378 214" fill="none" stroke="#fbf1ed" stroke-width="3" stroke-dasharray="7 8" opacity="0.45"/>
+      <!-- Wobble precession outer orbit ring -->
+      <ellipse cx="400" cy="214" rx="184" ry="74" transform="rotate(-14 400 214)" fill="none" stroke="#31ccb0" stroke-width="3.5" stroke-dasharray="10 7"/>
+      <ellipse cx="400" cy="214" rx="124" ry="124" fill="none" stroke="#fbf1ed" stroke-width="1.5" stroke-dasharray="5 9" opacity="0.32"/>
+      <!-- Tilted spinning dinner plate with golden emblem mark -->
+      <g transform="translate(400, 214) rotate(-14)">
+        <circle cx="0" cy="0" r="114" fill="#31ccb0" opacity="0.12"/><circle cx="0" cy="0" r="82.1" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.3"/>
+        <ellipse cx="0" cy="14" rx="128" ry="44" fill="#321d16"/>
+        <ellipse cx="0" cy="0" rx="128" ry="44" fill="#fbf1ed"/>
+        <ellipse cx="0" cy="0" rx="88" ry="26" fill="none" stroke="#b19083" stroke-width="3"/>
+        <circle cx="72" cy="-2" r="12" fill="#31ccb0"/>
+      </g>
+      <!-- Dual rotation arrow badges -->
+      <path d="M 556 146 Q 608 168 588 220" fill="none" stroke="#31ccb0" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="584,228 578,208 598,216" fill="#31ccb0"/>
+      <!-- Glowing physics insight star floating above -->
+      <circle cx="644" cy="96" r="48" fill="#31ccb0" opacity="0.18"/><circle cx="644" cy="96" r="34.6" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.45"/>
+      <polygon points="644,74 650.16,89.84 666,96 650.16,102.16 644,118 637.84,102.16 622,96 637.84,89.84" fill="#31ccb0"/>
+      <circle cx="644" cy="96" r="32" fill="none" stroke="#fbf1ed" stroke-width="1.8" stroke-dasharray="4 5" opacity="0.6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

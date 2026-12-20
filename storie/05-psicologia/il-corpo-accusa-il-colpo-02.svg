@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s46-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s46-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#171827" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Ceiling bar & smoke detector -->
+      <line x1="120" y1="54" x2="680" y2="54" stroke="#F5F3EE" stroke-width="3" opacity="0.5"/>
+      <rect x="336" y="54" width="128" height="32" rx="12" fill="#F5F3EE"/>
+      <circle cx="400" cy="70" r="8" fill="#E07A5F"/>
+      <!-- Massive exaggerated alarm rings -->
+      <circle cx="400" cy="70" r="76" fill="none" stroke="#E07A5F" stroke-width="4" opacity="0.82"/>
+      <circle cx="400" cy="70" r="126" fill="none" stroke="#E07A5F" stroke-width="3.5" opacity="0.56"/>
+      <circle cx="400" cy="70" r="176" fill="none" stroke="#E07A5F" stroke-width="2.5" stroke-dasharray="10 8" opacity="0.36"/>
+      <!-- Tiny harmless toaster on table below -->
+      <rect x="266" y="316" width="268" height="14" rx="4" fill="#8d8a99" opacity="0.55"/>
+      <rect x="348" y="254" width="104" height="62" rx="12" fill="#171827" stroke="#F5F3EE" stroke-width="3"/>
+      <rect x="364" y="232" width="32" height="24" rx="4" fill="#F5F3EE" opacity="0.85"/>
+      <rect x="404" y="238" width="32" height="18" rx="4" fill="#F5F3EE" opacity="0.85"/>
+      <!-- Delicate tiny curl of toast steam -->
+      <path d="M 380 222 Q 372 198 386 176" fill="none" stroke="#F5F3EE" stroke-width="2.5" opacity="0.45" stroke-linecap="round"/>
+      <path d="M 416 226 Q 426 202 412 182" fill="none" stroke="#F5F3EE" stroke-width="2.5" opacity="0.45" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

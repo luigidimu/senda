@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s30-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s30-3-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#32131b" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Balance fulcrum -->
+      <polygon points="400,262 362,378 438,378" fill="#32131b" stroke="#F4EFE6" stroke-width="2.5"/>
+      <!-- Tilted beam -->
+      <g transform="rotate(14 400 262)">
+        <rect x="128" y="252" width="544" height="18" rx="6" fill="#F4EFE6"/>
+        <!-- RIGHT (sinking heavy): old clunky box + tall stack of wasted hour blocks -->
+        <g transform="translate(592, 252)">
+          <!-- Old monitor -->
+          <rect x="-56" y="-164" width="112" height="82" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="4"/>
+          <line x1="-30" y1="-130" x2="30" y2="-130" stroke="#ae8386" stroke-width="4"/>
+          <line x1="-30" y1="-112" x2="14" y2="-112" stroke="#ae8386" stroke-width="4"/>
+          <!-- Stack of wasted time blocks -->
+          <rect x="-72" y="-76" width="144" height="22" rx="4" fill="#C89B3C" opacity="0.9"/>
+          <rect x="-66" y="-50" width="132" height="22" rx="4" fill="#C89B3C" opacity="0.72"/>
+          <rect x="-76" y="-24" width="152" height="22" rx="4" fill="#C89B3C" opacity="0.54"/>
+        </g>
+        <!-- LEFT (rising light): sleek sparkling new card -->
+        <g transform="translate(208, 252)">
+          <circle cx="0" cy="-86" r="68" fill="#C89B3C" opacity="0.14"/><circle cx="0" cy="-86" r="49.0" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.4"/>
+          <rect x="-52" y="-138" width="104" height="104" rx="18" fill="#F4EFE6"/>
+          <polygon points="-14,-108 26,-86 -14,-64" fill="#C89B3C"/>
+        </g>
+      </g>
+      <!-- Little ticking clock emblem at top right -->
+      <circle cx="678" cy="96" r="34" fill="#32131b" stroke="#C89B3C" stroke-width="3"/>
+      <line x1="678" y1="96" x2="678" y2="74" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/>
+      <line x1="678" y1="96" x2="696" y2="104" stroke="#C89B3C" stroke-width="3" stroke-linecap="round"/>
+      <polygon points="238,94 241.92,104.08 252,108 241.92,111.92 238,122 234.08,111.92 224,108 234.08,104.08" fill="#C89B3C"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

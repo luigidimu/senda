@@ -1,0 +1,34 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s29-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s29-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: Observer silhouette looking straight ahead -->
+      <g opacity="1.0"><circle cx="164" cy="158" r="20.2" fill="#F4EFE6"/><path d="M 136.4 253.7 L 136.4 213.2 A 27.6 27.6 0 0 1 191.6 213.2 L 191.6 253.7 Z" fill="#F4EFE6"/><rect x="143.8" y="251.7" width="16.6" height="62.6" rx="4.6" fill="#F4EFE6"/><rect x="167.7" y="251.7" width="16.6" height="62.6" rx="4.6" fill="#F4EFE6"/></g>
+      <!-- Sightline beam to screen -->
+      <polygon points="204,158 378,108 378,292 204,166" fill="#C89B3C" opacity="0.14"/>
+      <!-- 5-second quick timer ring floating above sightline -->
+      <circle cx="290" cy="108" r="28" fill="#32131b" stroke="#C89B3C" stroke-width="4"/>
+      <path d="M 290 80 A 28 28 0 0 1 316 118" fill="none" stroke="#F4EFE6" stroke-width="5" stroke-linecap="round"/>
+      <line x1="290" y1="108" x2="306" y2="96" stroke="#C89B3C" stroke-width="3.5" stroke-linecap="round"/>
+      <!-- Right: Glowing billboard website screen with 3 clear instant icons -->
+      <circle cx="552" cy="206" r="148" fill="#C89B3C" opacity="0.14"/><circle cx="552" cy="206" r="106.6" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.36"/>
+      <rect x="378" y="96" width="348" height="218" rx="16" fill="#F4EFE6"/>
+      <rect x="378" y="96" width="348" height="32" rx="14" fill="#6E1F2D"/>
+      <circle cx="402" cy="112" r="5" fill="#C89B3C"/>
+      <circle cx="418" cy="112" r="5" fill="#F4EFE6" opacity="0.7"/>
+      <!-- Icon 1: What you sell (gift box) -->
+      <rect x="412" y="162" width="76" height="72" rx="10" fill="#6E1F2D"/>
+      <rect x="444" y="162" width="12" height="72" fill="#C89B3C"/>
+      <rect x="412" y="192" width="76" height="12" fill="#C89B3C"/>
+      <!-- Icon 2: How it helps (upward spark/smile) -->
+      <rect x="514" y="162" width="76" height="72" rx="10" fill="#4f1924"/>
+      <circle cx="552" cy="198" r="20" fill="#C89B3C"/>
+      <polygon points="552,185 555.64,194.36 565,198 555.64,201.64 552,211 548.36,201.64 539,198 548.36,194.36" fill="#F4EFE6"/>
+      <!-- Icon 3: How to buy (glowing arrow pill button) -->
+      <rect x="616" y="162" width="76" height="72" rx="36" fill="#C89B3C"/>
+      <polyline points="646,184 666,198 646,212" fill="none" stroke="#F4EFE6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Clear baseline strip -->
+      <rect x="412" y="256" width="280" height="14" rx="7" fill="#4f1924" opacity="0.22"/>
+      <rect x="412" y="256" width="184" height="14" rx="7" fill="#6E1F2D"/>
+      <!-- Screen stand -->
+      <rect x="534" y="314" width="36" height="46" fill="#ae8386"/>
+      <rect x="488" y="356" width="128" height="14" rx="7" fill="#F4EFE6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

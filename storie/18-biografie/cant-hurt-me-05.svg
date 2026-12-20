@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s175-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s175-5-sfondo)"/><g class="opera">
+      <rect x="0" y="344" width="800" height="106" fill="#321d16" opacity="0.5"/><line x1="0" y1="344" x2="800" y2="344" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <!-- Huge blazing desert sun shifting across sky -->
+      <circle cx="224" cy="138" r="76" fill="#31ccb0" opacity="0.16"/><circle cx="224" cy="138" r="54.7" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.42"/>
+      <circle cx="224" cy="138" r="42" fill="#31ccb0"/>
+      <!-- Calm night crescent top right showing 24h endurance -->
+      <circle cx="628" cy="108" r="24" fill="#fbf1ed"/>
+      <circle cx="638" cy="102" r="21" fill="#4e291c"/>
+      <!-- Winding endless ribbon road toward horizon finish arch -->
+      <path d="M 106 408 Q 284 318 432 326 T 668 256" fill="none" stroke="#fbf1ed" stroke-width="4" stroke-dasharray="10 8" opacity="0.72"/>
+      <!-- Glowing finish arch distant right -->
+      <path d="M 632 288 L 632 222 A 36 36 0 0 1 704 222 L 704 288" fill="none" stroke="#31ccb0" stroke-width="6"/>
+      <!-- Lone leaning determined silhouette casting long shadow -->
+      <g opacity="1.0"><circle cx="278" cy="212" r="15.0" fill="#fbf1ed"/><path d="M 257.6 282.7 L 257.6 252.8 A 20.4 20.4 0 0 1 298.4 252.8 L 298.4 282.7 Z" fill="#fbf1ed"/><rect x="263.0" y="280.7" width="12.2" height="46.2" rx="3.4" fill="#fbf1ed"/><rect x="280.7" y="280.7" width="12.2" height="46.2" rx="3.4" fill="#fbf1ed"/></g>
+      <polygon points="244,344 304,344 134,406 96,396" fill="#321d16" opacity="0.6"/>
+      <!-- Mile-marker posts along distance -->
+      <rect x="384" y="298" width="8" height="28" fill="#b19083"/>
+      <rect x="518" y="274" width="7" height="24" fill="#31ccb0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

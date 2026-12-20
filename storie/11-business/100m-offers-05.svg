@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s108-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s108-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="214" r="152" fill="#b7a0fb" opacity="0.14"/><circle cx="400" cy="214" r="109.4" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.36"/>
+      <!-- Outer shield silhouette -->
+      <path d="M 400 68 L 538 118 L 522 254 C 512 318 462 356 400 384 C 338 356 288 318 278 254 L 262 118 Z"
+            fill="#0c2a1e" stroke="#edf6f0" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Inner accented shield -->
+      <path d="M 400 94 L 512 134 L 498 248 C 490 300 450 332 400 356 C 350 332 310 300 302 248 L 288 134 Z"
+            fill="#b7a0fb" opacity="0.9"/>
+      <!-- Center badge checkmark -->
+      <circle cx="400" cy="214" r="52" fill="#edf6f0"/><polyline points="375.0,216.1 393.8,235.8 427.0,195.3" fill="none" stroke="#0c2a1e" stroke-width="11.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Orbiting sparkles -->
+      <polygon points="212,120 215.92,130.08 226,134 215.92,137.92 212,148 208.08,137.92 198,134 208.08,130.08" fill="#b7a0fb"/>
+      <polygon points="588,120 591.92,130.08 602,134 591.92,137.92 588,148 584.08,137.92 574,134 584.08,130.08" fill="#b7a0fb"/>
+      <polygon points="236,295 238.52,301.48 245,304 238.52,306.52 236,313 233.48,306.52 227,304 233.48,301.48" fill="#edf6f0"/>
+      <polygon points="564,295 566.52,301.48 573,304 566.52,306.52 564,313 561.48,306.52 555,304 561.48,301.48" fill="#edf6f0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

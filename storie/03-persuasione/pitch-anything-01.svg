@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s26-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s26-1-sfondo)"/><g class="opera">
+      <rect x="0" y="382" width="800" height="68" fill="#32131b" opacity="0.5"/><line x1="0" y1="382" x2="800" y2="382" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: dense technical chart slides bouncing off the shield -->
+      <g opacity="0.65">
+        <rect x="82" y="118" width="96" height="68" rx="7" fill="#32131b" stroke="#ae8386" stroke-width="2" transform="rotate(-12 130 152)"/>
+        <line x1="98" y1="138" x2="156" y2="128" stroke="#ae8386" stroke-width="3"/>
+        <line x1="102" y1="154" x2="162" y2="144" stroke="#ae8386" stroke-width="3"/>
+        <rect x="104" y="238" width="96" height="68" rx="7" fill="#32131b" stroke="#ae8386" stroke-width="2" transform="rotate(14 152 272)"/>
+        <line x1="120" y1="260" x2="178" y2="274" stroke="#ae8386" stroke-width="3"/>
+      </g>
+      <!-- Curved invisible gatekeeper shield arc -->
+      <path d="M 278 96 Q 214 222 278 348" fill="none" stroke="#C89B3C" stroke-width="5" stroke-dasharray="10 8"/>
+      <!-- Right: Stylized head/brain silhouette with glowing primitive core -->
+      <circle cx="486" cy="224" r="152" fill="#C89B3C" opacity="0.12"/><circle cx="486" cy="224" r="109.4" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.32"/>
+      <path d="M 358 340 C 314 276 312 164 388 106 C 464 48 618 68 654 176 C 678 248 634 318 572 340 L 572 382 L 358 382 Z"
+            fill="#32131b" stroke="#F4EFE6" stroke-width="3.5"/>
+      <!-- Outer analytical mesh lines (dim) -->
+      <path d="M 392 168 Q 486 98 592 164" fill="none" stroke="#ae8386" stroke-width="2" stroke-dasharray="5 7"/>
+      <path d="M 378 216 Q 492 138 614 218" fill="none" stroke="#ae8386" stroke-width="2" stroke-dasharray="5 7"/>
+      <!-- Dominant glowing primitive decision core -->
+      <circle cx="494" cy="248" r="72" fill="#C89B3C" opacity="0.24"/><circle cx="494" cy="248" r="51.8" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.5"/>
+      <circle cx="494" cy="248" r="46" fill="#C89B3C"/>
+      <polygon points="494,218 524,248 494,278 464,248" fill="#F4EFE6"/>
+      <circle cx="494" cy="248" r="8" fill="#C89B3C"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

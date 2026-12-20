@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s19-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s19-4-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#512820" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#512820" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F7F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- Left: Anxious sender firing 3 escalating bubbles -->
+      <g opacity="1.0"><circle cx="132" cy="166" r="18.5" fill="#F7F3EC"/><path d="M 106.8 253.4 L 106.8 216.4 A 25.2 25.2 0 0 1 157.2 216.4 L 157.2 253.4 Z" fill="#F7F3EC"/><rect x="113.5" y="251.4" width="15.1" height="57.1" rx="4.2" fill="#F7F3EC"/><rect x="135.4" y="251.4" width="15.1" height="57.1" rx="4.2" fill="#F7F3EC"/></g>
+      <rect x="196" y="112" width="146" height="36" rx="14" fill="#E8846B"/>
+      <line x1="216" y1="130" x2="314" y2="130" stroke="#512820" stroke-width="4" stroke-linecap="round"/>
+      <rect x="210" y="162" width="150" height="36" rx="14" fill="#E8846B" opacity="0.9"/>
+      <line x1="230" y1="180" x2="334" y2="180" stroke="#512820" stroke-width="4" stroke-linecap="round"/>
+      <rect x="224" y="212" width="146" height="36" rx="14" fill="#F7F3EC"/>
+      <line x1="244" y1="230" x2="342" y2="230" stroke="#512820" stroke-width="4" stroke-linecap="round"/>
+      <!-- Alarm pulse around sender -->
+      <path d="M 96 122 A 48 48 0 0 1 168 122" fill="none" stroke="#E8846B" stroke-width="3" opacity="0.7"/>
+      <path d="M 80 108 A 66 66 0 0 1 184 108" fill="none" stroke="#E8846B" stroke-width="2.5" opacity="0.4"/>
+
+      <!-- Right: Avoidant partner flipping phone face-down behind shield -->
+      <g opacity="1.0"><circle cx="668" cy="166" r="18.5" fill="#d69e8f"/><path d="M 642.8 253.4 L 642.8 216.4 A 25.2 25.2 0 0 1 693.2 216.4 L 693.2 253.4 Z" fill="#d69e8f"/><rect x="649.5" y="251.4" width="15.1" height="57.1" rx="4.2" fill="#d69e8f"/><rect x="671.4" y="251.4" width="15.1" height="57.1" rx="4.2" fill="#d69e8f"/></g>
+      <!-- Table & flipped dark phone -->
+      <rect x="466" y="256" width="148" height="14" rx="5" fill="#c77765"/>
+      <rect x="504" y="242" width="72" height="12" rx="4" fill="#512820" stroke="#F7F3EC" stroke-width="2.5"/>
+      <!-- Flip motion arc -->
+      <path d="M 488 212 Q 540 166 592 222" fill="none" stroke="#F7F3EC" stroke-width="3" stroke-dasharray="5 6" opacity="0.6"/>
+      <!-- Vertical cold silence shield -->
+      <line x1="442" y1="110" x2="442" y2="286" stroke="#d69e8f" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+
+      <!-- Feedback loop arrow underneath bouncing back to anxious alarm -->
+      <path d="M 540 296 Q 400 398 242 296" fill="none" stroke="#E8846B" stroke-width="4" stroke-dasharray="8 7"/>
+      <polygon points="228,288 254,288 242,310" fill="#E8846B"/>
+      <path d="M 278 96 Q 400 36 522 96" fill="none" stroke="#F7F3EC" stroke-width="3" stroke-dasharray="7 7" opacity="0.5"/>
+      <polygon points="536,104 510,104 522,82" fill="#F7F3EC" opacity="0.5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

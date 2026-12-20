@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s117-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s117-6-sfondo)"/><g class="opera">
+      <rect x="0" y="386" width="800" height="64" fill="#242037" opacity="0.5"/><line x1="0" y1="386" x2="800" y2="386" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Overlapping twin circles (Workview + Lifeview) -->
+      <circle cx="316" cy="222" r="144" fill="#f4f2fb" fill-opacity="0.08" stroke="#f4f2fb" stroke-width="3"/>
+      <circle cx="484" cy="222" r="144" fill="#e3a348" fill-opacity="0.1" stroke="#e3a348" stroke-width="3"/>
+      <!-- Glowing compass rose centered at harmony intersection -->
+      <circle cx="400" cy="222" r="92" fill="#e3a348" opacity="0.18"/><circle cx="400" cy="222" r="66.2" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.5"/>
+      <circle cx="400" cy="222" r="64" fill="#242037" stroke="#f4f2fb" stroke-width="3.5"/>
+      <!-- Cardinal tick marks -->
+      <line x1="400" y1="150" x2="400" y2="168" stroke="#f4f2fb" stroke-width="3"/>
+      <line x1="400" y1="276" x2="400" y2="294" stroke="#f4f2fb" stroke-width="3"/>
+      <line x1="328" y1="222" x2="346" y2="222" stroke="#f4f2fb" stroke-width="3"/>
+      <line x1="454" y1="222" x2="472" y2="222" stroke="#f4f2fb" stroke-width="3"/>
+      <!-- True north needle -->
+      <polygon points="400,174 416,222 400,214 384,222" fill="#e3a348"/>
+      <polygon points="400,270 416,222 400,230 384,222" fill="#f4f2fb" opacity="0.72"/>
+      <circle cx="400" cy="222" r="7" fill="#f4f2fb"/>
+      <polygon points="400,84 403.36,92.64 412,96 403.36,99.36 400,108 396.64,99.36 388,96 396.64,92.64" fill="#e3a348"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

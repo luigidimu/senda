@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s26-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s26-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#32131b" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F4EFE6" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Desperate bowed figure carrying heavy drooping stack of concessions -->
+      <g opacity="0.62">
+        <g opacity="1.0"><circle cx="182" cy="198" r="18.9" fill="#ae8386"/><path d="M 156.2 287.4 L 156.2 249.6 A 25.8 25.8 0 0 1 207.8 249.6 L 207.8 287.4 Z" fill="#ae8386"/><rect x="163.1" y="285.4" width="15.5" height="58.5" rx="4.3" fill="#ae8386"/><rect x="185.4" y="285.4" width="15.5" height="58.5" rx="4.3" fill="#ae8386"/></g>
+        <rect x="228" y="218" width="76" height="16" rx="4" fill="#32131b" stroke="#ae8386" stroke-width="2" transform="rotate(14 266 226)"/>
+        <rect x="234" y="242" width="76" height="16" rx="4" fill="#32131b" stroke="#ae8386" stroke-width="2" transform="rotate(8 272 250)"/>
+        <rect x="238" y="266" width="76" height="16" rx="4" fill="#32131b" stroke="#ae8386" stroke-width="2" transform="rotate(18 276 274)"/>
+      </g>
+      <!-- RIGHT: You are the Prize — radiant diamond on a tall stately pedestal -->
+      <polygon points="528,0 672,0 716,376 484,376" fill="#C89B3C" opacity="0.14"/>
+      <!-- Pedestal column -->
+      <rect x="546" y="236" width="108" height="140" rx="6" fill="#32131b" stroke="#F4EFE6" stroke-width="3"/>
+      <rect x="530" y="220" width="140" height="20" rx="5" fill="#F4EFE6"/>
+      <rect x="524" y="360" width="152" height="16" rx="5" fill="#F4EFE6" opacity="0.88"/>
+      <!-- Glowing faceted diamond prize floating just above pedestal -->
+      <circle cx="600" cy="148" r="86" fill="#C89B3C" opacity="0.2"/><circle cx="600" cy="148" r="61.9" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.48"/>
+      <polygon points="600,82 652,134 600,204 548,134" fill="#C89B3C"/>
+      <polygon points="600,82 628,134 600,204 572,134" fill="#F4EFE6" opacity="0.34"/>
+      <line x1="548" y1="134" x2="652" y2="134" stroke="#F4EFE6" stroke-width="2.5" opacity="0.65"/>
+      <polygon points="668,79 671.64,88.36 681,92 671.64,95.64 668,105 664.36,95.64 655,92 664.36,88.36" fill="#F4EFE6"/>
+      <polygon points="528,99 530.52,105.48 537,108 530.52,110.52 528,117 525.48,110.52 519,108 525.48,105.48" fill="#C89B3C"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

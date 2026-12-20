@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s115-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s115-2-sfondo)"/><g class="opera">
+      <!-- Dramatic subtle concentric shadow rings -->
+      <circle cx="348" cy="240" r="186" fill="#242037" opacity="0.34"/>
+      <circle cx="348" cy="240" r="142" fill="none" stroke="#9c94b3" stroke-width="2" stroke-dasharray="6 9" opacity="0.4"/>
+      <!-- Distant luminous mountain peak Upper Right -->
+      <polygon points="528,286 644,98 760,286" fill="#242037" stroke="#e3a348" stroke-width="3"/>
+      <polygon points="614,146 644,98 674,146 654,136 644,152 634,136" fill="#f4f2fb"/>
+      <circle cx="644" cy="98" r="52" fill="#e3a348" opacity="0.18"/><circle cx="644" cy="98" r="37.4" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.5"/>
+      <polygon points="644,82 648.48,93.52 660,98 648.48,102.48 644,114 639.52,102.48 628,98 639.52,93.52" fill="#e3a348"/>
+      <!-- Ornate central compass dial -->
+      <circle cx="348" cy="240" r="108" fill="#242037" stroke="#f4f2fb" stroke-width="5"/>
+      <circle cx="348" cy="240" r="90" fill="none" stroke="#9c94b3" stroke-width="1.8" opacity="0.6"/>
+      <!-- Cardinal ticks -->
+      <line x1="348" y1="138" x2="348" y2="158" stroke="#f4f2fb" stroke-width="4"/>
+      <line x1="348" y1="322" x2="348" y2="342" stroke="#f4f2fb" stroke-width="4"/>
+      <line x1="246" y1="240" x2="266" y2="240" stroke="#f4f2fb" stroke-width="4"/>
+      <line x1="430" y1="240" x2="450" y2="240" stroke="#f4f2fb" stroke-width="4"/>
+      <!-- Glowing needle pointing directly at the intimidating peak -->
+      <g transform="translate(348, 240) rotate(64)">
+        <polygon points="0,-86 18,0 0,12 -18,0" fill="#e3a348"/>
+        <polygon points="0,84 14,0 0,-12 -14,0" fill="#f4f2fb" opacity="0.82"/>
+      </g>
+      <circle cx="348" cy="240" r="12" fill="#242037" stroke="#f4f2fb" stroke-width="3"/>
+      <!-- Dotted vector guiding from compass tip to peak -->
+      <line x1="430" y1="202" x2="622" y2="112" stroke="#e3a348" stroke-width="3.2" stroke-dasharray="7 7"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

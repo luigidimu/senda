@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s133-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s133-4-sfondo)"/><g class="opera">
+      <rect x="0" y="386" width="800" height="64" fill="#04282f" opacity="0.5"/><line x1="0" y1="386" x2="800" y2="386" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="212" r="174" fill="#ed8ec0" opacity="0.08"/><circle cx="400" cy="212" r="125.3" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.28"/>
+      <!-- Two overlapping translucent friendship orbs -->
+      <circle cx="328" cy="212" r="118" fill="#ebf6f8" fill-opacity="0.22" stroke="#ebf6f8" stroke-width="3.5"/>
+      <circle cx="472" cy="212" r="118" fill="#ed8ec0" fill-opacity="0.26" stroke="#ed8ec0" stroke-width="3.5"/>
+      <!-- Shared luminous almond intersection core -->
+      <path d="M 400 119 A 118 118 0 0 1 400 305 A 118 118 0 0 1 400 119 Z" fill="#ed8ec0" opacity="0.82"/>
+      <!-- Two serene facing profile silhouettes -->
+      <g opacity="0.92"><circle cx="292" cy="176" r="15.8" fill="#ebf6f8"/><path d="M 270.4 250.9 L 270.4 219.2 A 21.6 21.6 0 0 1 313.6 219.2 L 313.6 250.9 Z" fill="#ebf6f8"/><rect x="276.2" y="248.9" width="13.0" height="49.0" rx="3.6" fill="#ebf6f8"/><rect x="294.9" y="248.9" width="13.0" height="49.0" rx="3.6" fill="#ebf6f8"/></g>
+      <g opacity="0.92"><circle cx="508" cy="176" r="15.8" fill="#ebf6f8"/><path d="M 486.4 250.9 L 486.4 219.2 A 21.6 21.6 0 0 1 529.6 219.2 L 529.6 250.9 Z" fill="#ebf6f8"/><rect x="492.2" y="248.9" width="13.0" height="49.0" rx="3.6" fill="#ebf6f8"/><rect x="510.9" y="248.9" width="13.0" height="49.0" rx="3.6" fill="#ebf6f8"/></g>
+      <polygon points="400,190 406.16,205.84 422,212 406.16,218.16 400,234 393.84,218.16 378,212 393.84,205.84" fill="#ebf6f8"/>
+      <polygon points="400,62 403.36,70.64 412,74 403.36,77.36 400,86 396.64,77.36 388,74 396.64,70.64" fill="#ed8ec0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

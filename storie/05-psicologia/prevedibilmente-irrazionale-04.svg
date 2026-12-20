@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s45-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s45-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#171827" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Two identical wine bottles side by side -->
+      <!-- Left: tethered to small anchor weight -->
+      <g transform="translate(226, 200)">
+        <rect x="-12" y="-114" width="24" height="58" rx="4" fill="#F5F3EE"/>
+        <path d="M -12 -56 Q -38 -42 -38 -12 L -38 88 L 38 88 L 38 -12 Q 38 -42 12 -56 Z" fill="#F5F3EE"/>
+        <line x1="0" y1="88" x2="0" y2="128" stroke="#8d8a99" stroke-width="3" stroke-dasharray="5 5"/>
+        <rect x="-24" y="128" width="48" height="32" rx="6" fill="#8d8a99"/>
+      </g>
+      <!-- Right: tethered to massive heavy golden anchor weight -->
+      <g transform="translate(566, 200)">
+        <circle cx="0" cy="128" r="86" fill="#E07A5F" opacity="0.16"/><circle cx="0" cy="128" r="61.9" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.45"/>
+        <rect x="-12" y="-114" width="24" height="58" rx="4" fill="#F5F3EE"/>
+        <path d="M -12 -56 Q -38 -42 -38 -12 L -38 88 L 38 88 L 38 -12 Q 38 -42 12 -56 Z" fill="#F5F3EE"/>
+        <line x1="0" y1="88" x2="0" y2="112" stroke="#E07A5F" stroke-width="5" stroke-dasharray="6 5"/>
+        <polygon points="-58,176 -42,112 42,112 58,176" fill="#E07A5F"/>
+      </g>
+      <!-- Ascending dashed comparison line connecting the two anchor weights -->
+      <line x1="258" y1="336" x2="504" y2="336" stroke="#F5F3EE" stroke-width="2" stroke-dasharray="6 8" opacity="0.35"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

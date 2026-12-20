@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s109-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s109-6-sfondo)"/><g class="opera">
+      <!-- Serene deep-focus sanctuary circle -->
+      <circle cx="400" cy="224" r="152" fill="#b7a0fb" opacity="0.12"/><circle cx="400" cy="224" r="109.4" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.52"/>
+      <circle cx="400" cy="224" r="118" fill="#0c2a1e" stroke="#edf6f0" stroke-width="4"/>
+      <!-- Focused maker assembling crisp vertical stack of blocks -->
+      <rect x="348" y="256" width="104" height="24" rx="6" fill="#edf6f0"/>
+      <rect x="360" y="224" width="80" height="24" rx="6" fill="#b7a0fb"/>
+      <rect x="372" y="192" width="56" height="24" rx="6" fill="#edf6f0"/>
+      <polygon points="400,142 404.48,153.52 416,158 404.48,162.48 400,174 395.52,162.48 384,158 395.52,153.52" fill="#b7a0fb"/>
+      <!-- Incoming pings deflected off outer shield perimeter -->
+      <!-- Left: Notification bell -->
+      <g transform="translate(152, 146)">
+        <path d="M -22 14 L 22 14 L 16 -8 A 16 16 0 0 0 -16 -8 Z" fill="#7ba28f"/>
+        <circle cx="0" cy="20" r="5" fill="#b7a0fb"/>
+      </g>
+      <path d="M 192 162 L 266 184 L 224 128" fill="none" stroke="#b7a0fb" stroke-width="3" stroke-dasharray="5 5"/>
+      <!-- Bottom left: Phone vibration icon -->
+      <rect x="138" y="286" width="28" height="44" rx="6" fill="#7ba28f" transform="rotate(-14 152 308)"/>
+      <path d="M 184 294 L 274 268 L 228 326" fill="none" stroke="#edf6f0" stroke-width="2.5" stroke-dasharray="5 5" opacity="0.65"/>
+      <!-- Right: Chat bubble interruption bouncing away -->
+      <rect x="614" y="158" width="66" height="42" rx="12" fill="#7ba28f"/>
+      <path d="M 596 184 L 534 206 L 574 148" fill="none" stroke="#b7a0fb" stroke-width="3" stroke-dasharray="5 5"/>
+      <!-- Bottom right: Mail envelope bouncing away -->
+      <rect x="610" y="276" width="60" height="40" rx="6" fill="#7ba28f"/>
+      <polyline points="610,276 640,300 670,276" fill="none" stroke="#0f3f29" stroke-width="2.5"/>
+      <path d="M 594 286 L 534 264 L 576 322" fill="none" stroke="#edf6f0" stroke-width="2.5" stroke-dasharray="5 5" opacity="0.65"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

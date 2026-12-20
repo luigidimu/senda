@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s164-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s164-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#172439" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#eff4fc" stroke-width="1.6" opacity="0.2"/>
+      <!-- Steep jagged trial peaks -->
+      <polygon points="64,376 196,264 318,318 456,174 584,228 672,96 764,376"
+               fill="#172439" stroke="#8b9ab6" stroke-width="3"/>
+      <!-- Three glowing trial checkpoints -->
+      <circle cx="196" cy="264" r="12" fill="#5c7095"/>
+      <circle cx="456" cy="174" r="14" fill="#9c7072"/>
+      <circle cx="672" cy="96" r="68" fill="#f69370" opacity="0.2"/><circle cx="672" cy="96" r="49.0" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.48"/>
+      <circle cx="672" cy="96" r="22" fill="#f69370"/>
+      <!-- Climbing golden path linking trials -->
+      <polyline points="108,354 196,264 318,318 456,174 584,228 648,128"
+                fill="none" stroke="#f69370" stroke-width="5" stroke-dasharray="7 6"/>
+      <!-- Brave tiny hero silhouette with bright shield -->
+      <g opacity="1.0"><circle cx="418" cy="178" r="15.8" fill="#eff4fc"/><path d="M 396.4 252.9 L 396.4 221.2 A 21.6 21.6 0 0 1 439.6 221.2 L 439.6 252.9 Z" fill="#eff4fc"/><rect x="402.2" y="250.9" width="13.0" height="49.0" rx="3.6" fill="#eff4fc"/><rect x="420.9" y="250.9" width="13.0" height="49.0" rx="3.6" fill="#eff4fc"/></g>
+      <circle cx="442" cy="212" r="12" fill="#f69370"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

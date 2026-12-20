@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s76-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s76-2-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#14181c" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Protective outer laser friction ring -->
+      <circle cx="400" cy="212" r="144" fill="none" stroke="#D95D39" stroke-width="3.5" stroke-dasharray="10 8" opacity="0.65"/>
+      <circle cx="400" cy="212" r="108" fill="#D95D39" opacity="0.15"/><circle cx="400" cy="212" r="77.8" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.42"/>
+      <!-- Clean minimal smartphone at center -->
+      <rect x="342" y="106" width="116" height="212" rx="22" fill="#14181c" stroke="#F4F4F0" stroke-width="4.5"/>
+      <rect x="358" y="130" width="84" height="156" rx="8" fill="#252A30"/>
+      <rect x="380" y="116" width="40" height="5" rx="2.5" fill="#888b8c"/>
+      <!-- Padlock inside phone screen symbolizing deliberate friction -->
+      <rect x="376" y="198" width="48" height="40" rx="8" fill="#D95D39"/>
+      <path d="M 386 198 L 386 182 A 14 14 0 0 1 414 182 L 414 198" fill="none" stroke="#F4F4F0" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="400" cy="216" r="5" fill="#14181c"/>
+      <!-- Deflected notification icons bouncing outward -->
+      <g transform="translate(152, 148) rotate(-16)" opacity="0.72">
+        <rect x="-26" y="-18" width="52" height="36" rx="6" fill="#888b8c"/>
+        <polyline points="-26,-18 0,2 26,-18" fill="none" stroke="#14181c" stroke-width="3"/>
+      </g>
+      <path d="M 252 178 L 194 162" fill="none" stroke="#D95D39" stroke-width="3" stroke-dasharray="5 5"/>
+      <circle cx="176" cy="278" r="18" fill="#888b8c" opacity="0.65"/>
+      <path d="M 264 246 L 204 268" fill="none" stroke="#D95D39" stroke-width="3" stroke-dasharray="5 5"/>
+      <g transform="translate(646, 152) rotate(14)" opacity="0.72">
+        <rect x="-24" y="-20" width="48" height="40" rx="10" fill="#888b8c"/>
+        <line x1="-12" y1="-4" x2="12" y2="-4" stroke="#14181c" stroke-width="4" stroke-linecap="round"/>
+        <line x1="-12" y1="8" x2="6" y2="8" stroke="#14181c" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <path d="M 548 184 L 606 164" fill="none" stroke="#D95D39" stroke-width="3" stroke-dasharray="5 5"/>
+      <polygon points="622,258 648,298 596,298" fill="#888b8c" opacity="0.65"/>
+      <path d="M 536 250 L 594 274" fill="none" stroke="#D95D39" stroke-width="3" stroke-dasharray="5 5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

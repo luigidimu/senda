@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s179-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s179-1-sfondo)"/><g class="opera">
+      <rect x="0" y="344" width="800" height="106" fill="#321d16" opacity="0.5"/><line x1="0" y1="344" x2="800" y2="344" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <!-- Desk surface -->
+      <rect x="76" y="328" width="648" height="24" rx="6" fill="#fbf1ed" opacity="0.9"/>
+      <!-- Warm desk lamp casting halo on left -->
+      <circle cx="178" cy="178" r="92" fill="#31ccb0" opacity="0.16"/><circle cx="178" cy="178" r="66.2" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.42"/>
+      <rect x="148" y="316" width="60" height="12" rx="4" fill="#31ccb0"/>
+      <line x1="178" y1="316" x2="178" y2="212" stroke="#fbf1ed" stroke-width="6"/>
+      <path d="M 134 212 L 222 212 L 204 166 L 152 166 Z" fill="#31ccb0"/>
+      <!-- Open double-page accounting ledger -->
+      <g transform="translate(274, 152)">
+        <rect x="0" y="0" width="328" height="176" rx="8" fill="#fbf1ed"/>
+        <line x1="164" y1="0" x2="164" y2="176" stroke="#4e291c" stroke-width="4" opacity="0.35"/>
+        <line x1="22" y1="34" x2="144" y2="34" stroke="#4e291c" stroke-width="2.5" opacity="0.3"/><line x1="184" y1="34" x2="306" y2="34" stroke="#4e291c" stroke-width="2.5" opacity="0.3"/><line x1="22" y1="60" x2="144" y2="60" stroke="#4e291c" stroke-width="2.5" opacity="0.3"/><line x1="184" y1="60" x2="306" y2="60" stroke="#4e291c" stroke-width="2.5" opacity="0.3"/><line x1="22" y1="86" x2="144" y2="86" stroke="#4e291c" stroke-width="2.5" opacity="0.3"/><line x1="184" y1="86" x2="306" y2="86" stroke="#4e291c" stroke-width="2.5" opacity="0.3"/><line x1="22" y1="112" x2="144" y2="112" stroke="#4e291c" stroke-width="2.5" opacity="0.3"/><line x1="184" y1="112" x2="306" y2="112" stroke="#4e291c" stroke-width="2.5" opacity="0.3"/><line x1="22" y1="138" x2="144" y2="138" stroke="#4e291c" stroke-width="2.5" opacity="0.3"/><line x1="184" y1="138" x2="306" y2="138" stroke="#4e291c" stroke-width="2.5" opacity="0.3"/>
+        <!-- Highlighted balance line -->
+        <rect x="184" y="132" width="122" height="14" rx="4" fill="#31ccb0"/>
+      </g>
+      <!-- Inkwell & angled quill -->
+      <rect x="628" y="294" width="42" height="34" rx="8" fill="#321d16" stroke="#fbf1ed" stroke-width="2.5"/>
+      <line x1="650" y1="294" x2="704" y2="196" stroke="#fbf1ed" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 672 254 Q 716 238 712 186 Q 680 212 672 254 Z" fill="#31ccb0"/>
+      <!-- Starred calendar badge above right -->
+      <rect x="614" y="76" width="84" height="86" rx="10" fill="#321d16" stroke="#31ccb0" stroke-width="3"/>
+      <rect x="614" y="76" width="84" height="22" rx="8" fill="#31ccb0"/>
+      <polygon points="656,112 661.04,124.96 674,130 661.04,135.04 656,148 650.96,135.04 638,130 650.96,124.96" fill="#fbf1ed"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

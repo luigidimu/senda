@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s99-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s99-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321c1e" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fcf0f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Overhead lamp source casting wide clear beam -->
+      <rect x="358" y="38" width="84" height="18" rx="6" fill="#fcf0f0"/>
+      <polygon points="370,56 430,56 716,376 84,376" fill="#60ca90" opacity="0.16"/>
+      <polygon points="384,56 416,56 618,376 182,376" fill="#fcf0f0" opacity="0.08"/>
+      <!-- Revealed landscape inside the beam: hills, path, goal flag, hazard marker -->
+      <polygon points="164,376 296,214 422,376" fill="#b28e8e" opacity="0.45"/>
+      <polygon points="350,376 502,166 664,376" fill="#906061" opacity="0.45"/>
+      <!-- Goal flag at peak -->
+      <line x1="502" y1="166" x2="502" y2="108" stroke="#fcf0f0" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="502,110 554,126 502,144" fill="#60ca90"/>
+      <!-- Winding clear route visible to explorer -->
+      <path d="M 196 364 Q 290 318 358 302 T 496 176" fill="none" stroke="#60ca90" stroke-width="6" stroke-dasharray="8 6" stroke-linecap="round"/>
+      <!-- Explorer seeing the entire picture -->
+      <g opacity="1.0"><circle cx="178" cy="250" r="15.8" fill="#fcf0f0"/><path d="M 156.4 324.9 L 156.4 293.2 A 21.6 21.6 0 0 1 199.6 293.2 L 199.6 324.9 Z" fill="#fcf0f0"/><rect x="162.2" y="322.9" width="13.0" height="49.0" rx="3.6" fill="#fcf0f0"/><rect x="180.9" y="322.9" width="13.0" height="49.0" rx="3.6" fill="#fcf0f0"/></g>
+      <!-- Subtle open eye/radar arc at peak context -->
+      <circle cx="502" cy="166" r="10" fill="#fcf0f0"/>
+      <polygon points="336,288 320,316 352,316" fill="#60ca90" opacity="0.88"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

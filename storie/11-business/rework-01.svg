@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s109-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s109-1-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#0c2a1e" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#edf6f0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Fragile leaning 5-year forecast card stack -->
+      <g opacity="0.62">
+        <rect x="148" y="310" width="104" height="66" rx="6" fill="#0c2a1e" stroke="#7ba28f" stroke-width="2.5"/>
+        <rect x="164" y="240" width="96" height="62" rx="6" fill="#0c2a1e" stroke="#7ba28f" stroke-width="2.5" transform="rotate(-7 212 271)"/>
+        <rect x="142" y="168" width="92" height="60" rx="6" fill="#0c2a1e" stroke="#7ba28f" stroke-width="2.5" transform="rotate(9 188 198)"/>
+        <rect x="184" y="96" width="84" height="58" rx="6" fill="#0c2a1e" stroke="#7ba28f" stroke-width="2.5" stroke-dasharray="5 5" transform="rotate(-14 226 125)"/>
+        <!-- Dotted guess cloud fading out -->
+        <circle cx="242" cy="72" r="14" fill="none" stroke="#7ba28f" stroke-width="2" stroke-dasharray="3 4"/>
+      </g>
+      <!-- RIGHT: Solid grounded next-step blocks -->
+      <circle cx="618" cy="224" r="96" fill="#b7a0fb" opacity="0.14"/><circle cx="618" cy="224" r="69.1" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.4"/>
+      <rect x="462" y="302" width="88" height="74" rx="10" fill="#edf6f0"/>
+      <rect x="562" y="256" width="88" height="120" rx="10" fill="#6d7ea2" stroke="#edf6f0" stroke-width="2.5"/>
+      <rect x="662" y="206" width="88" height="170" rx="10" fill="#b7a0fb"/>
+      <!-- Crisp forward directional step arc -->
+      <path d="M 506 286 L 606 238 L 706 188" fill="none" stroke="#edf6f0" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="506" cy="286" r="7" fill="#b7a0fb"/>
+      <circle cx="606" cy="238" r="7" fill="#edf6f0"/>
+      <circle cx="706" cy="188" r="9" fill="#edf6f0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

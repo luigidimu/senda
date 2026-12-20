@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s96-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s96-1-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#321c1e" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#fcf0f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Submarine bulkhead backdrop ring -->
+      <circle cx="400" cy="212" r="168" fill="#321c1e" stroke="#b28e8e" stroke-width="6"/>
+      <circle cx="400" cy="212" r="144" fill="#6e3334" stroke="#fcf0f0" stroke-width="2" opacity="0.5"/>
+      <!-- Valid speed notches on left side -->
+      <line x1="274" y1="212" x2="300" y2="212" stroke="#fcf0f0" stroke-width="6" stroke-linecap="round"/>
+      <line x1="292" y1="146" x2="314" y2="160" stroke="#fcf0f0" stroke-width="6" stroke-linecap="round"/>
+      <line x1="336" y1="100" x2="352" y2="122" stroke="#fcf0f0" stroke-width="6" stroke-linecap="round"/>
+      <line x1="400" y1="84" x2="400" y2="112" stroke="#fcf0f0" stroke-width="6" stroke-linecap="round"/>
+      <!-- Nonexistent hatched impossible zone on right -->
+      <path d="M 426 88 A 126 126 0 0 1 526 212 L 484 212 A 84 84 0 0 0 420 130 Z"
+            fill="#60ca90" opacity="0.22" stroke="#60ca90" stroke-width="2.5" stroke-dasharray="6 6"/>
+      <!-- Giant dial needle jammed straight into empty impossible zone -->
+      <circle cx="472" cy="134" r="48" fill="#60ca90" opacity="0.2"/><circle cx="472" cy="134" r="34.6" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.65"/>
+      <line x1="400" y1="212" x2="492" y2="128" stroke="#60ca90" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="400" cy="212" r="24" fill="#fcf0f0" stroke="#321c1e" stroke-width="5"/>
+      <!-- Warning X inside impossible zone -->
+      <line x1="472" y1="158" x2="498" y2="184" stroke="#60ca90" stroke-width="5" stroke-linecap="round"/>
+      <line x1="498" y1="158" x2="472" y2="184" stroke="#60ca90" stroke-width="5" stroke-linecap="round"/>
+      <!-- Pedestal stand -->
+      <rect x="366" y="340" width="68" height="38" fill="#b28e8e"/>
+      <!-- Two small silhouettes: captain commanding, officer echoing blindly -->
+      <g opacity="1.0"><circle cx="148" cy="214" r="17.6" fill="#fcf0f0"/><path d="M 124.0 297.2 L 124.0 262.0 A 24.0 24.0 0 0 1 172.0 262.0 L 172.0 297.2 Z" fill="#fcf0f0"/><rect x="130.4" y="295.2" width="14.4" height="54.4" rx="4.0" fill="#fcf0f0"/><rect x="151.2" y="295.2" width="14.4" height="54.4" rx="4.0" fill="#fcf0f0"/></g>
+      <g opacity="1.0"><circle cx="652" cy="214" r="17.6" fill="#b28e8e"/><path d="M 628.0 297.2 L 628.0 262.0 A 24.0 24.0 0 0 1 676.0 262.0 L 676.0 297.2 Z" fill="#b28e8e"/><rect x="634.4" y="295.2" width="14.4" height="54.4" rx="4.0" fill="#b28e8e"/><rect x="655.2" y="295.2" width="14.4" height="54.4" rx="4.0" fill="#b28e8e"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

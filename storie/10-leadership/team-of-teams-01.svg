@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s98-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s98-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321c1e" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fcf0f0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#321c1e" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#fcf0f0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Orderly mechanical engine gears inside rigid housing -->
+      <rect x="78" y="102" width="244" height="232" rx="14" fill="#321c1e" stroke="#b28e8e" stroke-width="3"/>
+      <polygon points="220.0,186.0 205.8,199.6 209.3,218.9 189.9,221.6 181.3,239.3 164.0,230.0 146.7,239.3 138.1,221.6 118.7,218.9 122.2,199.6 108.0,186.0 122.2,172.4 118.7,153.1 138.1,150.4 146.7,132.7 164.0,142.0 181.3,132.7 189.9,150.4 209.3,153.1 205.8,172.4" fill="#fcf0f0"/><circle cx="164" cy="186" r="19.4" fill="#321c1e"/><circle cx="164" cy="186" r="7.5" fill="#b28e8e"/>
+      <polygon points="294.0,256.0 281.3,269.8 280.5,288.5 261.8,289.3 248.0,302.0 234.2,289.3 215.5,288.5 214.7,269.8 202.0,256.0 214.7,242.2 215.5,223.5 234.2,222.7 248.0,210.0 261.8,222.7 280.5,223.5 281.3,242.2" fill="#668667"/><circle cx="248" cy="256" r="15.8" fill="#321c1e"/><circle cx="248" cy="256" r="6.1" fill="#fcf0f0"/>
+      <polygon points="164.0,286.0 154.2,296.5 150.0,310.2 136.0,307.0 122.0,310.2 117.8,296.5 108.0,286.0 117.8,275.5 122.0,261.8 136.0,265.0 150.0,261.8 154.2,275.5" fill="#b28e8e"/><circle cx="136" cy="286" r="9.2" fill="#321c1e"/>
+      <!-- RIGHT: Organic swirling city traffic node network -->
+      <circle cx="600" cy="218" r="126" fill="#321c1e" opacity="0.5"/>
+      <path d="M 484 154 Q 546 210 600 138 T 718 192" fill="none" stroke="#60ca90" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 476 266 Q 554 198 634 268 T 722 284" fill="none" stroke="#fcf0f0" stroke-width="3.2" stroke-linecap="round" opacity="0.72"/>
+      <path d="M 526 312 Q 600 220 676 116" fill="none" stroke="#668667" stroke-width="3" stroke-dasharray="6 6"/>
+      <path d="M 518 118 Q 612 248 684 316" fill="none" stroke="#fcf0f0" stroke-width="2.2" opacity="0.45"/>
+      <circle cx="600" cy="218" r="44" fill="#60ca90" opacity="0.2"/><circle cx="600" cy="218" r="31.7" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="600" cy="218" r="14" fill="#60ca90"/>
+      <circle cx="484" cy="154" r="9" fill="#fcf0f0"/>
+      <circle cx="718" cy="192" r="9" fill="#fcf0f0"/>
+      <circle cx="476" cy="266" r="9" fill="#668667"/>
+      <circle cx="676" cy="116" r="10" fill="#60ca90"/>
+      <circle cx="526" cy="312" r="8" fill="#fcf0f0"/>
+      <circle cx="684" cy="316" r="9" fill="#668667"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

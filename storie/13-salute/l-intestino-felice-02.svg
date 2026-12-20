@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s128-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s128-2-sfondo)"/><g class="opera">
+      <!-- Winding organic digestive canal -->
+      <path d="M 48 224 C 196 224, 244 224, 384 224 C 524 224, 572 224, 752 224"
+            fill="none" stroke="#2e2109" stroke-width="116" stroke-linecap="round"/>
+      <line x1="64" y1="166" x2="736" y2="166" stroke="#f9f2eb" stroke-width="3" opacity="0.45"/>
+      <line x1="64" y1="282" x2="736" y2="282" stroke="#f9f2eb" stroke-width="3" opacity="0.45"/>
+      <!-- Guardian 1: Inner automatic glowing ring pulsing signals upward -->
+      <circle cx="286" cy="224" r="76" fill="#0ec7de" opacity="0.18"/><circle cx="286" cy="224" r="54.7" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.55"/>
+      <rect x="268" y="154" width="36" height="140" rx="18" fill="#0ec7de"/>
+      <!-- Signal waves rising gently from guardian 1 -->
+      <path d="M 286 138 Q 286 106 336 96" fill="none" stroke="#0ec7de" stroke-width="3" stroke-dasharray="6 6"/>
+      <circle cx="348" cy="96" r="8" fill="#0ec7de"/>
+      <!-- Guardian 2: Outer conscious sturdy valve gate with control dial -->
+      <rect x="526" y="148" width="42" height="152" rx="10" fill="#f9f2eb"/>
+      <circle cx="547" cy="112" r="24" fill="#2e2109" stroke="#f9f2eb" stroke-width="4"/>
+      <line x1="532" y1="112" x2="562" y2="112" stroke="#0ec7de" stroke-width="5" stroke-linecap="round"/>
+      <!-- Smooth flow beads moving toward exit -->
+      <circle cx="152" cy="224" r="14" fill="#348a7b"/>
+      <circle cx="404" cy="224" r="12" fill="#f9f2eb" opacity="0.72"/>
+      <line x1="604" y1="224" x2="712" y2="224" stroke="#0ec7de" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="730,224 704,208 704,240" fill="#0ec7de"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s46-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s46-5-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#171827" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Shared bench -->
+      <rect x="164" y="294" width="472" height="18" rx="6" fill="#F5F3EE" opacity="0.85"/>
+      <rect x="206" y="312" width="16" height="56" fill="#171827"/>
+      <rect x="578" y="312" width="16" height="56" fill="#171827"/>
+      <!-- Left: Tense silhouette whose wave is calming -->
+      <g opacity="1.0"><circle cx="274" cy="152" r="17.2" fill="#5d5a71"/><path d="M 250.6 233.1 L 250.6 198.8 A 23.4 23.4 0 0 1 297.4 198.8 L 297.4 233.1 Z" fill="#5d5a71"/><rect x="256.8" y="231.1" width="14.0" height="53.0" rx="3.9" fill="#5d5a71"/><rect x="277.1" y="231.1" width="14.0" height="53.0" rx="3.9" fill="#5d5a71"/></g>
+      <!-- Right: Warm grounded companion -->
+      <g opacity="1.0"><circle cx="526" cy="152" r="17.2" fill="#F5F3EE"/><path d="M 502.6 233.1 L 502.6 198.8 A 23.4 23.4 0 0 1 549.4 198.8 L 549.4 233.1 Z" fill="#F5F3EE"/><rect x="508.8" y="231.1" width="14.0" height="53.0" rx="3.9" fill="#F5F3EE"/><rect x="529.1" y="231.1" width="14.0" height="53.0" rx="3.9" fill="#F5F3EE"/></g>
+      <!-- Warm steaming teacup shared at center -->
+      <circle cx="400" cy="224" r="58" fill="#E07A5F" opacity="0.16"/><circle cx="400" cy="224" r="41.8" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.45"/>
+      <path d="M 378 214 L 422 214 L 416 250 L 384 250 Z" fill="#E07A5F"/>
+      <path d="M 420 220 Q 436 220 436 232 Q 436 244 418 244" fill="none" stroke="#E07A5F" stroke-width="4.5"/>
+      <path d="M 392 198 Q 388 182 400 172" fill="none" stroke="#F5F3EE" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 408 198 Q 412 182 404 172" fill="none" stroke="#F5F3EE" stroke-width="3" stroke-linecap="round"/>
+      <!-- Wave transforming from jagged (left) to smooth (right) -->
+      <polyline points="146,126 168,94 188,144 214,108 240,126" fill="none" stroke="#8d8a99" stroke-width="3.5" opacity="0.6"/>
+      <path d="M 240 126 Q 396 86 588 126" fill="none" stroke="#E07A5F" stroke-width="4" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

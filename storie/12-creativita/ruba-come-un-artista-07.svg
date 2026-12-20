@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s112-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s112-7-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#242037" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Strong tight constraint box framing the creative core -->
+      <rect x="268" y="196" width="264" height="182" rx="12" fill="none" stroke="#f4f2fb" stroke-width="6"/>
+      <!-- Inward squeezing arrows highlighting healthy creative constraint -->
+      <line x1="168" y1="286" x2="236" y2="286" stroke="#e3a348" stroke-width="7" stroke-linecap="round"/>
+      <polygon points="256,286 226,268 226,304" fill="#e3a348"/>
+      <line x1="632" y1="286" x2="564" y2="286" stroke="#e3a348" stroke-width="7" stroke-linecap="round"/>
+      <polygon points="544,286 574,268 574,304" fill="#e3a348"/>
+      <!-- Whimsical tall striped magician hat bursting gloriously upward out of the frame -->
+      <circle cx="400" cy="156" r="118" fill="#e3a348" opacity="0.14"/><circle cx="400" cy="156" r="85.0" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.4"/>
+      <g transform="translate(400, 356)">
+        <!-- Hat brim -->
+        <ellipse cx="0" cy="0" rx="108" ry="18" fill="#f4f2fb"/>
+        <!-- Tall slightly tilted striped crown -->
+        <polygon points="-64,-6 -48,-244 68,-236 62,-6" fill="#f4f2fb"/>
+        <polygon points="-60,-46 -56,-92 64,-84 62,-38" fill="#e3a348"/>
+        <polygon points="-54,-128 -50,-174 66,-166 64,-120" fill="#e3a348"/>
+        <polygon points="-48,-208 -46,-244 68,-236 67,-200" fill="#e3a348"/>
+      </g>
+      <!-- Joyful creative stars spilling upward from the constraint -->
+      <polygon points="288,76 292.48,87.52 304,92 292.48,96.48 288,108 283.52,96.48 272,92 283.52,87.52" fill="#e3a348"/>
+      <polygon points="524,60 529.04,72.96 542,78 529.04,83.04 524,96 518.96,83.04 506,78 518.96,72.96" fill="#f4f2fb"/>
+      <polygon points="400,36 403.36,44.64 412,48 403.36,51.36 400,60 396.64,51.36 388,48 396.64,44.64" fill="#e3a348"/>
+      <polygon points="236,142 238.8,149.2 246,152 238.8,154.8 236,162 233.2,154.8 226,152 233.2,149.2" fill="#f4f2fb"/>
+      <polygon points="564,136 566.8,143.2 574,146 566.8,148.8 564,156 561.2,148.8 554,146 561.2,143.2" fill="#e3a348"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s70-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s70-6-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#1e2a23" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F6F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Monotonous repetitive identical blocks + crumbling edge -->
+      <rect x="116" y="318" width="168" height="22" rx="4" fill="#96a193" opacity="0.75"/><rect x="116" y="290" width="168" height="22" rx="4" fill="#96a193" opacity="0.67"/><rect x="116" y="262" width="168" height="22" rx="4" fill="#96a193" opacity="0.59"/><rect x="116" y="234" width="168" height="22" rx="4" fill="#96a193" opacity="0.51"/><rect x="116" y="206" width="168" height="22" rx="4" fill="#96a193" opacity="0.43"/><rect x="116" y="178" width="168" height="22" rx="4" fill="#96a193" opacity="0.35"/>
+      <!-- Broken flat arrow going nowhere -->
+      <line x1="146" y1="138" x2="254" y2="138" stroke="#96a193" stroke-width="4" stroke-dasharray="6 6"/>
+      <line x1="238" y1="120" x2="274" y2="156" stroke="#F6F3EC" stroke-width="4" opacity="0.5"/>
+      <line x1="274" y1="120" x2="238" y2="156" stroke="#F6F3EC" stroke-width="4" opacity="0.5"/>
+      <!-- RIGHT: Interleaved diverse shapes building sturdy ascending stairs -->
+      <!-- Step 1: Circle -->
+      <rect x="444" y="320" width="72" height="46" rx="6" fill="#1e2a23" stroke="#F6F3EC" stroke-width="2.5"/>
+      <circle cx="480" cy="343" r="13" fill="#D4A03D"/>
+      <!-- Step 2: Triangle -->
+      <rect x="520" y="274" width="72" height="92" rx="6" fill="#1e2a23" stroke="#F6F3EC" stroke-width="2.5"/>
+      <polygon points="556,294 574,324 538,324" fill="#F6F3EC"/>
+      <!-- Step 3: Diamond -->
+      <rect x="596" y="228" width="72" height="138" rx="6" fill="#1e2a23" stroke="#D4A03D" stroke-width="2.5"/>
+      <polygon points="632,248 648,266 632,284 616,266" fill="#907f3f"/>
+      <!-- Step 4: Hexagon -->
+      <rect x="672" y="182" width="72" height="184" rx="6" fill="#1e2a23" stroke="#D4A03D" stroke-width="3"/>
+      <polygon points="708,198 724,207 724,225 708,234 692,225 692,207" fill="#D4A03D"/>
+      <!-- Ascending luminous arc + star summit -->
+      <path d="M 468 292 Q 574 176 708 124" fill="none" stroke="#D4A03D" stroke-width="4" stroke-dasharray="7 7" stroke-linecap="round"/>
+      <circle cx="708" cy="120" r="42" fill="#D4A03D" opacity="0.16"/><circle cx="708" cy="120" r="30.2" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.48"/>
+      <polygon points="708,100 713.6,114.4 728,120 713.6,125.6 708,140 702.4,125.6 688,120 702.4,114.4" fill="#D4A03D"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

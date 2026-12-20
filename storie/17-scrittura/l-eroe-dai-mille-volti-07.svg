@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s164-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s164-7-sfondo)"/><g class="opera">
+      <rect x="0" y="344" width="800" height="106" fill="#172439" opacity="0.5"/><line x1="0" y1="344" x2="800" y2="344" stroke="#eff4fc" stroke-width="1.6" opacity="0.2"/>
+      <!-- Twin glowing desert suns -->
+      <circle cx="524" cy="178" r="86" fill="#f69370" opacity="0.18"/><circle cx="524" cy="178" r="61.9" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.42"/>
+      <circle cx="524" cy="178" r="46" fill="#f69370"/>
+      <circle cx="432" cy="242" r="28" fill="#eff4fc" opacity="0.9"/>
+      <!-- Rolling dunes & dome farm huts -->
+      <path d="M 40 344 Q 240 296 420 332 T 760 318 L 760 344 Z" fill="#172439"/>
+      <path d="M 142 344 A 46 42 0 0 1 234 344 Z" fill="#eff4fc" opacity="0.86"/>
+      <path d="M 248 344 A 30 28 0 0 1 308 344 Z" fill="#8b9ab6"/>
+      <!-- Small sweeping starship launch arc climbing into starfield -->
+      <path d="M 218 278 Q 368 128 624 88" fill="none" stroke="#eff4fc" stroke-width="3" stroke-dasharray="6 8" opacity="0.65"/>
+      <g transform="translate(626, 86) rotate(-14)">
+        <polygon points="28,0 -18,-12 -10,0 -18,12" fill="#eff4fc"/>
+      </g>
+      <polygon points="186,96 189.36,104.64 198,108 189.36,111.36 186,120 182.64,111.36 174,108 182.64,104.64" fill="#eff4fc"/>
+      <polygon points="324,72 326.8,79.2 334,82 326.8,84.8 324,92 321.2,84.8 314,82 321.2,79.2" fill="#f69370"/>
+      <polygon points="668,168 670.8,175.2 678,178 670.8,180.8 668,188 665.2,180.8 658,178 665.2,175.2" fill="#eff4fc"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

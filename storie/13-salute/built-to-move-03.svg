@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s130-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s130-3-sfondo)"/><g class="opera">
+      <!-- Warm rising morning sun halo on horizon -->
+      <circle cx="646" cy="152" r="118" fill="#0ec7de" opacity="0.16"/><circle cx="646" cy="152" r="85.0" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.42"/>
+      <circle cx="646" cy="152" r="56" fill="#0ec7de"/>
+      <!-- Rolling scenic hill silhouettes -->
+      <path d="M 40 286 Q 214 198 386 258 T 760 198 L 760 416 L 40 416 Z" fill="#2e2109" opacity="0.58"/>
+      <path d="M 40 332 Q 260 250 480 318 T 760 232 L 760 416 L 40 416 Z" fill="#472f05" opacity="0.78"/>
+      <!-- Winding glowing path -->
+      <path d="M 88 372 Q 248 278 396 300 T 624 196" fill="none" stroke="#f9f2eb" stroke-width="46" stroke-linecap="round" opacity="0.16"/>
+      <path d="M 88 372 Q 248 278 396 300 T 624 196" fill="none" stroke="#f9f2eb" stroke-width="3" stroke-dasharray="8 9" stroke-linecap="round" opacity="0.45"/>
+      <!-- Trail of crisp stepping footprints ascending -->
+      <ellipse cx="132" cy="348" rx="12" ry="7" fill="#0ec7de" transform="rotate(22 132 348)"/><ellipse cx="186" cy="326" rx="12" ry="7" fill="#0ec7de" transform="rotate(20 186 326)"/><ellipse cx="244" cy="304" rx="12" ry="7" fill="#0ec7de" transform="rotate(18 244 304)"/><ellipse cx="308" cy="294" rx="12" ry="7" fill="#0ec7de" transform="rotate(14 308 294)"/><ellipse cx="376" cy="298" rx="12" ry="7" fill="#0ec7de" transform="rotate(2 376 298)"/><ellipse cx="446" cy="286" rx="12" ry="7" fill="#0ec7de" transform="rotate(-12 446 286)"/><ellipse cx="512" cy="260" rx="12" ry="7" fill="#0ec7de" transform="rotate(-18 512 260)"/><ellipse cx="574" cy="224" rx="12" ry="7" fill="#0ec7de" transform="rotate(-22 574 224)"/>
+      <!-- Soft distant cloud ribbons -->
+      <rect x="116" y="102" width="118" height="16" rx="8" fill="#f9f2eb" opacity="0.2"/>
+      <rect x="292" y="76" width="96" height="12" rx="6" fill="#f9f2eb" opacity="0.15"/>
+      <polygon points="646,50 649.36,58.64 658,62 649.36,65.36 646,74 642.64,65.36 634,62 642.64,58.64" fill="#f9f2eb"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

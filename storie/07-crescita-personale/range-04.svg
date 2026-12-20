@@ -1,0 +1,43 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s70-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s70-4-sfondo)"/><g class="opera">
+      <!-- Outer celestial orbit ring -->
+      <ellipse cx="400" cy="225" rx="236" ry="112" fill="none" stroke="#F6F3EC" stroke-width="2" stroke-dasharray="6 8" opacity="0.34" transform="rotate(-10 400 225)"/>
+      <ellipse cx="400" cy="225" rx="160" ry="72" fill="none" stroke="#907f3f" stroke-width="2.2" opacity="0.45" transform="rotate(-10 400 225)"/>
+      <!-- Connector lines to 3 analogies -->
+      <line x1="400" y1="225" x2="152" y2="122" stroke="#D4A03D" stroke-width="2.5" stroke-dasharray="6 7" opacity="0.72"/>
+      <line x1="400" y1="225" x2="652" y2="122" stroke="#D4A03D" stroke-width="2.5" stroke-dasharray="6 7" opacity="0.72"/>
+      <line x1="400" y1="225" x2="400" y2="368" stroke="#D4A03D" stroke-width="2.5" stroke-dasharray="6 7" opacity="0.72"/>
+      <!-- Center: Sun + orbiting planets -->
+      <circle cx="400" cy="225" r="86" fill="#D4A03D" opacity="0.18"/><circle cx="400" cy="225" r="61.9" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="400" cy="225" r="44" fill="#D4A03D"/>
+      <circle cx="400" cy="225" r="30" fill="#F6F3EC" opacity="0.28"/>
+      <!-- Orbiting planets -->
+      <circle cx="560" cy="196" r="14" fill="#F6F3EC"/>
+      <circle cx="242" cy="256" r="11" fill="#907f3f"/>
+      <circle cx="496" cy="296" r="9" fill="#96a193"/>
+      <!-- Analogy 1 (Top Left): Horseshoe magnet -->
+      <g transform="translate(152, 122)">
+        <circle cx="0" cy="0" r="56" fill="#1e2a23" stroke="#F6F3EC" stroke-width="2.5"/>
+        <path d="M -22 -12 L -22 10 A 22 22 0 0 0 22 10 L 22 -12" fill="none" stroke="#D4A03D" stroke-width="14" stroke-linecap="butt"/>
+        <rect x="-29" y="-22" width="14" height="12" fill="#F6F3EC"/>
+        <rect x="15" y="-22" width="14" height="12" fill="#F6F3EC"/>
+        <path d="M -18 -30 Q 0 -46 18 -30" fill="none" stroke="#F6F3EC" stroke-width="2" stroke-dasharray="3 4" opacity="0.7"/>
+      </g>
+      <!-- Analogy 2 (Top Right): Light prism/rays -->
+      <g transform="translate(652, 122)">
+        <circle cx="0" cy="0" r="56" fill="#1e2a23" stroke="#F6F3EC" stroke-width="2.5"/>
+        <line x1="-42" y1="0" x2="-12" y2="0" stroke="#F6F3EC" stroke-width="4" stroke-linecap="round"/>
+        <polygon points="0,-28 28,22 -28,22" fill="#3E5641" stroke="#F6F3EC" stroke-width="3" stroke-linejoin="round"/>
+        <line x1="16" y1="0" x2="44" y2="-16" stroke="#D4A03D" stroke-width="3" stroke-linecap="round"/>
+        <line x1="18" y1="6" x2="44" y2="6" stroke="#F6F3EC" stroke-width="3" stroke-linecap="round"/>
+        <line x1="14" y1="12" x2="42" y2="26" stroke="#907f3f" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <!-- Analogy 3 (Bottom): Inscribed geometry triangle/circle -->
+      <g transform="translate(400, 368)">
+        <circle cx="0" cy="0" r="46" fill="#1e2a23" stroke="#F6F3EC" stroke-width="2.5"/>
+        <circle cx="0" cy="0" r="30" fill="none" stroke="#D4A03D" stroke-width="2.2"/>
+        <polygon points="0,-30 26,15 -26,15" fill="none" stroke="#F6F3EC" stroke-width="2.5"/>
+        <circle cx="0" cy="0" r="10" fill="#907f3f" opacity="0.6"/>
+      </g>
+      <polygon points="278,87 280.52,93.48 287,96 280.52,98.52 278,105 275.48,98.52 269,96 275.48,93.48" fill="#F6F3EC"/>
+      <polygon points="528,332 530.8,339.2 538,342 530.8,344.8 528,352 525.2,344.8 518,342 525.2,339.2" fill="#D4A03D"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

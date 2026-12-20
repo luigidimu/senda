@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s159-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s159-3-sfondo)"/><g class="opera">
+      <!-- Horizon ground dividing city above from shared infrastructure below -->
+      <rect x="0" y="306" width="800" height="144" fill="#1e2811" opacity="0.68"/>
+      <line x1="0" y1="306" x2="800" y2="306" stroke="#f1f5ec" stroke-width="2.5"/>
+      <!-- Superlinear innovation sparks above skyline -->
+      <circle cx="417" cy="94" r="68" fill="#87b0ff" opacity="0.14"/><circle cx="417" cy="94" r="49.0" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.42"/>
+      <polygon points="322,84 325.36,92.64 334,96 325.36,99.36 322,108 318.64,99.36 310,96 318.64,92.64" fill="#87b0ff"/>
+      <polygon points="508,94 511.92,104.08 522,108 511.92,111.92 508,122 504.08,111.92 494,108 504.08,104.08" fill="#f1f5ec"/>
+      <polygon points="417,40 421.48,51.519999999999996 433,56 421.48,60.480000000000004 417,72 412.52,60.480000000000004 401,56 412.52,51.519999999999996" fill="#87b0ff"/>
+      <!-- City skyline -->
+      <rect x="146" y="212" width="52" height="94" rx="4" fill="#687749" opacity="0.92"/><rect x="210" y="174" width="62" height="132" rx="4" fill="#f1f5ec" opacity="0.92"/><rect x="286" y="134" width="74" height="172" rx="4" fill="#87b0ff" opacity="0.92"/><rect x="374" y="96" width="86" height="210" rx="4" fill="#f1f5ec" opacity="0.92"/><rect x="474" y="146" width="68" height="160" rx="4" fill="#87b0ff" opacity="0.92"/><rect x="556" y="186" width="58" height="120" rx="4" fill="#687749" opacity="0.92"/><rect x="628" y="224" width="48" height="82" rx="4" fill="#f1f5ec" opacity="0.92"/>
+      <!-- Sublinear efficient branching pipes underneath -->
+      <path d="M 400 306 L 400 348 M 400 348 L 220 388 M 400 348 L 580 388 M 220 388 L 146 306 M 220 388 L 298 306 M 580 388 L 504 306 M 580 388 L 652 306"
+            fill="none" stroke="#87b0ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="400" cy="348" r="10" fill="#f1f5ec"/>
+      <circle cx="220" cy="388" r="7" fill="#87b0ff"/>
+      <circle cx="580" cy="388" r="7" fill="#87b0ff"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

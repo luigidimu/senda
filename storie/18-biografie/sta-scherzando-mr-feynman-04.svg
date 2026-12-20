@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s178-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s178-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321d16" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#321d16" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#fbf1ed" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Rigid identical closed textbooks stacked flat -->
+      <g transform="translate(200, 368)">
+        <rect x="-92" y="-44" width="184" height="38" rx="6" fill="#321d16" stroke="#b19083" stroke-width="3"/><line x1="-70" y1="-25" x2="64" y2="-25" stroke="#b19083" stroke-width="4" stroke-linecap="round"/><rect x="-92" y="-88" width="184" height="38" rx="6" fill="#321d16" stroke="#b19083" stroke-width="3"/><line x1="-70" y1="-69" x2="64" y2="-69" stroke="#b19083" stroke-width="4" stroke-linecap="round"/><rect x="-92" y="-132" width="184" height="38" rx="6" fill="#321d16" stroke="#b19083" stroke-width="3"/><line x1="-70" y1="-113" x2="64" y2="-113" stroke="#b19083" stroke-width="4" stroke-linecap="round"/><rect x="-92" y="-176" width="184" height="38" rx="6" fill="#321d16" stroke="#b19083" stroke-width="3"/><line x1="-70" y1="-157" x2="64" y2="-157" stroke="#b19083" stroke-width="4" stroke-linecap="round"/><rect x="-92" y="-220" width="184" height="38" rx="6" fill="#321d16" stroke="#b19083" stroke-width="3"/><line x1="-70" y1="-201" x2="64" y2="-201" stroke="#b19083" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <!-- RIGHT: Real ocean horizon with radiant sun & reflecting light ray -->
+      <g transform="translate(466, 76)">
+        <circle cx="64" cy="52" r="54" fill="#31ccb0" opacity="0.2"/><circle cx="64" cy="52" r="38.9" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.4"/>
+        <circle cx="64" cy="52" r="26" fill="#31ccb0"/>
+        <!-- Incident ray down to sea, bouncing out symmetrically -->
+        <line x1="78" y1="74" x2="152" y2="212" stroke="#fbf1ed" stroke-width="4.5"/>
+        <line x1="152" y1="212" x2="238" y2="84" stroke="#31ccb0" stroke-width="5" stroke-linecap="round"/>
+        <polygon points="244,74 226,84 242,96" fill="#31ccb0"/>
+        <!-- Vertical normal dashed line -->
+        <line x1="152" y1="118" x2="152" y2="212" stroke="#fbf1ed" stroke-width="2" stroke-dasharray="5 6" opacity="0.45"/>
+        <!-- Rolling ocean waves -->
+        <path d="M -22 212 Q 38 196 98 212 T 218 212 T 292 212 L 292 292 L -22 292 Z" fill="#321d16" stroke="#fbf1ed" stroke-width="3"/>
+        <path d="M -22 246 Q 48 232 118 246 T 258 246" fill="none" stroke="#4c8870" stroke-width="3.5" opacity="0.72"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

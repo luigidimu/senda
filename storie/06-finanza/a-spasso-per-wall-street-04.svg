@@ -1,0 +1,40 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s52-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s52-4-sfondo)"/><g class="opera">
+      <!-- Calm ocean base -->
+      <rect x="0" y="316" width="800" height="134" fill="#0d1820" opacity="0.68"/>
+      <path d="M 0 316 Q 66 306 132 316 T 264 316 T 396 316 T 528 316 T 660 316 T 800 316"
+            fill="none" stroke="#F6F3EB" stroke-width="2.5" opacity="0.35"/>
+      <!-- Island landmass -->
+      <path d="M 88 316 Q 190 250 400 264 Q 610 250 712 316 Z" fill="#162A3A" stroke="#F6F3EB" stroke-width="2.5"/>
+      <!-- Divider between weather halves -->
+      <line x1="400" y1="54" x2="400" y2="276" stroke="#F6F3EB" stroke-width="1.5" stroke-dasharray="4 7" opacity="0.28"/>
+      <!-- LEFT: Sunny sky & beach hotel -->
+      <g transform="translate(226, 118)">
+        <circle cx="0" cy="0" r="56" fill="#C59B43" opacity="0.22"/><circle cx="0" cy="0" r="40.3" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.45"/>
+        <circle cx="0" cy="0" r="28" fill="#C59B43"/>
+        <line x1="40.0" y1="0.0" x2="52.0" y2="0.0" stroke="#C59B43" stroke-width="3.5" stroke-linecap="round"/><line x1="28.3" y1="28.3" x2="36.8" y2="36.8" stroke="#C59B43" stroke-width="3.5" stroke-linecap="round"/><line x1="0.0" y1="40.0" x2="0.0" y2="52.0" stroke="#C59B43" stroke-width="3.5" stroke-linecap="round"/><line x1="-28.3" y1="28.3" x2="-36.8" y2="36.8" stroke="#C59B43" stroke-width="3.5" stroke-linecap="round"/><line x1="-40.0" y1="0.0" x2="-52.0" y2="0.0" stroke="#C59B43" stroke-width="3.5" stroke-linecap="round"/><line x1="-28.3" y1="-28.3" x2="-36.8" y2="-36.8" stroke="#C59B43" stroke-width="3.5" stroke-linecap="round"/><line x1="-0.0" y1="-40.0" x2="-0.0" y2="-52.0" stroke="#C59B43" stroke-width="3.5" stroke-linecap="round"/><line x1="28.3" y1="-28.3" x2="36.8" y2="-36.8" stroke="#C59B43" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(178, 198)">
+        <rect x="0" y="0" width="96" height="92" rx="6" fill="#F6F3EB"/>
+        <polygon points="-10,0 48,-24 106,0" fill="#C59B43"/>
+        <rect x="18" y="18" width="16" height="16" rx="2" fill="#0d1820"/>
+        <rect x="62" y="18" width="16" height="16" rx="2" fill="#0d1820"/>
+        <rect x="18" y="46" width="16" height="16" rx="2" fill="#0d1820"/>
+        <rect x="62" y="46" width="16" height="16" rx="2" fill="#0d1820"/>
+        <rect x="38" y="64" width="20" height="28" rx="3" fill="#C59B43"/>
+      </g>
+      <!-- RIGHT: Rainy cloud & umbrella -->
+      <g transform="translate(574, 110)">
+        <path d="M -52 16 Q -62 -16 -28 -20 Q -12 -46 22 -30 Q 58 -30 56 8 Q 66 24 44 26 L -40 26 Q -56 26 -52 16 Z" fill="#4c5a64"/>
+        <line x1="-34" y1="36" x2="-42" y2="62" stroke="#F6F3EB" stroke-width="2.6" stroke-linecap="round" opacity="0.68"/><line x1="-8" y1="36" x2="-16" y2="62" stroke="#F6F3EB" stroke-width="2.6" stroke-linecap="round" opacity="0.68"/><line x1="18" y1="36" x2="10" y2="62" stroke="#F6F3EB" stroke-width="2.6" stroke-linecap="round" opacity="0.68"/><line x1="42" y1="36" x2="34" y2="62" stroke="#F6F3EB" stroke-width="2.6" stroke-linecap="round" opacity="0.68"/>
+      </g>
+      <g transform="translate(574, 248)">
+        <path d="M -68 0 A 68 58 0 0 1 68 0 Z" fill="#C59B43"/>
+        <path d="M -68 0 A 22 14 0 0 1 -24 0 A 24 14 0 0 1 24 0 A 22 14 0 0 1 68 0" fill="none" stroke="#F6F3EB" stroke-width="3"/>
+        <path d="M 0 0 L 0 42 Q 0 54 -14 54" fill="none" stroke="#F6F3EB" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- Steady golden combined balance line across bottom -->
+      <line x1="112" y1="368" x2="688" y2="368" stroke="#C59B43" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="226" cy="368" r="10" fill="#F6F3EB"/>
+      <circle cx="400" cy="368" r="13" fill="#C59B43"/>
+      <circle cx="574" cy="368" r="10" fill="#F6F3EB"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

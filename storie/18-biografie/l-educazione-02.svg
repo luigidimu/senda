@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s176-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s176-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321d16" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#321d16" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#fbf1ed" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Scrapyard crane & jagged metal heap -->
+      <path d="M 96 376 L 146 218 L 214 294 L 254 202 L 326 376 Z" fill="#321d16" stroke="#b19083" stroke-width="3"/>
+      <line x1="112" y1="92" x2="318" y2="128" stroke="#fbf1ed" stroke-width="6" stroke-linecap="round"/>
+      <line x1="258" y1="118" x2="258" y2="188" stroke="#fbf1ed" stroke-width="3"/>
+      <path d="M 244 198 A 14 14 0 1 0 272 198" fill="none" stroke="#31ccb0" stroke-width="5" stroke-linecap="round"/>
+      <!-- RIGHT: Mother's herbal remedy jar -->
+      <g transform="translate(528, 178)">
+        <circle cx="72" cy="92" r="108" fill="#31ccb0" opacity="0.14"/><circle cx="72" cy="92" r="77.8" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.4"/>
+        <rect x="-10" y="-8" width="164" height="200" rx="28" fill="#fbf1ed" opacity="0.12"/><rect x="25.9" y="-16" width="92.2" height="18" rx="6" fill="none" stroke="#fbf1ed" stroke-width="4"/><rect x="0" y="2" width="144" height="184" rx="20" fill="#6d3622" fill-opacity="0.58" stroke="#fbf1ed" stroke-width="4"/><line x1="16" y1="26" x2="16" y2="162" stroke="#fbf1ed" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+        <line x1="72" y1="164" x2="72" y2="54" stroke="#fbf1ed" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="48" cy="116" rx="22" ry="10" transform="rotate(-32 48 116)" fill="#31ccb0"/>
+        <ellipse cx="96" cy="116" rx="22" ry="10" transform="rotate(32 96 116)" fill="#31ccb0"/>
+        <ellipse cx="50" cy="76" rx="20" ry="9" transform="rotate(-28 50 76)" fill="#4c8870"/>
+        <ellipse cx="94" cy="76" rx="20" ry="9" transform="rotate(28 94 76)" fill="#4c8870"/>
+        <circle cx="72" cy="48" r="10" fill="#fbf1ed"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

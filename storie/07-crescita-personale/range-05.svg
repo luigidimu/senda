@@ -1,0 +1,28 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s70-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s70-5-sfondo)"/><g class="opera">
+      <!-- Walled circular specialist enclosure with gap on the left -->
+      <path d="M 278 134 A 158 158 0 1 1 278 316" fill="none" stroke="#96a193" stroke-width="14" stroke-linecap="round" opacity="0.55"/>
+      <path d="M 298 150 A 132 132 0 1 1 298 300" fill="#1e2a23" opacity="0.5"/>
+      <!-- Locked central puzzle cube -->
+      <circle cx="400" cy="225" r="68" fill="#D4A03D" opacity="0.14"/><circle cx="400" cy="225" r="49.0" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.45"/>
+      <polygon points="400,174 446,198 446,252 400,276 354,252 354,198" fill="#1e2a23" stroke="#F6F3EC" stroke-width="3"/>
+      <line x1="400" y1="174" x2="400" y2="276" stroke="#96a193" stroke-width="2" opacity="0.6"/>
+      <line x1="354" y1="198" x2="400" y2="224" stroke="#96a193" stroke-width="2" opacity="0.6"/>
+      <line x1="446" y1="198" x2="400" y2="224" stroke="#96a193" stroke-width="2" opacity="0.6"/>
+      <!-- Specialists staring in circles -->
+      <g opacity="0.55"><circle cx="322" cy="162" r="16" fill="#96a193"/><rect x="304" y="182" width="36" height="22" rx="10" fill="#96a193"/></g><g opacity="0.55"><circle cx="478" cy="162" r="16" fill="#96a193"/><rect x="460" y="182" width="36" height="22" rx="10" fill="#96a193"/></g><g opacity="0.55"><circle cx="322" cy="290" r="16" fill="#96a193"/><rect x="304" y="310" width="36" height="22" rx="10" fill="#96a193"/></g><g opacity="0.55"><circle cx="478" cy="290" r="16" fill="#96a193"/><rect x="460" y="310" width="36" height="22" rx="10" fill="#96a193"/></g>
+      <!-- Outsider approaching from outside gap on left -->
+      <g opacity="1.0"><circle cx="118" cy="174" r="21.1" fill="#F6F3EC"/><path d="M 89.2 273.8 L 89.2 231.6 A 28.8 28.8 0 0 1 146.8 231.6 L 146.8 273.8 Z" fill="#F6F3EC"/><rect x="96.9" y="271.8" width="17.3" height="65.3" rx="4.8" fill="#F6F3EC"/><rect x="121.8" y="271.8" width="17.3" height="65.3" rx="4.8" fill="#F6F3EC"/></g>
+      <!-- Glowing beam & key entering straight through the open gap -->
+      <line x1="158" y1="225" x2="366" y2="225" stroke="#D4A03D" stroke-width="5" stroke-dasharray="10 7" stroke-linecap="round"/>
+      <!-- Key icon -->
+      <g transform="translate(226, 225)">
+        <circle cx="-16" cy="0" r="16" fill="#D4A03D"/>
+        <circle cx="-16" cy="0" r="6" fill="#1e2a23"/>
+        <rect x="0" y="-4" width="44" height="8" rx="3" fill="#D4A03D"/>
+        <rect x="26" y="4" width="7" height="12" rx="2" fill="#D4A03D"/>
+        <rect x="37" y="4" width="7" height="9" rx="2" fill="#D4A03D"/>
+      </g>
+      <!-- Keyhole spark at center cube -->
+      <circle cx="400" cy="225" r="14" fill="#D4A03D"/>
+      <polygon points="400,136 403.36,144.64 412,148 403.36,151.36 400,160 396.64,151.36 388,148 396.64,144.64" fill="#F6F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

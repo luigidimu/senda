@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s17-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s17-2-sfondo)"/><g class="opera">
+      <rect x="0" y="382" width="800" height="68" fill="#512820" opacity="0.5"/><line x1="0" y1="382" x2="800" y2="382" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Stepped performance pyramid -->
+      <rect x="250" y="346" width="300" height="24" rx="5" fill="#512820" stroke="#E8846B" stroke-width="2.5" opacity="0.95"/><rect x="274" y="302" width="252" height="24" rx="5" fill="#B8503A" stroke="#d69e8f" stroke-width="1.5" opacity="0.55"/><rect x="298" y="258" width="204" height="24" rx="5" fill="#B8503A" stroke="#d69e8f" stroke-width="1.5" opacity="0.55"/><rect x="322" y="214" width="156" height="24" rx="5" fill="#B8503A" stroke="#d69e8f" stroke-width="1.5" opacity="0.55"/><rect x="346" y="170" width="108" height="24" rx="5" fill="#B8503A" stroke="#d69e8f" stroke-width="1.5" opacity="0.55"/><rect x="370" y="126" width="60" height="24" rx="5" fill="#512820" stroke="#E8846B" stroke-width="2.5" opacity="0.95"/>
+      <!-- Top giver: radiant, clear, focused -->
+      <circle cx="400" cy="72" r="62" fill="#E8846B" opacity="0.2"/><circle cx="400" cy="72" r="44.6" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.5"/>
+      <g opacity="1.0"><circle cx="400" cy="56" r="8.4" fill="#E8846B"/><path d="M 388.6 95.5 L 388.6 78.8 A 11.4 11.4 0 0 1 411.4 78.8 L 411.4 95.5 Z" fill="#E8846B"/><rect x="391.6" y="93.5" width="6.8" height="25.8" rx="1.9" fill="#E8846B"/><rect x="401.5" y="93.5" width="6.8" height="25.8" rx="1.9" fill="#E8846B"/></g>
+      <polygon points="328,50 331.36,58.64 340,62 331.36,65.36 328,74 324.64,65.36 316,62 324.64,58.64" fill="#F7F3EC"/>
+      <polygon points="472,58 474.8,65.2 482,68 474.8,70.8 472,78 469.2,70.8 462,68 469.2,65.2" fill="#E8846B"/>
+      <!-- Middle crowd (muted silhouettes) -->
+      <g opacity="0.55"><circle cx="340" cy="210" r="6.2" fill="#d69e8f"/><path d="M 331.6 239.1 L 331.6 226.8 A 8.4 8.4 0 0 1 348.4 226.8 L 348.4 239.1 Z" fill="#d69e8f"/><rect x="333.8" y="237.1" width="5.0" height="19.0" rx="1.4" fill="#d69e8f"/><rect x="341.1" y="237.1" width="5.0" height="19.0" rx="1.4" fill="#d69e8f"/></g>
+      <g opacity="0.55"><circle cx="460" cy="210" r="6.2" fill="#d69e8f"/><path d="M 451.6 239.1 L 451.6 226.8 A 8.4 8.4 0 0 1 468.4 226.8 L 468.4 239.1 Z" fill="#d69e8f"/><rect x="453.8" y="237.1" width="5.0" height="19.0" rx="1.4" fill="#d69e8f"/><rect x="461.1" y="237.1" width="5.0" height="19.0" rx="1.4" fill="#d69e8f"/></g>
+      <g opacity="0.45"><circle cx="400" cy="254" r="6.2" fill="#d69e8f"/><path d="M 391.6 283.1 L 391.6 270.8 A 8.4 8.4 0 0 1 408.4 270.8 L 408.4 283.1 Z" fill="#d69e8f"/><rect x="393.8" y="281.1" width="5.0" height="19.0" rx="1.4" fill="#d69e8f"/><rect x="401.1" y="281.1" width="5.0" height="19.0" rx="1.4" fill="#d69e8f"/></g>
+      <!-- Bottom giver: weighed down by scattered task blocks -->
+      <g opacity="0.9">
+        <circle cx="162" cy="304" r="58" fill="#d26d55" opacity="0.14"/><circle cx="162" cy="304" r="41.8" fill="none" stroke="#d26d55" stroke-width="1.8" opacity="0.35"/>
+        <g opacity="1.0"><circle cx="162" cy="260" r="12.8" fill="#F7F3EC"/><path d="M 144.6 320.3 L 144.6 294.8 A 17.4 17.4 0 0 1 179.4 294.8 L 179.4 320.3 Z" fill="#F7F3EC"/><rect x="149.2" y="318.3" width="10.4" height="39.4" rx="2.9" fill="#F7F3EC"/><rect x="164.3" y="318.3" width="10.4" height="39.4" rx="2.9" fill="#F7F3EC"/></g>
+        <rect x="86" y="218" width="44" height="28" rx="6" fill="#512820" stroke="#d69e8f" stroke-width="2"/>
+        <rect x="196" y="206" width="46" height="28" rx="6" fill="#512820" stroke="#d69e8f" stroke-width="2"/>
+        <rect x="122" y="182" width="42" height="26" rx="6" fill="#512820" stroke="#d69e8f" stroke-width="2"/>
+        <line x1="162" y1="358" x2="250" y2="358" stroke="#E8846B" stroke-width="2.5" stroke-dasharray="5 5"/>
+      </g>
+      <!-- Rising curved contrast arrow from bottom to top -->
+      <path d="M 608 352 Q 666 218 470 96" fill="none" stroke="#E8846B" stroke-width="4" stroke-dasharray="8 7" stroke-linecap="round"/>
+      <polygon points="458,90 480,88 470,108" fill="#E8846B"/>
+      <circle cx="608" cy="352" r="10" fill="#d69e8f"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

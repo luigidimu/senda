@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s122-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s122-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#2e2109" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#2e2109" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#f9f2eb" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Wide strong historical dental arch & open airway -->
+      <g transform="translate(200, 224)">
+        <circle cx="0" cy="0" r="112" fill="#0ec7de" opacity="0.12"/><circle cx="0" cy="0" r="80.6" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.36"/>
+        <path d="M -92 64 C -92 -82 92 -82 92 64" fill="none" stroke="#f9f2eb" stroke-width="18" stroke-linecap="round"/>
+        <!-- Wide clear airway channel center -->
+        <circle cx="0" cy="18" r="42" fill="#0ec7de" fill-opacity="0.35" stroke="#0ec7de" stroke-width="4"/>
+        <circle cx="0" cy="18" r="18" fill="#0ec7de"/>
+      </g>
+      <!-- RIGHT: Narrower compressed arch & pinched airway -->
+      <g transform="translate(600, 224)">
+        <path d="M -48 64 C -54 -82 54 -82 48 64" fill="none" stroke="#876a39" stroke-width="16" stroke-linecap="round"/>
+        <circle cx="0" cy="18" r="16" fill="#2e2109" stroke="#ab9571" stroke-width="3.5"/>
+        <!-- Pinching inward arrows -->
+        <line x1="-108" y1="18" x2="-68" y2="18" stroke="#0ec7de" stroke-width="4"/>
+        <polygon points="-62,18 -76,10 -76,26" fill="#0ec7de"/>
+        <line x1="108" y1="18" x2="68" y2="18" stroke="#0ec7de" stroke-width="4"/>
+        <polygon points="62,18 76,10 76,26" fill="#0ec7de"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

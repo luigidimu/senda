@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s166-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s166-1-sfondo)"/><g class="opera">
+      <!-- Top: Bloated unnecessary word blocks struck away -->
+      <rect x="88" y="114" width="76" height="36" rx="8" fill="#172439" stroke="#8b9ab6" stroke-width="2.5" opacity="0.68"/><rect x="180" y="114" width="76" height="36" rx="8" fill="#172439" stroke="#8b9ab6" stroke-width="2.5" opacity="0.68"/><rect x="272" y="114" width="76" height="36" rx="8" fill="#172439" stroke="#8b9ab6" stroke-width="2.5" opacity="0.68"/><rect x="364" y="114" width="76" height="36" rx="8" fill="#172439" stroke="#8b9ab6" stroke-width="2.5" opacity="0.68"/><rect x="456" y="114" width="76" height="36" rx="8" fill="#172439" stroke="#8b9ab6" stroke-width="2.5" opacity="0.68"/><rect x="548" y="114" width="76" height="36" rx="8" fill="#172439" stroke="#8b9ab6" stroke-width="2.5" opacity="0.68"/><rect x="640" y="114" width="76" height="36" rx="8" fill="#172439" stroke="#8b9ab6" stroke-width="2.5" opacity="0.68"/>
+      <line x1="78" y1="132" x2="722" y2="132" stroke="#f69370" stroke-width="6" stroke-linecap="round"/>
+      <!-- Minimalist scissors pivot hovering center -->
+      <g transform="translate(400, 186)">
+        <circle cx="-18" cy="18" r="12" fill="none" stroke="#eff4fc" stroke-width="4"/>
+        <circle cx="18" cy="18" r="12" fill="none" stroke="#eff4fc" stroke-width="4"/>
+        <line x1="-10" y1="8" x2="26" y2="-28" stroke="#eff4fc" stroke-width="5" stroke-linecap="round"/>
+        <line x1="10" y1="8" x2="-26" y2="-28" stroke="#eff4fc" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- Downward trimming arrow -->
+      <line x1="400" y1="226" x2="400" y2="266" stroke="#f69370" stroke-width="4" stroke-dasharray="5 5"/>
+      <!-- Bottom: Three crisp gleaming essential blocks -->
+      <circle cx="400" cy="316" r="118" fill="#f69370" opacity="0.14"/><circle cx="400" cy="316" r="85.0" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.42"/>
+      <rect x="204" y="292" width="112" height="48" rx="12" fill="#eff4fc"/>
+      <rect x="344" y="292" width="112" height="48" rx="12" fill="#f69370"/>
+      <rect x="484" y="292" width="112" height="48" rx="12" fill="#eff4fc"/>
+      <polygon points="628,272 631.92,282.08 642,286 631.92,289.92 628,300 624.08,289.92 614,286 624.08,282.08" fill="#f69370"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

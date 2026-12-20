@@ -1,0 +1,32 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s77-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s77-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#14181c" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#14181c" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F4F4F0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Static library grid shelves with tangled dashed search path -->
+      <g transform="translate(80, 96)">
+        <rect x="0" y="0" width="244" height="238" rx="8" fill="#14181c" stroke="#888b8c" stroke-width="3"/>
+        <line x1="0" y1="80" x2="244" y2="80" stroke="#888b8c" stroke-width="3"/>
+        <line x1="0" y1="160" x2="244" y2="160" stroke="#888b8c" stroke-width="3"/>
+        <line x1="122" y1="0" x2="122" y2="238" stroke="#888b8c" stroke-width="2.5" opacity="0.6"/>
+        <!-- Small static books -->
+        <rect x="18" y="34" width="22" height="46" rx="2" fill="#888b8c" opacity="0.5"/>
+        <rect x="46" y="24" width="22" height="56" rx="2" fill="#888b8c" opacity="0.35"/>
+        <rect x="148" y="114" width="24" height="46" rx="2" fill="#888b8c" opacity="0.5"/>
+        <rect x="28" y="192" width="24" height="46" rx="2" fill="#888b8c" opacity="0.5"/>
+        <rect x="184" y="182" width="24" height="56" rx="2" fill="#888b8c" opacity="0.4"/>
+        <!-- Tangled frantic search path jumping across rooms -->
+        <polyline points="30,44 196,42 158,128 42,208 194,200" fill="none" stroke="#D95D39" stroke-width="3.5" stroke-dasharray="6 5" opacity="0.72"/>
+      </g>
+      <!-- RIGHT: Active project folder hub drawing relevant cards right into focus -->
+      <g transform="translate(466, 108)">
+        <circle cx="134" cy="118" r="128" fill="#D95D39" opacity="0.14"/><circle cx="134" cy="118" r="92.2" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.35"/>
+        <!-- Three converging action cards pulling into central folder -->
+        <rect x="22" y="-12" width="76" height="52" rx="6" fill="#F4F4F0" transform="rotate(-14 60 14)"/>
+        <rect x="172" y="-16" width="76" height="52" rx="6" fill="#884635" transform="rotate(14 210 10)"/>
+        <line x1="68" y1="44" x2="112" y2="96" stroke="#D95D39" stroke-width="3" stroke-dasharray="5 5"/>
+        <line x1="196" y1="42" x2="156" y2="96" stroke="#D95D39" stroke-width="3" stroke-dasharray="5 5"/>
+        <!-- Front glowing active project folder -->
+        <path d="M 16 102 L 96 102 L 116 122 L 252 122 L 252 232 L 16 232 Z" fill="#D95D39"/>
+        <rect x="34" y="138" width="198" height="76" rx="8" fill="#14181c" fill-opacity="0.28"/>
+        <polygon points="122,158 164,176 122,194" fill="#F4F4F0"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

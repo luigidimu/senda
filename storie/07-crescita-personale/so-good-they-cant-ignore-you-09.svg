@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s69-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s69-9-sfondo)"/><g class="opera">
+      <!-- Distant dawn sun halo behind summit -->
+      <circle cx="400" cy="118" r="134" fill="#D4A03D" opacity="0.16"/><circle cx="400" cy="118" r="96.5" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.38"/>
+      <circle cx="400" cy="118" r="56" fill="#D4A03D"/>
+      <!-- Back mountain ridges -->
+      <polygon points="40,396 226,184 368,396" fill="#1e2a23"/>
+      <polygon points="432,396 588,196 760,396" fill="#1e2a23"/>
+      <!-- Main summit peak -->
+      <polygon points="154,396 400,126 646,396" fill="#2e4032" stroke="#F6F3EC" stroke-width="3"/>
+      <!-- Snow / illuminated cap -->
+      <polygon points="400,126 346,186 376,180 400,202 424,180 454,186" fill="#F6F3EC"/>
+      <!-- Dense treeline obscuring base -->
+      <g fill="#96a193" opacity="0.58">
+        <polygon points="120,396 154,316 188,396"/>
+        <polygon points="184,396 220,308 256,396"/>
+        <polygon points="254,396 286,326 318,396"/>
+        <polygon points="482,396 516,326 550,396"/>
+        <polygon points="548,396 584,308 620,396"/>
+        <polygon points="614,396 648,318 682,396"/>
+      </g>
+      <!-- Winding glowing trail from base to summit -->
+      <path d="M 400 396 Q 348 344 422 298 T 384 218 L 400 162" fill="none" stroke="#D4A03D" stroke-width="6" stroke-linecap="round"/>
+      <!-- Small beacon flag at top -->
+      <line x1="400" y1="126" x2="400" y2="76" stroke="#F6F3EC" stroke-width="4"/>
+      <polygon points="400,76 444,92 400,108" fill="#D4A03D"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

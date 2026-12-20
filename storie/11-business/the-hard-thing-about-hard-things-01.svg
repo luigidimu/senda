@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s103-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s103-1-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Tall storm window at night -->
+      <rect x="284" y="54" width="232" height="248" rx="14" fill="#0c2a1e" stroke="#7ba28f" stroke-width="4"/>
+      <line x1="400" y1="54" x2="400" y2="302" stroke="#7ba28f" stroke-width="3"/>
+      <line x1="284" y1="178" x2="516" y2="178" stroke="#7ba28f" stroke-width="3"/>
+      <!-- Heavy dark clouds outside -->
+      <ellipse cx="352" cy="112" rx="46" ry="22" fill="#7ba28f" opacity="0.45"/>
+      <ellipse cx="448" cy="128" rx="54" ry="24" fill="#7ba28f" opacity="0.38"/>
+      <!-- Faint crescent moon -->
+      <circle cx="468" cy="96" r="18" fill="#edf6f0" opacity="0.72"/>
+      <circle cx="476" cy="90" r="16" fill="#0c2a1e"/>
+      <!-- Floor beam pouring from lone resilient core -->
+      <circle cx="400" cy="296" r="86" fill="#b7a0fb" opacity="0.16"/><circle cx="400" cy="296" r="61.9" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.45"/>
+      <g opacity="1.0"><circle cx="400" cy="224" r="17.2" fill="#edf6f0"/><path d="M 376.6 305.1 L 376.6 270.8 A 23.4 23.4 0 0 1 423.4 270.8 L 423.4 305.1 Z" fill="#edf6f0"/><rect x="382.8" y="303.1" width="14.0" height="53.0" rx="3.9" fill="#edf6f0"/><rect x="403.1" y="303.1" width="14.0" height="53.0" rx="3.9" fill="#edf6f0"/></g>
+      <circle cx="400" cy="276" r="12" fill="#b7a0fb"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

@@ -1,0 +1,29 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s19-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s19-5-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#512820" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#512820" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F7F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- Left: Dim silent wall / tangled indirect darts -->
+      <g transform="translate(88, 120)" opacity="0.6">
+        <rect x="18" y="34" width="186" height="122" rx="22" fill="#512820" stroke="#d69e8f" stroke-width="3" stroke-dasharray="7 7"/>
+        <path d="M 56 88 Q 84 62 110 92 T 164 84" fill="none" stroke="#d69e8f" stroke-width="4" stroke-linecap="round"/>
+        <line x1="78" y1="120" x2="146" y2="120" stroke="#d69e8f" stroke-width="4" stroke-linecap="round"/>
+        <!-- Padlock symbol for closed silence -->
+        <rect x="86" y="180" width="50" height="40" rx="8" fill="#d69e8f"/>
+        <path d="M 96 180 L 96 164 A 15 15 0 0 1 126 164 L 126 180" fill="none" stroke="#d69e8f" stroke-width="5"/>
+      </g>
+
+      <!-- Right: Clear direct speech bubble with clock icon & checkmark -->
+      <g transform="translate(464, 98)">
+        <circle cx="138" cy="120" r="124" fill="#E8846B" opacity="0.14"/><circle cx="138" cy="120" r="89.3" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.4"/>
+        <rect x="8" y="28" width="256" height="148" rx="26" fill="#F7F3EC"/>
+        <polygon points="56,176 92,176 48,218" fill="#F7F3EC"/>
+        <!-- Clock inside clear message -->
+        <circle cx="78" cy="102" r="36" fill="#512820"/>
+        <line x1="78" y1="102" x2="78" y2="78" stroke="#E8846B" stroke-width="5" stroke-linecap="round"/>
+        <line x1="78" y1="102" x2="96" y2="112" stroke="#F7F3EC" stroke-width="5" stroke-linecap="round"/>
+        <!-- Crisp minimal message lines -->
+        <rect x="134" y="80" width="98" height="12" rx="6" fill="#512820"/>
+        <rect x="134" y="108" width="76" height="10" rx="5" fill="#E8846B"/>
+        <rect x="134" y="132" width="52" height="8" rx="4" fill="#d69e8f"/>
+        <circle cx="244" cy="42" r="22" fill="#E8846B"/><polyline points="233.4,42.9 241.4,51.2 255.4,34.1" fill="none" stroke="#F7F3EC" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

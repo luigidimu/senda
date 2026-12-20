@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s57-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s57-5-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#0d1820" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Warm 'free' coffee cup sitting on glossy stack -->
+      <path d="M 332 108 L 468 108 L 454 176 Q 450 188 432 188 L 368 188 Q 350 188 346 176 Z" fill="#F6F3EB"/>
+      <path d="M 464 122 Q 496 122 496 144 Q 496 164 458 164" fill="none" stroke="#F6F3EB" stroke-width="9" stroke-linecap="round"/>
+      <path d="M 378 88 Q 370 68 382 52" fill="none" stroke="#C59B43" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M 406 84 Q 416 64 404 48" fill="none" stroke="#C59B43" stroke-width="3.5" stroke-linecap="round"/>
+      <!-- Glossy fee brochure layers underneath being sliced away -->
+      <rect x="276" y="196" width="248" height="28" rx="6" fill="#0d1820" stroke="#F6F3EB" stroke-width="2.5"/>
+      <rect x="276" y="232" width="248" height="28" rx="6" fill="#0d1820" stroke="#C59B43" stroke-width="2.5"/>
+      <rect x="276" y="268" width="248" height="28" rx="6" fill="#0d1820" stroke="#C59B43" stroke-width="2.5"/>
+      <rect x="276" y="304" width="248" height="28" rx="6" fill="#0d1820" stroke="#828a8f" stroke-width="2.5"/>
+      <!-- Subtle leaking coins slipping downward -->
+      <circle cx="566" cy="246" r="14" fill="#C59B43"/>
+      <circle cx="598" cy="292" r="12" fill="#C59B43"/>
+      <circle cx="628" cy="342" r="10" fill="#C59B43" opacity="0.72"/>
+      <!-- Magnifying glass highlighting hidden cost slices -->
+      <circle cx="242" cy="264" r="46" fill="none" stroke="#C59B43" stroke-width="6"/>
+      <line x1="208" y1="298" x2="162" y2="344" stroke="#C59B43" stroke-width="11" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

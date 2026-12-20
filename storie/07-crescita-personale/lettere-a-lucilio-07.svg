@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s63-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s63-7-sfondo)"/><g class="opera">
+      <!-- Sea horizon -->
+      <rect x="0" y="294" width="800" height="156" fill="#1e2a23" opacity="0.65"/>
+      <path d="M 0 294 Q 80 282 160 294 T 320 294 T 480 294 T 640 294 T 800 294"
+            fill="none" stroke="#F6F3EC" stroke-width="2.5" opacity="0.45"/>
+      <!-- Contradictory swirling wind arcs on left -->
+      <path d="M 96 120 Q 178 88 228 134" fill="none" stroke="#96a193" stroke-width="3.5" stroke-dasharray="6 6" stroke-linecap="round"/>
+      <path d="M 278 184 Q 204 222 132 192" fill="none" stroke="#96a193" stroke-width="3.5" stroke-dasharray="6 6" stroke-linecap="round"/>
+      <!-- Sailboat sailing decisively toward lighthouse -->
+      <g transform="translate(274, 294)">
+        <polygon points="-76,0 76,0 52,32 -52,32" fill="#F6F3EC"/>
+        <line x1="0" y1="0" x2="0" y2="-154" stroke="#F6F3EC" stroke-width="6" stroke-linecap="round"/>
+        <polygon points="6,-144 6,-22 86,-22" fill="#D4A03D"/>
+        <polygon points="-6,-124 -6,-22 -64,-22" fill="#6a7c6a"/>
+      </g>
+      <!-- Lighthouse beam guiding straight path across sea -->
+      <polygon points="622,124 316,74 316,204" fill="#D4A03D" opacity="0.18"/>
+      <!-- Distant rocky cape & lighthouse -->
+      <path d="M 526 294 Q 604 246 734 294 Z" fill="#3E5641"/>
+      <g transform="translate(622, 268)">
+        <circle cx="0" cy="-148" r="76" fill="#D4A03D" opacity="0.2"/><circle cx="0" cy="-148" r="54.7" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.45"/>
+        <polygon points="-28,0 28,0 18,-126 -18,-126" fill="#F6F3EC"/>
+        <rect x="-24" y="-82" width="48" height="22" fill="#D4A03D"/>
+        <rect x="-18" y="-158" width="36" height="32" rx="4" fill="#D4A03D"/>
+        <polygon points="-24,-158 0,-182 24,-158" fill="#1e2a23"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

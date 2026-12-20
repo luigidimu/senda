@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s67-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s67-9-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Connecting cross-bridge pipe between twin reserves -->
+      <rect x="336" y="254" width="128" height="22" fill="#D4A03D"/>
+      <!-- LEFT TANK: Cracked / interrupted -->
+      <g opacity="0.62">
+        <rect x="190.0" y="110" width="113.9" height="18" rx="6" fill="none" stroke="#96a193" stroke-width="4"/><rect x="158" y="128" width="178" height="224" rx="20" fill="#1e2a23" fill-opacity="0.58" stroke="#96a193" stroke-width="4"/><line x1="174" y1="152" x2="174" y2="328" stroke="#96a193" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+        <!-- Crack lines -->
+        <polyline points="208,162 246,204 222,248 258,292" fill="none" stroke="#F6F3EC" stroke-width="4"/>
+      </g>
+      <!-- RIGHT TANK: Full glowing backup reserve flowing -->
+      <g>
+        <rect x="454" y="118" width="198" height="240" rx="28" fill="#F6F3EC" opacity="0.12"/><rect x="496.0" y="110" width="113.9" height="18" rx="6" fill="none" stroke="#F6F3EC" stroke-width="4"/><rect x="464" y="128" width="178" height="224" rx="20" fill="#1e2a23" fill-opacity="0.58" stroke="#F6F3EC" stroke-width="4"/><line x1="480" y1="152" x2="480" y2="328" stroke="#F6F3EC" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+        <rect x="476" y="168" width="154" height="170" rx="14" fill="#D4A03D" opacity="0.88"/>
+        <ellipse cx="553" cy="168" rx="77" ry="10" fill="#F6F3EC" opacity="0.65"/>
+        <circle cx="553" cy="252" r="24" fill="#1e2a23"/><polyline points="541.5,253.0 550.1,262.1 565.5,243.4" fill="none" stroke="#F6F3EC" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

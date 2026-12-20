@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s48-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s48-6-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#171827" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Central scale pillar -->
+      <rect x="392" y="102" width="16" height="264" rx="6" fill="#F5F3EE"/>
+      <polygon points="342,378 458,378 432,354 368,354" fill="#8d8a99"/>
+      <circle cx="400" cy="96" r="18" fill="#E07A5F" stroke="#F5F3EE" stroke-width="3"/>
+      <!-- Tilted beam -->
+      <g transform="rotate(-7 400 108)">
+        <rect x="166" y="100" width="468" height="12" rx="6" fill="#F5F3EE"/>
+        <!-- Left chain & gavel pan -->
+        <line x1="194" y1="112" x2="160" y2="238" stroke="#F5F3EE" stroke-width="2.5"/>
+        <line x1="194" y1="112" x2="228" y2="238" stroke="#F5F3EE" stroke-width="2.5"/>
+        <path d="M 134 238 L 254 238 Q 238 268 194 268 Q 150 268 134 238 Z" fill="#8d8a99"/>
+        <!-- Minimalist gavel silhouette -->
+        <rect x="162" y="182" width="60" height="26" rx="6" fill="#F5F3EE" transform="rotate(-18 192 195)"/>
+        <rect x="188" y="200" width="12" height="44" rx="4" fill="#F5F3EE" transform="rotate(-18 194 222)"/>
+        <!-- Right chain & glowing brain pan -->
+        <line x1="606" y1="112" x2="572" y2="238" stroke="#F5F3EE" stroke-width="2.5"/>
+        <line x1="606" y1="112" x2="640" y2="238" stroke="#F5F3EE" stroke-width="2.5"/>
+        <path d="M 546 238 L 666 238 Q 650 268 606 268 Q 562 268 546 238 Z" fill="#8f5656"/>
+        <!-- Brain silhouette with glowing amygdala spot -->
+        <circle cx="590" cy="196" r="32" fill="#F5F3EE"/>
+        <circle cx="622" cy="196" r="30" fill="#F5F3EE"/>
+        <circle cx="606" cy="212" r="22" fill="#F5F3EE"/>
+        <circle cx="606" cy="206" r="30" fill="#E07A5F" opacity="0.25"/><circle cx="606" cy="206" r="21.6" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.65"/>
+        <circle cx="606" cy="206" r="10" fill="#E07A5F"/>
+      </g>
+      <!-- Subtle question arc floating above pivot -->
+      <path d="M 382 54 A 22 22 0 1 1 420 68" fill="none" stroke="#E07A5F" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="400" cy="70" r="3.5" fill="#E07A5F"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

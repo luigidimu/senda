@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s97-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s97-3-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#321c1e" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#fcf0f0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="360" height="450" fill="#321c1e" opacity="0.45"/><line x1="360" y1="40" x2="360" y2="410" stroke="#fcf0f0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Vague foggy generic praise cloud -->
+      <g opacity="0.52">
+        <path d="M 108 214 Q 108 168 158 168 Q 178 134 226 146 Q 272 138 286 176 Q 318 188 296 226 Q 276 254 228 248 L 138 248 Q 108 244 108 214 Z"
+              fill="#b28e8e" stroke="#fcf0f0" stroke-width="2" opacity="0.65"/>
+        <line x1="154" y1="202" x2="254" y2="202" stroke="#321c1e" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- RIGHT: Presentation board with magnifying lens highlighting exact bar -->
+      <rect x="424" y="102" width="268" height="196" rx="12" fill="#321c1e" stroke="#fcf0f0" stroke-width="3"/>
+      <rect x="456" y="218" width="38" height="52" rx="4" fill="#b28e8e" opacity="0.55"/>
+      <rect x="514" y="182" width="38" height="88" rx="4" fill="#b28e8e" opacity="0.55"/>
+      <rect x="572" y="138" width="38" height="132" rx="4" fill="#60ca90"/>
+      <rect x="630" y="198" width="38" height="72" rx="4" fill="#b28e8e" opacity="0.55"/>
+      <line x1="558" y1="298" x2="558" y2="372" stroke="#fcf0f0" stroke-width="6"/>
+      <!-- Magnifying glass zeroing in on the winning bar -->
+      <circle cx="591" cy="158" r="56" fill="#60ca90" opacity="0.2"/><circle cx="591" cy="158" r="40.3" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.65"/>
+      <circle cx="591" cy="158" r="42" fill="none" stroke="#fcf0f0" stroke-width="6"/>
+      <line x1="622" y1="189" x2="668" y2="236" stroke="#fcf0f0" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="591" cy="158" r="18" fill="#60ca90"/><polyline points="582.4,158.7 588.8,165.6 600.4,151.5" fill="none" stroke="#fcf0f0" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s180-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s180-3-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#321d16" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#321d16" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#fbf1ed" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Expected beach surfboard & wave dimmed -->
+      <g transform="translate(200, 214)" opacity="0.62">
+        <path d="M 0 -98 Q 36 -18 24 88 L -24 88 Q -36 -18 0 -98 Z" fill="#b19083"/>
+        <line x1="0" y1="-96" x2="0" y2="86" stroke="#321d16" stroke-width="4"/>
+        <circle cx="0" cy="-4" r="82" fill="none" stroke="#fbf1ed" stroke-width="3.5" opacity="0.55"/>
+        <line x1="-58" y1="-62" x2="58" y2="54" stroke="#fbf1ed" stroke-width="3.5" opacity="0.55"/>
+      </g>
+      <!-- RIGHT: Solitary strict outback house glowing warmly beneath bright star -->
+      <g transform="translate(598, 366)">
+        <circle cx="0" cy="-182" r="86" fill="#31ccb0" opacity="0.14"/><circle cx="0" cy="-182" r="61.9" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.38"/>
+        <polygon points="0,-238 6.720000000000001,-220.72 24,-214 6.720000000000001,-207.28 0,-190 -6.720000000000001,-207.28 -24,-214 -6.720000000000001,-220.72" fill="#31ccb0"/>
+        <!-- House body & pitched roof -->
+        <rect x="-88" y="-114" width="176" height="114" fill="#321d16" stroke="#fbf1ed" stroke-width="3.5"/>
+        <polygon points="-108,-114 0,-178 108,-114" fill="#fbf1ed"/>
+        <!-- Warm lone lit window -->
+        <rect x="-26" y="-76" width="52" height="44" rx="4" fill="#31ccb0"/>
+        <line x1="0" y1="-76" x2="0" y2="-32" stroke="#321d16" stroke-width="3"/>
+        <line x1="-26" y1="-54" x2="26" y2="-54" stroke="#321d16" stroke-width="3"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

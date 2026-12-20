@@ -1,0 +1,32 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s19-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s19-7-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#512820" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#512820" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F7F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- Left: Volatile roller-coaster loop -->
+      <g transform="translate(46, 0)">
+        <path d="M 16 286 Q 76 74 134 242 T 236 122 T 318 282"
+              fill="none" stroke="#E8846B" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="176" cy="166" r="46" fill="none" stroke="#F7F3EC" stroke-width="4" opacity="0.72"/>
+        <!-- Support struts -->
+        <line x1="88" y1="194" x2="88" y2="368" stroke="#d69e8f" stroke-width="2.5" opacity="0.5"/>
+        <line x1="236" y1="122" x2="236" y2="368" stroke="#d69e8f" stroke-width="2.5" opacity="0.5"/>
+        <circle cx="176" cy="120" r="10" fill="#E8846B"/>
+        <!-- Tiny spark spikes -->
+        <line x1="176" y1="90" x2="176" y2="104" stroke="#E8846B" stroke-width="3" stroke-linecap="round"/>
+        <line x1="146" y1="100" x2="156" y2="110" stroke="#E8846B" stroke-width="3" stroke-linecap="round"/>
+        <line x1="206" y1="100" x2="196" y2="110" stroke="#E8846B" stroke-width="3" stroke-linecap="round"/>
+      </g>
+
+      <!-- Right: Calm glowing lighthouse / steady horizontal path -->
+      <g transform="translate(600, 0)">
+        <circle cx="0" cy="146" r="118" fill="#E8846B" opacity="0.14"/><circle cx="0" cy="146" r="85.0" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.42"/>
+        <polygon points="-28,368 -16,162 16,162 28,368" fill="#F7F3EC"/>
+        <rect x="-22" y="138" width="44" height="24" rx="4" fill="#E8846B"/>
+        <polygon points="-26,138 0,112 26,138" fill="#512820" stroke="#F7F3EC" stroke-width="2.5"/>
+        <rect x="-18" y="218" width="36" height="26" fill="#E8846B" opacity="0.88"/>
+        <rect x="-22" y="286" width="44" height="26" fill="#E8846B" opacity="0.88"/>
+        <!-- Steady warm beam sweeping smoothly horizontally -->
+        <polygon points="22,144 172,110 172,188 22,156" fill="#E8846B" opacity="0.22"/>
+        <polygon points="-22,144 -172,110 -172,188 -22,156" fill="#E8846B" opacity="0.22"/>
+        <line x1="-138" y1="334" x2="138" y2="334" stroke="#F7F3EC" stroke-width="3.5" stroke-linecap="round" opacity="0.8"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

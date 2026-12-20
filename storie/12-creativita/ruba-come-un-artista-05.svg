@@ -1,0 +1,32 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s112-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s112-5-sfondo)"/><g class="opera">
+      <!-- Dashed playful orbital rings -->
+      <ellipse cx="400" cy="225" rx="236" ry="126" fill="none" stroke="#f4f2fb" stroke-width="2" stroke-dasharray="7 8" opacity="0.32" transform="rotate(-10 400 225)"/>
+      <ellipse cx="400" cy="225" rx="188" ry="96" fill="none" stroke="#e3a348" stroke-width="2.5" stroke-dasharray="6 8" opacity="0.45" transform="rotate(14 400 225)"/>
+      <!-- Main central canvas board -->
+      <circle cx="400" cy="225" r="114" fill="#e3a348" opacity="0.14"/><circle cx="400" cy="225" r="82.1" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.36"/>
+      <rect x="312" y="152" width="176" height="146" rx="14" fill="#242037" stroke="#f4f2fb" stroke-width="4"/>
+      <line x1="342" y1="196" x2="458" y2="196" stroke="#f4f2fb" stroke-width="6" stroke-linecap="round"/>
+      <line x1="342" y1="226" x2="424" y2="226" stroke="#9c94b3" stroke-width="5" stroke-linecap="round"/>
+      <rect x="342" y="248" width="84" height="24" rx="6" fill="#e3a348"/>
+      <!-- Satellite 1 (top left): Playful camera/lens hobby -->
+      <g transform="translate(178, 134)">
+        <circle cx="0" cy="0" r="38" fill="#e3a348"/>
+        <circle cx="0" cy="0" r="18" fill="#242037"/>
+        <circle cx="0" cy="0" r="7" fill="#f4f2fb"/>
+      </g>
+      <!-- Satellite 2 (bottom right): Music note hobby -->
+      <g transform="translate(612, 294)">
+        <circle cx="0" cy="0" r="38" fill="#f4f2fb"/>
+        <circle cx="-8" cy="10" r="8" fill="#242037"/>
+        <line x1="-1" y1="10" x2="-1" y2="-16" stroke="#242037" stroke-width="5"/>
+        <line x1="-1" y1="-16" x2="14" y2="-10" stroke="#242037" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- Satellite 3 (top right): Origami/paper-plane hobby -->
+      <g transform="translate(592, 108)">
+        <circle cx="0" cy="0" r="32" fill="#242037" stroke="#e3a348" stroke-width="3.5"/>
+        <polygon points="16,-4 -14,-14 -6,0 -14,14" fill="#e3a348"/>
+      </g>
+      <!-- Sparking dots jumping back into center -->
+      <polygon points="258,158 260.8,165.2 268,168 260.8,170.8 258,178 255.2,170.8 248,168 255.2,165.2" fill="#f4f2fb"/>
+      <polygon points="524,256 526.8,263.2 534,266 526.8,268.8 524,276 521.2,268.8 514,266 521.2,263.2" fill="#e3a348"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

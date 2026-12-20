@@ -1,0 +1,33 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s76-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s76-6-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#14181c" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Arched evening window with crescent moon & stars -->
+      <path d="M 118 286 L 118 148 A 82 82 0 0 1 282 148 L 282 286 Z" fill="#14181c" stroke="#888b8c" stroke-width="4"/>
+      <circle cx="204" cy="148" r="34" fill="#F4F4F0"/>
+      <circle cx="218" cy="138" r="30" fill="#14181c"/>
+      <polygon points="154,109 156.52,115.48 163,118 156.52,120.52 154,127 151.48,120.52 145,118 151.48,115.48" fill="#D95D39"/>
+      <polygon points="248,191 249.96,196.04 255,198 249.96,199.96 248,205 246.04,199.96 241,198 246.04,196.04" fill="#F4F4F0"/>
+      <polygon points="150,206 151.68,210.32 156,212 151.68,213.68 150,218 148.32,213.68 144,212 148.32,210.32" fill="#F4F4F0"/>
+
+      <!-- Right: Open reflection notebook with 3 crisp evening lines -->
+      <g transform="translate(348, 116)">
+        <circle cx="190" cy="116" r="134" fill="#D95D39" opacity="0.11"/><circle cx="190" cy="116" r="96.5" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.3"/>
+        <rect x="0" y="0" width="380" height="224" rx="14" fill="#F4F4F0"/>
+        <line x1="190" y1="0" x2="190" y2="224" stroke="#888b8c" stroke-width="3" opacity="0.45"/>
+        <!-- Left page: calm icon + 3 reflection lines -->
+        <circle cx="94" cy="64" r="22" fill="#D95D39"/>
+        <circle cx="94" cy="64" r="22" fill="#D95D39"/><polyline points="83.4,64.9 91.4,73.2 105.4,56.1" fill="none" stroke="#F4F4F0" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="34" y="114" width="120" height="10" rx="5" fill="#14181c"/>
+        <rect x="34" y="140" width="106" height="10" rx="5" fill="#888b8c"/>
+        <rect x="34" y="166" width="88" height="10" rx="5" fill="#888b8c"/>
+        <!-- Right page: small arrow forward to tomorrow -->
+        <rect x="224" y="58" width="120" height="10" rx="5" fill="#D95D39"/>
+        <rect x="224" y="86" width="102" height="10" rx="5" fill="#14181c"/>
+        <rect x="224" y="114" width="114" height="10" rx="5" fill="#888b8c"/>
+        <!-- Resting minimalist pencil -->
+        <g transform="translate(264, 178) rotate(-14)">
+          <polygon points="0,0 18,-7 18,7" fill="#14181c"/>
+          <rect x="18" y="-7" width="88" height="14" fill="#D95D39"/>
+          <rect x="106" y="-7" width="14" height="14" rx="3" fill="#888b8c"/>
+        </g>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

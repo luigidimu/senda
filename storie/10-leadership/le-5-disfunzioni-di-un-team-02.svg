@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s94-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s94-2-sfondo)"/><g class="opera">
+      <!-- Upper level: fake polite harmony -->
+      <rect x="78" y="64" width="644" height="142" rx="14" fill="#321c1e" fill-opacity="0.4" stroke="#b28e8e" stroke-width="2"/>
+      <rect x="206" y="138" width="388" height="18" rx="6" fill="#fcf0f0" opacity="0.65"/>
+      <circle cx="268" cy="108" r="18" fill="#b28e8e"/>
+      <circle cx="400" cy="108" r="18" fill="#b28e8e"/>
+      <circle cx="532" cy="108" r="18" fill="#b28e8e"/>
+      <line x1="292" y1="108" x2="374" y2="108" stroke="#fcf0f0" stroke-width="2" opacity="0.35"/>
+      <line x1="426" y1="108" x2="508" y2="108" stroke="#fcf0f0" stroke-width="2" opacity="0.35"/>
+      <!-- Heavy horizontal floor separating meeting from real corridor -->
+      <line x1="40" y1="228" x2="760" y2="228" stroke="#fcf0f0" stroke-width="4" opacity="0.35"/>
+      <!-- Lower corridor: real sharp clashes hidden behind pillars -->
+      <rect x="218" y="256" width="24" height="156" rx="4" fill="#321c1e"/>
+      <rect x="558" y="256" width="24" height="156" rx="4" fill="#321c1e"/>
+      <g opacity="1.0"><circle cx="148" cy="286" r="13.6" fill="#b28e8e"/><path d="M 129.4 350.5 L 129.4 323.2 A 18.6 18.6 0 0 1 166.6 323.2 L 166.6 350.5 Z" fill="#b28e8e"/><rect x="134.4" y="348.5" width="11.2" height="42.2" rx="3.1" fill="#b28e8e"/><rect x="150.5" y="348.5" width="11.2" height="42.2" rx="3.1" fill="#b28e8e"/></g>
+      <g opacity="1.0"><circle cx="652" cy="286" r="13.6" fill="#b28e8e"/><path d="M 633.4 350.5 L 633.4 323.2 A 18.6 18.6 0 0 1 670.6 323.2 L 670.6 350.5 Z" fill="#b28e8e"/><rect x="638.4" y="348.5" width="11.2" height="42.2" rx="3.1" fill="#b28e8e"/><rect x="654.5" y="348.5" width="11.2" height="42.2" rx="3.1" fill="#b28e8e"/></g>
+      <!-- Sharp jagged debate lightning sparks colliding in secret -->
+      <circle cx="400" cy="326" r="54" fill="#60ca90" opacity="0.16"/><circle cx="400" cy="326" r="38.9" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.45"/>
+      <polyline points="282,324 328,298 358,348 400,294 438,346 476,302 522,328"
+                fill="none" stroke="#60ca90" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

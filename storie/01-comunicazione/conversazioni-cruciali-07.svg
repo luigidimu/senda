@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s3-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s3-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#111f30" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: What I do NOT mean (crossed lightning bolt inside calm frame) -->
+      <rect x="88" y="112" width="234" height="198" rx="16" fill="#111f30" stroke="#8692a2" stroke-width="3.5" stroke-dasharray="8 6"/>
+      <polygon points="214,158 182,216 208,216 196,264 234,202 206,202" fill="#8692a2"/>
+      <circle cx="205" cy="211" r="64" fill="none" stroke="#F6F2EA" stroke-width="5" opacity="0.65"/>
+      <line x1="160" y1="166" x2="250" y2="256" stroke="#F6F2EA" stroke-width="5" opacity="0.65"/>
+      <!-- Center safety pivot / bridge joining both statements -->
+      <line x1="336" y1="211" x2="464" y2="211" stroke="#D96B43" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="400" cy="211" r="24" fill="#D96B43"/>
+      <polygon points="400,198 403.64,207.36 413,211 403.64,214.64 400,224 396.36,214.64 387,211 396.36,207.36" fill="#F6F2EA"/>
+      <!-- Right: What I DO mean (radiant shield & handshake goal) -->
+      <circle cx="595" cy="211" r="134" fill="#D96B43" opacity="0.16"/><circle cx="595" cy="211" r="96.5" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.42"/>
+      <rect x="478" y="112" width="234" height="198" rx="16" fill="#F6F2EA"/>
+      <path d="M 595 148 L 652 170 L 652 216 C 652 252 624 274 595 288 C 566 274 538 252 538 216 L 538 170 Z"
+            fill="#1E3A5F"/>
+      <circle cx="595" cy="218" r="28" fill="#D96B43"/><polyline points="581.6,219.1 591.6,229.8 609.6,207.9" fill="none" stroke="#F6F2EA" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

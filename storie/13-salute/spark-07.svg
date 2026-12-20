@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s123-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s123-7-sfondo)"/><g class="opera">
+      <rect x="0" y="386" width="800" height="64" fill="#2e2109" opacity="0.5"/><line x1="0" y1="386" x2="800" y2="386" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="214" r="134" fill="#0ec7de" opacity="0.12"/><circle cx="400" cy="214" r="96.5" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.36"/>
+      <!-- Two interlocking skill-and-cardio orbits (figure eight) -->
+      <ellipse cx="290" cy="214" rx="154" ry="86" transform="rotate(-14 290 214)"
+               fill="none" stroke="#f9f2eb" stroke-width="6" opacity="0.85"/>
+      <ellipse cx="510" cy="214" rx="154" ry="86" transform="rotate(14 510 214)"
+               fill="none" stroke="#0ec7de" stroke-width="6"/>
+      <!-- Satellite beads representing climbing, dance, tennis, martial rhythm -->
+      <circle cx="146" cy="214" r="16" fill="#f9f2eb"/>
+      <circle cx="242" cy="134" r="12" fill="#0ec7de"/>
+      <circle cx="566" cy="134" r="12" fill="#f9f2eb"/>
+      <circle cx="654" cy="214" r="16" fill="#0ec7de"/>
+      <circle cx="272" cy="298" r="10" fill="#f9f2eb" opacity="0.72"/>
+      <circle cx="528" cy="298" r="10" fill="#0ec7de" opacity="0.72"/>
+      <!-- Radiant dual-work core -->
+      <circle cx="400" cy="214" r="46" fill="#2e2109" stroke="#0ec7de" stroke-width="4"/>
+      <polygon points="400,186 407.84,206.16 428,214 407.84,221.84 400,242 392.16,221.84 372,214 392.16,206.16" fill="#f9f2eb"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

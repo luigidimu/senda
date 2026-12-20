@@ -1,0 +1,29 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s130-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s130-6-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#2e2109" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Sturdy floor mat -->
+      <rect x="196" y="352" width="408" height="14" rx="5" fill="#0ec7de" opacity="0.48"/>
+      <!-- Subtle glowing joint-mobility brackets around hip/knee/ankle -->
+      <path d="M 294 218 A 56 56 0 0 0 294 316" fill="none" stroke="#0ec7de" stroke-width="3" stroke-dasharray="6 6"/>
+      <path d="M 464 218 A 52 52 0 0 1 496 296" fill="none" stroke="#0ec7de" stroke-width="3" stroke-dasharray="6 6"/>
+      <!-- Deep squat profile silhouette -->
+      <circle cx="376" cy="174" r="46" fill="#0ec7de" opacity="0.12"/><circle cx="376" cy="174" r="33.1" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.35"/>
+      <!-- Head -->
+      <circle cx="404" cy="146" r="22" fill="#f9f2eb"/>
+      <!-- Upright relaxed spine -->
+      <line x1="394" y1="176" x2="346" y2="294" stroke="#f9f2eb" stroke-width="34" stroke-linecap="round"/>
+      <!-- Thigh tucked forward to knee -->
+      <line x1="346" y1="294" x2="452" y2="246" stroke="#f9f2eb" stroke-width="28" stroke-linecap="round"/>
+      <!-- Shin down to flat foot on mat -->
+      <line x1="452" y1="246" x2="424" y2="344" stroke="#0ec7de" stroke-width="22" stroke-linecap="round"/>
+      <!-- Flat foot -->
+      <rect x="406" y="336" width="54" height="16" rx="7" fill="#0ec7de"/>
+      <!-- Relaxed arm resting over knee -->
+      <line x1="390" y1="196" x2="462" y2="238" stroke="#f9f2eb" stroke-width="14" stroke-linecap="round"/>
+      <!-- Serene potted plant nearby -->
+      <g transform="translate(612, 352)">
+        <polygon points="-24,-40 24,-40 18,0 -18,0" fill="#2e2109" stroke="#f9f2eb" stroke-width="2.5"/>
+        <line x1="0" y1="-40" x2="0" y2="-98" stroke="#f9f2eb" stroke-width="3.5"/>
+        <ellipse cx="-16" cy="-68" rx="16" ry="8" transform="rotate(-32 -16 -68)" fill="#0ec7de"/>
+        <ellipse cx="16" cy="-78" rx="16" ry="8" transform="rotate(32 16 -78)" fill="#348a7b"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

@@ -1,0 +1,29 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s14-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s14-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Central scale pedestal -->
+      <polygon points="348,376 452,376 426,336 374,336" fill="#F7F3EC"/>
+      <rect x="392" y="138" width="16" height="202" rx="4" fill="#F7F3EC"/>
+      <circle cx="400" cy="134" r="18" fill="#E8846B"/>
+      <circle cx="400" cy="134" r="7" fill="#F7F3EC"/>
+      <!-- Balanced beam tilted slightly toward right (EQ + team) -->
+      <g transform="translate(400, 134) rotate(5)">
+        <rect x="-236" y="-7" width="472" height="14" rx="7" fill="#F7F3EC"/>
+        <!-- Left hanging pan: cold hard technical gears -->
+        <line x1="-210" y1="7" x2="-250" y2="128" stroke="#c77765" stroke-width="2.5"/>
+        <line x1="-210" y1="7" x2="-170" y2="128" stroke="#c77765" stroke-width="2.5"/>
+        <path d="M -274 128 Q -210 154 -146 128 Z" fill="#d69e8f"/>
+        <g transform="rotate(-5 -210 88)">
+          <polygon points="-198.0,92.0 -207.7,100.4 -206.8,113.2 -219.6,112.3 -228.0,122.0 -236.4,112.3 -249.2,113.2 -248.3,100.4 -258.0,92.0 -248.3,83.6 -249.2,70.8 -236.4,71.7 -228.0,62.0 -219.6,71.7 -206.8,70.8 -207.7,83.6" fill="#c77765"/><circle cx="-228" cy="92" r="9.7" fill="#B8503A"/>
+          <polygon points="-162.0,104.0 -170.1,112.0 -173.0,123.1 -184.0,120.0 -195.0,123.1 -197.9,112.0 -206.0,104.0 -197.9,96.0 -195.0,84.9 -184.0,88.0 -173.0,84.9 -170.1,96.0" fill="#d69e8f"/><circle cx="-184" cy="104" r="7.0" fill="#B8503A"/>
+        </g>
+        <!-- Right hanging pan: glowing gear + team heart halo -->
+        <line x1="210" y1="7" x2="170" y2="128" stroke="#E8846B" stroke-width="2.8"/>
+        <line x1="210" y1="7" x2="250" y2="128" stroke="#E8846B" stroke-width="2.8"/>
+        <path d="M 146 128 Q 210 154 274 128 Z" fill="#E8846B"/>
+        <g transform="rotate(-5 210 76)">
+          <circle cx="210" cy="82" r="68" fill="#E8846B" opacity="0.16"/><circle cx="210" cy="82" r="49.0" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.42"/>
+          <polygon points="252.0,82.0 239.6,94.2 239.7,111.7 222.2,111.6 210.0,124.0 197.8,111.6 180.3,111.7 180.4,94.2 168.0,82.0 180.4,69.8 180.3,52.3 197.8,52.4 210.0,40.0 222.2,52.4 239.7,52.3 239.6,69.8" fill="#F7F3EC"/><circle cx="210" cy="82" r="14.1" fill="#512820"/>
+          <path d="M 210 96 C 192 84 190 68 202 65 C 207 64 209 68 210 71 C 211 68 213 64 218 65 C 230 68 228 84 210 96 Z" fill="#E8846B"/>
+        </g>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

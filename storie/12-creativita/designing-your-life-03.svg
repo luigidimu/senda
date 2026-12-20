@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s117-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s117-3-sfondo)"/><g class="opera">
+      <!-- Open journal cover -->
+      <rect x="86" y="78" width="628" height="296" rx="14" fill="#242037" stroke="#f4f2fb" stroke-width="3"/>
+      <line x1="400" y1="78" x2="400" y2="374" stroke="#f4f2fb" stroke-width="2.5" opacity="0.5"/>
+      <!-- Midline energy baseline -->
+      <line x1="122" y1="234" x2="678" y2="234" stroke="#9c94b3" stroke-width="1.8" stroke-dasharray="5 6"/>
+      <!-- Energy wave curve -->
+      <path d="M 128 244 Q 184 128 246 146 T 368 292 T 498 118 T 668 184" fill="none" stroke="#e3a348" stroke-width="6" stroke-linecap="round"/>
+      <!-- Highlighted peak glow orbs -->
+      <circle cx="236" cy="142" r="34" fill="#e3a348" opacity="0.18"/><circle cx="236" cy="142" r="24.5" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.5"/>
+      <circle cx="236" cy="142" r="10" fill="#f4f2fb"/>
+      <circle cx="498" cy="118" r="42" fill="#e3a348" opacity="0.2"/><circle cx="498" cy="118" r="30.2" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="498" cy="118" r="12" fill="#f4f2fb"/>
+      <!-- Dim low trough node -->
+      <circle cx="368" cy="292" r="9" fill="#9c94b3"/>
+      <!-- Subtle ruled journal lines -->
+      <rect x="132" y="318" width="94" height="8" rx="4" fill="#9c94b3" opacity="0.45"/>
+      <rect x="132" y="338" width="144" height="8" rx="4" fill="#9c94b3" opacity="0.32"/>
+      <rect x="444" y="318" width="118" height="8" rx="4" fill="#e3a348" opacity="0.55"/>
+      <rect x="444" y="338" width="184" height="8" rx="4" fill="#f4f2fb" opacity="0.35"/>
+      <polygon points="498,52 500.8,59.2 508,62 500.8,64.8 498,72 495.2,64.8 488,62 495.2,59.2" fill="#e3a348"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

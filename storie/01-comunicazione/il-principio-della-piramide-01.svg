@@ -1,0 +1,40 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s7-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s7-1-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#111f30" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#111f30" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F6F2EA" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Mystery report burying answer at bottom -->
+      <g opacity="0.68">
+        <rect x="118" y="88" width="164" height="236" rx="10" fill="#111f30" stroke="#8692a2" stroke-width="2.5"/>
+        <line x1="142" y1="120" x2="258" y2="120" stroke="#8692a2" stroke-width="5" stroke-linecap="round"/>
+        <line x1="142" y1="146" x2="244" y2="146" stroke="#8692a2" stroke-width="5" stroke-linecap="round"/>
+        <line x1="142" y1="172" x2="256" y2="172" stroke="#8692a2" stroke-width="5" stroke-linecap="round"/>
+        <line x1="142" y1="198" x2="232" y2="198" stroke="#8692a2" stroke-width="5" stroke-linecap="round"/>
+        <line x1="142" y1="224" x2="252" y2="224" stroke="#8692a2" stroke-width="5" stroke-linecap="round"/>
+        <!-- Winding downward detour path -->
+        <path d="M 200 112 C 130 144 270 184 152 224 C 128 238 164 268 200 282"
+              fill="none" stroke="#F6F2EA" stroke-width="2.5" stroke-dasharray="5 6" opacity="0.45"/>
+        <!-- Tiny dimmed conclusion dot buried at bottom -->
+        <circle cx="200" cy="292" r="14" fill="#1E3A5F" stroke="#855550" stroke-width="2.5"/>
+        <circle cx="200" cy="292" r="5" fill="#855550"/>
+      </g>
+      <!-- RIGHT: Pyramid with radiant conclusion right at the apex -->
+      <circle cx="600" cy="124" r="96" fill="#D96B43" opacity="0.16"/><circle cx="600" cy="124" r="69.1" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.42"/>
+      <!-- Supporting base tier -->
+      <rect x="466" y="294" width="76" height="44" rx="7" fill="#111f30" stroke="#526680" stroke-width="2.5"/>
+      <rect x="562" y="294" width="76" height="44" rx="7" fill="#111f30" stroke="#526680" stroke-width="2.5"/>
+      <rect x="658" y="294" width="76" height="44" rx="7" fill="#111f30" stroke="#526680" stroke-width="2.5"/>
+      <!-- Mid tier -->
+      <rect x="502" y="214" width="84" height="46" rx="8" fill="#1E3A5F" stroke="#F6F2EA" stroke-width="2.5"/>
+      <rect x="614" y="214" width="84" height="46" rx="8" fill="#1E3A5F" stroke="#F6F2EA" stroke-width="2.5"/>
+      <!-- Connector lines -->
+      <line x1="600" y1="164" x2="544" y2="214" stroke="#F6F2EA" stroke-width="2.5" opacity="0.55"/>
+      <line x1="600" y1="164" x2="656" y2="214" stroke="#F6F2EA" stroke-width="2.5" opacity="0.55"/>
+      <line x1="544" y1="260" x2="504" y2="294" stroke="#526680" stroke-width="2" opacity="0.6"/>
+      <line x1="544" y1="260" x2="600" y2="294" stroke="#526680" stroke-width="2" opacity="0.6"/>
+      <line x1="656" y1="260" x2="600" y2="294" stroke="#526680" stroke-width="2" opacity="0.6"/>
+      <line x1="656" y1="260" x2="696" y2="294" stroke="#526680" stroke-width="2" opacity="0.6"/>
+      <!-- Glowing apex conclusion card -->
+      <rect x="530" y="92" width="140" height="72" rx="12" fill="#D96B43"/>
+      <rect x="554" y="116" width="92" height="10" rx="5" fill="#F6F2EA"/>
+      <rect x="568" y="136" width="64" height="8" rx="4" fill="#F6F2EA" opacity="0.72"/>
+      <polygon points="686,74 689.36,82.64 698,86 689.36,89.36 686,98 682.64,89.36 674,86 682.64,82.64" fill="#F6F2EA"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

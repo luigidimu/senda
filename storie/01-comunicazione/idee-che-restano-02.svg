@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s10-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s10-2-sfondo)"/><g class="opera">
+      <!-- Flight path arc -->
+      <path d="M 68 258 Q 370 112 732 162" fill="none" stroke="#D96B43" stroke-width="4" stroke-dasharray="10 8"/>
+      <!-- Sleek minimalist airplane silhouette -->
+      <g transform="translate(524, 152) rotate(-10)">
+        <circle cx="0" cy="0" r="84" fill="#D96B43" opacity="0.14"/><circle cx="0" cy="0" r="60.5" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.35"/>
+        <path d="M -72 0 L -22 -10 L 18 -46 L 34 -46 L 12 -10 L 62 -10 Q 82 -4 62 6 L 12 10 L 28 38 L 14 38 L -22 10 L -72 8 Z" fill="#F6F2EA"/>
+      </g>
+      <!-- Left rejected clutter bowl (Caesar salad) crossed out -->
+      <g transform="translate(198, 286)" opacity="0.58">
+        <path d="M -52 0 Q 0 58 52 0 Z" fill="#111f30" stroke="#8692a2" stroke-width="3"/>
+        <circle cx="-18" cy="-8" r="14" fill="#8692a2"/>
+        <circle cx="14" cy="-14" r="16" fill="#526680"/>
+        <circle cx="2" cy="-2" r="12" fill="#8692a2"/>
+        <circle cx="0" cy="4" r="64" fill="none" stroke="#F6F2EA" stroke-width="3.5" opacity="0.68"/>
+        <line x1="-46" y1="-42" x2="46" y2="48" stroke="#F6F2EA" stroke-width="3.5" opacity="0.68"/>
+      </g>
+      <!-- Right single razor-sharp glowing core diamond/compass -->
+      <g transform="translate(534, 304)">
+        <circle cx="0" cy="0" r="58" fill="#D96B43" opacity="0.18"/><circle cx="0" cy="0" r="41.8" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.45"/>
+        <circle cx="0" cy="0" r="38" fill="#111f30" stroke="#D96B43" stroke-width="4"/>
+        <polygon points="0,-24 10,0 0,24 -10,0" fill="#D96B43"/>
+        <circle cx="0" cy="0" r="5" fill="#F6F2EA"/>
+      </g>
+      <rect x="0" y="384" width="800" height="66" fill="#111f30" opacity="0.5"/><line x1="0" y1="384" x2="800" y2="384" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

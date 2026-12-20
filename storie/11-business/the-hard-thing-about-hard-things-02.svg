@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s103-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s103-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- TOP: Crossed-out mythical winged silver bullet -->
+      <g transform="translate(400, 108)" opacity="0.58">
+        <path d="M -54 -16 L 18 -16 Q 58 -16 58 0 Q 58 16 18 16 L -54 16 Z" fill="#7ba28f"/>
+        <line x1="-68" y1="-34" x2="68" y2="34" stroke="#edf6f0" stroke-width="5" stroke-linecap="round"/>
+        <line x1="68" y1="-34" x2="-68" y2="34" stroke="#edf6f0" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- BOTTOM: Heavy anvil hammering solid lead wedge into real gleaming product -->
+      <polygon points="244,296 556,296 516,326 488,326 508,376 292,376 312,326 284,326" fill="#0c2a1e" stroke="#edf6f0" stroke-width="3"/>
+      <!-- Glowing hot lead block being forged -->
+      <circle cx="400" cy="272" r="62" fill="#b7a0fb" opacity="0.22"/><circle cx="400" cy="272" r="44.6" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.5"/>
+      <rect x="342" y="256" width="116" height="40" rx="6" fill="#b7a0fb"/>
+      <!-- Falling heavy hammer head -->
+      <g transform="translate(416, 198) rotate(-18)">
+        <rect x="-46" y="-22" width="92" height="44" rx="6" fill="#edf6f0"/>
+        <rect x="44" y="-8" width="116" height="16" rx="4" fill="#7ba28f"/>
+      </g>
+      <!-- Bright forge sparks -->
+      <polygon points="328,228 331.36,236.64 340,240 331.36,243.36 328,252 324.64,243.36 316,240 324.64,236.64" fill="#edf6f0"/>
+      <polygon points="472,224 475.92,234.08 486,238 475.92,241.92 472,252 468.08,241.92 458,238 468.08,234.08" fill="#b7a0fb"/>
+      <polygon points="356,204 358.24,209.76 364,212 358.24,214.24 356,220 353.76,214.24 348,212 353.76,209.76" fill="#6d7ea2"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

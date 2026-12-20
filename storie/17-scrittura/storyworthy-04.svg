@@ -1,0 +1,32 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s163-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s163-4-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#172439" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#eff4fc" stroke-width="1.6" opacity="0.2"/>
+      <!-- Night rain streaks faded on left -->
+      <g opacity="0.24">
+        <line x1="94" y1="68" x2="72" y2="148" stroke="#eff4fc" stroke-width="2" stroke-linecap="round"/>
+        <line x1="158" y1="92" x2="136" y2="172" stroke="#eff4fc" stroke-width="2" stroke-linecap="round"/>
+        <line x1="234" y1="62" x2="212" y2="142" stroke="#eff4fc" stroke-width="2" stroke-linecap="round"/>
+        <line x1="646" y1="84" x2="624" y2="164" stroke="#eff4fc" stroke-width="2" stroke-linecap="round"/>
+        <line x1="712" y1="108" x2="690" y2="188" stroke="#eff4fc" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      <!-- Diner window frame / architectural box -->
+      <rect x="134" y="122" width="532" height="248" rx="14" fill="#172439" stroke="#5c7095" stroke-width="3"/>
+      <rect x="158" y="146" width="484" height="118" rx="8" fill="#223456" opacity="0.88"/>
+      <!-- Dramatic warm spotlight cone breaking through center window -->
+      <polygon points="348,146 452,146 534,370 266,370" fill="#f69370" opacity="0.18"/>
+      <!-- Hanging diner lamps -->
+      <line x1="244" y1="122" x2="244" y2="162" stroke="#8b9ab6" stroke-width="2.5"/>
+      <path d="M 222 174 A 22 14 0 0 1 266 174 Z" fill="#8b9ab6"/>
+      <line x1="556" y1="122" x2="556" y2="162" stroke="#8b9ab6" stroke-width="2.5"/>
+      <path d="M 534 174 A 22 14 0 0 1 578 174 Z" fill="#8b9ab6"/>
+      <!-- Counter desk -->
+      <rect x="134" y="286" width="532" height="18" rx="4" fill="#eff4fc" opacity="0.88"/>
+      <!-- Center glowing turning-point frame/heart-star emerging -->
+      <circle cx="400" cy="212" r="74" fill="#f69370" opacity="0.22"/><circle cx="400" cy="212" r="53.3" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.48"/>
+      <circle cx="400" cy="212" r="36" fill="#f69370"/>
+      <polygon points="400,190 406.16,205.84 422,212 406.16,218.16 400,234 393.84,218.16 378,212 393.84,205.84" fill="#eff4fc"/>
+      <!-- Counter stools -->
+      <rect x="234" y="328" width="48" height="10" rx="5" fill="#8b9ab6"/>
+      <rect x="252" y="338" width="12" height="32" fill="#2e4675"/>
+      <rect x="518" y="328" width="48" height="10" rx="5" fill="#8b9ab6"/>
+      <rect x="536" y="338" width="12" height="32" fill="#2e4675"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

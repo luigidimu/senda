@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s156-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s156-5-sfondo)"/><g class="opera">
+      <rect x="84" y="330" width="46" height="44" rx="6" fill="#1e2811" stroke="#939f7c" stroke-width="2" opacity="0.6"/><rect x="148" y="330" width="46" height="44" rx="6" fill="#1e2811" stroke="#939f7c" stroke-width="2" opacity="0.6"/><rect x="212" y="330" width="46" height="44" rx="6" fill="#1e2811" stroke="#939f7c" stroke-width="2" opacity="0.6"/><rect x="276" y="330" width="46" height="44" rx="6" fill="#1e2811" stroke="#939f7c" stroke-width="2" opacity="0.6"/><rect x="340" y="330" width="46" height="44" rx="6" fill="#1e2811" stroke="#939f7c" stroke-width="2" opacity="0.6"/><rect x="404" y="330" width="46" height="44" rx="6" fill="#1e2811" stroke="#939f7c" stroke-width="2" opacity="0.6"/><rect x="468" y="330" width="46" height="44" rx="6" fill="#1e2811" stroke="#939f7c" stroke-width="2" opacity="0.6"/><rect x="532" y="330" width="46" height="44" rx="6" fill="#1e2811" stroke="#939f7c" stroke-width="2" opacity="0.6"/><rect x="596" y="330" width="46" height="44" rx="6" fill="#1e2811" stroke="#939f7c" stroke-width="2" opacity="0.6"/><rect x="660" y="330" width="46" height="44" rx="6" fill="#1e2811" stroke="#939f7c" stroke-width="2" opacity="0.6"/>
+      <!-- Medallion 1: Creativity (radiant star) -->
+      <circle cx="196" cy="178" r="72" fill="#87b0ff" opacity="0.14"/><circle cx="196" cy="178" r="51.8" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.4"/>
+      <circle cx="196" cy="178" r="56" fill="#1e2811" stroke="#f1f5ec" stroke-width="4"/>
+      <polygon points="196,148 204.4,169.6 226,178 204.4,186.4 196,208 187.6,186.4 166,178 187.6,169.6" fill="#87b0ff"/>
+      <!-- Medallion 2: Human connection (linked warm orbs) -->
+      <circle cx="400" cy="148" r="76" fill="#87b0ff" opacity="0.16"/><circle cx="400" cy="148" r="54.7" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.42"/>
+      <circle cx="400" cy="148" r="60" fill="#1e2811" stroke="#87b0ff" stroke-width="4"/>
+      <circle cx="380" cy="144" r="18" fill="#f1f5ec"/>
+      <circle cx="420" cy="144" r="18" fill="#87b0ff"/>
+      <path d="M 366 178 Q 400 198 434 178" fill="none" stroke="#f1f5ec" stroke-width="5" stroke-linecap="round"/>
+      <!-- Medallion 3: Navigating uncertainty (winding path + compass) -->
+      <circle cx="604" cy="178" r="72" fill="#87b0ff" opacity="0.14"/><circle cx="604" cy="178" r="51.8" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.4"/>
+      <circle cx="604" cy="178" r="56" fill="#1e2811" stroke="#f1f5ec" stroke-width="4"/>
+      <path d="M 572 204 Q 588 152 604 178 T 636 150" fill="none" stroke="#87b0ff" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="636" cy="150" r="8" fill="#f1f5ec"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s137-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s137-5-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#04282f" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <!-- Twilight Mediterranean sky dome -->
+      <path d="M 122 366 A 278 278 0 0 1 678 366 Z" fill="#04282f" fill-opacity="0.48" stroke="#ebf6f8" stroke-width="3"/>
+      <!-- Flanking olive/cypress silhouettes -->
+      <ellipse cx="186" cy="242" rx="44" ry="86" fill="#01515c" stroke="#71a0a7" stroke-width="2"/>
+      <ellipse cx="614" cy="242" rx="44" ry="86" fill="#01515c" stroke="#71a0a7" stroke-width="2"/>
+      <!-- Warm lantern halo uniting the circle -->
+      <circle cx="400" cy="174" r="88" fill="#ed8ec0" opacity="0.16"/><circle cx="400" cy="174" r="63.4" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.42"/>
+      <circle cx="400" cy="174" r="18" fill="#ed8ec0"/>
+      <!-- Four equal silhouettes seated peacefully around garden circle -->
+      <g opacity="1.0"><circle cx="274" cy="246" r="12.3" fill="#ebf6f8"/><path d="M 257.2 304.2 L 257.2 279.6 A 16.8 16.8 0 0 1 290.8 279.6 L 290.8 304.2 Z" fill="#ebf6f8"/><rect x="261.7" y="302.2" width="10.1" height="38.1" rx="2.8" fill="#ebf6f8"/><rect x="276.2" y="302.2" width="10.1" height="38.1" rx="2.8" fill="#ebf6f8"/></g>
+      <g opacity="1.0"><circle cx="358" cy="256" r="12.3" fill="#ed8ec0"/><path d="M 341.2 314.2 L 341.2 289.6 A 16.8 16.8 0 0 1 374.8 289.6 L 374.8 314.2 Z" fill="#ed8ec0"/><rect x="345.7" y="312.2" width="10.1" height="38.1" rx="2.8" fill="#ed8ec0"/><rect x="360.2" y="312.2" width="10.1" height="38.1" rx="2.8" fill="#ed8ec0"/></g>
+      <g opacity="1.0"><circle cx="442" cy="256" r="12.3" fill="#ebf6f8"/><path d="M 425.2 314.2 L 425.2 289.6 A 16.8 16.8 0 0 1 458.8 289.6 L 458.8 314.2 Z" fill="#ebf6f8"/><rect x="429.7" y="312.2" width="10.1" height="38.1" rx="2.8" fill="#ebf6f8"/><rect x="444.2" y="312.2" width="10.1" height="38.1" rx="2.8" fill="#ebf6f8"/></g>
+      <g opacity="1.0"><circle cx="526" cy="246" r="12.3" fill="#ebf6f8"/><path d="M 509.2 304.2 L 509.2 279.6 A 16.8 16.8 0 0 1 542.8 279.6 L 542.8 304.2 Z" fill="#ebf6f8"/><rect x="513.7" y="302.2" width="10.1" height="38.1" rx="2.8" fill="#ebf6f8"/><rect x="528.2" y="302.2" width="10.1" height="38.1" rx="2.8" fill="#ebf6f8"/></g>
+      <!-- Low stone garden bench curve -->
+      <path d="M 248 332 Q 400 356 552 332" fill="none" stroke="#ebf6f8" stroke-width="8" stroke-linecap="round"/>
+      <polygon points="322,109 324.52,115.48 331,118 324.52,120.52 322,127 319.48,120.52 313,118 319.48,115.48" fill="#ebf6f8"/>
+      <polygon points="484,115 487.08,122.92 495,126 487.08,129.08 484,137 480.92,129.08 473,126 480.92,122.92" fill="#ed8ec0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

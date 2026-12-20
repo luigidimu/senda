@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s114-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s114-6-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#242037" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Overhead safety pull cord -->
+      <line x1="88" y1="92" x2="712" y2="92" stroke="#f4f2fb" stroke-width="5" opacity="0.68"/>
+      <line x1="564" y1="92" x2="564" y2="196" stroke="#e3a348" stroke-width="6"/>
+      <circle cx="564" cy="202" r="14" fill="#e3a348"/>
+      <!-- Conveyor belt line -->
+      <rect x="78" y="316" width="644" height="26" rx="13" fill="#242037" stroke="#f4f2fb" stroke-width="3"/>
+      <circle cx="118" cy="329" r="6" fill="#9c94b3"/><circle cx="180" cy="329" r="6" fill="#9c94b3"/><circle cx="242" cy="329" r="6" fill="#9c94b3"/><circle cx="304" cy="329" r="6" fill="#9c94b3"/><circle cx="366" cy="329" r="6" fill="#9c94b3"/><circle cx="428" cy="329" r="6" fill="#9c94b3"/><circle cx="490" cy="329" r="6" fill="#9c94b3"/><circle cx="552" cy="329" r="6" fill="#9c94b3"/><circle cx="614" cy="329" r="6" fill="#9c94b3"/><circle cx="676" cy="329" r="6" fill="#9c94b3"/>
+      <!-- Smooth intact boxes rolling left -->
+      <rect x="132" y="244" width="68" height="68" rx="8" fill="#f4f2fb"/>
+      <rect x="244" y="244" width="68" height="68" rx="8" fill="#f4f2fb"/>
+      <!-- Defective cracked box halted right inside warning ring -->
+      <circle cx="406" cy="272" r="62" fill="#e3a348" opacity="0.18"/><circle cx="406" cy="272" r="44.6" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.52"/>
+      <rect x="372" y="240" width="68" height="68" rx="8" fill="#242037" stroke="#e3a348" stroke-width="4" transform="rotate(-6 406 274)"/>
+      <polyline points="392,248 408,268 398,282 414,302" fill="none" stroke="#e3a348" stroke-width="4" stroke-linecap="round"/>
+      <!-- Smallest figure bravely pulling the cord -->
+      <g opacity="1.0"><circle cx="622" cy="238" r="14.1" fill="#f4f2fb"/><path d="M 602.8 304.6 L 602.8 276.4 A 19.2 19.2 0 0 1 641.2 276.4 L 641.2 304.6 Z" fill="#f4f2fb"/><rect x="607.9" y="302.6" width="11.5" height="43.5" rx="3.2" fill="#f4f2fb"/><rect x="624.6" y="302.6" width="11.5" height="43.5" rx="3.2" fill="#f4f2fb"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

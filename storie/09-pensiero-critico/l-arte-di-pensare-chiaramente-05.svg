@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s87-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s87-5-sfondo)"/><g class="opera">
+      <rect x="0" y="348" width="800" height="102" fill="#0f262f" opacity="0.5"/><line x1="0" y1="348" x2="800" y2="348" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Giant dramatic TV screen magnifying one rare airplane -->
+      <rect x="136" y="54" width="528" height="232" rx="18" fill="#0f262f" stroke="#F5F3EC" stroke-width="5"/>
+      <rect x="158" y="76" width="484" height="188" rx="10" fill="#1A4B5C"/>
+      <circle cx="400" cy="170" r="96" fill="#D9A441" opacity="0.18"/><circle cx="400" cy="170" r="69.1" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.45"/>
+      <!-- Dramatic tilted plane silhouette inside screen -->
+      <g transform="translate(400, 170) rotate(-18)">
+        <polygon points="-96,6 96,-14 78,8 -84,22" fill="#F5F3EC"/>
+        <polygon points="-14,-12 24,-54 44,-50 18,-6" fill="#D9A441"/>
+        <polygon points="-12,12 18,52 38,48 16,8" fill="#D9A441"/>
+        <polygon points="-92,4 -116,-28 -96,-28 -74,2" fill="#F5F3EC"/>
+      </g>
+      <!-- Below: quiet ignored busy traffic highway filled with tiny car lights -->
+      <rect x="64" y="348" width="672" height="58" rx="6" fill="#0f262f" stroke="#839ca1" stroke-width="2"/>
+      <line x1="88" y1="377" x2="712" y2="377" stroke="#839ca1" stroke-width="2" stroke-dasharray="14 14" opacity="0.45"/>
+      <rect x="96" y="356" width="38" height="16" rx="5" fill="#839ca1" opacity="0.7"/><rect x="176" y="356" width="38" height="16" rx="5" fill="#839ca1" opacity="0.7"/><rect x="268" y="356" width="38" height="16" rx="5" fill="#839ca1" opacity="0.7"/><rect x="364" y="356" width="38" height="16" rx="5" fill="#839ca1" opacity="0.7"/><rect x="468" y="356" width="38" height="16" rx="5" fill="#839ca1" opacity="0.7"/><rect x="566" y="356" width="38" height="16" rx="5" fill="#839ca1" opacity="0.7"/><rect x="654" y="356" width="38" height="16" rx="5" fill="#839ca1" opacity="0.7"/>
+      <rect x="132" y="384" width="38" height="16" rx="5" fill="#4f737f" opacity="0.6"/><rect x="242" y="384" width="38" height="16" rx="5" fill="#4f737f" opacity="0.6"/><rect x="344" y="384" width="38" height="16" rx="5" fill="#4f737f" opacity="0.6"/><rect x="444" y="384" width="38" height="16" rx="5" fill="#4f737f" opacity="0.6"/><rect x="542" y="384" width="38" height="16" rx="5" fill="#4f737f" opacity="0.6"/><rect x="622" y="384" width="38" height="16" rx="5" fill="#4f737f" opacity="0.6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

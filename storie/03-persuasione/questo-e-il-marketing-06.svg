@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s27-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s27-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Upper: brief flashy fireworks fading quickly -->
+      <g transform="translate(216, 108)" opacity="0.62">
+        <line x1="0" y1="-52" x2="0" y2="-24" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/>
+        <line x1="0" y1="24" x2="0" y2="52" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/>
+        <line x1="-52" y1="0" x2="-24" y2="0" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/>
+        <line x1="24" y1="0" x2="52" y2="0" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/>
+        <line x1="-36" y1="-36" x2="-18" y2="-18" stroke="#C89B3C" stroke-width="3" stroke-linecap="round"/>
+        <line x1="36" y1="-36" x2="18" y2="-18" stroke="#C89B3C" stroke-width="3" stroke-linecap="round"/>
+        <line x1="-36" y1="36" x2="-18" y2="18" stroke="#C89B3C" stroke-width="3" stroke-linecap="round"/>
+        <line x1="36" y1="36" x2="18" y2="18" stroke="#C89B3C" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <!-- Declining fading curve -->
+      <polyline points="326,64 388,92 436,148 518,162 634,174" fill="none" stroke="#ae8386" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="326" cy="64" r="7" fill="#ae8386"/>
+
+      <!-- Horizontal divider -->
+      <line x1="64" y1="210" x2="736" y2="210" stroke="#F4EFE6" stroke-width="1.4" stroke-dasharray="6 8" opacity="0.22"/>
+
+      <!-- Lower: Warm steady row of evening trattoria lights & rising flat-steady line -->
+      <rect x="78" y="254" width="644" height="84" rx="16" fill="#32131b" stroke="#C89B3C" stroke-width="2.5"/>
+      <path d="M 116 294 L 688 294" stroke="#F4EFE6" stroke-width="2" opacity="0.3"/>
+      <circle cx="116" cy="294" r="9" fill="#C89B3C"/><circle cx="168" cy="294" r="9" fill="#C89B3C"/><circle cx="220" cy="294" r="9" fill="#C89B3C"/><circle cx="272" cy="294" r="9" fill="#C89B3C"/><circle cx="324" cy="294" r="9" fill="#C89B3C"/><circle cx="376" cy="294" r="9" fill="#C89B3C"/><circle cx="428" cy="294" r="9" fill="#C89B3C"/><circle cx="480" cy="294" r="9" fill="#C89B3C"/><circle cx="532" cy="294" r="9" fill="#C89B3C"/><circle cx="584" cy="294" r="9" fill="#C89B3C"/><circle cx="636" cy="294" r="9" fill="#C89B3C"/><circle cx="688" cy="294" r="9" fill="#C89B3C"/>
+      <circle cx="400" cy="294" r="48" fill="#C89B3C" opacity="0.1"/><circle cx="400" cy="294" r="34.6" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.3"/>
+      <circle cx="688" cy="254" r="22" fill="#C89B3C"/><polyline points="677.4,254.9 685.4,263.2 699.4,246.1" fill="none" stroke="#F4EFE6" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

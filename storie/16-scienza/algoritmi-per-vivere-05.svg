@@ -1,0 +1,34 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s154-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s154-5-sfondo)"/><g class="opera">
+      <!-- Deep sky with distant glowing Earth -->
+      <polygon points="114,83 116.52,89.48 123,92 116.52,94.52 114,101 111.48,94.52 105,92 111.48,89.48" fill="#f1f5ec"/>
+      <polygon points="268,65 269.96,70.04 275,72 269.96,73.96 268,79 266.04,73.96 261,72 266.04,70.04" fill="#687749"/>
+      <polygon points="498,78 500.24,83.76 506,86 500.24,88.24 498,94 495.76,88.24 490,86 495.76,83.76" fill="#f1f5ec"/>
+      <g transform="translate(658, 96)">
+        <circle cx="0" cy="0" r="56" fill="#87b0ff" opacity="0.18"/><circle cx="0" cy="0" r="40.3" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.4"/>
+        <circle cx="0" cy="0" r="28" fill="#87b0ff"/>
+        <path d="M -14 -8 Q 0 -16 14 -4 Q 8 10 -6 8 Z" fill="#f1f5ec" opacity="0.8"/>
+      </g>
+      <!-- Signal beam from Earth down to rover antenna -->
+      <line x1="636" y1="118" x2="404" y2="218" stroke="#87b0ff" stroke-width="3" stroke-dasharray="7 8"/>
+      <!-- Rolling Martian surface horizon -->
+      <path d="M 0 326 Q 160 282 320 318 T 640 312 T 800 326 L 800 450 L 0 450 Z" fill="#1e2811"/>
+      <ellipse cx="148" cy="364" rx="46" ry="12" fill="#2d3b13" opacity="0.7"/>
+      <ellipse cx="642" cy="382" rx="62" ry="14" fill="#2d3b13" opacity="0.7"/>
+      <!-- Minimalist Mars rover -->
+      <g transform="translate(318, 294)">
+        <rect x="-78" y="-32" width="156" height="44" rx="8" fill="#f1f5ec"/>
+        <line x1="86" y1="-32" x2="86" y2="-82" stroke="#f1f5ec" stroke-width="5"/>
+        <circle cx="86" cy="-82" r="14" fill="#87b0ff"/>
+        <rect x="-46" y="-58" width="54" height="26" rx="4" fill="#87b0ff"/>
+        <!-- 6 rover wheels -->
+        <circle cx="-62" cy="24" r="16" fill="#1e2811" stroke="#f1f5ec" stroke-width="4"/>
+        <circle cx="0" cy="24" r="16" fill="#1e2811" stroke="#f1f5ec" stroke-width="4"/>
+        <circle cx="62" cy="24" r="16" fill="#1e2811" stroke="#f1f5ec" stroke-width="4"/>
+      </g>
+      <!-- Priority swap gears/bars floating beside rover -->
+      <g transform="translate(152, 168)">
+        <rect x="-56" y="-26" width="112" height="18" rx="9" fill="#87b0ff"/>
+        <rect x="-56" y="4" width="76" height="18" rx="9" fill="#939f7c" opacity="0.65"/>
+        <path d="M 74 -16 Q 94 0 74 14" fill="none" stroke="#f1f5ec" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

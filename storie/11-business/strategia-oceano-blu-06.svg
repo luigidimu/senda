@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s105-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s105-6-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Cost curve sweeping smoothly downward -->
+      <path d="M 96 108 Q 252 122 398 214" fill="none" stroke="#edf6f0" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="96" cy="108" r="10" fill="#edf6f0"/>
+      <!-- Value curve soaring smoothly upward -->
+      <path d="M 96 332 Q 252 318 398 214" fill="none" stroke="#b7a0fb" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="96" cy="332" r="10" fill="#b7a0fb"/>
+      <!-- Converged radiant Value Innovation diamond -->
+      <circle cx="432" cy="214" r="92" fill="#b7a0fb" opacity="0.18"/><circle cx="432" cy="214" r="66.2" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.48"/>
+      <polygon points="432,144 502,214 432,284 362,214" fill="#b7a0fb"/>
+      <polygon points="432,186 439.84,206.16 460,214 439.84,221.84 432,242 424.16,221.84 404,214 424.16,206.16" fill="#edf6f0"/>
+      <!-- Right expansion arrow shooting cleanly into open space -->
+      <line x1="518" y1="214" x2="684" y2="214" stroke="#edf6f0" stroke-width="7" stroke-dasharray="10 7" stroke-linecap="round"/>
+      <polygon points="708,214 674,192 674,236" fill="#edf6f0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

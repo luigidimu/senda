@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s42-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s42-1-sfondo)"/><g class="opera">
+      <!-- Stark horizontal timber lines in deep shadow -->
+      <line x1="0" y1="84" x2="800" y2="84" stroke="#171827" stroke-width="6" opacity="0.55"/><line x1="0" y1="146" x2="800" y2="146" stroke="#171827" stroke-width="6" opacity="0.55"/><line x1="0" y1="304" x2="800" y2="304" stroke="#171827" stroke-width="6" opacity="0.55"/><line x1="0" y1="366" x2="800" y2="366" stroke="#171827" stroke-width="6" opacity="0.55"/>
+      <line x1="158" y1="0" x2="158" y2="450" stroke="#171827" stroke-width="10" opacity="0.55"/>
+      <line x1="642" y1="0" x2="642" y2="450" stroke="#171827" stroke-width="10" opacity="0.55"/>
+      <!-- Warm radiant halo of human dignity inside darkness -->
+      <circle cx="400" cy="224" r="152" fill="#E07A5F" opacity="0.18"/><circle cx="400" cy="224" r="109.4" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.44"/>
+      <!-- Two halves of a warm loaf of bread being shared -->
+      <path d="M 388 184 Q 306 184 294 252 Q 294 274 322 274 L 388 274 Z" fill="#E07A5F" stroke="#F5F3EE" stroke-width="3"/>
+      <path d="M 412 184 Q 494 184 506 252 Q 506 274 478 274 L 412 274 Z" fill="#E07A5F" stroke="#F5F3EE" stroke-width="3"/>
+      <!-- Warm golden crumb glow rising between the two halves -->
+      <circle cx="400" cy="212" r="7" fill="#F5F3EE"/>
+      <circle cx="400" cy="242" r="5" fill="#F5F3EE"/>
+      <polygon points="400,126 404.48,137.52 416,142 404.48,146.48 400,158 395.52,146.48 384,142 395.52,137.52" fill="#F5F3EE"/>
+      <!-- Minimal reaching arms from left and right -->
+      <rect x="192" y="254" width="122" height="28" rx="14" fill="#F5F3EE"/>
+      <rect x="486" y="254" width="122" height="28" rx="14" fill="#F5F3EE"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

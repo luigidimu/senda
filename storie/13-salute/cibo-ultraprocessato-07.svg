@@ -1,0 +1,28 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s126-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s126-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#2e2109" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Warm halo behind pot -->
+      <circle cx="496" cy="212" r="118" fill="#0ec7de" opacity="0.14"/><circle cx="496" cy="212" r="85.0" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.38"/>
+      <!-- Left: cutting board with whole ingredients -->
+      <rect x="88" y="294" width="296" height="44" rx="10" fill="#2e2109" stroke="#f9f2eb" stroke-width="3"/>
+      <rect x="64" y="308" width="28" height="16" rx="6" fill="#f9f2eb"/>
+      <!-- Whole tomato -->
+      <circle cx="152" cy="264" r="30" fill="#0ec7de"/>
+      <path d="M 142 234 Q 152 220 162 234" fill="none" stroke="#f9f2eb" stroke-width="4"/>
+      <!-- Leafy greens -->
+      <ellipse cx="238" cy="268" rx="34" ry="18" transform="rotate(-24 238 268)" fill="#f9f2eb"/>
+      <ellipse cx="258" cy="256" rx="28" ry="14" transform="rotate(18 258 256)" fill="#876a39"/>
+      <!-- Garlic / onion bulb -->
+      <path d="M 326 294 C 296 294 298 256 326 242 C 354 256 356 294 326 294 Z" fill="#f9f2eb"/>
+      <!-- Minimalist knife leaning gently above -->
+      <polygon points="104,196 232,196 218,218 104,218" fill="#f9f2eb"/>
+      <rect x="232" y="196" width="54" height="16" rx="4" fill="#0ec7de"/>
+      <!-- Right: simmering cooking pot with rising steam -->
+      <rect x="442" y="218" width="184" height="118" rx="18" fill="#f9f2eb"/>
+      <rect x="420" y="238" width="24" height="14" rx="5" fill="#0ec7de"/>
+      <rect x="624" y="238" width="24" height="14" rx="5" fill="#0ec7de"/>
+      <path d="M 452 218 A 82 28 0 0 1 616 218 Z" fill="#2e2109"/>
+      <circle cx="534" cy="184" r="10" fill="#0ec7de"/>
+      <path d="M 488 164 Q 502 138 488 112" fill="none" stroke="#0ec7de" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 534 156 Q 548 126 534 96" fill="none" stroke="#f9f2eb" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+      <path d="M 580 164 Q 594 138 580 112" fill="none" stroke="#0ec7de" stroke-width="4" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

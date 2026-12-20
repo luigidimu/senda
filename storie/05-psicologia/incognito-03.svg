@@ -1,0 +1,37 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s48-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s48-3-sfondo)"/><g class="opera">
+      <rect x="0" y="0" width="400" height="450" fill="#171827" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F5F3EE" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Tense first-week driving -->
+      <g transform="translate(200, 196)">
+        <!-- Jagged stress rays -->
+        <polyline points="-108,-68 -86,-52 -102,-32" fill="none" stroke="#E07A5F" stroke-width="3" opacity="0.72"/>
+        <polyline points="108,-68 86,-52 102,-32" fill="none" stroke="#E07A5F" stroke-width="3" opacity="0.72"/>
+        <polyline points="-94,64 -76,48 -90,28" fill="none" stroke="#8d8a99" stroke-width="2.5" opacity="0.6"/>
+        <!-- Steering wheel -->
+        <circle cx="0" cy="0" r="82" fill="none" stroke="#8d8a99" stroke-width="14"/>
+        <circle cx="0" cy="0" r="22" fill="#171827" stroke="#8d8a99" stroke-width="4"/>
+        <line x1="-68" y1="8" x2="-20" y2="0" stroke="#8d8a99" stroke-width="10"/>
+        <line x1="68" y1="8" x2="20" y2="0" stroke="#8d8a99" stroke-width="10"/>
+        <line x1="0" y1="22" x2="0" y2="74" stroke="#8d8a99" stroke-width="10"/>
+        <!-- Clenched hands -->
+        <circle cx="-78" cy="-14" r="18" fill="#E07A5F"/>
+        <circle cx="78" cy="-14" r="18" fill="#E07A5F"/>
+        <!-- Three pedals below -->
+        <rect x="-56" y="128" width="24" height="36" rx="4" fill="#171827" stroke="#8d8a99" stroke-width="2.5"/>
+        <rect x="-12" y="128" width="24" height="36" rx="4" fill="#171827" stroke="#8d8a99" stroke-width="2.5"/>
+        <rect x="32" y="128" width="24" height="36" rx="4" fill="#171827" stroke="#8d8a99" stroke-width="2.5"/>
+      </g>
+      <!-- RIGHT: Effortless automated highway ribbon -->
+      <path d="M 438 388 C 468 292, 650 282, 636 196 C 624 128, 520 112, 574 52"
+            fill="none" stroke="#F5F3EE" stroke-width="38" stroke-linecap="round" opacity="0.2"/>
+      <path d="M 438 388 C 468 292, 650 282, 636 196 C 624 128, 520 112, 574 52"
+            fill="none" stroke="#F5F3EE" stroke-width="3" stroke-dasharray="10 10" stroke-linecap="round"/>
+      <!-- Glowing autopilot vehicle capsule -->
+      <circle cx="584" cy="240" r="56" fill="#E07A5F" opacity="0.16"/><circle cx="584" cy="240" r="40.3" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.45"/>
+      <rect x="556" y="218" width="56" height="34" rx="14" fill="#E07A5F" transform="rotate(-18 584 235)"/>
+      <circle cx="584" cy="235" r="8" fill="#F5F3EE"/>
+      <!-- Calm rhythmic audio waves floating effortlessly -->
+      <path d="M 474 114 Q 502 90 530 114 T 586 114" fill="none" stroke="#F5F3EE" stroke-width="3" opacity="0.65"/>
+      <path d="M 484 140 Q 512 118 540 140 T 596 140" fill="none" stroke="#E07A5F" stroke-width="2.5" opacity="0.7"/>
+      <polygon points="686,106 689.36,114.64 698,118 689.36,121.36 686,130 682.64,121.36 674,118 682.64,114.64" fill="#E07A5F"/>
+      <polygon points="472,223 474.52,229.48 481,232 474.52,234.52 472,241 469.48,234.52 463,232 469.48,229.48" fill="#F5F3EE"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s127-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s127-1-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#2e2109" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle dim box in far background left -->
+      <g transform="translate(96, 206)" opacity="0.38">
+        <rect x="0" y="0" width="96" height="128" rx="6" fill="#2e2109" stroke="#ab9571" stroke-width="2.5"/>
+        <rect x="18" y="24" width="60" height="32" rx="4" fill="#ab9571"/>
+        <line x1="18" y1="78" x2="78" y2="78" stroke="#ab9571" stroke-width="5"/>
+        <line x1="18" y1="98" x2="64" y2="98" stroke="#ab9571" stroke-width="5"/>
+      </g>
+      <!-- Hero whole-food ceramic bowl centered-right -->
+      <g transform="translate(462, 232)">
+        <circle cx="0" cy="-18" r="146" fill="#0ec7de" opacity="0.14"/><circle cx="0" cy="-18" r="105.1" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.36"/>
+        <!-- Crisp leaves & veggies rising out of bowl -->
+        <g transform="rotate(-36 -66.0 -34.0)"><ellipse cx="-66.0" cy="-34.0" rx="48.0" ry="24.0" fill="#0ec7de"/><line x1="-99.6" y1="-34.0" x2="-32.4" y2="-34.0" stroke="#f9f2eb" stroke-width="1.6" opacity="0.5"/></g>
+        <g transform="rotate(34 66.0 -32.0)"><ellipse cx="66.0" cy="-32.0" rx="48.0" ry="24.0" fill="#0ec7de"/><line x1="32.4" y1="-32.0" x2="99.6" y2="-32.0" stroke="#f9f2eb" stroke-width="1.6" opacity="0.5"/></g>
+        <g transform="rotate(-88 0.0 -68.0)"><ellipse cx="0.0" cy="-68.0" rx="36.0" ry="22.0" fill="#348a7b"/><line x1="-25.2" y1="-68.0" x2="25.2" y2="-68.0" stroke="#f9f2eb" stroke-width="1.6" opacity="0.5"/></g>
+        <circle cx="-34" cy="-14" r="28" fill="#f9f2eb"/>
+        <circle cx="32" cy="-10" r="26" fill="#876a39"/>
+        <circle cx="0" cy="-26" r="24" fill="#0ec7de"/>
+        <!-- Ceramic bowl -->
+        <path d="M -134 0 L 134 0 A 134 114 0 0 1 -134 0 Z" fill="#f9f2eb"/>
+        <path d="M -112 22 L 112 22" stroke="#0ec7de" stroke-width="5" stroke-linecap="round"/>
+        <rect x="-54" y="108" width="108" height="16" rx="6" fill="#876a39"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

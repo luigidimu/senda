@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s158-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s158-2-sfondo)"/><g class="opera">
+      <rect x="0" y="384" width="800" height="66" fill="#1e2811" opacity="0.5"/><line x1="0" y1="384" x2="800" y2="384" stroke="#f1f5ec" stroke-width="1.6" opacity="0.2"/>
+      <!-- Towering surging wave from left -->
+      <path d="M 40 384 L 40 164 Q 186 106 286 156 Q 382 204 422 92 Q 456 172 486 246 Q 518 326 486 384 Z"
+            fill="#87b0ff" opacity="0.28"/>
+      <path d="M 40 242 Q 168 158 296 206 Q 416 250 472 134 C 522 218 524 316 492 384 L 40 384 Z"
+            fill="#668496" opacity="0.72"/>
+      <!-- Foam crest curls -->
+      <circle cx="468" cy="136" r="14" fill="#f1f5ec"/>
+      <circle cx="446" cy="116" r="9" fill="#f1f5ec" opacity="0.8"/>
+      <!-- Containment lattice barrier gate on Right -->
+      <g transform="translate(556, 76)">
+        <circle cx="34" cy="152" r="118" fill="#f1f5ec" opacity="0.08"/><circle cx="34" cy="152" r="85.0" fill="none" stroke="#f1f5ec" stroke-width="1.8" opacity="0.28"/>
+        <rect x="0" y="0" width="68" height="308" rx="10" fill="#1e2811" fill-opacity="0.7" stroke="#f1f5ec" stroke-width="4"/>
+        <line x1="0" y1="44" x2="68" y2="44" stroke="#f1f5ec" stroke-width="2.5" opacity="0.55"/><line x1="0" y1="88" x2="68" y2="88" stroke="#f1f5ec" stroke-width="2.5" opacity="0.55"/><line x1="0" y1="132" x2="68" y2="132" stroke="#f1f5ec" stroke-width="2.5" opacity="0.55"/><line x1="0" y1="176" x2="68" y2="176" stroke="#f1f5ec" stroke-width="2.5" opacity="0.55"/><line x1="0" y1="220" x2="68" y2="220" stroke="#f1f5ec" stroke-width="2.5" opacity="0.55"/><line x1="0" y1="264" x2="68" y2="264" stroke="#f1f5ec" stroke-width="2.5" opacity="0.55"/>
+        <circle cx="34" cy="44" r="6" fill="#87b0ff"/><circle cx="34" cy="88" r="6" fill="#87b0ff"/><circle cx="34" cy="132" r="6" fill="#87b0ff"/><circle cx="34" cy="176" r="6" fill="#87b0ff"/><circle cx="34" cy="220" r="6" fill="#87b0ff"/><circle cx="34" cy="264" r="6" fill="#87b0ff"/>
+      </g>
+      <!-- Calmer channeled ripples emerging past gate -->
+      <path d="M 642 296 Q 692 284 756 298" fill="none" stroke="#f1f5ec" stroke-width="3" opacity="0.55"/>
+      <path d="M 642 336 Q 692 324 756 338" fill="none" stroke="#668496" stroke-width="3"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

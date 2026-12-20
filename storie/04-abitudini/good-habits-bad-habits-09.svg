@@ -1,0 +1,28 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s34-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s34-9-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#112726" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Stress storm cloud with lightning bolts overhead -->
+      <g transform="translate(274, 58)" opacity="0.82">
+        <path d="M 46 82 C 12 82 10 34 46 30 C 56 -6 116 -12 138 22 C 178 10 218 38 206 82 Z"
+              fill="#112726" stroke="#869d95" stroke-width="3"/>
+        <polyline points="86,86 72,126 96,126 78,168" fill="none" stroke="#E09F3E" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="164,86 150,126 174,126 156,168" fill="none" stroke="#E09F3E" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <!-- Calm armored automated track/conveyor gliding straight forward below -->
+      <rect x="92" y="294" width="616" height="54" rx="27" fill="#112726" stroke="#F5F2EB" stroke-width="3.5"/>
+      <circle cx="130" cy="321" r="14" fill="#E09F3E"/>
+      <circle cx="400" cy="321" r="14" fill="#E09F3E"/>
+      <circle cx="670" cy="321" r="14" fill="#E09F3E"/>
+      <!-- Healthy habit icons riding safely forward on autopilot track -->
+      <g transform="translate(206, 246)">
+        <path d="M 0 38 L 0 12 Q 20 8 34 22 L 74 28 Q 84 30 82 38 Z" fill="#F5F2EB"/>
+        <line x1="22" y1="18" x2="40" y2="22" stroke="#E09F3E" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(508, 232)">
+        <circle cx="24" cy="32" r="24" fill="#E09F3E"/>
+        <path d="M 24 8 Q 30 -6 42 -2" fill="none" stroke="#F5F2EB" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="34" cy="4" rx="10" ry="5" transform="rotate(-24 34 4)" fill="#F5F2EB"/>
+      </g>
+      <!-- Smooth forward momentum chevrons -->
+      <polyline points="354,262 374,248 354,234" fill="none" stroke="#E09F3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="384,262 404,248 384,234" fill="none" stroke="#F5F2EB" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s120-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s120-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#242037" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Smooth backward dashed trajectory -->
+      <path d="M 644 152 Q 582 192 518 222 T 392 184 T 268 266 T 144 294" fill="none" stroke="#e3a348" stroke-width="5" stroke-dasharray="10 8"/>
+      <!-- Directional backward arrowheads between stones -->
+      <polygon points="572,194 590,178 594,198" fill="#e3a348"/>
+      <polygon points="444,198 462,188 460,210" fill="#e3a348"/>
+      <polygon points="322,232 340,214 344,234" fill="#e3a348"/>
+      <polygon points="198,284 218,270 218,292" fill="#e3a348"/>
+      <!-- Radiant goal star on Right -->
+      <circle cx="644" cy="152" r="62" fill="#e3a348" opacity="0.2"/><circle cx="644" cy="152" r="44.6" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.48"/>
+      <line x1="644" y1="152" x2="644" y2="278" stroke="#f4f2fb" stroke-width="4"/>
+      <polygon points="644,108 708,130 644,152" fill="#e3a348"/>
+      <!-- Stepping stone nodes -->
+      <circle cx="644" cy="152" r="18" fill="#242037" stroke="#e3a348" stroke-width="4"/><circle cx="518" cy="222" r="14" fill="#242037" stroke="#e3a348" stroke-width="4"/><circle cx="392" cy="184" r="14" fill="#242037" stroke="#e3a348" stroke-width="4"/><circle cx="268" cy="266" r="14" fill="#242037" stroke="#e3a348" stroke-width="4"/><circle cx="144" cy="294" r="20" fill="#f4f2fb" stroke="#e3a348" stroke-width="4"/>
+      <!-- Starting known data dots cluster on Left -->
+      <circle cx="96" cy="286" r="8" fill="#f4f2fb"/>
+      <circle cx="114" cy="316" r="7" fill="#9f755a"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

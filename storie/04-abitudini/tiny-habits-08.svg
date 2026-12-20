@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s33-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s33-8-sfondo)"/><g class="opera">
+      <circle cx="400" cy="222" r="174" fill="#E09F3E" opacity="0.08"/><circle cx="400" cy="222" r="125.3" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.22"/>
+      <!-- Three balanced Venn circles -->
+      <circle cx="400" cy="166" r="108" fill="#F5F2EB" fill-opacity="0.1" stroke="#F5F2EB" stroke-width="3.5"/>
+      <circle cx="328" cy="274" r="108" fill="#897b42" fill-opacity="0.14" stroke="#52756e" stroke-width="3.5"/>
+      <circle cx="472" cy="274" r="108" fill="#E09F3E" fill-opacity="0.14" stroke="#E09F3E" stroke-width="3.5"/>
+      <!-- Scattered dim non-golden options -->
+      <circle cx="366" cy="108" r="8" fill="#869d95" opacity="0.55"/>
+      <circle cx="446" cy="126" r="7" fill="#869d95" opacity="0.55"/>
+      <circle cx="268" cy="264" r="9" fill="#869d95" opacity="0.55"/>
+      <circle cx="294" cy="322" r="7" fill="#869d95" opacity="0.55"/>
+      <circle cx="526" cy="284" r="9" fill="#869d95" opacity="0.55"/>
+      <circle cx="496" cy="336" r="7" fill="#869d95" opacity="0.55"/>
+      <!-- Center golden behavior star shining brightly -->
+      <circle cx="400" cy="238" r="48" fill="#E09F3E" opacity="0.25"/><circle cx="400" cy="238" r="34.6" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.65"/>
+      <circle cx="400" cy="238" r="24" fill="#E09F3E"/>
+      <polygon points="400,206 408.96,229.04 432,238 408.96,246.96 400,270 391.04,246.96 368,238 391.04,229.04" fill="#F5F2EB"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

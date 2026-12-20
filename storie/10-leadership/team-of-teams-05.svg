@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s98-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s98-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321c1e" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fcf0f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left tower island -->
+      <rect x="82" y="138" width="152" height="238" rx="8" fill="#321c1e" stroke="#fcf0f0" stroke-width="3"/>
+      <rect x="108" y="172" width="38" height="22" rx="4" fill="#b28e8e" opacity="0.5"/>
+      <rect x="168" y="172" width="38" height="22" rx="4" fill="#b28e8e" opacity="0.5"/>
+      <rect x="108" y="220" width="38" height="22" rx="4" fill="#b28e8e" opacity="0.5"/>
+      <rect x="168" y="220" width="38" height="22" rx="4" fill="#668667" opacity="0.7"/>
+      <!-- Right tower island -->
+      <rect x="566" y="138" width="152" height="238" rx="8" fill="#321c1e" stroke="#fcf0f0" stroke-width="3"/>
+      <rect x="592" y="172" width="38" height="22" rx="4" fill="#668667" opacity="0.7"/>
+      <rect x="652" y="172" width="38" height="22" rx="4" fill="#b28e8e" opacity="0.5"/>
+      <rect x="592" y="220" width="38" height="22" rx="4" fill="#b28e8e" opacity="0.5"/>
+      <rect x="652" y="220" width="38" height="22" rx="4" fill="#b28e8e" opacity="0.5"/>
+      <!-- Two glowing arched bridge walkways spanning the chasm -->
+      <path d="M 234 214 Q 400 132 566 214" fill="none" stroke="#60ca90" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 234 294 Q 400 228 566 294" fill="none" stroke="#fcf0f0" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+      <!-- Liaison figures exchanging glowing message orbs in center -->
+      <circle cx="400" cy="174" r="54" fill="#60ca90" opacity="0.16"/><circle cx="400" cy="174" r="38.9" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.45"/>
+      <g opacity="1.0"><circle cx="366" cy="118" r="10.6" fill="#fcf0f0"/><path d="M 351.6 167.9 L 351.6 146.8 A 14.4 14.4 0 0 1 380.4 146.8 L 380.4 167.9 Z" fill="#fcf0f0"/><rect x="355.4" y="165.9" width="8.6" height="32.6" rx="2.4" fill="#fcf0f0"/><rect x="367.9" y="165.9" width="8.6" height="32.6" rx="2.4" fill="#fcf0f0"/></g>
+      <g opacity="1.0"><circle cx="434" cy="118" r="10.6" fill="#60ca90"/><path d="M 419.6 167.9 L 419.6 146.8 A 14.4 14.4 0 0 1 448.4 146.8 L 448.4 167.9 Z" fill="#60ca90"/><rect x="423.4" y="165.9" width="8.6" height="32.6" rx="2.4" fill="#60ca90"/><rect x="435.9" y="165.9" width="8.6" height="32.6" rx="2.4" fill="#60ca90"/></g>
+      <circle cx="400" cy="148" r="10" fill="#60ca90"/>
+      <!-- Second orb lower arch -->
+      <circle cx="400" cy="260" r="12" fill="#fcf0f0"/>
+      <circle cx="400" cy="260" r="5" fill="#60ca90"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

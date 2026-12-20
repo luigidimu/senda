@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s128-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s128-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#2e2109" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#2e2109" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#f9f2eb" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Seated 90-degree posture with kinked inner tube -->
+      <rect x="132" y="268" width="96" height="108" rx="8" fill="#2e2109" stroke="#ab9571" stroke-width="3"/>
+      <!-- Seated silhouette profile -->
+      <circle cx="174" cy="126" r="24" fill="#ab9571"/>
+      <path d="M 164 156 L 164 252 L 246 252 L 246 356" fill="none" stroke="#ab9571" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Kinked pinched inner passage -->
+      <path d="M 170 198 L 170 250 L 210 264" fill="none" stroke="#0ec7de" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="158" y1="264" x2="188" y2="236" stroke="#f9f2eb" stroke-width="3.5" stroke-linecap="round"/>
+      <!-- RIGHT: Squatting posture with smooth straightened flow -->
+      <rect x="514" y="294" width="96" height="82" rx="8" fill="#2e2109" stroke="#f9f2eb" stroke-width="3"/>
+      <!-- Footstool -->
+      <rect x="630" y="328" width="54" height="48" rx="6" fill="#348a7b"/>
+      <!-- Squatting silhouette profile -->
+      <circle cx="574" cy="138" r="24" fill="#f9f2eb"/>
+      <path d="M 556 170 L 548 274 L 642 232 L 656 322" fill="none" stroke="#f9f2eb" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Straight smooth glowing downward passage -->
+      <circle cx="552" cy="266" r="52" fill="#0ec7de" opacity="0.14"/><circle cx="552" cy="266" r="37.4" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.45"/>
+      <line x1="554" y1="196" x2="546" y2="314" stroke="#0ec7de" stroke-width="10" stroke-linecap="round"/>
+      <polygon points="546,332 532,306 560,306" fill="#0ec7de"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

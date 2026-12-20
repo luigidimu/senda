@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s166-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s166-7-sfondo)"/><g class="opera">
+      <rect x="0" y="0" width="400" height="450" fill="#172439" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#eff4fc" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Heavy bloated ornate frame obscuring tiny dim card -->
+      <g opacity="0.7">
+        <rect x="82" y="96" width="236" height="258" rx="16" fill="#172439" stroke="#8b9ab6" stroke-width="18"/>
+        <rect x="114" y="128" width="172" height="194" rx="8" fill="none" stroke="#8b9ab6" stroke-width="6" stroke-dasharray="10 6"/>
+        <circle cx="82" cy="96" r="18" fill="#8b9ab6"/>
+        <circle cx="318" cy="96" r="18" fill="#8b9ab6"/>
+        <circle cx="82" cy="354" r="18" fill="#8b9ab6"/>
+        <circle cx="318" cy="354" r="18" fill="#8b9ab6"/>
+        <!-- Tiny cramped dim line buried inside -->
+        <rect x="158" y="216" width="84" height="16" rx="6" fill="#eff4fc" opacity="0.4"/>
+      </g>
+      <!-- RIGHT: Effortless invisible clarity — single pure luminous line -->
+      <circle cx="600" cy="224" r="134" fill="#f69370" opacity="0.14"/><circle cx="600" cy="224" r="96.5" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.44"/>
+      <rect x="474" y="106" width="252" height="236" rx="18" fill="#2e4675" stroke="#eff4fc" stroke-width="1.5" opacity="0.72"/>
+      <line x1="518" y1="224" x2="682" y2="224" stroke="#eff4fc" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="682" cy="224" r="10" fill="#f69370"/>
+      <polygon points="600,140 603.36,148.64 612,152 603.36,155.36 600,164 596.64,155.36 588,152 596.64,148.64" fill="#f69370"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s58-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s58-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0d1820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- LEFT: Stack of brilliant quiet books -->
+      <g transform="translate(96, 206)">
+        <rect x="0" y="128" width="164" height="42" rx="6" fill="#0d1820" stroke="#F6F3EB" stroke-width="3"/>
+        <rect x="14" y="84" width="142" height="42" rx="6" fill="#828a8f" stroke="#F6F3EB" stroke-width="2.5"/>
+        <rect x="26" y="42" width="128" height="42" rx="6" fill="#F6F3EB"/>
+      </g>
+      <!-- Bridge arrow carrying idea upward -->
+      <path d="M 278 264 Q 348 168 418 192" fill="none" stroke="#C59B43" stroke-width="5" stroke-dasharray="7 6"/>
+      <!-- CENTER: Radiant megaphone / communication skill -->
+      <g transform="translate(422, 162) rotate(-14)">
+        <circle cx="32" cy="28" r="72" fill="#C59B43" opacity="0.14"/><circle cx="32" cy="28" r="51.8" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.4"/>
+        <polygon points="0,20 72,-18 72,72 0,38" fill="#C59B43"/>
+        <rect x="-12" y="18" width="16" height="22" rx="4" fill="#F6F3EB"/>
+        <rect x="20" y="46" width="14" height="44" rx="4" fill="#F6F3EB"/>
+      </g>
+      <!-- RIGHT: Coins/value flowing from clear communication -->
+      <g transform="translate(612, 152)">
+        <circle cx="48" cy="48" r="32" fill="#C59B43"/>
+        <circle cx="88" cy="112" r="24" fill="#F6F3EB"/>
+        <circle cx="28" cy="148" r="26" fill="#C59B43" opacity="0.82"/>
+        <polygon points="48,34 51.92,44.08 62,48 51.92,51.92 48,62 44.08,51.92 34,48 44.08,44.08" fill="#F6F3EB"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

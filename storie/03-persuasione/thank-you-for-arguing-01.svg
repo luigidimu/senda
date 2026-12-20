@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s25-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s25-1-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#32131b" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Supporting golden horizontal beam -->
+      <rect x="136" y="128" width="528" height="16" rx="6" fill="#C89B3C"/>
+      <polygon points="400,66 120,128 680,128" fill="#32131b" stroke="#F4EFE6" stroke-width="3" stroke-linejoin="round"/>
+      <!-- Left pillar: Ethos (laurel/shield badge) -->
+      <g transform="translate(216, 144)">
+        <rect x="-46" y="0" width="92" height="230" rx="8" fill="#32131b" stroke="#F4EFE6" stroke-width="3"/>
+        <circle cx="0" cy="108" r="28" fill="#F4EFE6"/>
+        <polygon points="0,92 4.48,103.52 16,108 4.48,112.48 0,124 -4.48,112.48 -16,108 -4.48,103.52" fill="#C89B3C"/>
+      </g>
+      <!-- Center pillar: Pathos (glowing heart flame) -->
+      <g transform="translate(400, 144)">
+        <circle cx="0" cy="108" r="56" fill="#C89B3C" opacity="0.18"/><circle cx="0" cy="108" r="40.3" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.45"/>
+        <rect x="-46" y="0" width="92" height="230" rx="8" fill="#32131b" stroke="#C89B3C" stroke-width="4"/>
+        <path d="M 0 132 C -30 110 -30 82 -12 78 C -4 76 0 83 0 89 C 0 83 4 76 12 78 C 30 82 30 110 0 132 Z" fill="#C89B3C"/>
+      </g>
+      <!-- Right pillar: Logos (three crisp ascending bars) -->
+      <g transform="translate(584, 144)">
+        <rect x="-46" y="0" width="92" height="230" rx="8" fill="#32131b" stroke="#F4EFE6" stroke-width="3"/>
+        <rect x="-26" y="114" width="12" height="24" rx="2" fill="#ae8386"/>
+        <rect x="-6" y="96" width="12" height="42" rx="2" fill="#F4EFE6"/>
+        <rect x="14" y="76" width="12" height="62" rx="2" fill="#C89B3C"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

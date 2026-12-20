@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s123-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s123-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#2e2109" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#2e2109" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#f9f2eb" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Uncontrolled anxious spikes in tight box -->
+      <rect x="80" y="106" width="248" height="196" rx="14" fill="#2e2109" stroke="#ab9571" stroke-width="3"/>
+      <polyline points="98,214 118,214 134,132 152,276 168,144 186,262 204,126 222,278 242,162 260,248 282,190 310,214"
+                fill="none" stroke="#ab9571" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Tight inward pressure chevrons -->
+      <polyline points="62,188 78,204 62,220" fill="none" stroke="#ab9571" stroke-width="4" opacity="0.6"/>
+      <polyline points="346,188 330,204 346,220" fill="none" stroke="#ab9571" stroke-width="4" opacity="0.6"/>
+      <!-- RIGHT: Trained steady calm heart-lung rhythm -->
+      <circle cx="600" cy="204" r="128" fill="#0ec7de" opacity="0.14"/><circle cx="600" cy="204" r="92.2" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.4"/>
+      <circle cx="600" cy="204" r="96" fill="none" stroke="#f9f2eb" stroke-width="2" stroke-dasharray="6 8" opacity="0.45"/>
+      <path d="M 456 204 C 492 146 528 146 564 204 C 600 262 636 262 672 204 C 698 164 720 164 744 204"
+            fill="none" stroke="#0ec7de" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="600" cy="204" r="14" fill="#f9f2eb"/>
+      <circle cx="600" cy="204" r="6" fill="#0ec7de"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

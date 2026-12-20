@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s64-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s64-6-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Large season arc ring -->
+      <circle cx="400" cy="212" r="144" fill="#1e2a23" fill-opacity="0.45" stroke="#96a193" stroke-width="3" stroke-dasharray="8 8"/>
+      <!-- Four season dividers -->
+      <line x1="400" y1="54" x2="400" y2="86" stroke="#F6F3EC" stroke-width="3" opacity="0.45"/>
+      <line x1="558" y1="212" x2="526" y2="212" stroke="#F6F3EC" stroke-width="3" opacity="0.45"/>
+      <line x1="400" y1="370" x2="400" y2="338" stroke="#F6F3EC" stroke-width="3" opacity="0.45"/>
+      <line x1="242" y1="212" x2="274" y2="212" stroke="#F6F3EC" stroke-width="3" opacity="0.45"/>
+      <!-- Full committed golden ring -->
+      <path d="M 400 68 A 144 144 0 1 1 392 68.2" fill="none" stroke="#D4A03D" stroke-width="10" stroke-linecap="round"/>
+      <!-- Inner wavy effort path representing tough weeks kept going -->
+      <path d="M 294 224 C 324 186 350 258 386 220 C 420 184 446 250 484 198"
+            fill="none" stroke="#F6F3EC" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="294" cy="224" r="10" fill="#F6F3EC"/>
+      <circle cx="386" cy="220" r="8" fill="#907f3f"/>
+      <circle cx="484" cy="198" r="12" fill="#D4A03D"/>
+      <!-- Season-end checkmark badge at top -->
+      <circle cx="400" cy="68" r="42" fill="#D4A03D" opacity="0.2"/><circle cx="400" cy="68" r="30.2" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.5"/>
+      <circle cx="400" cy="68" r="22" fill="#D4A03D"/><polyline points="389.4,68.9 397.4,77.2 411.4,60.1" fill="none" stroke="#F6F3EC" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Forbidden early-exit arrows crossed softly inside bottom -->
+      <circle cx="400" cy="298" r="18" fill="#1e2a23" stroke="#96a193" stroke-width="2.5"/>
+      <line x1="392" y1="290" x2="408" y2="306" stroke="#96a193" stroke-width="3" stroke-linecap="round"/>
+      <line x1="408" y1="290" x2="392" y2="306" stroke="#96a193" stroke-width="3" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

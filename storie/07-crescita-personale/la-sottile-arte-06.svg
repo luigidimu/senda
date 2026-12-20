@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s66-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s66-6-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#1e2a23" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F6F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: figure clutching rigid spiked shield -->
+      <g opacity="0.82"><circle cx="188" cy="152" r="19.4" fill="#96a193"/><path d="M 161.6 243.5 L 161.6 204.8 A 26.4 26.4 0 0 1 214.4 204.8 L 214.4 243.5 Z" fill="#96a193"/><rect x="168.6" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#96a193"/><rect x="191.5" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#96a193"/></g>
+      <path d="M 264 156 L 332 178 L 320 278 L 264 306 L 208 278 L 196 178 Z" fill="#1e2a23" stroke="#96a193" stroke-width="4" stroke-linejoin="round"/>
+      <line x1="264" y1="186" x2="264" y2="274" stroke="#96a193" stroke-width="5" stroke-linecap="round"/>
+      <line x1="230" y1="226" x2="298" y2="226" stroke="#96a193" stroke-width="5" stroke-linecap="round"/>
+      <!-- Bouncing arrows off shield -->
+      <path d="M 358 202 L 336 218 L 358 234" fill="none" stroke="#6a7c6a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+      <!-- RIGHT: calm figure with glowing magnifying lens inspecting hidden flaw -->
+      <g opacity="1.0"><circle cx="622" cy="152" r="19.4" fill="#F6F3EC"/><path d="M 595.6 243.5 L 595.6 204.8 A 26.4 26.4 0 0 1 648.4 204.8 L 648.4 243.5 Z" fill="#F6F3EC"/><rect x="602.6" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#F6F3EC"/><rect x="625.5" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#F6F3EC"/></g>
+      <circle cx="506" cy="206" r="86" fill="#D4A03D" opacity="0.16"/><circle cx="506" cy="206" r="61.9" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.45"/>
+      <line x1="554" y1="254" x2="606" y2="306" stroke="#F6F3EC" stroke-width="11" stroke-linecap="round"/>
+      <circle cx="506" cy="206" r="64" fill="#1e2a23" fill-opacity="0.72" stroke="#D4A03D" stroke-width="7"/>
+      <!-- Revealed interlocking gears inside lens -->
+      <polygon points="512.0,206.0 503.3,213.4 503.0,224.8 491.8,222.6 482.7,229.4 477.4,219.3 466.4,216.4 471.0,206.0 466.4,195.6 477.4,192.7 482.7,182.6 491.8,189.4 503.0,187.2 503.3,198.6" fill="#F6F3EC"/><circle cx="488" cy="206" r="7.5" fill="#1e2a23"/><circle cx="488" cy="206" r="2.9" fill="#D4A03D"/>
+      <polygon points="545.0,218.0 538.4,224.0 536.5,232.7 528.0,230.0 519.5,232.7 517.6,224.0 511.0,218.0 517.6,212.0 519.5,203.3 528.0,206.0 536.5,203.3 538.4,212.0" fill="#D4A03D"/><circle cx="528" cy="218" r="5.3" fill="#1e2a23"/>
+      <polygon points="474,111 477.64,120.36 487,124 477.64,127.64 474,137 470.36,127.64 461,124 470.36,120.36" fill="#D4A03D"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

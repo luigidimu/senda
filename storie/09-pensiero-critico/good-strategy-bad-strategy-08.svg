@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s85-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s85-8-sfondo)"/><g class="opera">
+      <rect x="0" y="382" width="800" height="68" fill="#0f262f" opacity="0.5"/><line x1="0" y1="382" x2="800" y2="382" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Strong oversized chain links left -->
+      <rect x="64" y="182" width="118" height="68" rx="34" fill="none" stroke="#F5F3EC" stroke-width="18"/>
+      <rect x="156" y="182" width="118" height="68" rx="34" fill="none" stroke="#839ca1" stroke-width="18"/>
+      <rect x="248" y="182" width="104" height="68" rx="34" fill="none" stroke="#F5F3EC" stroke-width="18"/>
+      <!-- Weak hairline link right at the center with alert halo -->
+      <circle cx="400" cy="216" r="74" fill="#D9A441" opacity="0.2"/><circle cx="400" cy="216" r="53.3" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.55"/>
+      <rect x="348" y="196" width="104" height="40" rx="20" fill="none" stroke="#D9A441" stroke-width="4" stroke-dasharray="12 6"/>
+      <!-- Strong oversized chain links right -->
+      <rect x="448" y="182" width="104" height="68" rx="34" fill="none" stroke="#F5F3EC" stroke-width="18"/>
+      <rect x="526" y="182" width="118" height="68" rx="34" fill="none" stroke="#839ca1" stroke-width="18"/>
+      <rect x="618" y="182" width="118" height="68" rx="34" fill="none" stroke="#F5F3EC" stroke-width="18"/>
+      <!-- Magnifying focus chevron below weak link -->
+      <line x1="400" y1="264" x2="400" y2="334" stroke="#D9A441" stroke-width="4" stroke-dasharray="6 6"/>
+      <circle cx="400" cy="346" r="14" fill="#D9A441"/>
+      <circle cx="400" cy="346" r="5" fill="#F5F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

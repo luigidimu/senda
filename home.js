@@ -69,10 +69,10 @@ function disegnaHome() {
     <div class="hero-testo">
       <div class="hero-giorno">${esc(new Date().toLocaleDateString(S.lingua, { weekday: 'long', day: 'numeric', month: 'long' }))}</div>
       <b>${fatto ? T('oggiFatto') : T('oggiMancano', Math.max(0, SCHEDE_PER_GIORNO - n))}</b>
-      <span class="hero-meta">${T('liv')} ${l} · ${esc(T('tappe')[l - 1])}${ser ? ` · <span class="streak-inline">${ICONE.fiamma}${ser}</span>` : ''}</span>
+      <span class="hero-meta"><span class="hero-sett">${puntiniSettimana()}</span>${T('liv')} ${l} · ${esc(T('tappe')[l - 1])}</span>
     </div>`;
   const vai = el('button', 'primario', T('leggiOra'));
-  vai.onclick = () => { vibra(12); filtroCat = null; filtro = null; disegnaFiltri(); disegnaFeed(); mostra('feed'); };
+  vai.onclick = () => { vibra(12); filtroCat = filtroBase(); filtro = null; disegnaFiltri(); disegnaFeed(); mostra('feed'); };
   // sessione da 15 minuti (strumenti.js): se è in corso, il bottone la riprende
   const attiva = sessioneAttiva();
   const sess = el('button', 'hero-sessione' + (attiva ? ' attiva' : ''), `${ICONE.timer}<span>${attiva ? mmss(S.sessione.restante) : T('sessioneBtn')}</span>`);
@@ -82,16 +82,9 @@ function disegnaHome() {
   hero.append(azioni); box.append(hero);
   // domenica e lunedì: il riepilogo della settimana (riepilogo.js)
   const rpCarta = typeof cartaRiepilogo === 'function' ? cartaRiepilogo() : null; if (rpCarta) box.append(rpCarta);
-
+  // domanda del giorno (pertee.js)
+  const dm = typeof cartaDomanda === 'function' ? cartaDomanda() : null; if (dm) box.append(dm);
   const perc = totali ? Math.round((viste / totali) * 100) : 0;
-  box.append(el('div', 'home-numeri entra', `
-    <div class="home-num-riga">
-      <span><b data-count="${finiti}">${finiti}</b>/${libri.length} ${esc(T('libriFatti'))}</span>
-      <i>·</i>
-      <span><b data-count="${viste}">${viste}</b>/${totali} ${esc(T('schedeViste'))}</span>
-      <em data-count="${perc}" data-suff="%">${perc}%</em>
-    </div>
-    <div class="barra"><i data-perc="${perc}" style="width:0"></i></div>`));
 
   // continua a leggere: iniziati più recenti; altrimenti starterPack + 1 per categoria (evitando il primo della prima riga sotto)
   const primaCat = libri[0]?.categoria;
@@ -113,14 +106,41 @@ function disegnaHome() {
   if (continua.length) box.append(riga(titolo, null, continua, null, true));
   const percorsi = rigaPercorsi(); if (percorsi) box.append(percorsi);
 
-  // una riga per categoria, con la percentuale completata
+  // una riga di libri solo per le categorie dei tuoi obiettivi (al massimo 3); le altre stanno nella griglia "Esplora"
   const perCat = new Map();
   for (const s of libri) { if (!perCat.has(s.categoria)) perCat.set(s.categoria, []); perCat.get(s.categoria).push(s); }
-  for (const [cat, lista] of perCat) {
-    const v = lista.reduce((a, s) => a + s.viste, 0), t = lista.reduce((a, s) => a + s.ids.length, 0);
-    box.append(riga(cat, Math.round((v / t) * 100), lista, metaDi(lista[0].libro).colori));
+  const percDi = (lista) => { const v = lista.reduce((a, s) => a + s.viste, 0), t = lista.reduce((a, s) => a + s.ids.length, 0); return t ? Math.round((v / t) * 100) : 0; };
+  // una riga per obiettivo: la prima categoria di ciascuno (OBIETTIVI in pertee.js), senza doppioni
+  const codiciRighe = [];
+  if (typeof OBIETTIVI !== 'undefined') for (const k of S.obiettivi || []) {
+    const o = OBIETTIVI.find((x) => x.k === k); const cod = o && o.cats.find((c) => !codiciRighe.includes(c)); if (cod) codiciRighe.push(cod);
   }
+  for (const cod of codiciRighe) {
+    const voce = [...perCat].find(([, lista]) => metaDi(lista[0].libro).cat === cod);
+    if (voce) box.append(riga(voce[0], percDi(voce[1]), voce[1], metaDi(voce[1][0].libro).colori));
+  }
+  const esplora = el('section', 'home-esplora entra');
+  esplora.innerHTML = `<h2><span>${esc(T('esplora'))}</span><em>${viste}/${totali} · ${perc}%</em></h2><div class="temi"></div>`;
+  const griglia = esplora.querySelector('.temi');
+  for (const [cat, lista] of perCat) {
+    const col = metaDi(lista[0].libro).colori; const p = percDi(lista);
+    const b = el('button', 'tema-btn', `<i style="background:${esc(col.accent)}"></i><span>${esc(cat)}</span>${p ? `<em>${p}%</em>` : ''}`);
+    b.type = 'button';
+    b.onclick = () => { vibra(10); filtroCat = cat; filtro = null; disegnaFiltri(); disegnaFeed(); mostra('feed'); };
+    griglia.append(b);
+  }
+  box.append(esplora);
   animaRiempimenti(box);
+}
+
+// i 7 giorni della settimana come puntini (prima stavano nella testata)
+function puntiniSettimana() {
+  const l = lunedi(); let h = '';
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(l); d.setDate(l.getDate() + i); const k = dataLocale(d);
+    h += `<i class="${giornoFatto(k) ? 'si' : ''}${k === oggi() ? ' oggi' : ''}"></i>`;
+  }
+  return h;
 }
 
 function riga(titolo, perc, lista, colori, inEvidenza = false) {

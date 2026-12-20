@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s37-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s37-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#112726" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#112726" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F5F2EB" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: One cookie triggers overflowing spill down a cliff -->
+      <g>
+        <!-- Falling cookie cascade -->
+        <circle cx="152" cy="116" r="26" fill="#E09F3E"/>
+        <circle cx="144" cy="108" r="4" fill="#112726"/>
+        <circle cx="162" cy="122" r="3.5" fill="#112726"/>
+        <!-- Cliff edge -->
+        <polyline points="56,174 202,174 226,376" fill="none" stroke="#869d95" stroke-width="5"/>
+        <!-- Tumbling pile of cookies -->
+        <circle cx="242" cy="236" r="20" fill="#E09F3E" opacity="0.82"/>
+        <circle cx="276" cy="290" r="22" fill="#E09F3E" opacity="0.72"/>
+        <circle cx="256" cy="348" r="24" fill="#869d95"/>
+        <circle cx="308" cy="352" r="22" fill="#869d95"/>
+        <circle cx="348" cy="354" r="18" fill="#869d95"/>
+      </g>
+      <!-- RIGHT: One cookie gently encircled; steady horizontal line continues -->
+      <g>
+        <circle cx="526" cy="212" r="62" fill="#E09F3E" opacity="0.14"/><circle cx="526" cy="212" r="44.6" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.45"/>
+        <circle cx="526" cy="212" r="28" fill="#E09F3E"/>
+        <circle cx="516" cy="204" r="4" fill="#112726"/>
+        <circle cx="536" cy="218" r="3.5" fill="#112726"/>
+        <!-- Calm steady path continuing past the bump -->
+        <path d="M 434 268 L 496 268 Q 526 244 556 268 L 728 268" fill="none" stroke="#F5F2EB" stroke-width="6" stroke-linecap="round"/>
+        <polygon points="738,268 716,254 716,282" fill="#F5F2EB"/>
+        <circle cx="668" cy="212" r="22" fill="#E09F3E"/><polyline points="657.4,212.9 665.4,221.2 679.4,204.1" fill="none" stroke="#F5F2EB" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

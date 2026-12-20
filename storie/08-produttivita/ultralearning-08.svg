@@ -1,0 +1,28 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s78-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s78-8-sfondo)"/><g class="opera">
+      <rect x="0" y="356" width="800" height="94" fill="#14181c" opacity="0.5"/><line x1="0" y1="356" x2="800" y2="356" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Horizontal time baseline -->
+      <line x1="68" y1="356" x2="732" y2="356" stroke="#F4F4F0" stroke-width="2.5" opacity="0.7"/>
+      <!-- Faint crammed spike crashing down -->
+      <path d="M 88 356 L 116 96 Q 134 298 308 346 L 716 352"
+            fill="none" stroke="#888b8c" stroke-width="4.5" stroke-dasharray="7 7" opacity="0.55"/>
+      <!-- Spaced repetition escalating resilient curve -->
+      <path d="M 88 356 L 116 122 Q 162 216 208 232 L 208 118 Q 282 184 364 198 L 364 114 Q 486 156 594 166 L 594 112 Q 668 128 724 134"
+            fill="none" stroke="#D95D39" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Peak reinforcement nodes at expanding intervals -->
+      <circle cx="116" cy="122" r="26" fill="#D95D39" opacity="0.14"/><circle cx="116" cy="122" r="18.7" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.4"/>
+      <circle cx="116" cy="122" r="10" fill="#F4F4F0"/>
+      <circle cx="208" cy="118" r="28" fill="#D95D39" opacity="0.15"/><circle cx="208" cy="118" r="20.2" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="208" cy="118" r="11" fill="#F4F4F0"/>
+      <circle cx="364" cy="114" r="30" fill="#D95D39" opacity="0.16"/><circle cx="364" cy="114" r="21.6" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.5"/>
+      <circle cx="364" cy="114" r="12" fill="#D95D39" stroke="#F4F4F0" stroke-width="3"/>
+      <circle cx="594" cy="112" r="36" fill="#D95D39" opacity="0.18"/><circle cx="594" cy="112" r="25.9" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="594" cy="112" r="14" fill="#D95D39" stroke="#F4F4F0" stroke-width="3"/>
+      <!-- Expanding spacing bracket ticks below baseline -->
+      <line x1="116" y1="370" x2="208" y2="370" stroke="#F4F4F0" stroke-width="3" opacity="0.6"/>
+      <line x1="208" y1="382" x2="364" y2="382" stroke="#884635" stroke-width="3.5"/>
+      <line x1="364" y1="394" x2="594" y2="394" stroke="#D95D39" stroke-width="4.5"/>
+      <circle cx="116" cy="356" r="5" fill="#F4F4F0"/>
+      <circle cx="208" cy="356" r="5" fill="#F4F4F0"/>
+      <circle cx="364" cy="356" r="5" fill="#D95D39"/>
+      <circle cx="594" cy="356" r="5" fill="#D95D39"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

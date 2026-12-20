@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s106-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s106-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- User need ceiling line -->
+      <line x1="70" y1="204" x2="730" y2="204" stroke="#b7a0fb" stroke-width="3" stroke-dasharray="10 8"/>
+      <!-- Left: Bloated excess desktop tower towering above ceiling -->
+      <g opacity="0.72">
+        <rect x="148" y="68" width="136" height="308" rx="10" fill="#0c2a1e" stroke="#7ba28f" stroke-width="4"/>
+        <rect x="172" y="96" width="88" height="24" rx="4" fill="#7ba28f"/>
+        <rect x="172" y="136" width="88" height="24" rx="4" fill="#7ba28f"/>
+        <rect x="172" y="176" width="88" height="24" rx="4" fill="#7ba28f"/>
+        <rect x="172" y="216" width="88" height="24" rx="4" fill="#7ba28f"/>
+        <rect x="172" y="256" width="88" height="82" rx="6" fill="#125535"/>
+      </g>
+      <!-- Right: Sleek compact glowing device fitting right at the sweet spot -->
+      <circle cx="562" cy="266" r="112" fill="#b7a0fb" opacity="0.14"/><circle cx="562" cy="266" r="80.6" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.4"/>
+      <rect x="466" y="228" width="192" height="122" rx="14" fill="#0c2a1e" stroke="#edf6f0" stroke-width="5"/>
+      <rect x="444" y="350" width="236" height="16" rx="8" fill="#edf6f0"/>
+      <circle cx="562" cy="289" r="28" fill="#b7a0fb"/><polyline points="548.6,290.1 558.6,300.8 576.6,278.9" fill="none" stroke="#edf6f0" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

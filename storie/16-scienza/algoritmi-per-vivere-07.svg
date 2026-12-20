@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s154-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s154-7-sfondo)"/><g class="opera">
+      <!-- Clean chart frame -->
+      <rect x="68" y="54" width="664" height="334" rx="14" fill="#1e2811" fill-opacity="0.55" stroke="#939f7c" stroke-width="2.5"/>
+      <!-- Future prediction zone shaded right -->
+      <rect x="548" y="54" width="184" height="334" rx="14" fill="#87b0ff" opacity="0.08"/>
+      <line x1="548" y1="54" x2="548" y2="388" stroke="#f1f5ec" stroke-width="2" stroke-dasharray="6 8" opacity="0.5"/>
+      <!-- Wildly overfitting zigzag line flying off in future -->
+      <polyline points="94,350 118,294 152,326 186,256 220,308 254,266 288,162 322,224 356,282 390,212 424,116 458,178 492,262 526,176 594,318 662,68 708,364"
+                fill="none" stroke="#939f7c" stroke-width="3.5" stroke-linejoin="round" opacity="0.82"/>
+      <!-- Smooth generalizing accent curve gliding cleanly -->
+      <path d="M 96 312 Q 360 222 702 114" fill="none" stroke="#87b0ff" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="118" cy="294" r="8" fill="#f1f5ec"/><circle cx="186" cy="256" r="8" fill="#f1f5ec"/><circle cx="254" cy="266" r="8" fill="#f1f5ec"/><circle cx="322" cy="224" r="8" fill="#f1f5ec"/><circle cx="390" cy="212" r="8" fill="#f1f5ec"/><circle cx="458" cy="178" r="8" fill="#f1f5ec"/><circle cx="526" cy="176" r="8" fill="#f1f5ec"/><circle cx="594" cy="148" r="8" fill="#f1f5ec"/><circle cx="662" cy="128" r="8" fill="#f1f5ec"/>
+      <circle cx="674" cy="122" r="18" fill="#87b0ff"/><polyline points="665.4,122.7 671.8,129.6 683.4,115.5" fill="none" stroke="#f1f5ec" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

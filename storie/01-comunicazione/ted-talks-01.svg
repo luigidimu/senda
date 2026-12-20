@@ -1,0 +1,38 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s4-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s4-1-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#111f30" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle stage spotlight arc from above -->
+      <polygon points="340,34 460,34 620,366 180,366" fill="#F6F2EA" opacity="0.06"/>
+      <!-- Night stars -->
+      <polygon points="130,74 132.24,79.76 138,82 132.24,84.24 130,90 127.76,84.24 122,82 127.76,79.76" fill="#F6F2EA"/>
+      <polygon points="662,64 664.8,71.2 672,74 664.8,76.8 662,84 659.2,76.8 652,74 659.2,71.2" fill="#D96B43"/>
+      <polygon points="520,102 521.68,106.32 526,108 521.68,109.68 520,114 518.32,109.68 514,108 518.32,106.32" fill="#F6F2EA"/>
+      <polygon points="260,114 261.68,118.32 266,120 261.68,121.68 260,126 258.32,121.68 254,120 258.32,118.32" fill="#526680"/>
+      <!-- Fence rails -->
+      <line x1="170" y1="292" x2="500" y2="292" stroke="#8692a2" stroke-width="5" stroke-linecap="round"/>
+      <line x1="170" y1="330" x2="500" y2="330" stroke="#8692a2" stroke-width="5" stroke-linecap="round"/>
+      <!-- Safe minimalist cow silhouette inside fence -->
+      <g transform="translate(275, 314)" opacity="0.92">
+        <rect x="0" y="0" width="66" height="32" rx="12" fill="#F6F2EA"/>
+        <rect x="52" y="-12" width="24" height="20" rx="7" fill="#F6F2EA"/>
+        <rect x="8" y="28" width="9" height="24" rx="3" fill="#F6F2EA"/>
+        <rect x="22" y="28" width="9" height="24" rx="3" fill="#F6F2EA"/>
+        <rect x="40" y="28" width="9" height="24" rx="3" fill="#F6F2EA"/>
+        <rect x="54" y="28" width="9" height="24" rx="3" fill="#F6F2EA"/>
+        <path d="M 0 6 Q -14 14 -10 28" fill="none" stroke="#F6F2EA" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <!-- Blinking lion-light posts -->
+      <line x1="210" y1="366" x2="210" y2="248" stroke="#F6F2EA" stroke-width="4" opacity="0.72"/><circle cx="210" cy="248" r="26" fill="#D96B43" opacity="0.2"/><circle cx="210" cy="248" r="18.7" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.45"/><circle cx="210" cy="248" r="7" fill="#F6F2EA"/><line x1="275" y1="366" x2="275" y2="256" stroke="#F6F2EA" stroke-width="4" opacity="0.72"/><circle cx="275" cy="256" r="34" fill="#D96B43" opacity="0.2"/><circle cx="275" cy="256" r="24.5" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.45"/><circle cx="275" cy="256" r="7" fill="#F6F2EA"/><line x1="340" y1="366" x2="340" y2="248" stroke="#F6F2EA" stroke-width="4" opacity="0.72"/><circle cx="340" cy="248" r="26" fill="#D96B43" opacity="0.2"/><circle cx="340" cy="248" r="18.7" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.45"/><circle cx="340" cy="248" r="7" fill="#F6F2EA"/><line x1="405" y1="366" x2="405" y2="256" stroke="#F6F2EA" stroke-width="4" opacity="0.72"/><circle cx="405" cy="256" r="34" fill="#D96B43" opacity="0.2"/><circle cx="405" cy="256" r="24.5" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.45"/><circle cx="405" cy="256" r="7" fill="#F6F2EA"/><line x1="470" y1="366" x2="470" y2="248" stroke="#F6F2EA" stroke-width="4" opacity="0.72"/><circle cx="470" cy="248" r="26" fill="#D96B43" opacity="0.2"/><circle cx="470" cy="248" r="18.7" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.45"/><circle cx="470" cy="248" r="7" fill="#F6F2EA"/>
+      <!-- Retreating lion silhouette in shadow on right -->
+      <g transform="translate(595, 298)" opacity="0.72">
+        <circle cx="0" cy="0" r="24" fill="#111f30" stroke="#8692a2" stroke-width="2.5"/>
+        <circle cx="-4" cy="-2" r="14" fill="#172c47"/>
+        <ellipse cx="44" cy="18" rx="38" ry="18" fill="#111f30" stroke="#8692a2" stroke-width="2.5"/>
+        <rect x="16" y="30" width="10" height="36" rx="4" fill="#111f30"/>
+        <rect x="34" y="32" width="10" height="34" rx="4" fill="#111f30"/>
+        <rect x="58" y="30" width="10" height="36" rx="4" fill="#111f30"/>
+        <path d="M 80 18 Q 108 6 116 28" fill="none" stroke="#8692a2" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <!-- Dotted retreat arrows -->
+      <line x1="654" y1="242" x2="720" y2="242" stroke="#8692a2" stroke-width="3" stroke-dasharray="6 6"/>
+      <polygon points="732,242 712,232 712,252" fill="#8692a2"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

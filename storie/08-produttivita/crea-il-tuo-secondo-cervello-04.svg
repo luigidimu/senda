@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s77-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s77-4-sfondo)"/><g class="opera">
+      <!-- Layer 1 (back): dense full map terrain sheet -->
+      <g transform="translate(106, 84)" opacity="0.58">
+        <rect x="0" y="0" width="290" height="226" rx="12" fill="#14181c" stroke="#888b8c" stroke-width="3"/>
+        <line x1="28" y1="34" x2="250" y2="34" stroke="#888b8c" stroke-width="5" stroke-linecap="round"/><line x1="28" y1="58" x2="222" y2="58" stroke="#888b8c" stroke-width="5" stroke-linecap="round"/><line x1="28" y1="82" x2="194" y2="82" stroke="#888b8c" stroke-width="5" stroke-linecap="round"/><line x1="28" y1="106" x2="250" y2="106" stroke="#888b8c" stroke-width="5" stroke-linecap="round"/><line x1="28" y1="130" x2="222" y2="130" stroke="#888b8c" stroke-width="5" stroke-linecap="round"/><line x1="28" y1="154" x2="194" y2="154" stroke="#888b8c" stroke-width="5" stroke-linecap="round"/><line x1="28" y1="178" x2="250" y2="178" stroke="#888b8c" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- Layer 2 (middle): bold selected highlights -->
+      <g transform="translate(262, 118)" opacity="0.86">
+        <rect x="0" y="0" width="286" height="224" rx="12" fill="#252A30" stroke="#F4F4F0" stroke-width="3"/>
+        <rect x="30" y="42" width="194" height="14" rx="5" fill="#F4F4F0" opacity="0.35"/>
+        <rect x="30" y="80" width="224" height="18" rx="6" fill="#884635"/>
+        <rect x="30" y="122" width="166" height="14" rx="5" fill="#F4F4F0" opacity="0.35"/>
+        <rect x="30" y="162" width="208" height="18" rx="6" fill="#884635"/>
+      </g>
+      <!-- Layer 3 (front): single radiant distilled essence gem -->
+      <g transform="translate(454, 162)">
+        <circle cx="130" cy="96" r="98" fill="#D95D39" opacity="0.16"/><circle cx="130" cy="96" r="70.6" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.45"/>
+        <rect x="0" y="0" width="248" height="196" rx="14" fill="#F4F4F0"/>
+        <rect x="28" y="46" width="142" height="14" rx="5" fill="#14181c" opacity="0.22"/>
+        <rect x="28" y="82" width="192" height="26" rx="8" fill="#D95D39"/>
+        <rect x="28" y="130" width="112" height="14" rx="5" fill="#14181c" opacity="0.22"/>
+        <polygon points="204,30 207.92,40.08 218,44 207.92,47.92 204,58 200.08,47.92 190,44 200.08,40.08" fill="#D95D39"/>
+      </g>
+      <!-- Cascading chevron connectors -->
+      <polygon points="412,118 430,130 412,142" fill="#D95D39"/>
+      <polygon points="562,146 580,158 562,170" fill="#D95D39"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

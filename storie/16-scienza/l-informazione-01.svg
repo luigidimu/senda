@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s160-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s160-1-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#1e2811" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#f1f5ec" stroke-width="1.6" opacity="0.2"/>
+      <!-- Distant village hill silhouette -->
+      <path d="M 480 368 Q 620 278 760 368 Z" fill="#1e2811"/>
+      <!-- Small crescent moon echoed in sound -->
+      <circle cx="662" cy="108" r="28" fill="#f1f5ec"/>
+      <circle cx="674" cy="100" r="24" fill="#2d3b13"/>
+      <!-- Talking drum hourglass body left -->
+      <g transform="translate(216, 224) rotate(-8)">
+        <circle cx="0" cy="0" r="108" fill="#87b0ff" opacity="0.12"/><circle cx="0" cy="0" r="77.8" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.34"/>
+        <path d="M -52 -96 L 52 -96 Q 22 0 52 96 L -52 96 Q -22 0 -52 -96 Z"
+              fill="#1e2811" stroke="#f1f5ec" stroke-width="4"/>
+        <!-- Tension cords -->
+        <line x1="-46" y1="-92" x2="-46" y2="92" stroke="#87b0ff" stroke-width="2.5"/>
+        <line x1="-24" y1="-92" x2="-24" y2="92" stroke="#87b0ff" stroke-width="2.5"/>
+        <line x1="0" y1="-92" x2="0" y2="92" stroke="#87b0ff" stroke-width="2.5"/>
+        <line x1="24" y1="-92" x2="24" y2="92" stroke="#87b0ff" stroke-width="2.5"/>
+        <line x1="46" y1="-92" x2="46" y2="92" stroke="#87b0ff" stroke-width="2.5"/>
+        <ellipse cx="0" cy="-96" rx="52" ry="14" fill="#f1f5ec"/>
+        <ellipse cx="0" cy="96" rx="52" ry="14" fill="#939f7c"/>
+      </g>
+      <!-- Curved stick mallet -->
+      <path d="M 116 106 Q 152 132 184 128" fill="none" stroke="#87b0ff" stroke-width="8" stroke-linecap="round"/>
+      <!-- Sound wave arcs traveling toward village -->
+      <path d="M 312 148 A 78 78 0 0 1 312 292" fill="none" stroke="#87b0ff" stroke-width="6.0" stroke-linecap="round" opacity="0.88"/><path d="M 364 124 A 122 122 0 0 1 364 316" fill="none" stroke="#f1f5ec" stroke-width="5.2" stroke-linecap="round" opacity="0.74"/><path d="M 416 100 A 166 166 0 0 1 416 340" fill="none" stroke="#87b0ff" stroke-width="4.4" stroke-linecap="round" opacity="0.60"/><path d="M 468 76 A 210 210 0 0 1 468 364" fill="none" stroke="#f1f5ec" stroke-width="3.6" stroke-linecap="round" opacity="0.46"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

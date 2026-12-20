@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s56-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s56-5-sfondo)"/><g class="opera">
+      <rect x="0" y="384" width="800" height="66" fill="#0d1820" opacity="0.5"/><line x1="0" y1="384" x2="800" y2="384" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Market crash & rapid V-shaped recovery path -->
+      <path d="M 76 196 L 198 168 L 348 332 L 504 148 L 716 92" fill="none" stroke="#F6F3EB" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Panic exit falling out at the bottom trough -->
+      <g transform="translate(348, 332)">
+        <circle cx="0" cy="0" r="14" fill="#828a8f"/>
+        <line x1="0" y1="16" x2="0" y2="54" stroke="#828a8f" stroke-width="4" stroke-dasharray="5 5"/>
+      </g>
+      <!-- Tiny dim X showing missed recovery -->
+      <line x1="396" y1="316" x2="432" y2="352" stroke="#828a8f" stroke-width="4" stroke-linecap="round"/>
+      <line x1="432" y1="316" x2="396" y2="352" stroke="#828a8f" stroke-width="4" stroke-linecap="round"/>
+      <!-- Patient investor glowing at the upper rebound peak -->
+      <circle cx="716" cy="92" r="62" fill="#C59B43" opacity="0.2"/><circle cx="716" cy="92" r="44.6" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.5"/>
+      <circle cx="716" cy="92" r="20" fill="#C59B43"/>
+      <polygon points="716,82 718.8,89.2 726,92 718.8,94.8 716,102 713.2,94.8 706,92 713.2,89.2" fill="#F6F3EB"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s39-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s39-1-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#112726" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left scattered task bars -->
+      <rect x="96" y="92" width="110" height="16" rx="5" fill="#869d95" opacity="0.36"/><rect x="96" y="122" width="138" height="16" rx="5" fill="#869d95" opacity="0.52"/><rect x="96" y="152" width="166" height="16" rx="5" fill="#869d95" opacity="0.36"/><rect x="96" y="182" width="110" height="16" rx="5" fill="#869d95" opacity="0.52"/><rect x="96" y="212" width="138" height="16" rx="5" fill="#869d95" opacity="0.36"/><rect x="96" y="242" width="166" height="16" rx="5" fill="#869d95" opacity="0.52"/><rect x="96" y="272" width="110" height="16" rx="5" fill="#869d95" opacity="0.36"/><rect x="96" y="302" width="138" height="16" rx="5" fill="#869d95" opacity="0.52"/><rect x="96" y="332" width="166" height="16" rx="5" fill="#869d95" opacity="0.36"/>
+      <!-- Focusing funnel / lens -->
+      <polygon points="292,78 468,184 468,266 292,372" fill="#112726" stroke="#F5F2EB" stroke-width="3.5" stroke-linejoin="round"/>
+      <line x1="364" y1="122" x2="364" y2="328" stroke="#869d95" stroke-width="2" stroke-dasharray="6 6" opacity="0.45"/>
+      <!-- Emerging ONE luminous focal block -->
+      <circle cx="608" cy="225" r="114" fill="#E09F3E" opacity="0.18"/><circle cx="608" cy="225" r="82.1" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.48"/>
+      <line x1="468" y1="225" x2="538" y2="225" stroke="#E09F3E" stroke-width="10" stroke-linecap="round"/>
+      <rect x="538" y="168" width="142" height="114" rx="20" fill="#E09F3E"/>
+      <polygon points="609,191 618.52,215.48 643,225 618.52,234.52 609,259 599.48,234.52 575,225 599.48,215.48" fill="#F5F2EB"/>
+      <polygon points="686,121 689.64,130.36 699,134 689.64,137.64 686,147 682.36,137.64 673,134 682.36,130.36" fill="#F5F2EB"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

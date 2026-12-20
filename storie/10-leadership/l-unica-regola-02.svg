@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s99-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s99-2-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#321c1e" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#fcf0f0" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="190" r="120" fill="#60ca90" opacity="0.12"/><circle cx="400" cy="190" r="86.4" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.35"/>
+      <!-- Two open silhouettes facing each other -->
+      <g opacity="1.0"><circle cx="176" cy="166" r="20.2" fill="#fcf0f0"/><path d="M 148.4 261.7 L 148.4 221.2 A 27.6 27.6 0 0 1 203.6 221.2 L 203.6 261.7 Z" fill="#fcf0f0"/><rect x="155.8" y="259.7" width="16.6" height="62.6" rx="4.6" fill="#fcf0f0"/><rect x="179.7" y="259.7" width="16.6" height="62.6" rx="4.6" fill="#fcf0f0"/></g>
+      <g opacity="1.0"><circle cx="624" cy="166" r="20.2" fill="#fcf0f0"/><path d="M 596.4 261.7 L 596.4 221.2 A 27.6 27.6 0 0 1 651.6 221.2 L 651.6 261.7 Z" fill="#fcf0f0"/><rect x="603.8" y="259.7" width="16.6" height="62.6" rx="4.6" fill="#fcf0f0"/><rect x="627.7" y="259.7" width="16.6" height="62.6" rx="4.6" fill="#fcf0f0"/></g>
+      <!-- Open reciprocal candor ring -->
+      <circle cx="400" cy="190" r="84" fill="none" stroke="#60ca90" stroke-width="6" stroke-dasharray="14 8"/>
+      <!-- Arrows showing two-way flow -->
+      <polygon points="444,116 420,104 426,128" fill="#60ca90"/>
+      <polygon points="356,264 380,276 374,252" fill="#60ca90"/>
+      <!-- Four rule diamonds on the ring -->
+      <rect x="387" y="93" width="26" height="26" rx="4" transform="rotate(45 400 106)" fill="#fcf0f0" stroke="#60ca90" stroke-width="4"/><rect x="471" y="177" width="26" height="26" rx="4" transform="rotate(45 484 190)" fill="#fcf0f0" stroke="#60ca90" stroke-width="4"/><rect x="387" y="261" width="26" height="26" rx="4" transform="rotate(45 400 274)" fill="#fcf0f0" stroke="#60ca90" stroke-width="4"/><rect x="303" y="177" width="26" height="26" rx="4" transform="rotate(45 316 190)" fill="#fcf0f0" stroke="#60ca90" stroke-width="4"/>
+      <!-- Direct sightlines connecting figures to center -->
+      <line x1="234" y1="190" x2="298" y2="190" stroke="#fcf0f0" stroke-width="3" stroke-dasharray="5 6" opacity="0.55"/>
+      <line x1="502" y1="190" x2="566" y2="190" stroke="#fcf0f0" stroke-width="3" stroke-dasharray="5 6" opacity="0.55"/>
+      <circle cx="400" cy="190" r="20" fill="#60ca90"/>
+      <circle cx="400" cy="190" r="20" fill="#60ca90"/><polyline points="390.4,190.8 397.6,198.4 410.4,182.8" fill="none" stroke="#fcf0f0" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s3-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s3-9-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#111f30" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: Calm listener sending gentle curiosity ripple arcs -->
+      <g opacity="1.0"><circle cx="158" cy="174" r="19.8" fill="#F6F2EA"/><path d="M 131.0 267.6 L 131.0 228.0 A 27.0 27.0 0 0 1 185.0 228.0 L 185.0 267.6 Z" fill="#F6F2EA"/><rect x="138.2" y="265.6" width="16.2" height="61.2" rx="4.5" fill="#F6F2EA"/><rect x="161.6" y="265.6" width="16.2" height="61.2" rx="4.5" fill="#F6F2EA"/></g>
+      <path d="M 248 164 A 66 66 0 0 1 248 258" fill="none" stroke="#F6F2EA" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+      <path d="M 294 140 A 96 96 0 0 1 294 282" fill="none" stroke="#855550" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+      <path d="M 342 118 A 126 126 0 0 1 342 304" fill="none" stroke="#D96B43" stroke-width="4.5" stroke-linecap="round"/>
+      <!-- Right: Armored closed shell parting open to reveal the hidden critical gem/bug inside -->
+      <circle cx="562" cy="212" r="118" fill="#D96B43" opacity="0.18"/><circle cx="562" cy="212" r="85.0" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.46"/>
+      <!-- Upper shell wing opened -->
+      <path d="M 464 218 A 104 94 0 0 1 664 176 L 564 218 Z" fill="#1E3A5F" stroke="#F6F2EA" stroke-width="4"/>
+      <!-- Lower shell base -->
+      <path d="M 464 226 A 104 92 0 0 0 662 248 L 564 226 Z" fill="#111f30" stroke="#F6F2EA" stroke-width="4"/>
+      <!-- Revealed luminous golden gem/truth inside -->
+      <circle cx="564" cy="218" r="28" fill="#D96B43"/>
+      <polygon points="564,200 569.04,212.96 582,218 569.04,223.04 564,236 558.96,223.04 546,218 558.96,212.96" fill="#F6F2EA"/>
+      <polygon points="666,122 669.36,130.64 678,134 669.36,137.36 666,146 662.64,137.36 654,134 662.64,130.64" fill="#D96B43"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

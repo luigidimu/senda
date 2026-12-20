@@ -1,0 +1,35 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s10-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s10-4-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#111f30" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Balance scale pillar & crossbar -->
+      <rect x="392" y="138" width="16" height="240" rx="6" fill="#F6F2EA"/>
+      <rect x="336" y="362" width="128" height="16" rx="6" fill="#F6F2EA"/>
+      <line x1="176" y1="224" x2="624" y2="224" stroke="#F6F2EA" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="400" cy="224" r="14" fill="#D96B43"/>
+      <!-- Chains -->
+      <line x1="176" y1="224" x2="176" y2="288" stroke="#8692a2" stroke-width="3"/>
+      <line x1="624" y1="224" x2="624" y2="288" stroke="#8692a2" stroke-width="3"/>
+      <!-- Left pan: striped cinema popcorn bucket -->
+      <path d="M 96 288 Q 176 312 256 288 Z" fill="#F6F2EA"/>
+      <g transform="translate(176, 224)">
+        <circle cx="0" cy="-18" r="78" fill="#D96B43" opacity="0.14"/><circle cx="0" cy="-18" r="56.2" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.35"/>
+        <polygon points="-44,-4 44,-4 34,64 -34,64" fill="#F6F2EA" stroke="#D96B43" stroke-width="3"/>
+        <line x1="-18" y1="-4" x2="-14" y2="64" stroke="#D96B43" stroke-width="8"/>
+        <line x1="18" y1="-4" x2="14" y2="64" stroke="#D96B43" stroke-width="8"/>
+        <circle cx="-20" cy="-14" r="14" fill="#D96B43"/>
+        <circle cx="0" cy="-24" r="16" fill="#F6F2EA"/>
+        <circle cx="20" cy="-14" r="14" fill="#D96B43"/>
+      </g>
+      <!-- Right pan: vivid stack (burger + egg + steak) -->
+      <path d="M 544 288 Q 624 312 704 288 Z" fill="#F6F2EA"/>
+      <g transform="translate(624, 240)">
+        <!-- Burger -->
+        <path d="M -52 14 Q -52 -16 0 -16 Q 52 -16 52 14 Z" fill="#D96B43"/>
+        <rect x="-56" y="18" width="112" height="14" rx="5" fill="#111f30" stroke="#F6F2EA" stroke-width="2"/>
+        <rect x="-52" y="34" width="104" height="14" rx="5" fill="#F6F2EA"/>
+        <!-- Egg floating beside -->
+        <ellipse cx="-38" cy="-42" rx="22" ry="14" fill="#F6F2EA"/>
+        <circle cx="-36" cy="-42" r="7" fill="#D96B43"/>
+        <!-- Steak slice beside -->
+        <ellipse cx="32" cy="-44" rx="26" ry="15" fill="#111f30" stroke="#D96B43" stroke-width="3"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

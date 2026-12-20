@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s75-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s75-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#14181c" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="386" height="450" fill="#14181c" opacity="0.45"/><line x1="386" y1="40" x2="386" y2="410" stroke="#F4F4F0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: rigid ruler crossed out -->
+      <g transform="translate(198, 224) rotate(-22)" opacity="0.62">
+        <rect x="-126" y="-26" width="252" height="52" rx="6" fill="#14181c" stroke="#888b8c" stroke-width="3"/>
+        <line x1="-100" y1="-26" x2="-100" y2="-12" stroke="#888b8c" stroke-width="3"/><line x1="-80" y1="-26" x2="-80" y2="-2" stroke="#888b8c" stroke-width="3"/><line x1="-60" y1="-26" x2="-60" y2="-12" stroke="#888b8c" stroke-width="3"/><line x1="-40" y1="-26" x2="-40" y2="-2" stroke="#888b8c" stroke-width="3"/><line x1="-20" y1="-26" x2="-20" y2="-12" stroke="#888b8c" stroke-width="3"/><line x1="0" y1="-26" x2="0" y2="-2" stroke="#888b8c" stroke-width="3"/><line x1="20" y1="-26" x2="20" y2="-12" stroke="#888b8c" stroke-width="3"/><line x1="40" y1="-26" x2="40" y2="-2" stroke="#888b8c" stroke-width="3"/><line x1="60" y1="-26" x2="60" y2="-12" stroke="#888b8c" stroke-width="3"/><line x1="80" y1="-26" x2="80" y2="-2" stroke="#888b8c" stroke-width="3"/><line x1="100" y1="-26" x2="100" y2="-12" stroke="#888b8c" stroke-width="3"/>
+        <circle cx="0" cy="0" r="76" fill="none" stroke="#F4F4F0" stroke-width="3.5" opacity="0.58"/>
+        <line x1="-54" y1="-54" x2="54" y2="54" stroke="#F4F4F0" stroke-width="3.5" opacity="0.58"/>
+      </g>
+      <!-- RIGHT: organic compass needle pointing straight to dominant golden wedge -->
+      <g transform="translate(592, 224)">
+        <circle cx="0" cy="0" r="134" fill="#D95D39" opacity="0.14"/><circle cx="0" cy="0" r="96.5" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.4"/>
+        <!-- Pie ring with one highlighted wedge -->
+        <circle cx="0" cy="0" r="102" fill="#14181c" stroke="#888b8c" stroke-width="3"/>
+        <path d="M 0 0 L 0 -102 A 102 102 0 0 1 94 -38 Z" fill="#D95D39"/>
+        <!-- Compass needle pointing NE -->
+        <polygon points="0,0 56,-68 -8,-18" fill="#F4F4F0"/>
+        <polygon points="0,0 -56,68 8,18" fill="#888b8c" opacity="0.72"/>
+        <circle cx="0" cy="0" r="14" fill="#14181c" stroke="#F4F4F0" stroke-width="3"/>
+        <polygon points="84,-99 88.2,-88.2 99,-84 88.2,-79.8 84,-69 79.8,-79.8 69,-84 79.8,-88.2" fill="#D95D39"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

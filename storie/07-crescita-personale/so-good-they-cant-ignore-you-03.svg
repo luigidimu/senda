@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s69-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s69-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Center fulcrum pillar -->
+      <polygon points="400,192 430,376 370,376" fill="#1e2a23" stroke="#F6F3EC" stroke-width="3"/>
+      <circle cx="400" cy="192" r="14" fill="#D4A03D"/>
+      <!-- Tilted beam: right side heavier (lower) -->
+      <g transform="translate(400, 192) rotate(11)">
+        <rect x="-228" y="-8" width="456" height="16" rx="8" fill="#F6F3EC"/>
+        <!-- Left pan (higher): interchangeable plain blocks -->
+        <line x1="-196" y1="8" x2="-196" y2="66" stroke="#96a193" stroke-width="3"/>
+        <rect x="-252" y="66" width="112" height="12" rx="5" fill="#96a193"/>
+        <rect x="-236" y="38" width="38" height="28" rx="4" fill="#96a193" opacity="0.65"/>
+        <rect x="-192" y="38" width="38" height="28" rx="4" fill="#96a193" opacity="0.5"/>
+        <rect x="-214" y="10" width="38" height="28" rx="4" fill="#96a193" opacity="0.55"/>
+        <!-- Right pan (lower): rare radiant diamond skill -->
+        <line x1="196" y1="8" x2="196" y2="66" stroke="#D4A03D" stroke-width="3"/>
+        <rect x="140" y="66" width="112" height="12" rx="5" fill="#D4A03D"/>
+        <g transform="rotate(-11 196 22)">
+          <circle cx="196" cy="18" r="60" fill="#D4A03D" opacity="0.2"/><circle cx="196" cy="18" r="43.2" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.45"/>
+          <polygon points="196.0,-28.0 232.0,18.0 196.0,64.0 160.0,18.0" fill="#D4A03D"/>
+          <polygon points="196.0,-10.0 212.0,18.0 196.0,46.0 180.0,18.0" fill="#F6F3EC"/>
+        </g>
+      </g>
+      <polygon points="616,122 619.36,130.64 628,134 619.36,137.36 616,146 612.64,137.36 604,134 612.64,130.64" fill="#F6F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

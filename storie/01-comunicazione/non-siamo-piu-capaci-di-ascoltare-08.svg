@@ -1,0 +1,38 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s5-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s5-8-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#111f30" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#111f30" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F6F2EA" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Table with face-down phone pulling gaze away -->
+      <g transform="translate(52, 92)">
+        <rect x="20" y="198" width="276" height="14" rx="4" fill="#F6F2EA" opacity="0.72"/>
+        <!-- Wine glasses -->
+        <path d="M 62 128 L 94 128 L 86 164 Q 78 172 70 164 Z" fill="#8692a2" opacity="0.65"/>
+        <line x1="78" y1="168" x2="78" y2="198" stroke="#8692a2" stroke-width="4"/>
+        <path d="M 222 128 L 254 128 L 246 164 Q 238 172 230 164 Z" fill="#8692a2" opacity="0.65"/>
+        <line x1="238" y1="168" x2="238" y2="198" stroke="#8692a2" stroke-width="4"/>
+        <!-- Face-down phone in center glowing softly -->
+        <rect x="122" y="182" width="72" height="16" rx="4" fill="#111f30" stroke="#D96B43" stroke-width="3"/>
+        <circle cx="158" cy="182" r="46" fill="#D96B43" opacity="0.1"/>
+        <!-- Dashed gaze threads stolen down toward phone -->
+        <line x1="78" y1="74" x2="152" y2="176" stroke="#D96B43" stroke-width="2.5" stroke-dasharray="5 6"/>
+        <line x1="238" y1="74" x2="164" y2="176" stroke="#D96B43" stroke-width="2.5" stroke-dasharray="5 6"/>
+        <circle cx="78" cy="60" r="18" fill="#8692a2" opacity="0.7"/>
+        <circle cx="238" cy="60" r="18" fill="#8692a2" opacity="0.7"/>
+      </g>
+      <!-- RIGHT: Clean table with glowing direct connection + phone tucked in bag below -->
+      <g transform="translate(446, 92)">
+        <rect x="20" y="198" width="276" height="14" rx="4" fill="#F6F2EA"/>
+        <path d="M 62 128 L 94 128 L 86 164 Q 78 172 70 164 Z" fill="#F6F2EA"/>
+        <line x1="78" y1="168" x2="78" y2="198" stroke="#F6F2EA" stroke-width="4"/>
+        <path d="M 222 128 L 254 128 L 246 164 Q 238 172 230 164 Z" fill="#F6F2EA"/>
+        <line x1="238" y1="168" x2="238" y2="198" stroke="#F6F2EA" stroke-width="4"/>
+        <!-- Luminous direct bridge between the two people -->
+        <circle cx="158" cy="60" r="74" fill="#D96B43" opacity="0.14"/><circle cx="158" cy="60" r="53.3" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.42"/>
+        <line x1="100" y1="60" x2="216" y2="60" stroke="#D96B43" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="78" cy="60" r="20" fill="#F6F2EA"/>
+        <circle cx="238" cy="60" r="20" fill="#D96B43"/>
+        <!-- Closed bag under table holding phone safely -->
+        <rect x="122" y="232" width="72" height="46" rx="10" fill="#111f30" stroke="#8692a2" stroke-width="3"/>
+        <path d="M 140 232 A 18 18 0 0 1 176 232" fill="none" stroke="#8692a2" stroke-width="3.5"/>
+        <circle cx="158" cy="255" r="5" fill="#F6F2EA" opacity="0.6"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

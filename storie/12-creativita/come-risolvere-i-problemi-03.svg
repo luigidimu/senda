@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s120-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s120-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#242037" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- LEFT: Previously solved problem shape -->
+      <g transform="translate(214, 212)">
+        <rect x="-122" y="-116" width="244" height="232" rx="16" fill="#242037" stroke="#9c94b3" stroke-width="3"/>
+        <polygon points="-58,56 -22,-54 68,-18 32,68" fill="#9c94b3" opacity="0.45" stroke="#f4f2fb" stroke-width="3.5" stroke-linejoin="round"/>
+        <!-- Core highlighted matching diagonal -->
+        <line x1="-22" y1="-54" x2="32" y2="68" stroke="#e3a348" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="76" cy="-72" r="22" fill="#e3a348"/><polyline points="65.4,-71.1 73.4,-62.8 87.4,-79.9" fill="none" stroke="#f4f2fb" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- Glowing similarity bridge arc -->
+      <path d="M 336 168 Q 400 108 464 168" fill="none" stroke="#e3a348" stroke-width="5" stroke-dasharray="8 6"/>
+      <polygon points="472,174 452,170 462,154" fill="#e3a348"/>
+      <!-- RIGHT: Larger rotated new problem lighting up with same core diagonal -->
+      <g transform="translate(586, 212)">
+        <circle cx="0" cy="0" r="136" fill="#e3a348" opacity="0.12"/><circle cx="0" cy="0" r="97.9" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.35"/>
+        <rect x="-128" y="-120" width="256" height="240" rx="16" fill="#242037" stroke="#f4f2fb" stroke-width="3.5"/>
+        <g transform="rotate(24) scale(1.16)">
+          <polygon points="-58,56 -22,-54 68,-18 32,68" fill="#9f755a" fill-opacity="0.32" stroke="#f4f2fb" stroke-width="3.5" stroke-linejoin="round"/>
+          <line x1="-22" y1="-54" x2="32" y2="68" stroke="#e3a348" stroke-width="6" stroke-linecap="round"/>
+        </g>
+        <polygon points="82,-90 85.92,-79.92 96,-76 85.92,-72.08 82,-62 78.08,-72.08 68,-76 78.08,-79.92" fill="#e3a348"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

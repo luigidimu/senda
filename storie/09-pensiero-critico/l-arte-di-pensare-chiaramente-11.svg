@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s87-11-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s87-11-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0f262f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Dramatic overhead museum spotlight -->
+      <polygon points="318,0 482,0 606,376 194,376" fill="#D9A441" opacity="0.14"/>
+      <!-- Pedestal -->
+      <rect x="292" y="294" width="216" height="82" rx="6" fill="#0f262f" stroke="#F5F3EC" stroke-width="3.5"/>
+      <rect x="274" y="278" width="252" height="18" rx="4" fill="#F5F3EC"/>
+      <!-- Glass cloche dome -->
+      <path d="M 304 278 L 304 168 A 96 96 0 0 1 496 168 L 496 278 Z" fill="#F5F3EC" fill-opacity="0.08" stroke="#F5F3EC" stroke-width="3"/>
+      <circle cx="400" cy="60" r="12" fill="#F5F3EC"/>
+      <!-- Humble chipped mug glowing like a priceless jewel -->
+      <circle cx="400" cy="214" r="72" fill="#D9A441" opacity="0.18"/><circle cx="400" cy="214" r="51.8" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.48"/>
+      <g transform="translate(400, 224)">
+        <path d="M -38 -42 L 38 -42 L 32 42 Q 30 52 16 52 L -16 52 Q -30 52 -32 42 Z" fill="#F5F3EC"/>
+        <path d="M 36 -28 Q 66 -28 66 -4 Q 66 20 34 20" fill="none" stroke="#F5F3EC" stroke-width="9" stroke-linecap="round"/>
+        <!-- Tiny visible chip & crack line -->
+        <polygon points="-38,-42 -22,-42 -28,-28" fill="#143845"/>
+        <polyline points="-18,-36 -10,-18 -20,2 -8,20" fill="none" stroke="#0f262f" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <polygon points="328,110 332.48,121.52 344,126 332.48,130.48 328,142 323.52,130.48 312,126 323.52,121.52" fill="#D9A441"/>
+      <polygon points="474,120 477.92,130.08 488,134 477.92,137.92 474,148 470.08,137.92 460,134 470.08,130.08" fill="#F5F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

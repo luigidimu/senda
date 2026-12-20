@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s5-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s5-7-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#111f30" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Interlocking automatic assumption domes over couple -->
+      <path d="M 156 170 A 104 104 0 0 1 356 170" fill="none" stroke="#8692a2" stroke-width="4" stroke-dasharray="6 6" opacity="0.65"/>
+      <path d="M 444 170 A 104 104 0 0 1 644 170" fill="none" stroke="#8692a2" stroke-width="4" stroke-dasharray="6 6" opacity="0.65"/>
+      <!-- Left figure (she) with hidden golden crossroads behind her -->
+      <g transform="translate(220, 128)">
+        <circle cx="-116" cy="-24" r="58" fill="#D96B43" opacity="0.16"/><circle cx="-116" cy="-24" r="41.8" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.45"/>
+        <!-- Signpost / crossroads she's actually thinking about -->
+        <line x1="-116" y1="36" x2="-116" y2="-64" stroke="#F6F2EA" stroke-width="5" stroke-linecap="round"/>
+        <polygon points="-116,-54 -76,-42 -116,-30" fill="#D96B43"/>
+        <polygon points="-116,-22 -156,-10 -116,2" fill="#F6F2EA"/>
+      </g>
+      <g opacity="1.0"><circle cx="276" cy="174" r="20.2" fill="#F6F2EA"/><path d="M 248.4 269.7 L 248.4 229.2 A 27.6 27.6 0 0 1 303.6 229.2 L 303.6 269.7 Z" fill="#F6F2EA"/><rect x="255.8" y="267.7" width="16.6" height="62.6" rx="4.6" fill="#F6F2EA"/><rect x="279.7" y="267.7" width="16.6" height="62.6" rx="4.6" fill="#F6F2EA"/></g>
+      <g opacity="0.78"><circle cx="524" cy="174" r="20.2" fill="#8692a2"/><path d="M 496.4 269.7 L 496.4 229.2 A 27.6 27.6 0 0 1 551.6 229.2 L 551.6 269.7 Z" fill="#8692a2"/><rect x="503.8" y="267.7" width="16.6" height="62.6" rx="4.6" fill="#8692a2"/><rect x="527.7" y="267.7" width="16.6" height="62.6" rx="4.6" fill="#8692a2"/></g>
+      <!-- Overlapping identical bubble stamp cancelling her sentence -->
+      <rect x="336" y="138" width="128" height="62" rx="18" fill="#111f30" stroke="#8692a2" stroke-width="3"/>
+      <line x1="362" y1="169" x2="438" y2="169" stroke="#8692a2" stroke-width="6" stroke-linecap="round"/>
+      <!-- Subtle barrier line between them -->
+      <line x1="400" y1="224" x2="400" y2="352" stroke="#8692a2" stroke-width="2" stroke-dasharray="5 7" opacity="0.5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

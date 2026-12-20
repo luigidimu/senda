@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s130-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s130-1-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#2e2109" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Sweeping upward momentum dotted arc -->
+      <path d="M 164 256 Q 386 78 632 132" fill="none" stroke="#0ec7de" stroke-width="4" stroke-dasharray="8 9" stroke-linecap="round"/>
+      <!-- Stage 1 (Left): Seated cross-legged on floor -->
+      <g transform="translate(164, 344)">
+        <circle cx="0" cy="-76" r="18" fill="#ab9571"/>
+        <path d="M -20 -52 L 20 -52 L 24 0 L -24 0 Z" fill="#ab9571"/>
+        <ellipse cx="-24" cy="6" rx="28" ry="12" fill="#ab9571"/>
+        <ellipse cx="24" cy="6" rx="28" ry="12" fill="#ab9571"/>
+      </g>
+      <!-- Stage 2 (Middle): Rising halfway gracefully without hands -->
+      <g transform="translate(396, 304)">
+        <circle cx="6" cy="-104" r="19" fill="#f9f2eb"/>
+        <path d="M -16 -78 L 24 -76 L 12 -18 L -24 -22 Z" fill="#f9f2eb"/>
+        <polyline points="-12,-20 26,-4 6,54" fill="none" stroke="#f9f2eb" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+        <polyline points="-18,-22 -44,18 -26,56" fill="none" stroke="#f9f2eb" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- Stage 3 (Right): Standing tall & strong with glowing halo -->
+      <circle cx="632" cy="134" r="64" fill="#0ec7de" opacity="0.16"/><circle cx="632" cy="134" r="46.1" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.45"/>
+      <g opacity="1.0"><circle cx="632" cy="134" r="22.0" fill="#0ec7de"/><path d="M 602.0 238.0 L 602.0 194.0 A 30.0 30.0 0 0 1 662.0 194.0 L 662.0 238.0 Z" fill="#0ec7de"/><rect x="610.0" y="236.0" width="18.0" height="68.0" rx="5.0" fill="#0ec7de"/><rect x="636.0" y="236.0" width="18.0" height="68.0" rx="5.0" fill="#0ec7de"/></g>
+      <circle cx="632" cy="54" r="18" fill="#0ec7de"/><polyline points="623.4,54.7 629.8,61.6 641.4,47.5" fill="none" stroke="#2e2109" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

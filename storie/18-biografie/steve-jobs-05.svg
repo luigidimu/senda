@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s173-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s173-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321d16" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <rect x="86" y="336" width="26" height="22" rx="3" fill="#b19083" opacity="0.34"/><rect x="118" y="322" width="26" height="22" rx="3" fill="#b19083" opacity="0.34"/><rect x="148" y="344" width="26" height="22" rx="3" fill="#b19083" opacity="0.34"/><rect x="176" y="330" width="26" height="22" rx="3" fill="#b19083" opacity="0.34"/><rect x="606" y="342" width="26" height="22" rx="3" fill="#b19083" opacity="0.34"/><rect x="636" y="322" width="26" height="22" rx="3" fill="#b19083" opacity="0.34"/><rect x="668" y="336" width="26" height="22" rx="3" fill="#b19083" opacity="0.34"/><rect x="696" y="348" width="26" height="22" rx="3" fill="#b19083" opacity="0.34"/>
+      <!-- Crisp luminous 2x2 whiteboard matrix -->
+      <circle cx="400" cy="208" r="164" fill="#31ccb0" opacity="0.1"/><circle cx="400" cy="208" r="118.1" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.34"/>
+      <rect x="228" y="68" width="344" height="278" rx="16" fill="#321d16" stroke="#fbf1ed" stroke-width="4"/>
+      <line x1="400" y1="88" x2="400" y2="326" stroke="#31ccb0" stroke-width="4"/>
+      <line x1="248" y1="208" x2="552" y2="208" stroke="#31ccb0" stroke-width="4"/>
+      <!-- Top-left: Desktop cube -->
+      <rect x="282" y="106" width="66" height="66" rx="10" fill="#fbf1ed"/>
+      <rect x="294" y="118" width="42" height="32" rx="4" fill="#321d16"/>
+      <!-- Top-right: Pro Tower -->
+      <rect x="462" y="96" width="48" height="86" rx="8" fill="#31ccb0"/>
+      <!-- Bottom-left: Consumer Laptop -->
+      <rect x="276" y="244" width="76" height="48" rx="6" fill="#31ccb0"/>
+      <rect x="266" y="294" width="96" height="10" rx="4" fill="#fbf1ed"/>
+      <!-- Bottom-right: Pro Portable -->
+      <rect x="448" y="244" width="76" height="48" rx="6" fill="#fbf1ed"/>
+      <rect x="438" y="294" width="96" height="10" rx="4" fill="#31ccb0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

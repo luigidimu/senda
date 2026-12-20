@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s110-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s110-6-sfondo)"/><g class="opera">
+      <rect x="0" y="386" width="800" height="64" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="386" x2="800" y2="386" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- TOP ROW: Task stretched across full wide week -->
+      <rect x="76" y="88" width="648" height="106" rx="16" fill="#0c2a1e" stroke="#7ba28f" stroke-width="2.5" stroke-dasharray="8 7"/>
+      <rect x="114" y="126" width="572" height="30" rx="12" fill="#7ba28f" opacity="0.52"/>
+      <!-- Tick dividers -->
+      <line x1="184" y1="88" x2="184" y2="106" stroke="#7ba28f" stroke-width="2"/><line x1="292" y1="88" x2="292" y2="106" stroke="#7ba28f" stroke-width="2"/><line x1="400" y1="88" x2="400" y2="106" stroke="#7ba28f" stroke-width="2"/><line x1="508" y1="88" x2="508" y2="106" stroke="#7ba28f" stroke-width="2"/><line x1="616" y1="88" x2="616" y2="106" stroke="#7ba28f" stroke-width="2"/>
+      <!-- Arrow downward showing compression -->
+      <line x1="400" y1="208" x2="400" y2="244" stroke="#b7a0fb" stroke-width="5" stroke-linecap="round"/>
+      <polygon points="400,256 386,236 414,236" fill="#b7a0fb"/>
+      <!-- BOTTOM ROW: Same task compressed neatly into tight glowing window -->
+      <circle cx="400" cy="314" r="96" fill="#b7a0fb" opacity="0.14"/><circle cx="400" cy="314" r="69.1" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.45"/>
+      <rect x="278" y="264" width="244" height="100" rx="16" fill="#0c2a1e" stroke="#b7a0fb" stroke-width="4"/>
+      <rect x="308" y="299" width="144" height="30" rx="12" fill="#b7a0fb"/>
+      <circle cx="482" cy="314" r="22" fill="#edf6f0"/><polyline points="471.4,314.9 479.4,323.2 493.4,306.1" fill="none" stroke="#b7a0fb" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

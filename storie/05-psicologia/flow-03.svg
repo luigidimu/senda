@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s44-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s44-3-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#171827" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="384" height="450" fill="#171827" opacity="0.45"/><line x1="384" y1="40" x2="384" y2="410" stroke="#F5F3EE" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Vague foggy list + distracting mail envelope -->
+      <g transform="translate(86, 108)" opacity="0.65">
+        <rect x="0" y="0" width="184" height="196" rx="10" fill="#171827" stroke="#8d8a99" stroke-width="3"/>
+        <circle cx="48" cy="64" r="8" fill="#8d8a99"/>
+        <circle cx="104" cy="96" r="12" fill="#8d8a99"/>
+        <circle cx="62" cy="144" r="7" fill="#8d8a99"/>
+        <!-- Distracting email popup -->
+        <rect x="116" y="138" width="96" height="62" rx="8" fill="#8d8a99"/>
+        <polyline points="116,144 164,174 212,144" fill="none" stroke="#171827" stroke-width="4"/>
+      </g>
+      <!-- RIGHT: Crisp 4x4 chessboard with immediate glowing golden next move -->
+      <circle cx="566" cy="216" r="134" fill="#E07A5F" opacity="0.12"/><circle cx="566" cy="216" r="96.5" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.35"/>
+      <rect x="454" y="104" width="224" height="224" rx="8" fill="#171827" stroke="#E07A5F" stroke-width="4"/>
+      <rect x="462" y="112" width="52" height="52" fill="#F5F3EE" opacity="0.86"/><rect x="514" y="112" width="52" height="52" fill="#171827" opacity="0.86"/><rect x="566" y="112" width="52" height="52" fill="#F5F3EE" opacity="0.86"/><rect x="618" y="112" width="52" height="52" fill="#171827" opacity="0.86"/><rect x="462" y="164" width="52" height="52" fill="#171827" opacity="0.86"/><rect x="514" y="164" width="52" height="52" fill="#F5F3EE" opacity="0.86"/><rect x="566" y="164" width="52" height="52" fill="#171827" opacity="0.86"/><rect x="618" y="164" width="52" height="52" fill="#F5F3EE" opacity="0.86"/><rect x="462" y="216" width="52" height="52" fill="#F5F3EE" opacity="0.86"/><rect x="514" y="216" width="52" height="52" fill="#171827" opacity="0.86"/><rect x="566" y="216" width="52" height="52" fill="#F5F3EE" opacity="0.86"/><rect x="618" y="216" width="52" height="52" fill="#171827" opacity="0.86"/><rect x="462" y="268" width="52" height="52" fill="#171827" opacity="0.86"/><rect x="514" y="268" width="52" height="52" fill="#F5F3EE" opacity="0.86"/><rect x="566" y="268" width="52" height="52" fill="#171827" opacity="0.86"/><rect x="618" y="268" width="52" height="52" fill="#F5F3EE" opacity="0.86"/>
+      <!-- Chess piece gliding cleanly along bright arc -->
+      <circle cx="488" cy="242" r="14" fill="#E07A5F" opacity="0.45"/>
+      <path d="M 488 242 Q 538 148 592 190" fill="none" stroke="#E07A5F" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="592" cy="190" r="16" fill="#E07A5F" stroke="#F5F3EE" stroke-width="3"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

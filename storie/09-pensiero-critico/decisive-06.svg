@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s89-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s89-6-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#0f262f" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#0f262f" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F5F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Phone screen showing tiny flat house photo -->
+      <g transform="translate(136, 98)" opacity="0.72">
+        <rect x="0" y="0" width="136" height="232" rx="22" fill="#0f262f" stroke="#839ca1" stroke-width="4"/>
+        <rect x="14" y="26" width="108" height="172" rx="8" fill="#143845"/>
+        <!-- Tiny house icon -->
+        <polygon points="68,78 34,108 102,108" fill="#839ca1"/>
+        <rect x="44" y="108" width="48" height="40" fill="#839ca1"/>
+        <circle cx="68" cy="214" r="7" fill="#839ca1"/>
+      </g>
+      <!-- RIGHT: Real door slightly ajar radiating warm light + stepping stones -->
+      <g transform="translate(502, 82)">
+        <circle cx="96" cy="152" r="134" fill="#D9A441" opacity="0.16"/><circle cx="96" cy="152" r="96.5" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.36"/>
+        <!-- Warm light spill onto floor -->
+        <polygon points="104,286 154,286 204,334 54,334" fill="#D9A441" opacity="0.28"/>
+        <!-- Door frame -->
+        <rect x="24" y="12" width="144" height="274" rx="10" fill="#D9A441"/>
+        <!-- Door panel swung ajar -->
+        <polygon points="24,12 104,28 104,270 24,286" fill="#0f262f" stroke="#F5F3EC" stroke-width="3.5" stroke-linejoin="round"/>
+        <circle cx="88" cy="154" r="7" fill="#F5F3EC"/>
+        <!-- Stepping stones leading inside -->
+        <ellipse cx="128" cy="306" rx="18" ry="8" fill="#F5F3EC"/>
+        <ellipse cx="98" cy="328" rx="15" ry="7" fill="#F5F3EC" opacity="0.72"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

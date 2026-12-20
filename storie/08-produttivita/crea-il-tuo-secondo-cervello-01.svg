@@ -1,0 +1,29 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s77-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s77-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#14181c" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: human profile silhouette overwhelmed by loose floating fragments -->
+      <g transform="translate(182, 212)">
+        <circle cx="0" cy="-24" r="64" fill="#888b8c" opacity="0.82"/>
+        <path d="M -52 134 A 52 52 0 0 1 52 134 Z" fill="#888b8c" opacity="0.82"/>
+        <!-- Tangled floating note dots inside & around head -->
+        <rect x="-86" y="-92" width="28" height="20" rx="3" fill="#14181c" stroke="#F4F4F0" stroke-width="2" transform="rotate(-14 -72 -82)"/>
+        <rect x="44" y="-110" width="26" height="18" rx="3" fill="#14181c" stroke="#D95D39" stroke-width="2" transform="rotate(18 57 -101)"/>
+        <circle cx="-18" cy="-36" r="6" fill="#D95D39"/>
+        <line x1="-18" y1="-22" x2="-18" y2="-46" stroke="#F4F4F0" stroke-width="2.5" opacity="0.6"/>
+        <line x1="-30" y1="-34" x2="-6" y2="-34" stroke="#F4F4F0" stroke-width="2.5" opacity="0.6"/>
+      </g>
+      <!-- Dotted funnel streams carrying data rightward -->
+      <path d="M 278 164 Q 350 152 436 168" fill="none" stroke="#D95D39" stroke-width="3" stroke-dasharray="6 7"/>
+      <path d="M 284 206 Q 356 206 436 212" fill="none" stroke="#F4F4F0" stroke-width="3" stroke-dasharray="6 7" opacity="0.7"/>
+      <path d="M 278 248 Q 352 264 436 254" fill="none" stroke="#884635" stroke-width="3" stroke-dasharray="6 7"/>
+      <!-- Right: Structured glowing digital second brain grid cabinet -->
+      <g transform="translate(454, 96)">
+        <circle cx="130" cy="118" r="128" fill="#D95D39" opacity="0.12"/><circle cx="130" cy="118" r="92.2" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.35"/>
+        <rect x="0" y="0" width="260" height="236" rx="18" fill="#14181c" stroke="#F4F4F0" stroke-width="3.5"/>
+        <!-- Organized 3x3 note tiles with connecting glowing pattern line -->
+        <rect x="26" y="28" width="60" height="48" rx="8" fill="#D95D39" stroke="#F4F4F0" stroke-width="1.8" opacity="0.92"/><rect x="100" y="28" width="60" height="48" rx="8" fill="#252A30" stroke="#F4F4F0" stroke-width="1.8" opacity="0.92"/><rect x="174" y="28" width="60" height="48" rx="8" fill="#252A30" stroke="#F4F4F0" stroke-width="1.8" opacity="0.92"/><rect x="26" y="94" width="60" height="48" rx="8" fill="#252A30" stroke="#F4F4F0" stroke-width="1.8" opacity="0.92"/><rect x="100" y="94" width="60" height="48" rx="8" fill="#D95D39" stroke="#F4F4F0" stroke-width="1.8" opacity="0.92"/><rect x="174" y="94" width="60" height="48" rx="8" fill="#252A30" stroke="#F4F4F0" stroke-width="1.8" opacity="0.92"/><rect x="26" y="160" width="60" height="48" rx="8" fill="#252A30" stroke="#F4F4F0" stroke-width="1.8" opacity="0.92"/><rect x="100" y="160" width="60" height="48" rx="8" fill="#252A30" stroke="#F4F4F0" stroke-width="1.8" opacity="0.92"/><rect x="174" y="160" width="60" height="48" rx="8" fill="#D95D39" stroke="#F4F4F0" stroke-width="1.8" opacity="0.92"/>
+        <polyline points="56,52 130,118 204,184" fill="none" stroke="#F4F4F0" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="56" cy="52" r="7" fill="#F4F4F0"/>
+        <circle cx="130" cy="118" r="9" fill="#F4F4F0"/>
+        <circle cx="204" cy="184" r="7" fill="#F4F4F0"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

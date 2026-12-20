@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s29-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s29-4-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#32131b" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Calm night crescent moon & tiny stars above -->
+      <path d="M 654 78 A 34 34 0 1 0 688 130 A 26 26 0 1 1 654 78 Z" fill="#F4EFE6" opacity="0.88"/>
+      <polygon points="134,90 137.36,98.64 146,102 137.36,105.36 134,114 130.64,105.36 122,102 130.64,98.64" fill="#C89B3C"/>
+      <polygon points="182,126 184.24,131.76 190,134 184.24,136.24 182,142 179.76,136.24 174,134 179.76,131.76" fill="#F4EFE6"/>
+      <!-- Soft fading rigid clipboard wall behind left -->
+      <g opacity="0.24">
+        <rect x="86" y="168" width="110" height="148" rx="8" fill="#32131b" stroke="#ae8386" stroke-width="2.5"/>
+        <rect x="108" y="200" width="66" height="8" rx="4" fill="#ae8386"/>
+        <rect x="108" y="226" width="54" height="8" rx="4" fill="#ae8386"/>
+        <rect x="108" y="252" width="66" height="8" rx="4" fill="#ae8386"/>
+      </g>
+      <!-- Two interlocking luminous rings: Empathy (heart) + Authority (star medal) -->
+      <circle cx="400" cy="224" r="152" fill="#C89B3C" opacity="0.12"/><circle cx="400" cy="224" r="109.4" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.34"/>
+      <!-- Left ring: Empathy heart -->
+      <circle cx="326" cy="224" r="102" fill="#32131b" fill-opacity="0.72" stroke="#F4EFE6" stroke-width="6"/>
+      <path d="M 304 252 C 266 226 266 194 288 190 C 296 188 302 194 304 202 C 306 194 312 188 320 190 C 342 194 342 226 304 252 Z"
+            fill="#F4EFE6"/>
+      <!-- Right ring: Authority crest star -->
+      <circle cx="474" cy="224" r="102" fill="#6E1F2D" fill-opacity="0.72" stroke="#C89B3C" stroke-width="6"/>
+      <circle cx="496" cy="224" r="38" fill="#C89B3C"/>
+      <polygon points="496,200 502.72,217.28 520,224 502.72,230.72 496,248 489.28,230.72 472,224 489.28,217.28" fill="#F4EFE6"/>
+      <!-- Bright overlap fusion core -->
+      <ellipse cx="400" cy="224" rx="26" ry="66" fill="#C89B3C" opacity="0.28"/>
+      <polygon points="400,210 403.92,220.08 414,224 403.92,227.92 400,238 396.08,227.92 386,224 396.08,220.08" fill="#F4EFE6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

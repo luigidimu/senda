@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s24-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s24-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Curved guiding dotted path through 3 innocent check circles -->
+      <path d="M 134 252 Q 252 142 356 232 Q 456 304 590 232" fill="none" stroke="#F4EFE6" stroke-width="4" stroke-dasharray="8 8" opacity="0.55"/>
+      <!-- Three innocent little stepping-stone checkmarks -->
+      <circle cx="142" cy="248" r="28" fill="#F4EFE6"/><polyline points="128.6,249.1 138.6,259.8 156.6,237.9" fill="none" stroke="#32131b" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="276" cy="178" r="28" fill="#F4EFE6"/><polyline points="262.6,179.1 272.6,189.8 290.6,167.9" fill="none" stroke="#32131b" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="410" cy="250" r="28" fill="#F4EFE6"/><polyline points="396.6,251.1 406.6,261.8 424.6,239.9" fill="none" stroke="#32131b" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Heavy snapping brass trap closing around final contract on right -->
+      <g transform="translate(612, 224)">
+        <circle cx="0" cy="0" r="108" fill="#C89B3C" opacity="0.16"/><circle cx="0" cy="0" r="77.8" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.45"/>
+        <!-- Upper jagged jaw -->
+        <path d="M -86 -8 A 88 88 0 0 1 86 -8 L 62 -8 L 44 -28 L 22 -8 L 0 -28 L -22 -8 L -44 -28 L -62 -8 Z"
+              fill="#C89B3C"/>
+        <!-- Lower jagged jaw -->
+        <path d="M -86 14 A 88 88 0 0 0 86 14 L 62 14 L 44 34 L 22 14 L 0 34 L -22 14 L -44 34 L -62 14 Z"
+              fill="#C89B3C"/>
+        <!-- Rolled contract trapped inside center -->
+        <rect x="-32" y="-12" width="64" height="24" rx="10" fill="#F4EFE6"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s138-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s138-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#04282f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#04282f" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#ebf6f8" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Endless repetitive newspaper stack -->
+      <g opacity="0.72">
+        <rect x="104" y="118" width="176" height="24" rx="4" fill="#04282f" stroke="#71a0a7" stroke-width="2.5"/><rect x="118" y="150" width="176" height="24" rx="4" fill="#04282f" stroke="#71a0a7" stroke-width="2.5"/><rect x="104" y="182" width="176" height="24" rx="4" fill="#04282f" stroke="#71a0a7" stroke-width="2.5"/><rect x="118" y="214" width="176" height="24" rx="4" fill="#04282f" stroke="#71a0a7" stroke-width="2.5"/><rect x="104" y="246" width="176" height="24" rx="4" fill="#04282f" stroke="#71a0a7" stroke-width="2.5"/><rect x="118" y="278" width="176" height="24" rx="4" fill="#04282f" stroke="#71a0a7" stroke-width="2.5"/><rect x="104" y="310" width="176" height="24" rx="4" fill="#04282f" stroke="#71a0a7" stroke-width="2.5"/><rect x="118" y="342" width="176" height="24" rx="4" fill="#04282f" stroke="#71a0a7" stroke-width="2.5"/>
+        <line x1="126" y1="130" x2="210" y2="130" stroke="#ebf6f8" stroke-width="4" opacity="0.4"/>
+        <line x1="140" y1="162" x2="246" y2="162" stroke="#ebf6f8" stroke-width="4" opacity="0.4"/>
+        <line x1="126" y1="194" x2="220" y2="194" stroke="#ebf6f8" stroke-width="4" opacity="0.4"/>
+      </g>
+      <!-- RIGHT: Quiet wide horizon with one calm star -->
+      <circle cx="600" cy="148" r="86" fill="#ed8ec0" opacity="0.14"/><circle cx="600" cy="148" r="61.9" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.42"/>
+      <polygon points="600,118 608.4,139.6 630,148 608.4,156.4 600,178 591.6,156.4 570,148 591.6,139.6" fill="#ed8ec0"/>
+      <line x1="452" y1="292" x2="748" y2="292" stroke="#ebf6f8" stroke-width="4"/>
+      <line x1="504" y1="324" x2="696" y2="324" stroke="#ebf6f8" stroke-width="2.5" opacity="0.45"/>
+      <line x1="548" y1="350" x2="652" y2="350" stroke="#837393" stroke-width="2.5" opacity="0.5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s89-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s89-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0f262f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Bottom-center tight maze box (inside view) -->
+      <rect x="148" y="156" width="278" height="220" rx="12" fill="#0f262f" stroke="#839ca1" stroke-width="3.5"/>
+      <path d="M 192 204 L 322 204 L 322 288 L 236 288 L 236 332 L 382 332" fill="none" stroke="#839ca1" stroke-width="7" stroke-linecap="round" opacity="0.65"/>
+      <circle cx="274" cy="246" r="12" fill="#839ca1"/>
+      <!-- Elevated outside figure looking down with crystal-clear golden sightline -->
+      <circle cx="608" cy="128" r="72" fill="#D9A441" opacity="0.16"/><circle cx="608" cy="128" r="51.8" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.45"/>
+      <g opacity="1.0"><circle cx="608" cy="92" r="20.2" fill="#F5F3EC"/><path d="M 580.4 187.7 L 580.4 147.2 A 27.6 27.6 0 0 1 635.6 147.2 L 635.6 187.7 Z" fill="#F5F3EC"/><rect x="587.8" y="185.7" width="16.6" height="62.6" rx="4.6" fill="#F5F3EC"/><rect x="611.7" y="185.7" width="16.6" height="62.6" rx="4.6" fill="#F5F3EC"/></g>
+      <!-- Wide sweeping perspective lines seeing straight to exit -->
+      <path d="M 556 122 L 426 244" fill="none" stroke="#D9A441" stroke-width="3.5" stroke-dasharray="7 6"/>
+      <path d="M 564 136 L 444 332" fill="none" stroke="#D9A441" stroke-width="3.5" stroke-dasharray="7 6"/>
+      <!-- Glowing clear exit beacon outside maze -->
+      <rect x="422" y="294" width="24" height="82" rx="6" fill="#D9A441"/>
+      <polygon points="468,240 472.48,251.52 484,256 472.48,260.48 468,272 463.52,260.48 452,256 463.52,251.52" fill="#D9A441"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

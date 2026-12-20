@@ -1,0 +1,28 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s48-10-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s48-10-sfondo)"/><g class="opera">
+      <!-- Left: External camera lens capturing bright world -->
+      <rect x="78" y="138" width="118" height="88" rx="14" fill="#171827" stroke="#F5F3EE" stroke-width="3"/>
+      <circle cx="137" cy="182" r="28" fill="#2D2A4A" stroke="#E07A5F" stroke-width="4"/>
+      <circle cx="137" cy="182" r="12" fill="#E07A5F"/>
+      <rect x="116" y="122" width="42" height="16" rx="4" fill="#F5F3EE"/>
+      <!-- Electric pulse wire routing down to tongue-pad sensor array -->
+      <path d="M 196 182 L 268 182 L 268 322 L 328 322" fill="none" stroke="#E07A5F" stroke-width="3.5" stroke-dasharray="6 6"/>
+      <circle cx="232" cy="182" r="5" fill="#F5F3EE"/>
+      <circle cx="268" cy="248" r="5" fill="#E07A5F"/>
+      <!-- Center-top: Sealed dark cranial dome enclosing glowing brain -->
+      <path d="M 294 218 A 106 106 0 1 1 506 218 L 486 254 L 314 254 Z"
+            fill="#171827" stroke="#8d8a99" stroke-width="4"/>
+      <circle cx="400" cy="174" r="62" fill="#E07A5F" opacity="0.16"/><circle cx="400" cy="174" r="44.6" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="384" cy="172" r="28" fill="#F5F3EE"/>
+      <circle cx="416" cy="172" r="28" fill="#F5F3EE"/>
+      <circle cx="400" cy="190" r="20" fill="#F5F3EE"/>
+      <!-- Tactile sensor grid pad below dome -->
+      <rect x="330" y="280" width="140" height="84" rx="22" fill="#2D2A4A" stroke="#F5F3EE" stroke-width="3"/>
+      <circle cx="356" cy="302" r="6" fill="#8d8a99"/><circle cx="378" cy="302" r="4" fill="#8d8a99"/><circle cx="400" cy="302" r="6" fill="#8d8a99"/><circle cx="422" cy="302" r="4" fill="#8d8a99"/><circle cx="444" cy="302" r="6" fill="#8d8a99"/><circle cx="356" cy="322" r="4" fill="#8d8a99"/><circle cx="378" cy="322" r="6" fill="#E07A5F"/><circle cx="400" cy="322" r="4" fill="#E07A5F"/><circle cx="422" cy="322" r="6" fill="#E07A5F"/><circle cx="444" cy="322" r="4" fill="#8d8a99"/><circle cx="356" cy="342" r="6" fill="#8d8a99"/><circle cx="378" cy="342" r="4" fill="#8d8a99"/><circle cx="400" cy="342" r="6" fill="#8d8a99"/><circle cx="422" cy="342" r="4" fill="#8d8a99"/><circle cx="444" cy="342" r="6" fill="#8d8a99"/>
+      <!-- Right: Decoded glowing spatial orientation beacons -->
+      <path d="M 484 322 L 568 322 L 568 238" fill="none" stroke="#F5F3EE" stroke-width="3" stroke-dasharray="5 5"/>
+      <rect x="598" y="108" width="124" height="196" rx="16" fill="#2D2A4A" stroke="#E07A5F" stroke-width="3"/>
+      <circle cx="660" cy="174" r="32" fill="none" stroke="#E07A5F" stroke-width="3"/>
+      <polygon points="660,152 674,186 660,178 646,186" fill="#E07A5F"/>
+      <line x1="628" y1="242" x2="692" y2="242" stroke="#F5F3EE" stroke-width="4" stroke-linecap="round"/>
+      <line x1="640" y1="264" x2="680" y2="264" stroke="#8f5656" stroke-width="4" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

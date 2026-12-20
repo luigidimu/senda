@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s123-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s123-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#2e2109" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="214" r="148" fill="#0ec7de" opacity="0.12"/><circle cx="400" cy="214" r="106.6" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.34"/>
+      <!-- Stylized brain silhouette container -->
+      <path d="M 224 238 C 204 176 248 112 318 106 C 344 74 422 68 468 100 C 542 104 590 164 574 232 C 562 284 510 314 452 310 C 426 332 374 334 344 312 C 282 322 238 286 224 238 Z"
+            fill="#2e2109" stroke="#f9f2eb" stroke-width="3.2"/>
+      <!-- Inner hippocampus glow chamber -->
+      <path d="M 326 276 Q 400 228 474 276 Q 400 302 326 276 Z" fill="#348a7b" opacity="0.45"/>
+      <!-- Neural growth network -->
+      <line x1="400" y1="268" x2="366" y2="206" stroke="#0ec7de" stroke-width="3.2" opacity="0.82"/><line x1="400" y1="268" x2="434" y2="208" stroke="#0ec7de" stroke-width="3.2" opacity="0.82"/><line x1="366" y1="206" x2="332" y2="162" stroke="#0ec7de" stroke-width="3.2" opacity="0.82"/><line x1="366" y1="206" x2="400" y2="126" stroke="#0ec7de" stroke-width="3.2" opacity="0.82"/><line x1="434" y1="208" x2="400" y2="126" stroke="#0ec7de" stroke-width="3.2" opacity="0.82"/><line x1="434" y1="208" x2="468" y2="158" stroke="#0ec7de" stroke-width="3.2" opacity="0.82"/><line x1="366" y1="206" x2="296" y2="224" stroke="#0ec7de" stroke-width="3.2" opacity="0.82"/><line x1="434" y1="208" x2="506" y2="222" stroke="#0ec7de" stroke-width="3.2" opacity="0.82"/><line x1="332" y1="162" x2="400" y2="126" stroke="#0ec7de" stroke-width="3.2" opacity="0.82"/><line x1="400" y1="126" x2="468" y2="158" stroke="#0ec7de" stroke-width="3.2" opacity="0.82"/>
+      <circle cx="332" cy="162" r="12" fill="#f9f2eb"/><circle cx="332" cy="162" r="5.0" fill="#472f05"/><circle cx="400" cy="126" r="15" fill="#0ec7de"/><circle cx="400" cy="126" r="6.3" fill="#472f05"/><circle cx="468" cy="158" r="12" fill="#f9f2eb"/><circle cx="468" cy="158" r="5.0" fill="#472f05"/><circle cx="296" cy="224" r="10" fill="#f9f2eb"/><circle cx="296" cy="224" r="4.2" fill="#472f05"/><circle cx="366" cy="206" r="13" fill="#f9f2eb"/><circle cx="366" cy="206" r="5.5" fill="#472f05"/><circle cx="434" cy="208" r="13" fill="#f9f2eb"/><circle cx="434" cy="208" r="5.5" fill="#472f05"/><circle cx="506" cy="222" r="10" fill="#f9f2eb"/><circle cx="506" cy="222" r="4.2" fill="#472f05"/><circle cx="400" cy="268" r="16" fill="#0ec7de"/><circle cx="400" cy="268" r="6.7" fill="#472f05"/>
+      <!-- Fertilizing BDNF droplets descending into brain -->
+      <path d="M 318 52 C 306 72 318 82 318 82 C 318 82 330 72 318 52 Z" fill="#0ec7de"/>
+      <path d="M 400 38 C 386 62 400 74 400 74 C 400 74 414 62 400 38 Z" fill="#f9f2eb"/>
+      <path d="M 484 54 C 472 74 484 84 484 84 C 484 84 496 74 484 54 Z" fill="#0ec7de"/>
+      <!-- Subtle sprouting leaves at crown -->
+      <ellipse cx="378" cy="106" rx="18" ry="8" transform="rotate(-32 378 106)" fill="#0ec7de"/>
+      <ellipse cx="422" cy="106" rx="18" ry="8" transform="rotate(32 422 106)" fill="#0ec7de"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

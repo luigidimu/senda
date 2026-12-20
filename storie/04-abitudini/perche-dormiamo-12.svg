@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s40-12-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s40-12-sfondo)"/><g class="opera">
+      <!-- Night road vanishing perspective -->
+      <rect x="0" y="246" width="800" height="204" fill="#112726" opacity="0.72"/>
+      <polygon points="334,246 466,246 726,450 74,450" fill="#183a35" stroke="#869d95" stroke-width="3"/>
+      <line x1="400" y1="252" x2="400" y2="444" stroke="#F5F2EB" stroke-width="4" stroke-dasharray="18 22" opacity="0.45"/>
+      <!-- Drifting car veering right across lane line -->
+      <g transform="translate(468, 306) rotate(12)">
+        <rect x="-54" y="-22" width="108" height="44" rx="12" fill="#F5F2EB"/>
+        <rect x="-36" y="-40" width="72" height="24" rx="8" fill="#52756e"/>
+        <circle cx="-36" cy="2" r="9" fill="#E09F3E"/>
+        <circle cx="36" cy="2" r="9" fill="#E09F3E"/>
+      </g>
+      <!-- Giant shutting eyelid framed above the highway -->
+      <circle cx="400" cy="134" r="108" fill="#E09F3E" opacity="0.14"/><circle cx="400" cy="134" r="77.8" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.42"/>
+      <path d="M 244 134 Q 400 46 556 134 Q 400 176 244 134 Z" fill="#112726" stroke="#F5F2EB" stroke-width="5"/>
+      <!-- Closed heavy upper lid curve -->
+      <path d="M 244 134 Q 400 176 556 134" fill="none" stroke="#E09F3E" stroke-width="9" stroke-linecap="round"/>
+      <!-- Subtle alert triangle peak -->
+      <polygon points="400,56 418,90 382,90" fill="#E09F3E"/>
+      <circle cx="400" cy="82" r="3.5" fill="#112726"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

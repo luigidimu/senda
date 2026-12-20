@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s175-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s175-1-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#321d16" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#321d16" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#fbf1ed" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: heavier stooped figure beside dim television box -->
+      <g opacity="0.68">
+        <rect x="86" y="138" width="94" height="68" rx="8" fill="#321d16" stroke="#b19083" stroke-width="3"/>
+        <circle cx="133" cy="172" r="14" fill="#31ccb0" opacity="0.35"/>
+        <g opacity="1.0"><circle cx="272" cy="184" r="22.4" fill="#b19083"/><path d="M 241.4 290.1 L 241.4 245.2 A 30.6 30.6 0 0 1 302.6 245.2 L 302.6 290.1 Z" fill="#b19083"/><rect x="249.6" y="288.1" width="18.4" height="69.4" rx="5.1" fill="#b19083"/><rect x="276.1" y="288.1" width="18.4" height="69.4" rx="5.1" fill="#b19083"/></g>
+      </g>
+      <!-- RIGHT: lean dynamic figure leaping over luminous ocean wave crest -->
+      <g>
+        <circle cx="588" cy="178" r="96" fill="#31ccb0" opacity="0.16"/><circle cx="588" cy="178" r="69.1" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.45"/>
+        <path d="M 432 342 Q 512 288 588 338 T 744 316 L 744 366 L 432 366 Z" fill="#31ccb0" opacity="0.28"/>
+        <path d="M 432 342 Q 512 288 588 338 T 744 316" fill="none" stroke="#31ccb0" stroke-width="4"/>
+        <!-- Sharp determined upright figure -->
+        <g opacity="1.0"><circle cx="566" cy="148" r="17.2" fill="#fbf1ed"/><path d="M 542.6 229.1 L 542.6 194.8 A 23.4 23.4 0 0 1 589.4 194.8 L 589.4 229.1 Z" fill="#fbf1ed"/><rect x="548.8" y="227.1" width="14.0" height="53.0" rx="3.9" fill="#fbf1ed"/><rect x="569.1" y="227.1" width="14.0" height="53.0" rx="3.9" fill="#fbf1ed"/></g>
+        <!-- Forward trident-like star emblem -->
+        <polygon points="686,114 689.92,124.08 700,128 689.92,131.92 686,142 682.08,131.92 672,128 682.08,124.08" fill="#31ccb0"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s69-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s69-5-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Foundation stairs of earned competence -->
+      <rect x="120" y="322" width="66" height="48" rx="6" fill="#6a7c6a" opacity="0.65"/><rect x="194" y="290" width="66" height="80" rx="6" fill="#6a7c6a" opacity="0.76"/><rect x="268" y="258" width="66" height="112" rx="6" fill="#F6F3EC" opacity="0.87"/><rect x="342" y="226" width="66" height="144" rx="6" fill="#F6F3EC" opacity="0.98"/>
+      <!-- Archway door on right elevated by earned capital -->
+      <g transform="translate(514, 102)">
+        <circle cx="88" cy="108" r="128" fill="#D4A03D" opacity="0.14"/><circle cx="88" cy="108" r="92.2" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.36"/>
+        <path d="M 16 268 L 16 86 A 72 72 0 0 1 160 86 L 160 268 Z"
+              fill="#1e2a23" stroke="#F6F3EC" stroke-width="4"/>
+        <!-- Open glowing door leaf swinging wide -->
+        <path d="M 24 268 L 24 88 A 64 64 0 0 1 152 88 L 152 268 Z" fill="#D4A03D" opacity="0.22"/>
+        <polygon points="24,84 114,54 114,268 24,268" fill="#D4A03D"/>
+        <circle cx="96" cy="170" r="7" fill="#F6F3EC"/>
+      </g>
+      <!-- Key floating above stairs leading to doorway -->
+      <g transform="translate(306, 134) rotate(-24)">
+        <circle cx="0" cy="0" r="24" fill="none" stroke="#D4A03D" stroke-width="9"/>
+        <rect x="20" y="-5" width="76" height="10" rx="4" fill="#D4A03D"/>
+        <rect x="68" y="5" width="9" height="18" rx="2" fill="#D4A03D"/>
+        <rect x="84" y="5" width="9" height="12" rx="2" fill="#D4A03D"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

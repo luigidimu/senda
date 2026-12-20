@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s19-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s19-2-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#512820" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Calm glowing core aura behind joined hands -->
+      <circle cx="400" cy="224" r="134" fill="#E8846B" opacity="0.14"/><circle cx="400" cy="224" r="96.5" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.36"/>
+      <circle cx="400" cy="224" r="72" fill="#E8846B" opacity="0.22"/><circle cx="400" cy="224" r="51.8" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.55"/>
+      <!-- Two figures standing close -->
+      <g opacity="1.0"><circle cx="292" cy="132" r="20.2" fill="#F7F3EC"/><path d="M 264.4 227.7 L 264.4 187.2 A 27.6 27.6 0 0 1 319.6 187.2 L 319.6 227.7 Z" fill="#F7F3EC"/><rect x="271.8" y="225.7" width="16.6" height="62.6" rx="4.6" fill="#F7F3EC"/><rect x="295.7" y="225.7" width="16.6" height="62.6" rx="4.6" fill="#F7F3EC"/></g>
+      <g opacity="1.0"><circle cx="508" cy="132" r="20.2" fill="#F7F3EC"/><path d="M 480.4 227.7 L 480.4 187.2 A 27.6 27.6 0 0 1 535.6 187.2 L 535.6 227.7 Z" fill="#F7F3EC"/><rect x="487.8" y="225.7" width="16.6" height="62.6" rx="4.6" fill="#F7F3EC"/><rect x="511.7" y="225.7" width="16.6" height="62.6" rx="4.6" fill="#F7F3EC"/></g>
+      <!-- Reaching arms joined at center -->
+      <line x1="316" y1="208" x2="394" y2="226" stroke="#F7F3EC" stroke-width="14" stroke-linecap="round"/>
+      <line x1="484" y1="208" x2="406" y2="226" stroke="#F7F3EC" stroke-width="14" stroke-linecap="round"/>
+      <circle cx="400" cy="226" r="18" fill="#E8846B"/>
+      <circle cx="400" cy="226" r="8" fill="#F7F3EC"/>
+      <!-- Nervous system signal calming from jagged outside to smooth center -->
+      <polyline points="62,226 88,184 108,266 128,176 148,272 168,198 188,248 214,226"
+                fill="none" stroke="#d69e8f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      <path d="M 214 226 Q 260 214 306 226 T 400 226 T 494 226 T 586 226"
+            fill="none" stroke="#E8846B" stroke-width="4.5" stroke-linecap="round"/>
+      <polyline points="586,226 612,248 632,198 652,272 672,176 692,266 712,184 738,226"
+                fill="none" stroke="#d69e8f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      <!-- Soft pulse stars overhead -->
+      <polygon points="400,79 403.64,88.36 413,92 403.64,95.64 400,105 396.36,95.64 387,92 396.36,88.36" fill="#E8846B"/>
+      <polygon points="344,101 345.96,106.04 351,108 345.96,109.96 344,115 342.04,109.96 337,108 342.04,106.04" fill="#F7F3EC"/>
+      <polygon points="456,101 457.96,106.04 463,108 457.96,109.96 456,115 454.04,109.96 449,108 454.04,106.04" fill="#F7F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

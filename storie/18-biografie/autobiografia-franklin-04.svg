@@ -1,0 +1,12 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s172-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s172-4-sfondo)"/><g class="opera">
+      <!-- Distant civic library pediment emerging from the Junto -->
+      <polygon points="274,114 400,52 526,114" fill="#321d16" stroke="#31ccb0" stroke-width="2.5" opacity="0.72"/>
+      <line x1="400" y1="114" x2="400" y2="198" stroke="#31ccb0" stroke-width="2.2" stroke-dasharray="5 7" opacity="0.55"/>
+      <!-- Warm round wooden table -->
+      <ellipse cx="400" cy="258" rx="164" ry="96" fill="#321d16" stroke="#fbf1ed" stroke-width="3.5"/>
+      <circle cx="400" cy="258" r="62" fill="#31ccb0" opacity="0.2"/><circle cx="400" cy="258" r="44.6" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.5"/>
+      <line x1="400" y1="258" x2="400.0" y2="180.0" stroke="#31ccb0" stroke-width="2.5" opacity="0.58"/><line x1="400" y1="258" x2="514.3" y2="219.0" stroke="#31ccb0" stroke-width="2.5" opacity="0.58"/><line x1="400" y1="258" x2="514.3" y2="297.0" stroke="#31ccb0" stroke-width="2.5" opacity="0.58"/><line x1="400" y1="258" x2="400.0" y2="336.0" stroke="#31ccb0" stroke-width="2.5" opacity="0.58"/><line x1="400" y1="258" x2="285.7" y2="297.0" stroke="#31ccb0" stroke-width="2.5" opacity="0.58"/><line x1="400" y1="258" x2="285.7" y2="219.0" stroke="#31ccb0" stroke-width="2.5" opacity="0.58"/>
+      <circle cx="400.0" cy="180.0" r="18" fill="#fbf1ed"/><circle cx="514.3" cy="219.0" r="18" fill="#fbf1ed"/><circle cx="514.3" cy="297.0" r="18" fill="#fbf1ed"/><circle cx="400.0" cy="336.0" r="18" fill="#fbf1ed"/><circle cx="285.7" cy="297.0" r="18" fill="#fbf1ed"/><circle cx="285.7" cy="219.0" r="18" fill="#fbf1ed"/>
+      <circle cx="400" cy="258" r="22" fill="#31ccb0"/>
+      <polygon points="400,246 403.36,254.64 412,258 403.36,261.36 400,270 396.64,261.36 388,258 396.64,254.64" fill="#fbf1ed"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

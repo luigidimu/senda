@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s45-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s45-2-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#171827" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- LEFT: Rich premium truffle under tiny subtle tag -->
+      <g transform="translate(216, 232)">
+        <rect x="-74" y="64" width="148" height="72" rx="8" fill="#171827" stroke="#8d8a99" stroke-width="3"/>
+        <circle cx="0" cy="14" r="52" fill="#F5F3EE"/>
+        <path d="M -48 14 A 48 48 0 0 1 48 14" fill="none" stroke="#8f5656" stroke-width="10"/>
+        <circle cx="0" cy="-64" r="14" fill="#8d8a99"/>
+      </g>
+      <!-- RIGHT: Tiny candy with dazzling oversized golden sunburst drawing arrows -->
+      <g transform="translate(556, 214)">
+        <circle cx="0" cy="-14" r="134" fill="#E07A5F" opacity="0.22"/><circle cx="0" cy="-14" r="96.5" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.55"/>
+        <!-- Sunburst rays -->
+        <line x1="74.0" y1="-14.0" x2="114.0" y2="-14.0" stroke="#E07A5F" stroke-width="5" stroke-linecap="round"/><line x1="64.1" y1="23.0" x2="98.7" y2="43.0" stroke="#E07A5F" stroke-width="5" stroke-linecap="round"/><line x1="37.0" y1="50.1" x2="57.0" y2="84.7" stroke="#E07A5F" stroke-width="5" stroke-linecap="round"/><line x1="0.0" y1="60.0" x2="0.0" y2="100.0" stroke="#E07A5F" stroke-width="5" stroke-linecap="round"/><line x1="-37.0" y1="50.1" x2="-57.0" y2="84.7" stroke="#E07A5F" stroke-width="5" stroke-linecap="round"/><line x1="-64.1" y1="23.0" x2="-98.7" y2="43.0" stroke="#E07A5F" stroke-width="5" stroke-linecap="round"/><line x1="-74.0" y1="-14.0" x2="-114.0" y2="-14.0" stroke="#E07A5F" stroke-width="5" stroke-linecap="round"/><line x1="-64.1" y1="-51.0" x2="-98.7" y2="-71.0" stroke="#E07A5F" stroke-width="5" stroke-linecap="round"/><line x1="-37.0" y1="-78.1" x2="-57.0" y2="-112.7" stroke="#E07A5F" stroke-width="5" stroke-linecap="round"/><line x1="-0.0" y1="-88.0" x2="-0.0" y2="-128.0" stroke="#E07A5F" stroke-width="5" stroke-linecap="round"/><line x1="37.0" y1="-78.1" x2="57.0" y2="-112.7" stroke="#E07A5F" stroke-width="5" stroke-linecap="round"/><line x1="64.1" y1="-51.0" x2="98.7" y2="-71.0" stroke="#E07A5F" stroke-width="5" stroke-linecap="round"/>
+        <rect x="-74" y="82" width="148" height="72" rx="8" fill="#171827" stroke="#E07A5F" stroke-width="4"/>
+        <!-- Tiny wrapped candy -->
+        <polygon points="-24,-14 -48,-32 -48,4" fill="#F5F3EE"/>
+        <polygon points="24,-14 48,-32 48,4" fill="#F5F3EE"/>
+        <rect x="-24" y="-32" width="48" height="36" rx="12" fill="#E07A5F"/>
+      </g>
+      <!-- Arrows pulled across toward the sunburst -->
+      <path d="M 304 164 Q 368 122 414 146" fill="none" stroke="#E07A5F" stroke-width="4" stroke-dasharray="6 6"/>
+      <polygon points="424,152 406,154 416,136" fill="#E07A5F"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

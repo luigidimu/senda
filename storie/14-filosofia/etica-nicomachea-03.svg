@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s132-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s132-3-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#04282f" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: classical lyre emitting concentric harmony waves -->
+      <circle cx="250" cy="206" r="118" fill="#ed8ec0" opacity="0.1"/><circle cx="250" cy="206" r="85.0" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.3"/>
+      <g transform="translate(250, 240)">
+        <path d="M -54 -96 C -84 -32 -76 48 -42 74 L 42 74 C 76 48 84 -32 54 -96"
+              fill="none" stroke="#ebf6f8" stroke-width="14" stroke-linecap="round"/>
+        <rect x="-66" y="-102" width="132" height="16" rx="6" fill="#ed8ec0"/>
+        <rect x="-46" y="64" width="92" height="28" rx="8" fill="#04282f" stroke="#ebf6f8" stroke-width="3"/>
+        <line x1="-24" y1="-86" x2="-24" y2="64" stroke="#ebf6f8" stroke-width="2.5"/>
+        <line x1="-8" y1="-86" x2="-8" y2="64" stroke="#ed8ec0" stroke-width="2.5"/>
+        <line x1="8" y1="-86" x2="8" y2="64" stroke="#ebf6f8" stroke-width="2.5"/>
+        <line x1="24" y1="-86" x2="24" y2="64" stroke="#ed8ec0" stroke-width="2.5"/>
+      </g>
+      <!-- Center rhythmic wave arc linking practice to character -->
+      <path d="M 358 206 Q 406 168 456 206" fill="none" stroke="#ed8ec0" stroke-width="4" stroke-dasharray="7 7"/>
+      <!-- Right: column built block by block -->
+      <rect x="494" y="320" width="132" height="36" rx="5" fill="#ebf6f8" opacity="0.48"/><rect x="494" y="276" width="132" height="36" rx="5" fill="#ebf6f8" opacity="0.58"/><rect x="494" y="232" width="132" height="36" rx="5" fill="#ebf6f8" opacity="0.6799999999999999"/><rect x="494" y="188" width="132" height="36" rx="5" fill="#ebf6f8" opacity="0.78"/><rect x="494" y="144" width="132" height="36" rx="5" fill="#ed8ec0" opacity="0.95"/>
+      <rect x="478" y="128" width="164" height="14" rx="4" fill="#ebf6f8"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s78-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s78-9-sfondo)"/><g class="opera">
+      <rect x="0" y="384" width="800" height="66" fill="#14181c" opacity="0.5"/><line x1="0" y1="384" x2="800" y2="384" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- LEFT: Tangled jargon knot cloud -->
+      <g transform="translate(186, 214)">
+        <circle cx="0" cy="0" r="102" fill="#14181c" stroke="#888b8c" stroke-width="3"/>
+        <path d="M -56 -24 C -36 -84 52 -74 44 -14 C 36 42 -68 58 -48 2 C -32 -44 66 -12 52 38 C 38 82 -26 68 -18 10"
+              fill="none" stroke="#888b8c" stroke-width="5" stroke-linecap="round"/>
+        <path d="M -38 42 C 12 -64 62 34 -18 -26" fill="none" stroke="#F4F4F0" stroke-width="3" opacity="0.4"/>
+      </g>
+      <!-- CENTER: Simplifying funnel / prism lens -->
+      <polygon points="326,112 456,184 456,244 326,316" fill="#D95D39" fill-opacity="0.22" stroke="#D95D39" stroke-width="4" stroke-linejoin="round"/>
+      <line x1="392" y1="150" x2="392" y2="278" stroke="#F4F4F0" stroke-width="2" stroke-dasharray="5 6" opacity="0.5"/>
+      <!-- Beam arrow into simple shapes -->
+      <line x1="456" y1="214" x2="508" y2="214" stroke="#D95D39" stroke-width="6"/>
+      <polygon points="522,214 500,200 500,228" fill="#D95D39"/>
+      <!-- RIGHT: Three crystal-clear simple building blocks -->
+      <g transform="translate(616, 214)">
+        <circle cx="0" cy="0" r="114" fill="#D95D39" opacity="0.12"/><circle cx="0" cy="0" r="82.1" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.35"/>
+        <rect x="-56" y="18" width="52" height="52" rx="8" fill="#F4F4F0"/>
+        <circle cx="32" cy="44" r="26" fill="#D95D39"/>
+        <polygon points="-12,-58 34,12 -58,12" fill="#575a5e" stroke="#F4F4F0" stroke-width="3" stroke-linejoin="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s177-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s177-5-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#321d16" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <!-- Looming towering angular shadow wall on left -->
+      <polygon points="40,370 40,68 238,142 328,370" fill="#321d16"/>
+      <polygon points="154,370 258,92 374,370" fill="#321d16" opacity="0.72"/>
+      <!-- Rising radiant beam to the right -->
+      <polygon points="442,370 606,62 760,62 760,370" fill="#31ccb0" opacity="0.14"/>
+      <!-- Poised courageous figure striding forward carrying glowing core -->
+      <circle cx="456" cy="206" r="108" fill="#31ccb0" opacity="0.18"/><circle cx="456" cy="206" r="77.8" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.48"/>
+      <g opacity="1.0"><circle cx="456" cy="146" r="20.2" fill="#fbf1ed"/><path d="M 428.4 241.7 L 428.4 201.2 A 27.6 27.6 0 0 1 483.6 201.2 L 483.6 241.7 Z" fill="#fbf1ed"/><rect x="435.8" y="239.7" width="16.6" height="62.6" rx="4.6" fill="#fbf1ed"/><rect x="459.7" y="239.7" width="16.6" height="62.6" rx="4.6" fill="#fbf1ed"/></g>
+      <!-- Glowing lantern/courage orb held forward -->
+      <circle cx="518" cy="212" r="20" fill="#31ccb0"/>
+      <circle cx="518" cy="212" r="8" fill="#fbf1ed"/>
+      <polygon points="584,130 587.92,140.08 598,144 587.92,147.92 584,158 580.08,147.92 570,144 580.08,140.08" fill="#31ccb0"/>
+      <polygon points="648,176 650.8,183.2 658,186 650.8,188.8 648,196 645.2,188.8 638,186 645.2,183.2" fill="#fbf1ed"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

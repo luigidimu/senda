@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s37-10-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s37-10-sfondo)"/><g class="opera">
+      <!-- Deep calm sea floor -->
+      <rect x="0" y="346" width="800" height="104" fill="#112726" opacity="0.72"/>
+      <!-- Sweeping graceful wave rising and dissolving peacefully -->
+      <path d="M 40 346 Q 168 340 256 218 Q 348 82 448 168 Q 528 240 606 312 Q 668 346 760 346 Z"
+            fill="#869d95" fill-opacity="0.34" stroke="#F5F2EB" stroke-width="3"/>
+      <!-- Luminous crest ribbon -->
+      <path d="M 118 338 Q 204 300 282 184 Q 354 78 446 164 Q 530 242 626 322 Q 684 346 752 346"
+            fill="none" stroke="#E09F3E" stroke-width="7" stroke-linecap="round"/>
+      <!-- Surfer orb serenely balanced on crest -->
+      <circle cx="372" cy="128" r="56" fill="#E09F3E" opacity="0.2"/><circle cx="372" cy="128" r="40.3" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.5"/>
+      <circle cx="372" cy="128" r="22" fill="#F5F2EB"/>
+      <!-- Tiny curved board -->
+      <path d="M 332 150 Q 372 162 414 146" fill="none" stroke="#E09F3E" stroke-width="8" stroke-linecap="round"/>
+      <!-- Dotted trajectory ahead into flat calm water -->
+      <line x1="650" y1="306" x2="736" y2="306" stroke="#F5F2EB" stroke-width="2.5" stroke-dasharray="5 6" opacity="0.6"/>
+      <polygon points="686,246 689.36,254.64 698,258 689.36,261.36 686,270 682.64,261.36 674,258 682.64,254.64" fill="#E09F3E"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

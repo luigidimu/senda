@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s180-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s180-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321d16" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <!-- Perspective open highway fading toward horizon -->
+      <polygon points="116,376 684,376 462,256 338,256" fill="#321d16"/>
+      <line x1="400" y1="264" x2="400" y2="376" stroke="#31ccb0" stroke-width="5" stroke-dasharray="14 14"/>
+      <!-- Signal pole -->
+      <rect x="388" y="248" width="24" height="128" fill="#321d16" stroke="#b19083" stroke-width="2"/>
+      <!-- Traffic light housing -->
+      <rect x="336" y="48" width="128" height="252" rx="28" fill="#321d16" stroke="#fbf1ed" stroke-width="4"/>
+      <!-- Dim past red & amber lenses -->
+      <circle cx="400" cy="108" r="28" fill="#b19083" opacity="0.4"/>
+      <circle cx="400" cy="174" r="28" fill="#8f6353" opacity="0.5"/>
+      <!-- Blazing greenlight bottom lens -->
+      <circle cx="400" cy="240" r="82" fill="#31ccb0" opacity="0.28"/><circle cx="400" cy="240" r="59.0" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.62"/>
+      <circle cx="400" cy="240" r="32" fill="#31ccb0"/>
+      <circle cx="400" cy="240" r="14" fill="#fbf1ed"/>
+      <!-- Radiant speed streaks outward -->
+      <line x1="258" y1="240" x2="306" y2="240" stroke="#31ccb0" stroke-width="4" stroke-linecap="round"/>
+      <line x1="494" y1="240" x2="542" y2="240" stroke="#31ccb0" stroke-width="4" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

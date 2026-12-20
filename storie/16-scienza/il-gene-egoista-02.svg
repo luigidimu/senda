@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s153-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s153-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#1e2811" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f1f5ec" stroke-width="1.6" opacity="0.2"/>
+      <!-- Central fulcrum triangle -->
+      <polygon points="400,268 352,376 448,376" fill="#1e2811" stroke="#f1f5ec" stroke-width="3.5"/>
+      <!-- Perfectly level horizontal balance beam -->
+      <line x1="158" y1="268" x2="642" y2="268" stroke="#f1f5ec" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="400" cy="268" r="14" fill="#87b0ff"/>
+      <!-- Left tray: 2 large brother circles (half filled each) -->
+      <rect x="158" y="254" width="144" height="14" rx="4" fill="#f1f5ec"/>
+      <circle cx="198" cy="196" r="34" fill="#1e2811" stroke="#f1f5ec" stroke-width="3"/>
+      <path d="M 198 162 A 34 34 0 0 1 198 230 Z" fill="#87b0ff"/>
+      <circle cx="262" cy="196" r="34" fill="#1e2811" stroke="#f1f5ec" stroke-width="3"/>
+      <path d="M 262 162 A 34 34 0 0 1 262 230 Z" fill="#87b0ff"/>
+      <!-- Right tray: 8 small cousin circles -->
+      <rect x="470" y="254" width="164" height="14" rx="4" fill="#f1f5ec"/>
+      <circle cx="492" cy="208" r="13" fill="#87b0ff"/><circle cx="530" cy="208" r="13" fill="#87b0ff"/><circle cx="568" cy="208" r="13" fill="#87b0ff"/><circle cx="606" cy="208" r="13" fill="#87b0ff"/><circle cx="492" cy="170" r="13" fill="#87b0ff"/><circle cx="530" cy="170" r="13" fill="#87b0ff"/><circle cx="568" cy="170" r="13" fill="#87b0ff"/><circle cx="606" cy="170" r="13" fill="#87b0ff"/>
+      <circle cx="400" cy="126" r="48" fill="#87b0ff" opacity="0.14"/><circle cx="400" cy="126" r="34.6" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.4"/>
+      <polygon points="400,108 405.04,120.96 418,126 405.04,131.04 400,144 394.96,131.04 382,126 394.96,120.96" fill="#f1f5ec"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

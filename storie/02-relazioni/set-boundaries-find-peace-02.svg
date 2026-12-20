@@ -1,0 +1,35 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s16-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s16-2-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#512820" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- LEFT: Weak sagging porous boundary -->
+      <g transform="translate(70, 124)">
+        <rect x="0" y="138" width="16" height="106" rx="4" fill="#d69e8f" opacity="0.55" transform="rotate(-14 8 244)"/>
+        <rect x="148" y="138" width="16" height="106" rx="4" fill="#d69e8f" opacity="0.55" transform="rotate(14 156 244)"/>
+        <path d="M 10 156 Q 82 222 154 156" fill="none" stroke="#d69e8f" stroke-width="4" stroke-dasharray="6 8"/>
+        <!-- Arrow slipping effortlessly over sagging gap -->
+        <path d="M 82 32 L 82 146" fill="none" stroke="#d69e8f" stroke-width="5"/>
+        <polygon points="82,158 68,136 96,136" fill="#d69e8f"/>
+      </g>
+      <!-- CENTER: Healthy luminous balanced gate -->
+      <g transform="translate(306, 86)">
+        <circle cx="94" cy="150" r="112" fill="#E8846B" opacity="0.16"/><circle cx="94" cy="150" r="80.6" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.45"/>
+        <rect x="0" y="72" width="22" height="210" rx="6" fill="#F7F3EC"/>
+        <rect x="166" y="72" width="22" height="210" rx="6" fill="#F7F3EC"/>
+        <rect x="28" y="114" width="132" height="168" rx="10" fill="#512820" stroke="#E8846B" stroke-width="4"/>
+        <!-- Vertical clean gate slats -->
+        <line x1="62" y1="114" x2="62" y2="282" stroke="#E8846B" stroke-width="3"/>
+        <line x1="94" y1="114" x2="94" y2="282" stroke="#E8846B" stroke-width="3"/>
+        <line x1="126" y1="114" x2="126" y2="282" stroke="#E8846B" stroke-width="3"/>
+        <!-- Warm glowing latch -->
+        <circle cx="94" cy="198" r="16" fill="#E8846B"/>
+        <circle cx="94" cy="198" r="16" fill="#E8846B"/><polyline points="86.3,198.6 92.1,204.7 102.3,192.2" fill="none" stroke="#F7F3EC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- RIGHT: Rigid sealed fortress wall -->
+      <g transform="translate(556, 86)">
+        <rect x="0" y="34" width="174" height="248" rx="4" fill="#512820" stroke="#d69e8f" stroke-width="3"/>
+        <!-- Dense brick courses -->
+        <line x1="0" y1="74" x2="174" y2="74" stroke="#d69e8f" stroke-width="2" opacity="0.45"/><line x1="0" y1="114" x2="174" y2="114" stroke="#d69e8f" stroke-width="2" opacity="0.45"/><line x1="0" y1="154" x2="174" y2="154" stroke="#d69e8f" stroke-width="2" opacity="0.45"/><line x1="0" y1="194" x2="174" y2="194" stroke="#d69e8f" stroke-width="2" opacity="0.45"/><line x1="0" y1="234" x2="174" y2="234" stroke="#d69e8f" stroke-width="2" opacity="0.45"/><line x1="0" y1="274" x2="174" y2="274" stroke="#d69e8f" stroke-width="2" opacity="0.45"/>
+        <!-- Locked crossbar X -->
+        <line x1="58" y1="132" x2="116" y2="190" stroke="#d69e8f" stroke-width="7" stroke-linecap="round"/>
+        <line x1="116" y1="132" x2="58" y2="190" stroke="#d69e8f" stroke-width="7" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

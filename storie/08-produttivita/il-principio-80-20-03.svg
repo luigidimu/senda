@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s75-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s75-3-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#14181c" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#14181c" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F4F4F0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: buried under endless dull report stacks -->
+      <g opacity="0.62">
+        <rect x="86" y="136" width="96" height="232" rx="4" fill="#14181c" stroke="#888b8c" stroke-width="2.5"/>
+        <line x1="98" y1="158" x2="170" y2="158" stroke="#888b8c" stroke-width="4"/><line x1="98" y1="178" x2="170" y2="178" stroke="#888b8c" stroke-width="4"/><line x1="98" y1="198" x2="170" y2="198" stroke="#888b8c" stroke-width="4"/><line x1="98" y1="218" x2="170" y2="218" stroke="#888b8c" stroke-width="4"/><line x1="98" y1="238" x2="170" y2="238" stroke="#888b8c" stroke-width="4"/><line x1="98" y1="258" x2="170" y2="258" stroke="#888b8c" stroke-width="4"/><line x1="98" y1="278" x2="170" y2="278" stroke="#888b8c" stroke-width="4"/><line x1="98" y1="298" x2="170" y2="298" stroke="#888b8c" stroke-width="4"/><line x1="98" y1="318" x2="170" y2="318" stroke="#888b8c" stroke-width="4"/><line x1="98" y1="338" x2="170" y2="338" stroke="#888b8c" stroke-width="4"/>
+        <rect x="196" y="176" width="96" height="192" rx="4" fill="#14181c" stroke="#888b8c" stroke-width="2.5"/>
+        <line x1="208" y1="198" x2="280" y2="198" stroke="#888b8c" stroke-width="4"/><line x1="208" y1="218" x2="280" y2="218" stroke="#888b8c" stroke-width="4"/><line x1="208" y1="238" x2="280" y2="238" stroke="#888b8c" stroke-width="4"/><line x1="208" y1="258" x2="280" y2="258" stroke="#888b8c" stroke-width="4"/><line x1="208" y1="278" x2="280" y2="278" stroke="#888b8c" stroke-width="4"/><line x1="208" y1="298" x2="280" y2="298" stroke="#888b8c" stroke-width="4"/><line x1="208" y1="318" x2="280" y2="318" stroke="#888b8c" stroke-width="4"/><line x1="208" y1="338" x2="280" y2="338" stroke="#888b8c" stroke-width="4"/>
+        <rect x="304" y="218" width="66" height="150" rx="4" fill="#14181c" stroke="#888b8c" stroke-width="2.5"/>
+      </g>
+      <!-- RIGHT: warm sunlight beam onto two crisp high-value proposals -->
+      <polygon points="520,38 698,38 698,368 446,368" fill="#D95D39" opacity="0.1"/>
+      <rect x="444" y="302" width="278" height="14" rx="5" fill="#F4F4F0"/>
+      <circle cx="584" cy="198" r="108" fill="#D95D39" opacity="0.14"/><circle cx="584" cy="198" r="77.8" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.42"/>
+      <!-- Two tall shining proposals -->
+      <rect x="478" y="134" width="94" height="168" rx="8" fill="#F4F4F0"/>
+      <rect x="498" y="160" width="54" height="10" rx="4" fill="#D95D39"/>
+      <line x1="498" y1="188" x2="552" y2="188" stroke="#14181c" stroke-width="4" opacity="0.55"/>
+      <line x1="498" y1="208" x2="544" y2="208" stroke="#14181c" stroke-width="4" opacity="0.55"/>
+      <circle cx="525" cy="256" r="18" fill="#D95D39"/><polyline points="516.4,256.7 522.8,263.6 534.4,249.5" fill="none" stroke="#F4F4F0" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="594" y="156" width="94" height="146" rx="8" fill="#D95D39"/>
+      <rect x="614" y="182" width="54" height="10" rx="4" fill="#F4F4F0"/>
+      <line x1="614" y1="210" x2="668" y2="210" stroke="#F4F4F0" stroke-width="4" opacity="0.72"/>
+      <polygon points="641,238 645.48,249.52 657,254 645.48,258.48 641,270 636.52,258.48 625,254 636.52,249.52" fill="#F4F4F0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s100-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s100-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321c1e" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fcf0f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Distant jagged mountain silhouettes -->
+      <polygon points="220,376 446,138 660,376" fill="#321c1e" stroke="#b28e8e" stroke-width="2"/>
+      <polygon points="344,376 588,98 760,376" fill="#6e3334" stroke="#fcf0f0" stroke-width="2.5" opacity="0.9"/>
+      <!-- Glowing summit flag -->
+      <circle cx="588" cy="86" r="48" fill="#60ca90" opacity="0.18"/><circle cx="588" cy="86" r="34.6" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.5"/>
+      <line x1="588" y1="98" x2="588" y2="54" stroke="#fcf0f0" stroke-width="3.5"/>
+      <polygon points="588,54 634,68 588,82" fill="#60ca90"/>
+      <!-- Winding climb trail -->
+      <path d="M 164 366 Q 280 286 384 268 T 526 172 T 584 102" fill="none" stroke="#60ca90" stroke-width="4" stroke-dasharray="7 7"/>
+      <!-- Leader questioning from base -->
+      <g opacity="1.0"><circle cx="138" cy="224" r="15.8" fill="#60ca90"/><path d="M 116.4 298.9 L 116.4 267.2 A 21.6 21.6 0 0 1 159.6 267.2 L 159.6 298.9 Z" fill="#60ca90"/><rect x="122.2" y="296.9" width="13.0" height="49.0" rx="3.6" fill="#60ca90"/><rect x="140.9" y="296.9" width="13.0" height="49.0" rx="3.6" fill="#60ca90"/></g>
+      <!-- Team climbers stepping upward -->
+      <g opacity="1.0"><circle cx="368" cy="224" r="9.7" fill="#fcf0f0"/><path d="M 354.8 269.8 L 354.8 250.4 A 13.2 13.2 0 0 1 381.2 250.4 L 381.2 269.8 Z" fill="#fcf0f0"/><rect x="358.3" y="267.8" width="7.9" height="29.9" rx="2.2" fill="#fcf0f0"/><rect x="369.8" y="267.8" width="7.9" height="29.9" rx="2.2" fill="#fcf0f0"/></g>
+      <g opacity="1.0"><circle cx="476" cy="152" r="9.7" fill="#fcf0f0"/><path d="M 462.8 197.8 L 462.8 178.4 A 13.2 13.2 0 0 1 489.2 178.4 L 489.2 197.8 Z" fill="#fcf0f0"/><rect x="466.3" y="195.8" width="7.9" height="29.9" rx="2.2" fill="#fcf0f0"/><rect x="477.8" y="195.8" width="7.9" height="29.9" rx="2.2" fill="#fcf0f0"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

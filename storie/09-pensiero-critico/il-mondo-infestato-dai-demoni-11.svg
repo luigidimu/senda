@@ -1,0 +1,32 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s90-11-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s90-11-sfondo)"/><g class="opera">
+      <!-- Rolling meadow ground -->
+      <path d="M 0 342 Q 210 296 420 338 T 800 326 L 800 450 L 0 450 Z" fill="#0f262f" opacity="0.72"/>
+      <path d="M 0 364 Q 260 328 520 360 T 800 350 L 800 450 L 0 450 Z" fill="#143845" opacity="0.6"/>
+      <!-- Left cloud bank (plain organic puffs) -->
+      <g opacity="0.85">
+        <circle cx="152" cy="148" r="36" fill="#4f737f"/>
+        <circle cx="196" cy="134" r="46" fill="#4f737f"/>
+        <circle cx="242" cy="152" r="34" fill="#4f737f"/>
+        <rect x="150" y="148" width="94" height="36" rx="18" fill="#4f737f"/>
+      </g>
+      <!-- Right cloud bank with imaginary dashed constellation / face outline overlaid -->
+      <g>
+        <circle cx="468" cy="156" r="44" fill="#F5F3EC" opacity="0.85"/>
+        <circle cx="526" cy="128" r="56" fill="#F5F3EC" opacity="0.9"/>
+        <circle cx="592" cy="148" r="46" fill="#F5F3EC" opacity="0.85"/>
+        <circle cx="642" cy="168" r="32" fill="#F5F3EC" opacity="0.78"/>
+        <rect x="466" y="156" width="178" height="44" rx="22" fill="#F5F3EC" opacity="0.85"/>
+        <!-- Dashed projected pattern (pareidolia) -->
+        <circle cx="524" cy="148" r="52" fill="none" stroke="#D9A441" stroke-width="3" stroke-dasharray="6 6"/>
+        <circle cx="508" cy="136" r="5.5" fill="#D9A441"/>
+        <circle cx="542" cy="136" r="5.5" fill="#D9A441"/>
+        <path d="M 504 162 Q 525 182 546 162" fill="none" stroke="#D9A441" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <!-- Observing eye / lens line from meadow figure upward -->
+      <g opacity="1.0"><circle cx="302" cy="266" r="14.3" fill="#F5F3EC"/><path d="M 282.5 333.6 L 282.5 305.0 A 19.5 19.5 0 0 1 321.5 305.0 L 321.5 333.6 Z" fill="#F5F3EC"/><rect x="287.7" y="331.6" width="11.7" height="44.2" rx="3.2" fill="#F5F3EC"/><rect x="304.6" y="331.6" width="11.7" height="44.2" rx="3.2" fill="#F5F3EC"/></g>
+      <line x1="330" y1="262" x2="494" y2="174" stroke="#D9A441" stroke-width="2.2" stroke-dasharray="6 8" opacity="0.65"/>
+      <!-- Magnifying lens emblem floating along gaze -->
+      <circle cx="420" cy="214" r="30" fill="#D9A441" opacity="0.14"/><circle cx="420" cy="214" r="21.6" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="420" cy="214" r="18" fill="none" stroke="#D9A441" stroke-width="3"/>
+      <line x1="434" y1="228" x2="448" y2="242" stroke="#D9A441" stroke-width="3.5" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

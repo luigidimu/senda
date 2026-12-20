@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s169-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s169-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#172439" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#eff4fc" stroke-width="1.6" opacity="0.2"/>
+      <!-- Iconic wooden Zettelkasten drawer cabinet -->
+      <rect x="206" y="256" width="388" height="120" rx="10" fill="#172439" stroke="#eff4fc" stroke-width="4"/>
+      <rect x="242" y="274" width="316" height="44" rx="4" fill="#2e4675" stroke="#8b9ab6" stroke-width="2.5"/>
+      <circle cx="400" cy="296" r="8" fill="#f69370"/>
+      <!-- Row of neatly indexed cards peeking up from open drawer -->
+      <rect x="266" y="206" width="12" height="54" rx="2" fill="#eff4fc" opacity="0.65"/><rect x="282" y="206" width="12" height="54" rx="2" fill="#eff4fc" opacity="0.79"/><rect x="298" y="206" width="12" height="54" rx="2" fill="#eff4fc" opacity="0.93"/><rect x="314" y="206" width="12" height="54" rx="2" fill="#eff4fc" opacity="0.65"/><rect x="330" y="206" width="12" height="54" rx="2" fill="#eff4fc" opacity="0.79"/><rect x="346" y="206" width="12" height="54" rx="2" fill="#eff4fc" opacity="0.93"/><rect x="362" y="206" width="12" height="54" rx="2" fill="#f69370" opacity="0.65"/><rect x="378" y="206" width="12" height="54" rx="2" fill="#eff4fc" opacity="0.79"/><rect x="394" y="206" width="12" height="54" rx="2" fill="#eff4fc" opacity="0.93"/><rect x="410" y="206" width="12" height="54" rx="2" fill="#eff4fc" opacity="0.65"/><rect x="426" y="206" width="12" height="54" rx="2" fill="#eff4fc" opacity="0.79"/><rect x="442" y="206" width="12" height="54" rx="2" fill="#eff4fc" opacity="0.93"/><rect x="458" y="206" width="12" height="54" rx="2" fill="#eff4fc" opacity="0.65"/><rect x="474" y="206" width="12" height="54" rx="2" fill="#eff4fc" opacity="0.79"/>
+      <!-- Radiating fountain of published books floating upward from the box -->
+      <circle cx="400" cy="122" r="108" fill="#f69370" opacity="0.14"/><circle cx="400" cy="122" r="77.8" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.42"/>
+      <rect x="276" y="98" width="46" height="72" rx="4" fill="#eff4fc" transform="rotate(-14 299 134)"/>
+      <rect x="372" y="70" width="56" height="86" rx="5" fill="#f69370"/>
+      <rect x="478" y="98" width="46" height="72" rx="4" fill="#eff4fc" transform="rotate(14 501 134)"/>
+      <!-- Subtle dotted lift lines -->
+      <line x1="330" y1="202" x2="308" y2="176" stroke="#f69370" stroke-width="2.5" stroke-dasharray="5 5"/>
+      <line x1="400" y1="202" x2="400" y2="162" stroke="#f69370" stroke-width="2.5" stroke-dasharray="5 5"/>
+      <line x1="470" y1="202" x2="492" y2="176" stroke="#f69370" stroke-width="2.5" stroke-dasharray="5 5"/>
+      <polygon points="400,30 403.92,40.08 414,44 403.92,47.92 400,58 396.08,47.92 386,44 396.08,40.08" fill="#eff4fc"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

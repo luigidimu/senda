@@ -1,0 +1,15 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s93-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s93-6-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#321c1e" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#fcf0f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Repeating guiding echo arcs radiating from leader lantern -->
+      <path d="M 244 106 A 142 142 0 0 1 244 334" fill="none" stroke="#60ca90" stroke-width="3.5" opacity="0.65"/>
+      <path d="M 344 74 A 188 188 0 0 1 344 366" fill="none" stroke="#60ca90" stroke-width="3" stroke-dasharray="8 8" opacity="0.5"/>
+      <path d="M 454 56 A 232 232 0 0 1 454 384" fill="none" stroke="#fcf0f0" stroke-width="2" stroke-dasharray="6 10" opacity="0.34"/>
+      <!-- Leader silhouette holding glowing beacon -->
+      <g opacity="1.0"><circle cx="164" cy="152" r="19.4" fill="#fcf0f0"/><path d="M 137.6 243.5 L 137.6 204.8 A 26.4 26.4 0 0 1 190.4 204.8 L 190.4 243.5 Z" fill="#fcf0f0"/><rect x="144.6" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#fcf0f0"/><rect x="167.5" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#fcf0f0"/></g>
+      <circle cx="232" cy="206" r="52" fill="#60ca90" opacity="0.24"/><circle cx="232" cy="206" r="37.4" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="232" cy="206" r="18" fill="#60ca90"/>
+      <!-- Three aligned team silhouettes echoing the story forward -->
+      <g opacity="1.0"><circle cx="396" cy="174" r="15.8" fill="#60ca90"/><path d="M 374.4 248.9 L 374.4 217.2 A 21.6 21.6 0 0 1 417.6 217.2 L 417.6 248.9 Z" fill="#60ca90"/><rect x="380.2" y="246.9" width="13.0" height="49.0" rx="3.6" fill="#60ca90"/><rect x="398.9" y="246.9" width="13.0" height="49.0" rx="3.6" fill="#60ca90"/></g>
+      <g opacity="1.0"><circle cx="526" cy="184" r="14.5" fill="#fcf0f0"/><path d="M 506.2 252.6 L 506.2 223.6 A 19.8 19.8 0 0 1 545.8 223.6 L 545.8 252.6 Z" fill="#fcf0f0"/><rect x="511.5" y="250.6" width="11.9" height="44.9" rx="3.3" fill="#fcf0f0"/><rect x="528.6" y="250.6" width="11.9" height="44.9" rx="3.3" fill="#fcf0f0"/></g>
+      <g opacity="1.0"><circle cx="646" cy="194" r="13.2" fill="#60ca90"/><path d="M 628.0 256.4 L 628.0 230.0 A 18.0 18.0 0 0 1 664.0 230.0 L 664.0 256.4 Z" fill="#60ca90"/><rect x="632.8" y="254.4" width="10.8" height="40.8" rx="3.0" fill="#60ca90"/><rect x="648.4" y="254.4" width="10.8" height="40.8" rx="3.0" fill="#60ca90"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

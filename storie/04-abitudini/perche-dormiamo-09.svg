@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s40-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s40-9-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#112726" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="212" r="162" fill="#E09F3E" opacity="0.12"/><circle cx="400" cy="212" r="116.6" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.3"/>
+      <!-- Minimalist rounded brain silhouette -->
+      <path d="M 244 256 C 218 230 226 176 266 158 C 282 106 348 86 402 102 C 454 86 520 108 536 160 C 578 178 586 232 558 260 C 542 296 492 316 446 306 C 414 334 382 332 356 306 C 312 316 264 294 244 256 Z"
+            fill="#112726" stroke="#F5F2EB" stroke-width="4.5"/>
+      <!-- Widening luminous cleansing fluid channels inside -->
+      <path d="M 232 214 Q 320 162 400 212 T 582 214" fill="none" stroke="#E09F3E" stroke-width="14" stroke-linecap="round" opacity="0.72"/>
+      <path d="M 262 254 Q 348 228 424 264 T 566 254" fill="none" stroke="#F5F2EB" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+      <!-- Metabolic debris drifting cleanly out to the right -->
+      <circle cx="622" cy="198" r="8" fill="#869d95" opacity="0.7"/>
+      <circle cx="654" cy="226" r="10" fill="#869d95" opacity="0.55"/>
+      <circle cx="686" cy="204" r="6" fill="#869d95" opacity="0.4"/>
+      <circle cx="642" cy="264" r="7" fill="#869d95" opacity="0.45"/>
+      <polygon points="328,134 331.36,142.64 340,146 331.36,149.36 328,158 324.64,149.36 316,146 324.64,142.64" fill="#E09F3E"/>
+      <polygon points="472,132 474.8,139.2 482,142 474.8,144.8 472,152 469.2,144.8 462,142 469.2,139.2" fill="#F5F2EB"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

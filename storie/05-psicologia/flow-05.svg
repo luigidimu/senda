@@ -1,0 +1,15 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s44-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s44-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#171827" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Precision rhythmic beat guide arcs hovering overhead -->
+      <path d="M 220 144 Q 310 68 400 144 Q 490 68 580 144" fill="none" stroke="#E07A5F" stroke-width="4" stroke-dasharray="8 7"/>
+      <polygon points="310,84 313.36,92.64 322,96 313.36,99.36 310,108 306.64,99.36 298,96 306.64,92.64" fill="#F5F3EE"/>
+      <polygon points="490,84 493.36,92.64 502,96 493.36,99.36 490,108 486.64,99.36 478,96 486.64,92.64" fill="#F5F3EE"/>
+      <!-- Crisp assembly conveyor belt -->
+      <rect x="86" y="294" width="628" height="44" rx="22" fill="#171827" stroke="#8d8a99" stroke-width="3"/>
+      <circle cx="136" cy="316" r="10" fill="#F5F3EE" opacity="0.65"/>
+      <circle cx="268" cy="316" r="10" fill="#E07A5F"/>
+      <circle cx="400" cy="316" r="10" fill="#F5F3EE" opacity="0.65"/>
+      <circle cx="532" cy="316" r="10" fill="#E07A5F"/>
+      <circle cx="664" cy="316" r="10" fill="#F5F3EE" opacity="0.65"/>
+      <g transform="translate(164, 206)"><circle cx="56" cy="38" r="48" fill="#E07A5F" opacity="0.08"/><circle cx="56" cy="38" r="34.6" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.28"/><rect x="0" y="0" width="112" height="76" rx="12" fill="#171827" stroke="#F5F3EE" stroke-width="3"/><circle cx="56" cy="38" r="20" fill="#F5F3EE"/><polygon points="56,26 59.36,34.64 68,38 59.36,41.36 56,50 52.64,41.36 44,38 52.64,34.64" fill="#171827"/></g><g transform="translate(344, 206)"><circle cx="56" cy="38" r="66" fill="#E07A5F" opacity="0.16"/><circle cx="56" cy="38" r="47.5" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.45"/><rect x="0" y="0" width="112" height="76" rx="12" fill="#171827" stroke="#E07A5F" stroke-width="4"/><circle cx="56" cy="38" r="20" fill="#E07A5F"/><polygon points="56,26 59.36,34.64 68,38 59.36,41.36 56,50 52.64,41.36 44,38 52.64,34.64" fill="#F5F3EE"/></g><g transform="translate(524, 206)"><circle cx="56" cy="38" r="48" fill="#E07A5F" opacity="0.08"/><circle cx="56" cy="38" r="34.6" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.28"/><rect x="0" y="0" width="112" height="76" rx="12" fill="#171827" stroke="#F5F3EE" stroke-width="3"/><circle cx="56" cy="38" r="20" fill="#F5F3EE"/><polygon points="56,26 59.36,34.64 68,38 59.36,41.36 56,50 52.64,41.36 44,38 52.64,34.64" fill="#171827"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

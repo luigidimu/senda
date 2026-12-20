@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s127-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s127-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#2e2109" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Tilting seesaw beam -->
+      <polygon points="400,256 428,376 372,376" fill="#2e2109" stroke="#f9f2eb" stroke-width="3"/>
+      <g transform="translate(400, 256) rotate(-9)">
+        <rect x="-248" y="-9" width="496" height="18" rx="9" fill="#f9f2eb"/>
+        <!-- Left: natural butter stick on plate -->
+        <g transform="translate(-168, -9)">
+          <rect x="-66" y="-8" width="132" height="10" rx="5" fill="#876a39"/>
+          <polygon points="-48,-46 34,-46 48,-8 -48,-8" fill="#f9f2eb"/>
+          <polygon points="34,-46 48,-8 58,-20 44,-54" fill="#348a7b"/>
+          <path d="M -52 -46 L 44 -54" stroke="#0ec7de" stroke-width="2" opacity="0.6"/>
+        </g>
+        <!-- Right: industrial margarine tub with hazard warning triangle -->
+        <g transform="translate(168, -9)">
+          <polygon points="-58,-58 58,-58 46,-2 -46,-2" fill="#2e2109" stroke="#ab9571" stroke-width="3"/>
+          <rect x="-64" y="-68" width="128" height="12" rx="5" fill="#ab9571"/>
+          <polygon points="0,-46 18,-18 -18,-18" fill="#0ec7de"/>
+          <circle cx="0" cy="-26" r="2.5" fill="#2e2109"/>
+          <line x1="0" y1="-39" x2="0" y2="-31" stroke="#2e2109" stroke-width="2.5" stroke-linecap="round"/>
+        </g>
+      </g>
+      <!-- Curved double arrow overhead indicating flipping advice -->
+      <path d="M 278 134 Q 400 72 522 134" fill="none" stroke="#0ec7de" stroke-width="4" stroke-dasharray="7 7"/>
+      <polygon points="532,138 510,118 506,142" fill="#0ec7de"/>
+      <polygon points="268,138 294,142 290,118" fill="#0ec7de"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

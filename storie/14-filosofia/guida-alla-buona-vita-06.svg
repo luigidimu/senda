@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s134-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s134-6-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#04282f" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <!-- Sunrise horizon semicircle -->
+      <path d="M 136 372 A 264 264 0 0 1 664 372 Z" fill="#ed8ec0" opacity="0.1"/>
+      <path d="M 248 372 A 152 152 0 0 1 552 372" fill="none" stroke="#ed8ec0" stroke-width="3" opacity="0.4"/>
+      <!-- Left: Calm protagonist grounded inside luminous aura -->
+      <circle cx="178" cy="236" r="92" fill="#ed8ec0" opacity="0.18"/><circle cx="178" cy="236" r="66.2" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.45"/>
+      <g opacity="1.0"><circle cx="178" cy="174" r="19.8" fill="#ebf6f8"/><path d="M 151.0 267.6 L 151.0 228.0 A 27.0 27.0 0 0 1 205.0 228.0 L 205.0 267.6 Z" fill="#ebf6f8"/><rect x="158.2" y="265.6" width="16.2" height="61.2" rx="4.5" fill="#ebf6f8"/><rect x="181.6" y="265.6" width="16.2" height="61.2" rx="4.5" fill="#ebf6f8"/></g>
+      <!-- Three spiky / stormy silhouettes waiting along the morning road -->
+      <g transform="translate(416, 0)" opacity="0.86">
+        <g opacity="1.0"><circle cx="0" cy="184" r="17.6" fill="#71a0a7"/><path d="M -24.0 267.2 L -24.0 232.0 A 24.0 24.0 0 0 1 24.0 232.0 L 24.0 267.2 Z" fill="#71a0a7"/><rect x="-17.6" y="265.2" width="14.4" height="54.4" rx="4.0" fill="#71a0a7"/><rect x="3.2" y="265.2" width="14.4" height="54.4" rx="4.0" fill="#71a0a7"/></g>
+        <polygon points="-28,118 -8,144 6,112 18,142 36,120 22,150 -22,150" fill="#ed8ec0"/>
+      </g>
+      <g transform="translate(546, 0)" opacity="0.78">
+        <g opacity="1.0"><circle cx="0" cy="188" r="17.2" fill="#397981"/><path d="M -23.4 269.1 L -23.4 234.8 A 23.4 23.4 0 0 1 23.4 234.8 L 23.4 269.1 Z" fill="#397981"/><rect x="-17.2" y="267.1" width="14.0" height="53.0" rx="3.9" fill="#397981"/><rect x="3.1" y="267.1" width="14.0" height="53.0" rx="3.9" fill="#397981"/></g>
+        <path d="M -26 144 Q -24 126 -6 128 Q 6 116 20 128 Q 34 128 30 144 Z" fill="#71a0a7"/>
+      </g>
+      <g transform="translate(668, 0)" opacity="0.7">
+        <g opacity="1.0"><circle cx="0" cy="192" r="16.7" fill="#71a0a7"/><path d="M -22.8 271.0 L -22.8 237.6 A 22.8 22.8 0 0 1 22.8 237.6 L 22.8 271.0 Z" fill="#71a0a7"/><rect x="-16.7" y="269.0" width="13.7" height="51.7" rx="3.8" fill="#71a0a7"/><rect x="3.0" y="269.0" width="13.7" height="51.7" rx="3.8" fill="#71a0a7"/></g>
+        <line x1="-18" y1="138" x2="18" y2="122" stroke="#ebf6f8" stroke-width="4" stroke-linecap="round"/>
+        <line x1="-18" y1="122" x2="18" y2="138" stroke="#ebf6f8" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <!-- Steady dashed path connecting protagonist past them -->
+      <path d="M 218 338 Q 350 322 696 346" fill="none" stroke="#ebf6f8" stroke-width="2.5" stroke-dasharray="7 8" opacity="0.45"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

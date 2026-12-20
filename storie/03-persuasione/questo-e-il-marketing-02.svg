@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s27-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s27-2-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#32131b" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Dim row of identical generic cups fading behind -->
+      <g opacity="0.28">
+        <rect x="78" y="276" width="44" height="58" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2.5"/><rect x="152" y="276" width="44" height="58" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2.5"/><rect x="226" y="276" width="44" height="58" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2.5"/><rect x="522" y="276" width="44" height="58" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2.5"/><rect x="596" y="276" width="44" height="58" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2.5"/><rect x="670" y="276" width="44" height="58" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2.5"/>
+      </g>
+      <!-- Narrow focused spotlight beam on the center carafe -->
+      <polygon points="348,26 452,26 534,374 266,374" fill="#C89B3C" opacity="0.14"/>
+      <circle cx="400" cy="224" r="118" fill="#C89B3C" opacity="0.16"/><circle cx="400" cy="224" r="85.0" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.48"/>
+      <!-- Artisan pour-over carafe -->
+      <polygon points="354,158 446,158 418,224 382,224" fill="#F4EFE6"/>
+      <path d="M 382 224 L 418 224 L 444 336 Q 446 354 424 354 L 376 354 Q 354 354 356 336 Z" fill="#32131b" stroke="#F4EFE6" stroke-width="3.5"/>
+      <path d="M 366 286 L 434 286 L 440 338 Q 442 348 424 348 L 376 348 Q 358 348 360 338 Z" fill="#C89B3C"/>
+      <rect x="380" y="218" width="40" height="12" rx="4" fill="#C89B3C"/>
+      <!-- Small devoted circle of glowing stars around the chosen craft -->
+      <polygon points="298,209 302.2,219.8 313,224 302.2,228.2 298,239 293.8,228.2 283,224 293.8,219.8" fill="#C89B3C"/>
+      <polygon points="504,199 508.2,209.8 519,214 508.2,218.2 504,229 499.8,218.2 489,214 499.8,209.8" fill="#C89B3C"/>
+      <polygon points="328,116 331.36,124.64 340,128 331.36,131.36 328,140 324.64,131.36 316,128 324.64,124.64" fill="#F4EFE6"/>
+      <polygon points="474,110 477.36,118.64 486,122 477.36,125.36 474,134 470.64,125.36 462,122 470.64,118.64" fill="#F4EFE6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

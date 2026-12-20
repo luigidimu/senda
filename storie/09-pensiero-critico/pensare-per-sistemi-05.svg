@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s88-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s88-5-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#0f262f" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Dim ineffective side tinkering dots -->
+      <g opacity="0.36">
+        <circle cx="146" cy="242" r="10" fill="#839ca1"/>
+        <circle cx="176" cy="256" r="7" fill="#839ca1"/>
+        <circle cx="122" cy="264" r="6" fill="#839ca1"/>
+      </g>
+      <!-- Fulcrum triangle (the single high-leverage rule) -->
+      <circle cx="482" cy="314" r="52" fill="#D9A441" opacity="0.2"/><circle cx="482" cy="314" r="37.4" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.55"/>
+      <polygon points="482,292 444,378 520,378" fill="#D9A441"/>
+      <circle cx="482" cy="296" r="10" fill="#F5F3EC"/>
+      <!-- Tilted lever plank -->
+      <g transform="translate(482, 296) rotate(-18)">
+        <rect x="-356" y="-10" width="560" height="20" rx="8" fill="#F5F3EC"/>
+        <!-- Small golden key/rule weight pushing right end down -->
+        <circle cx="172" cy="-34" r="24" fill="#D9A441"/>
+        <polygon points="172,-46 175.36,-37.36 184,-34 175.36,-30.64 172,-22 168.64,-30.64 160,-34 168.64,-37.36" fill="#F5F3EC"/>
+      </g>
+      <!-- Cluster of loyal client orbs lifted joyfully high on left -->
+      <g transform="translate(184, 210)">
+        <circle cx="0" cy="-18" r="72" fill="#D9A441" opacity="0.14"/><circle cx="0" cy="-18" r="51.8" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.36"/>
+        <circle cx="-34" cy="0" r="20" fill="#F5F3EC"/>
+        <circle cx="12" cy="-24" r="26" fill="#D9A441"/>
+        <circle cx="44" cy="8" r="18" fill="#F5F3EC" opacity="0.9"/>
+        <circle cx="12" cy="-24" r="16" fill="#D9A441"/><polyline points="4.3,-23.4 10.1,-17.3 20.3,-29.8" fill="none" stroke="#F5F3EC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- Subtle arc indicating lift -->
+      <path d="M 102 318 A 140 140 0 0 1 136 226" fill="none" stroke="#D9A441" stroke-width="3" stroke-dasharray="5 6"/>
+      <polygon points="140,214 124,230 146,236" fill="#D9A441"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

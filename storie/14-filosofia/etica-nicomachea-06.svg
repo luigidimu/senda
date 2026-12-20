@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s132-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s132-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#04282f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle circular dial behind -->
+      <circle cx="400" cy="212" r="148" fill="none" stroke="#ebf6f8" stroke-width="1.8" stroke-dasharray="5 9" opacity="0.22"/>
+      <!-- Compass rose rays -->
+      <line x1="400" y1="74" x2="400" y2="348" stroke="#71a0a7" stroke-width="1.8" opacity="0.4"/>
+      <line x1="256" y1="212" x2="544" y2="212" stroke="#71a0a7" stroke-width="1.8" opacity="0.4"/>
+      <!-- Central golden caliper/compass needle -->
+      <circle cx="400" cy="212" r="88" fill="#ed8ec0" opacity="0.16"/><circle cx="400" cy="212" r="63.4" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.48"/>
+      <polygon points="400,98 424,212 400,234 376,212" fill="#ed8ec0"/>
+      <polygon points="400,324 418,212 400,234 382,212" fill="#ebf6f8" opacity="0.86"/>
+      <circle cx="400" cy="212" r="14" fill="#04282f" stroke="#ebf6f8" stroke-width="3.5"/>
+      <!-- Unique living heartbeat wave entering from left and leaving right -->
+      <polyline points="86,212 162,212 192,164 222,258 250,188 274,212" fill="none" stroke="#ebf6f8" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="526,212 560,212 590,178 618,242 644,212 714,212" fill="none" stroke="#ed8ec0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <polygon points="666,121 669.64,130.36 679,134 669.64,137.64 666,147 662.36,137.64 653,134 662.36,130.36" fill="#ed8ec0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

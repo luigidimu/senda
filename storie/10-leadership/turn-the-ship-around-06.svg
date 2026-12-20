@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s96-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s96-6-sfondo)"/><g class="opera">
+      <!-- Bulkhead control panel -->
+      <rect x="136" y="76" width="528" height="298" rx="18" fill="#321c1e" stroke="#b28e8e" stroke-width="3.5"/>
+      <!-- Inactive side valve -->
+      <circle cx="246" cy="224" r="46" fill="none" stroke="#b28e8e" stroke-width="10" opacity="0.5"/>
+      <line x1="202" y1="224" x2="290" y2="224" stroke="#b28e8e" stroke-width="6" opacity="0.5"/>
+      <line x1="246" y1="180" x2="246" y2="268" stroke="#b28e8e" stroke-width="6" opacity="0.5"/>
+      <!-- Highlighted key valve under deliberate pause -->
+      <circle cx="464" cy="224" r="96" fill="#60ca90" opacity="0.18"/><circle cx="464" cy="224" r="69.1" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.62"/>
+      <circle cx="464" cy="224" r="56" fill="none" stroke="#60ca90" stroke-width="12"/>
+      <circle cx="464" cy="224" r="14" fill="#fcf0f0"/>
+      <line x1="412" y1="224" x2="516" y2="224" stroke="#60ca90" stroke-width="7"/>
+      <line x1="464" y1="172" x2="464" y2="276" stroke="#60ca90" stroke-width="7"/>
+      <!-- Minimalist pointing arm pausing right outside valve -->
+      <g transform="translate(556, 304) rotate(-32)">
+        <rect x="0" y="-12" width="112" height="24" rx="12" fill="#fcf0f0"/>
+        <circle cx="-10" cy="0" r="16" fill="#60ca90"/>
+      </g>
+      <!-- Two sound/call-out arcs radiating upward -->
+      <path d="M 412 134 A 64 64 0 0 1 516 134" fill="none" stroke="#fcf0f0" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 384 114 A 96 96 0 0 1 544 114" fill="none" stroke="#60ca90" stroke-width="2.5" stroke-dasharray="6 6"/>
+      <!-- Alert team eye watching nearby -->
+      <ellipse cx="246" cy="118" rx="34" ry="18" fill="none" stroke="#fcf0f0" stroke-width="3"/>
+      <circle cx="246" cy="118" r="9" fill="#60ca90"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

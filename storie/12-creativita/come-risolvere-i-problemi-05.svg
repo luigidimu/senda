@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s120-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s120-5-sfondo)"/><g class="opera">
+      <!-- Giant intimidating background complex polygon maze -->
+      <g opacity="0.28">
+        <rect x="92" y="58" width="616" height="334" rx="18" fill="none" stroke="#9c94b3" stroke-width="4"/>
+        <line x1="154" y1="58" x2="154" y2="392" stroke="#9c94b3" stroke-width="2"/><line x1="230" y1="58" x2="230" y2="392" stroke="#9c94b3" stroke-width="2"/><line x1="306" y1="58" x2="306" y2="392" stroke="#9c94b3" stroke-width="2"/><line x1="382" y1="58" x2="382" y2="392" stroke="#9c94b3" stroke-width="2"/><line x1="458" y1="58" x2="458" y2="392" stroke="#9c94b3" stroke-width="2"/><line x1="534" y1="58" x2="534" y2="392" stroke="#9c94b3" stroke-width="2"/><line x1="610" y1="58" x2="610" y2="392" stroke="#9c94b3" stroke-width="2"/>
+        <line x1="92" y1="114" x2="708" y2="114" stroke="#9c94b3" stroke-width="2"/><line x1="92" y1="170" x2="708" y2="170" stroke="#9c94b3" stroke-width="2"/><line x1="92" y1="226" x2="708" y2="226" stroke="#9c94b3" stroke-width="2"/><line x1="92" y1="282" x2="708" y2="282" stroke="#9c94b3" stroke-width="2"/><line x1="92" y1="338" x2="708" y2="338" stroke="#9c94b3" stroke-width="2"/>
+      </g>
+      <!-- Bright focused magnifying window isolating simple 2x2 case -->
+      <circle cx="400" cy="224" r="152" fill="#e3a348" opacity="0.14"/><circle cx="400" cy="224" r="109.4" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="400" cy="224" r="118" fill="#242037" stroke="#f4f2fb" stroke-width="8"/>
+      <line x1="484" y1="308" x2="556" y2="380" stroke="#f4f2fb" stroke-width="14" stroke-linecap="round"/>
+      <!-- Clean simple 2x2 grid inside lens with direct golden solution -->
+      <rect x="334" y="158" width="132" height="132" rx="10" fill="#4b3d70" stroke="#f4f2fb" stroke-width="3"/>
+      <line x1="400" y1="158" x2="400" y2="290" stroke="#9c94b3" stroke-width="2.5"/>
+      <line x1="334" y1="224" x2="466" y2="224" stroke="#9c94b3" stroke-width="2.5"/>
+      <!-- Direct luminous golden route -->
+      <polyline points="354,270 400,224 446,178" fill="none" stroke="#e3a348" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="354" cy="270" r="10" fill="#f4f2fb"/>
+      <circle cx="446" cy="178" r="12" fill="#e3a348"/>
+      <polygon points="446,160 451.04,172.96 464,178 451.04,183.04 446,196 440.96,183.04 428,178 440.96,172.96" fill="#f4f2fb"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

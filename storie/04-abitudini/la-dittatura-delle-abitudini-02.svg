@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s32-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s32-2-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#112726" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="468" cy="178" r="146" fill="#E09F3E" opacity="0.14"/><circle cx="468" cy="178" r="105.1" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.34"/>
+      <!-- Glowing mint sparkle ribbon sweeping upward -->
+      <path d="M 192 288 C 288 268 296 156 420 148 C 510 142 548 214 636 168"
+            fill="none" stroke="#E09F3E" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 218 312 C 324 294 334 186 446 178 C 524 172 562 234 652 194"
+            fill="none" stroke="#F5F2EB" stroke-width="3.5" stroke-dasharray="10 10" stroke-linecap="round" opacity="0.72"/>
+      <!-- Angled crisp toothbrush -->
+      <g transform="translate(118, 304) rotate(-18)">
+        <rect x="0" y="0" width="318" height="24" rx="12" fill="#F5F2EB"/>
+        <rect x="244" y="-34" width="66" height="36" rx="8" fill="#E09F3E"/>
+        <line x1="258" y1="-34" x2="258" y2="0" stroke="#F5F2EB" stroke-width="3"/>
+        <line x1="274" y1="-34" x2="274" y2="0" stroke="#F5F2EB" stroke-width="3"/>
+        <line x1="290" y1="-34" x2="290" y2="0" stroke="#F5F2EB" stroke-width="3"/>
+      </g>
+      <!-- Radiant clean tooth / crescent freshness icon -->
+      <g transform="translate(556, 172)">
+        <path d="M -38 -22 C -38 -54 0 -46 0 -36 C 0 -46 38 -54 38 -22 C 38 14 26 54 14 54 C 6 54 4 22 0 22 C -4 22 -6 54 -14 54 C -26 54 -38 14 -38 -22 Z"
+              fill="#F5F2EB"/>
+      </g>
+      <polygon points="492,74 497.04,86.96 510,92 497.04,97.04 492,110 486.96,97.04 474,92 486.96,86.96" fill="#E09F3E"/>
+      <polygon points="634,94 637.92,104.08 648,108 637.92,111.92 634,122 630.08,111.92 620,108 630.08,104.08" fill="#F5F2EB"/>
+      <polygon points="628,235 631.08,242.92 639,246 631.08,249.08 628,257 624.92,249.08 617,246 624.92,242.92" fill="#E09F3E"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

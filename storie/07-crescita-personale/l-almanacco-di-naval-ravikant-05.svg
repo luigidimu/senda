@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s68-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s68-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Tall quiet arched window with warm slanted sunbeam -->
+      <path d="M 308 336 L 308 134 A 92 92 0 0 1 492 134 L 492 336 Z" fill="#1e2a23" stroke="#F6F3EC" stroke-width="3" opacity="0.9"/>
+      <polygon points="316,376 484,376 588,128 212,128" fill="#D4A03D" opacity="0.09"/>
+      <!-- Crossed-out distant trophy outline (happiness isn't external prize) -->
+      <g transform="translate(154, 170)" opacity="0.34">
+        <path d="M -26 -24 L 26 -24 L 18 14 Q 0 28 -18 14 Z" fill="none" stroke="#96a193" stroke-width="3"/>
+        <line x1="0" y1="20" x2="0" y2="42" stroke="#96a193" stroke-width="3"/>
+        <line x1="-18" y1="42" x2="18" y2="42" stroke="#96a193" stroke-width="3"/>
+        <line x1="-34" y1="-34" x2="34" y2="50" stroke="#96a193" stroke-width="3"/>
+      </g>
+      <!-- Center serene seated silhouette -->
+      <circle cx="400" cy="210" r="68" fill="#D4A03D" opacity="0.16"/><circle cx="400" cy="210" r="49.0" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.42"/>
+      <ellipse cx="400" cy="336" rx="94" ry="20.7" fill="none" stroke="#D4A03D" stroke-width="2" opacity="0.62"/><ellipse cx="400" cy="336" rx="146" ry="32.1" fill="none" stroke="#D4A03D" stroke-width="2" opacity="0.4"/><ellipse cx="400" cy="336" rx="202" ry="44.4" fill="none" stroke="#D4A03D" stroke-width="2" opacity="0.22"/>
+      <circle cx="400" cy="212" r="24" fill="#F6F3EC"/>
+      <path d="M 358 318 Q 362 252 400 248 Q 438 252 442 318 Z" fill="#F6F3EC"/>
+      <ellipse cx="400" cy="322" rx="54" ry="18" fill="#D4A03D"/>
+      <!-- Quiet potted leaf on right sill -->
+      <g transform="translate(626, 376)">
+        <polygon points="-24,-42 24,-42 18,0 -18,0" fill="#907f3f"/>
+        <path d="M 0 -42 Q -22 -86 -4 -116 Q 16 -86 0 -42 Z" fill="#F6F3EC" opacity="0.88"/>
+        <path d="M 0 -42 Q 26 -72 34 -94 Q 14 -68 0 -42 Z" fill="#D4A03D"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

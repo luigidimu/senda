@@ -1,0 +1,38 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s125-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s125-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#2e2109" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Night window behind -->
+      <rect x="76" y="54" width="212" height="202" rx="12" fill="#2e2109" stroke="#ab9571" stroke-width="3"/>
+      <path d="M 188 94 A 34 34 0 1 0 212 142 A 27 27 0 1 1 188 94 Z" fill="#f9f2eb" opacity="0.82"/>
+      <polygon points="122,89 124.52,95.48 131,98 124.52,100.52 122,107 119.48,100.52 113,98 119.48,95.48" fill="#f9f2eb"/>
+      <polygon points="242,179 243.96,184.04 249,186 243.96,187.96 242,193 240.04,187.96 235,186 240.04,184.04" fill="#876a39"/>
+      <polygon points="134,191 135.96,196.04 141,198 135.96,199.96 134,205 132.04,199.96 127,198 132.04,196.04" fill="#ab9571"/>
+      <!-- Misaligned overlapping circadian rings on upper right -->
+      <g transform="translate(534, 152)">
+        <circle cx="-38" cy="0" r="76" fill="none" stroke="#ab9571" stroke-width="5" stroke-dasharray="14 8"/>
+        <circle cx="38" cy="0" r="76" fill="none" stroke="#0ec7de" stroke-width="5"/>
+        <line x1="-38" y1="0" x2="-38" y2="-48" stroke="#ab9571" stroke-width="5" stroke-linecap="round"/>
+        <line x1="38" y1="0" x2="38" y2="48" stroke="#0ec7de" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="-38" cy="0" r="7" fill="#ab9571"/>
+        <circle cx="38" cy="0" r="7" fill="#0ec7de"/>
+        <!-- Friction spark where rings clash -->
+        <polygon points="0,-18 5.040000000000001,-5.040000000000001 18,0 5.040000000000001,5.040000000000001 0,18 -5.040000000000001,5.040000000000001 -18,0 -5.040000000000001,-5.040000000000001" fill="#0ec7de"/>
+      </g>
+      <!-- Desk with glowing late laptop + worker silhouette -->
+      <rect x="192" y="302" width="446" height="16" rx="5" fill="#f9f2eb" opacity="0.8"/>
+      <rect x="232" y="318" width="16" height="58" fill="#2e2109"/>
+      <rect x="582" y="318" width="16" height="58" fill="#2e2109"/>
+      <!-- Glowing laptop screen -->
+      <polygon points="338,236 450,236 436,302 324,302" fill="#0ec7de" opacity="0.9"/>
+      <rect x="312" y="294" width="142" height="10" rx="4" fill="#f9f2eb"/>
+      <polygon points="338,236 226,176 226,312 324,302" fill="#0ec7de" opacity="0.12"/>
+      <!-- Worker silhouette leaning toward screen -->
+      <g transform="translate(274, 240)">
+        <circle cx="0" cy="-34" r="22" fill="#f9f2eb"/>
+        <path d="M -30 62 L -20 6 A 26 26 0 0 1 28 10 L 34 62 Z" fill="#f9f2eb"/>
+      </g>
+      <!-- Coffee cup beside laptop -->
+      <rect x="498" y="266" width="32" height="36" rx="5" fill="#876a39"/>
+      <path d="M 530 274 Q 546 274 546 286 Q 546 296 530 296" fill="none" stroke="#876a39" stroke-width="4"/>
+      <!-- Broken wavy dashed line along floor band -->
+      <path d="M 64 408 Q 148 390 232 408 T 400 408 T 568 416 T 736 398" fill="none" stroke="#0ec7de" stroke-width="2.5" stroke-dasharray="6 8" opacity="0.65"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

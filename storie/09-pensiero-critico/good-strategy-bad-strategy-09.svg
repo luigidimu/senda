@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s85-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s85-9-sfondo)"/><g class="opera">
+      <!-- Sweeping stylized ocean wave of change -->
+      <path d="M 40 388 L 40 296 Q 214 298 342 222 Q 466 146 576 92 Q 528 192 612 246 Q 686 292 760 264 L 760 388 Z"
+            fill="#0f262f" stroke="#D9A441" stroke-width="4"/>
+      <!-- Secondary cream crest ribbon -->
+      <path d="M 278 262 Q 418 184 568 102" fill="none" stroke="#F5F3EC" stroke-width="5" stroke-linecap="round"/>
+      <!-- Sinking old VHS / shelf box trapped bottom-left -->
+      <g transform="translate(106, 268) rotate(-14)" opacity="0.58">
+        <rect x="0" y="0" width="96" height="62" rx="6" fill="#839ca1"/>
+        <circle cx="28" cy="31" r="12" fill="#143845"/>
+        <circle cx="68" cy="31" r="12" fill="#143845"/>
+      </g>
+      <!-- Agile golden boat / surfer silhouette riding the wave crest -->
+      <circle cx="508" cy="128" r="62" fill="#D9A441" opacity="0.16"/><circle cx="508" cy="128" r="44.6" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.48"/>
+      <g transform="translate(496, 134) rotate(-26)">
+        <path d="M -58 8 Q 0 26 58 8 Z" fill="#F5F3EC"/>
+        <polygon points="0,4 0,-56 42,-8" fill="#D9A441"/>
+      </g>
+      <polygon points="662,100 665.92,110.08 676,114 665.92,117.92 662,128 658.08,117.92 648,114 658.08,110.08" fill="#F5F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

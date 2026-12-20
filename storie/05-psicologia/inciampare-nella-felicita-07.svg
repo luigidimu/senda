@@ -1,0 +1,38 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s50-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s50-7-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#171827" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Wide shadowed everyday reality on left & right -->
+      <g opacity="0.34">
+        <!-- Left: traffic jam cars -->
+        <rect x="64" y="314" width="76" height="28" rx="8" fill="#8d8a99"/>
+        <rect x="80" y="298" width="44" height="20" rx="6" fill="#8d8a99"/>
+        <circle cx="82" cy="344" r="9" fill="#171827"/>
+        <circle cx="124" cy="344" r="9" fill="#171827"/>
+        <rect x="162" y="316" width="74" height="26" rx="8" fill="#8d8a99"/>
+        <rect x="176" y="300" width="42" height="20" rx="6" fill="#8d8a99"/>
+        <circle cx="180" cy="344" r="9" fill="#171827"/>
+        <circle cx="220" cy="344" r="9" fill="#171827"/>
+        <!-- Right: tall apartment rent tower + desk clock -->
+        <rect x="572" y="142" width="118" height="224" rx="6" fill="#8d8a99"/>
+        <rect x="594" y="168" width="24" height="24" rx="3" fill="#171827"/>
+        <rect x="644" y="168" width="24" height="24" rx="3" fill="#171827"/>
+        <rect x="594" y="212" width="24" height="24" rx="3" fill="#171827"/>
+        <rect x="644" y="212" width="24" height="24" rx="3" fill="#171827"/>
+        <rect x="594" y="256" width="24" height="24" rx="3" fill="#171827"/>
+        <rect x="644" y="256" width="24" height="24" rx="3" fill="#171827"/>
+        <circle cx="728" cy="296" r="24" fill="none" stroke="#8d8a99" stroke-width="4"/>
+        <line x1="728" y1="296" x2="728" y2="280" stroke="#8d8a99" stroke-width="3"/>
+        <line x1="728" y1="296" x2="740" y2="298" stroke="#8d8a99" stroke-width="3"/>
+      </g>
+      <!-- Narrow dramatic overhead spotlight beam -->
+      <polygon points="366,34 434,34 536,366 264,366" fill="#E07A5F" opacity="0.16"/>
+      <rect x="358" y="28" width="84" height="14" rx="6" fill="#F5F3EE"/>
+      <!-- Bright California sun & palm inside spotlight -->
+      <circle cx="400" cy="178" r="86" fill="#E07A5F" opacity="0.22"/><circle cx="400" cy="178" r="61.9" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="400" cy="178" r="46" fill="#E07A5F"/>
+      <path d="M 380 366 Q 388 286 408 242" fill="none" stroke="#F5F3EE" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 408 242 Q 354 228 338 262" fill="none" stroke="#F5F3EE" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 408 242 Q 378 202 426 206" fill="none" stroke="#F5F3EE" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 408 242 Q 456 226 468 258" fill="none" stroke="#F5F3EE" stroke-width="6" stroke-linecap="round"/>
+      <!-- Tiny spotlight floor oval -->
+      <ellipse cx="400" cy="366" rx="136" ry="12" fill="#E07A5F" opacity="0.28"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

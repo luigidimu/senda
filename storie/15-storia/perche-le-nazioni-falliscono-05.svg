@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s144-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#683350"/><stop offset="1" stop-color="#4b273c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4b273c"/><rect class="sfondo" width="800" height="450" fill="url(#s144-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#301c2a" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#faf0f5" stroke-width="1.6" opacity="0.2"/>
+      <!-- Industrial gears rising gently behind the scale -->
+      <g opacity="0.28">
+        <polygon points="652.0,152.0 636.2,166.0 642.9,186.0 622.2,190.2 618.0,210.9 598.0,204.2 584.0,220.0 570.0,204.2 550.0,210.9 545.8,190.2 525.1,186.0 531.8,166.0 516.0,152.0 531.8,138.0 525.1,118.0 545.8,113.8 550.0,93.1 570.0,99.8 584.0,84.0 598.0,99.8 618.0,93.1 622.2,113.8 642.9,118.0 636.2,138.0" fill="#9ebf5f"/><circle cx="584" cy="152" r="23.8" fill="#4b273c"/>
+        <polygon points="722.0,232.0 709.8,244.3 711.2,261.6 694.0,263.2 684.0,277.3 669.7,267.5 653.0,271.8 648.4,255.1 632.8,247.7 640.0,232.0 632.8,216.3 648.4,208.9 653.0,192.2 669.7,196.5 684.0,186.7 694.0,200.8 711.2,202.4 709.8,219.7" fill="#faf0f5"/><circle cx="676" cy="232" r="15.8" fill="#4b273c"/>
+      </g>
+      <!-- Central scale stand -->
+      <rect x="388" y="102" width="24" height="260" rx="6" fill="#faf0f5"/>
+      <rect x="318" y="354" width="164" height="22" rx="6" fill="#9ebf5f"/>
+      <circle cx="400" cy="108" r="18" fill="#9ebf5f"/>
+      <!-- Balanced horizontal beam -->
+      <rect x="148" y="100" width="504" height="14" rx="7" fill="#faf0f5"/>
+      <!-- Left suspension & pan holding Crown -->
+      <line x1="204" y1="114" x2="152" y2="238" stroke="#faf0f5" stroke-width="2.5"/>
+      <line x1="204" y1="114" x2="256" y2="238" stroke="#faf0f5" stroke-width="2.5"/>
+      <path d="M 136 238 L 272 238 A 68 30 0 0 1 136 238 Z" fill="#8b6078"/>
+      <polygon points="164,234 172,194 190,214 204,188 218,214 236,194 244,234" fill="#faf0f5"/>
+      <!-- Right suspension & pan holding Parliament Dome -->
+      <line x1="596" y1="114" x2="544" y2="238" stroke="#faf0f5" stroke-width="2.5"/>
+      <line x1="596" y1="114" x2="648" y2="238" stroke="#faf0f5" stroke-width="2.5"/>
+      <path d="M 528 238 L 664 238 A 68 30 0 0 1 528 238 Z" fill="#9ebf5f"/>
+      <path d="M 548 234 A 48 44 0 0 1 644 234 Z" fill="#faf0f5"/>
+      <rect x="542" y="226" width="108" height="10" rx="3" fill="#faf0f5"/>
+      <polygon points="596,163 599.08,170.92 607,174 599.08,177.08 596,185 592.92,177.08 585,174 592.92,170.92" fill="#9ebf5f"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#faf0f5" stroke-opacity=".13"/></svg>

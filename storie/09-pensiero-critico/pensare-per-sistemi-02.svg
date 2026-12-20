@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s88-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s88-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0f262f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="206" r="152" fill="#D9A441" opacity="0.1"/><circle cx="400" cy="206" r="109.4" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.28"/>
+      <!-- Amplifying circular feedback loop -->
+      <path d="M 272 126 A 144 144 0 0 1 536 134" fill="none" stroke="#D9A441" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="546,146 524,136 544,122" fill="#D9A441"/>
+      <path d="M 526 286 A 144 144 0 0 1 264 278" fill="none" stroke="#F5F3EC" stroke-width="4" stroke-dasharray="10 8" opacity="0.72"/>
+      <polygon points="254,266 276,276 256,290" fill="#F5F3EC" opacity="0.72"/>
+      <!-- Expanding sound waves between mic and speaker -->
+      <path d="M 304 166 Q 328 206 304 246" fill="none" stroke="#F5F3EC" stroke-width="2.5" opacity="0.4"/>
+      <path d="M 332 146 Q 368 206 332 266" fill="none" stroke="#837c4d" stroke-width="4" opacity="0.6"/>
+      <path d="M 366 124 Q 416 206 366 288" fill="none" stroke="#D9A441" stroke-width="6" opacity="0.82"/>
+      <path d="M 408 106 Q 468 206 408 306" fill="none" stroke="#D9A441" stroke-width="8" opacity="0.95"/>
+      <!-- Left: Microphone on stand -->
+      <rect x="196" y="156" width="44" height="72" rx="22" fill="#F5F3EC"/>
+      <line x1="204" y1="184" x2="232" y2="184" stroke="#0f262f" stroke-width="3"/>
+      <line x1="204" y1="196" x2="232" y2="196" stroke="#0f262f" stroke-width="3"/>
+      <path d="M 184 202 A 34 34 0 0 0 252 202" fill="none" stroke="#839ca1" stroke-width="5" stroke-linecap="round"/>
+      <line x1="218" y1="236" x2="218" y2="366" stroke="#839ca1" stroke-width="6"/>
+      <rect x="176" y="362" width="84" height="12" rx="6" fill="#F5F3EC" opacity="0.8"/>
+      <!-- Right: Speaker cabinet -->
+      <rect x="526" y="102" width="128" height="270" rx="14" fill="#0f262f" stroke="#F5F3EC" stroke-width="4"/>
+      <circle cx="590" cy="170" r="34" fill="#1A4B5C" stroke="#D9A441" stroke-width="5"/>
+      <circle cx="590" cy="170" r="12" fill="#D9A441"/>
+      <circle cx="590" cy="278" r="46" fill="#1A4B5C" stroke="#F5F3EC" stroke-width="4"/>
+      <circle cx="590" cy="278" r="16" fill="#F5F3EC" opacity="0.85"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

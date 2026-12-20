@@ -1,0 +1,15 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s139-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s139-5-sfondo)"/><g class="opera">
+      <!-- Seamless concentric waves connecting inner & outer world -->
+      <circle cx="400" cy="224" r="190" fill="none" stroke="#ebf6f8" stroke-width="1.8" opacity="0.18"/>
+      <circle cx="400" cy="224" r="144" fill="none" stroke="#ed8ec0" stroke-width="2.2" stroke-dasharray="8 9" opacity="0.36"/>
+      <circle cx="400" cy="224" r="98" fill="none" stroke="#ebf6f8" stroke-width="2.6" opacity="0.52"/>
+      <circle cx="400" cy="224" r="58" fill="#ed8ec0" opacity="0.24"/><circle cx="400" cy="224" r="41.8" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.6"/>
+      <!-- Minimalist dashed profile silhouette dissolving softly -->
+      <path d="M 332 342 C 332 292 316 266 316 220 C 316 146 364 114 416 114 C 468 114 494 152 494 204 L 512 228 L 490 238 C 488 278 468 296 446 302 L 446 342"
+            fill="none" stroke="#ebf6f8" stroke-width="4" stroke-dasharray="7 7" stroke-linecap="round"/>
+      <!-- Glowing unified center orb (no separate trapped observer box) -->
+      <circle cx="400" cy="224" r="22" fill="#ed8ec0"/>
+      <circle cx="400" cy="224" r="9" fill="#ebf6f8"/>
+      <polygon points="236,142 238.8,149.2 246,152 238.8,154.8 236,162 233.2,154.8 226,152 233.2,149.2" fill="#ed8ec0"/>
+      <polygon points="572,275 575.08,282.92 583,286 575.08,289.08 572,297 568.92,289.08 561,286 568.92,282.92" fill="#ebf6f8"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

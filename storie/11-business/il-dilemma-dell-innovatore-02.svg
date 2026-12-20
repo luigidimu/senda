@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s106-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s106-2-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Axes -->
+      <line x1="92" y1="68" x2="92" y2="374" stroke="#edf6f0" stroke-width="3" opacity="0.7"/>
+      <line x1="92" y1="374" x2="722" y2="374" stroke="#edf6f0" stroke-width="3" opacity="0.7"/>
+      <!-- Mainstream market demand band -->
+      <rect x="94" y="164" width="618" height="72" fill="#edf6f0" opacity="0.09"/>
+      <line x1="94" y1="164" x2="712" y2="164" stroke="#edf6f0" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.35"/>
+      <line x1="94" y1="236" x2="712" y2="236" stroke="#edf6f0" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.35"/>
+      <!-- Sustaining curve (high & overshooting) -->
+      <path d="M 124 202 Q 360 132 690 78" fill="none" stroke="#7ba28f" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="690" cy="78" r="9" fill="#7ba28f"/>
+      <!-- Disruptive curve (starts low, overtakes mainstream) -->
+      <path d="M 124 342 Q 360 328 492 204 T 690 120" fill="none" stroke="#b7a0fb" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="124" cy="342" r="9" fill="#b7a0fb"/>
+      <circle cx="512" cy="192" r="42" fill="#b7a0fb" opacity="0.2"/><circle cx="512" cy="192" r="30.2" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="512" cy="192" r="10" fill="#edf6f0"/>
+      <circle cx="690" cy="120" r="12" fill="#b7a0fb"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

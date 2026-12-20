@@ -1,0 +1,28 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s83-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s83-7-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#0f262f" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <line x1="400" y1="40" x2="400" y2="410" stroke="#F5F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Giant dramatic spotlighted shark fin over tiny exposure dot -->
+      <polygon points="198,42 84,322 312,322" fill="#F5F3EC" opacity="0.08"/>
+      <path d="M 114 274 Q 186 244 214 134 Q 258 192 278 274 Z" fill="#0f262f" stroke="#F5F3EC" stroke-width="4"/>
+      <path d="M 64 274 Q 130 256 198 274 T 332 274" fill="none" stroke="#839ca1" stroke-width="4"/>
+      <!-- Tiny exposure dot -->
+      <circle cx="198" cy="330" r="8" fill="#839ca1"/>
+      <!-- RIGHT: Real everyday road risk with car & glowing phone distraction halo -->
+      <circle cx="600" cy="224" r="114" fill="#D9A441" opacity="0.14"/><circle cx="600" cy="224" r="82.1" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.42"/>
+      <!-- Two clean car silhouettes -->
+      <g transform="translate(534, 248)">
+        <rect x="-46" y="-8" width="92" height="28" rx="8" fill="#F5F3EC"/>
+        <path d="M -28 -8 L -14 -32 L 16 -32 L 30 -8 Z" fill="#F5F3EC"/>
+        <circle cx="-26" cy="22" r="10" fill="#0f262f" stroke="#D9A441" stroke-width="3"/>
+        <circle cx="26" cy="22" r="10" fill="#0f262f" stroke="#D9A441" stroke-width="3"/>
+      </g>
+      <g transform="translate(672, 248)">
+        <rect x="-46" y="-8" width="92" height="28" rx="8" fill="#4f737f"/>
+        <path d="M -28 -8 L -14 -32 L 16 -32 L 30 -8 Z" fill="#4f737f"/>
+        <circle cx="-26" cy="22" r="10" fill="#0f262f"/>
+        <circle cx="26" cy="22" r="10" fill="#0f262f"/>
+      </g>
+      <!-- Glowing distraction smartphone floating above -->
+      <rect x="578" y="106" width="44" height="72" rx="8" fill="#0f262f" stroke="#D9A441" stroke-width="3.5"/>
+      <rect x="586" y="118" width="28" height="44" rx="4" fill="#D9A441" opacity="0.72"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

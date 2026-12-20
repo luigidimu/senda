@@ -1,0 +1,34 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s19-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s19-3-sfondo)"/><g class="opera">
+      <rect x="0" y="358" width="800" height="92" fill="#512820" opacity="0.5"/><line x1="0" y1="358" x2="800" y2="358" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Distant park bushes -->
+      <circle cx="150" cy="348" r="56" fill="#512820" opacity="0.7"/>
+      <circle cx="220" cy="356" r="42" fill="#512820" opacity="0.7"/>
+      <circle cx="664" cy="346" r="58" fill="#512820" opacity="0.7"/>
+      <!-- Left: Calm park bench + secure base figure with warm halo -->
+      <circle cx="182" cy="240" r="108" fill="#E8846B" opacity="0.14"/><circle cx="182" cy="240" r="77.8" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.36"/>
+      <rect x="92" y="294" width="180" height="16" rx="5" fill="#c77765"/>
+      <rect x="108" y="310" width="12" height="48" fill="#d69e8f"/>
+      <rect x="244" y="310" width="12" height="48" fill="#d69e8f"/>
+      <rect x="96" y="248" width="172" height="24" rx="5" fill="#c77765" opacity="0.75"/>
+      <!-- Seated parent silhouette -->
+      <circle cx="182" cy="194" r="21" fill="#F7F3EC"/>
+      <path d="M 154 294 L 154 242 A 28 28 0 0 1 210 242 L 210 294 Z" fill="#F7F3EC"/>
+
+      <!-- Reassuring golden dotted arc linking secure base to exploring child -->
+      <path d="M 218 192 Q 368 82 508 162" fill="none" stroke="#E8846B" stroke-width="3.2" stroke-dasharray="6 8" opacity="0.78"/>
+      <polygon points="368,112 371.36,120.64 380,124 371.36,127.36 368,136 364.64,127.36 356,124 364.64,120.64" fill="#E8846B"/>
+
+      <!-- Right: Tall playground slide -->
+      <line x1="472" y1="358" x2="532" y2="148" stroke="#d69e8f" stroke-width="8" stroke-linecap="round"/>
+      <line x1="484" y1="316" x2="516" y2="316" stroke="#d69e8f" stroke-width="5"/>
+      <line x1="494" y1="276" x2="526" y2="276" stroke="#d69e8f" stroke-width="5"/>
+      <line x1="504" y1="236" x2="536" y2="236" stroke="#d69e8f" stroke-width="5"/>
+      <line x1="514" y1="196" x2="546" y2="196" stroke="#d69e8f" stroke-width="5"/>
+      <!-- Platform & sweeping slide chute -->
+      <rect x="520" y="142" width="58" height="14" rx="4" fill="#F7F3EC"/>
+      <line x1="566" y1="156" x2="566" y2="358" stroke="#d69e8f" stroke-width="8"/>
+      <path d="M 564 152 Q 618 272 722 346" fill="none" stroke="#E8846B" stroke-width="18" stroke-linecap="round"/>
+      <path d="M 564 152 Q 618 272 722 346" fill="none" stroke="#F7F3EC" stroke-width="3" opacity="0.65" stroke-linecap="round"/>
+      <!-- Child silhouette happily climbing near the top -->
+      <g opacity="1.0"><circle cx="504" cy="174" r="10.6" fill="#E8846B"/><path d="M 489.6 223.9 L 489.6 202.8 A 14.4 14.4 0 0 1 518.4 202.8 L 518.4 223.9 Z" fill="#E8846B"/><rect x="493.4" y="221.9" width="8.6" height="32.6" rx="2.4" fill="#E8846B"/><rect x="505.9" y="221.9" width="8.6" height="32.6" rx="2.4" fill="#E8846B"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

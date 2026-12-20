@@ -1,0 +1,13 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s93-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s93-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321c1e" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fcf0f0" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="210" r="128" fill="#60ca90" opacity="0.12"/><circle cx="400" cy="210" r="92.2" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.36"/>
+      <!-- Infinity vulnerability exchange loop -->
+      <path d="M 278 210 C 278 144 358 144 400 210 C 442 276 522 276 522 210 C 522 144 442 144 400 210 C 358 276 278 276 278 210 Z"
+            fill="none" stroke="#60ca90" stroke-width="10" stroke-linecap="round"/>
+      <!-- Center heart/trust spark -->
+      <circle cx="400" cy="210" r="18" fill="#fcf0f0"/>
+      <circle cx="400" cy="210" r="8" fill="#60ca90"/>
+      <!-- Left & right silhouettes facing each other -->
+      <g opacity="1.0"><circle cx="184" cy="152" r="19.8" fill="#fcf0f0"/><path d="M 157.0 245.6 L 157.0 206.0 A 27.0 27.0 0 0 1 211.0 206.0 L 211.0 245.6 Z" fill="#fcf0f0"/><rect x="164.2" y="243.6" width="16.2" height="61.2" rx="4.5" fill="#fcf0f0"/><rect x="187.6" y="243.6" width="16.2" height="61.2" rx="4.5" fill="#fcf0f0"/></g>
+      <g opacity="1.0"><circle cx="616" cy="152" r="19.8" fill="#60ca90"/><path d="M 589.0 245.6 L 589.0 206.0 A 27.0 27.0 0 0 1 643.0 206.0 L 643.0 245.6 Z" fill="#60ca90"/><rect x="596.2" y="243.6" width="16.2" height="61.2" rx="4.5" fill="#60ca90"/><rect x="619.6" y="243.6" width="16.2" height="61.2" rx="4.5" fill="#60ca90"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

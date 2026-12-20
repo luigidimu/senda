@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s89-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s89-8-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#0f262f" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Round café table -->
+      <rect x="132" y="268" width="536" height="18" rx="8" fill="#F5F3EC"/>
+      <rect x="208" y="286" width="18" height="80" fill="#0f262f"/>
+      <rect x="574" y="286" width="18" height="80" fill="#0f262f"/>
+      <!-- Left coffee cup -->
+      <path d="M 164 204 L 240 204 L 230 264 L 174 264 Z" fill="#F5F3EC"/>
+      <path d="M 238 216 Q 262 216 262 232 Q 262 248 234 248" fill="none" stroke="#F5F3EC" stroke-width="7" stroke-linecap="round"/>
+      <!-- Right coffee cup -->
+      <path d="M 560 204 L 636 204 L 626 264 L 570 264 Z" fill="#D9A441"/>
+      <path d="M 562 216 Q 538 216 538 232 Q 538 248 566 248" fill="none" stroke="#D9A441" stroke-width="7" stroke-linecap="round"/>
+      <!-- Shared floating map of real obstacles & stepping stones -->
+      <circle cx="400" cy="146" r="118" fill="#D9A441" opacity="0.12"/><circle cx="400" cy="146" r="85.0" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.34"/>
+      <rect x="284" y="76" width="232" height="132" rx="16" fill="#0f262f" stroke="#F5F3EC" stroke-width="3"/>
+      <path d="M 314 176 Q 368 176 392 134 T 484 106" fill="none" stroke="#D9A441" stroke-width="4.5" stroke-dasharray="7 6" stroke-linecap="round"/>
+      <circle cx="314" cy="176" r="9" fill="#F5F3EC"/>
+      <circle cx="392" cy="134" r="9" fill="#D9A441"/>
+      <circle cx="484" cy="106" r="11" fill="#D9A441"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

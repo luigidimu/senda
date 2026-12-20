@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s13-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s13-1-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#512820" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Two people facing each other peacefully on the left/center-left -->
+      <g opacity="1.0"><circle cx="176" cy="152" r="20.2" fill="#F7F3EC"/><path d="M 148.4 247.7 L 148.4 207.2 A 27.6 27.6 0 0 1 203.6 207.2 L 203.6 247.7 Z" fill="#F7F3EC"/><rect x="155.8" y="245.7" width="16.6" height="62.6" rx="4.6" fill="#F7F3EC"/><rect x="179.7" y="245.7" width="16.6" height="62.6" rx="4.6" fill="#F7F3EC"/></g>
+      <g opacity="1.0"><circle cx="366" cy="152" r="20.2" fill="#F7F3EC"/><path d="M 338.4 247.7 L 338.4 207.2 A 27.6 27.6 0 0 1 393.6 207.2 L 393.6 247.7 Z" fill="#F7F3EC"/><rect x="345.8" y="245.7" width="16.6" height="62.6" rx="4.6" fill="#F7F3EC"/><rect x="369.7" y="245.7" width="16.6" height="62.6" rx="4.6" fill="#F7F3EC"/></g>
+      <!-- Warm calm curved bond ribbon linking the two people -->
+      <path d="M 218 148 Q 271 94 324 148" fill="none" stroke="#E8846B" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="271" cy="118" r="28" fill="#E8846B" opacity="0.16"/><circle cx="271" cy="118" r="20.2" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.48"/>
+      <circle cx="271" cy="118" r="9" fill="#E8846B"/>
+      <!-- Vertical separation guideline -->
+      <line x1="448" y1="54" x2="448" y2="352" stroke="#F7F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.28"/>
+      <!-- Isolated problem tangled knot sitting calmly on a drafting pedestal to the right -->
+      <rect x="498" y="294" width="222" height="16" rx="5" fill="#F7F3EC" opacity="0.86"/>
+      <rect x="526" y="310" width="14" height="60" fill="#512820"/>
+      <rect x="678" y="310" width="14" height="60" fill="#512820"/>
+      <g transform="translate(609, 204)">
+        <circle cx="0" cy="0" r="86" fill="#E8846B" opacity="0.1"/><circle cx="0" cy="0" r="61.9" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.32"/>
+        <circle cx="0" cy="0" r="64" fill="none" stroke="#F7F3EC" stroke-width="3" opacity="0.72"/>
+        <path d="M -32 -14 C -40 -42 26 -42 12 -6 C -4 30 40 24 22 -2 C 6 -28 -28 24 -12 34 C 6 44 38 6 24 -18"
+              fill="none" stroke="#E8846B" stroke-width="7" stroke-linecap="round"/>
+        <!-- Magnifying handle -->
+        <line x1="46" y1="46" x2="78" y2="78" stroke="#F7F3EC" stroke-width="8" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

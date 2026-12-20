@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s84-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s84-7-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#0f262f" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle dotted center line crossing out the fragile middle -->
+      <circle cx="400" cy="224" r="36" fill="none" stroke="#839ca1" stroke-width="2" stroke-dasharray="4 7" opacity="0.45"/>
+      <!-- Barbell shaft -->
+      <rect x="116" y="216" width="568" height="16" rx="8" fill="#F5F3EC" opacity="0.88"/>
+      <!-- Left massive safety plates -->
+      <circle cx="198" cy="224" r="134" fill="#F5F3EC" opacity="0.08"/><circle cx="198" cy="224" r="96.5" fill="none" stroke="#F5F3EC" stroke-width="1.8" opacity="0.25"/>
+      <rect x="140" y="106" width="44" height="236" rx="12" fill="#0f262f" stroke="#F5F3EC" stroke-width="4"/>
+      <rect x="194" y="128" width="48" height="192" rx="12" fill="#F5F3EC" opacity="0.92"/>
+      <rect x="252" y="156" width="28" height="136" rx="8" fill="#4f737f"/>
+      <!-- Right small bold high-upside spark plate -->
+      <circle cx="618" cy="224" r="96" fill="#D9A441" opacity="0.18"/><circle cx="618" cy="224" r="69.1" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.52"/>
+      <rect x="598" y="168" width="38" height="112" rx="10" fill="#D9A441"/>
+      <rect x="646" y="186" width="22" height="76" rx="7" fill="#F5F3EC"/>
+      <!-- Upward radiant sparks from right weight -->
+      <polygon points="618,90 623.04,102.96 636,108 623.04,113.04 618,126 612.96,113.04 600,108 612.96,102.96" fill="#D9A441"/>
+      <polygon points="680,129 683.08,136.92 691,140 683.08,143.08 680,151 676.92,143.08 669,140 676.92,136.92" fill="#F5F3EC"/>
+      <polygon points="564,126 566.8,133.2 574,136 566.8,138.8 564,146 561.2,138.8 554,136 561.2,133.2" fill="#837c4d"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

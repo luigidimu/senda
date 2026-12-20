@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s100-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s100-2-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#321c1e" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#fcf0f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Two eager silhouettes queuing left -->
+      <g opacity="1.0"><circle cx="126" cy="234" r="13.2" fill="#b28e8e"/><path d="M 108.0 296.4 L 108.0 270.0 A 18.0 18.0 0 0 1 144.0 270.0 L 144.0 296.4 Z" fill="#b28e8e"/><rect x="112.8" y="294.4" width="10.8" height="40.8" rx="3.0" fill="#b28e8e"/><rect x="128.4" y="294.4" width="10.8" height="40.8" rx="3.0" fill="#b28e8e"/></g>
+      <g opacity="1.0"><circle cx="204" cy="224" r="14.5" fill="#fcf0f0"/><path d="M 184.2 292.6 L 184.2 263.6 A 19.8 19.8 0 0 1 223.8 263.6 L 223.8 292.6 Z" fill="#fcf0f0"/><rect x="189.5" y="290.6" width="11.9" height="44.9" rx="3.3" fill="#fcf0f0"/><rect x="206.6" y="290.6" width="11.9" height="44.9" rx="3.3" fill="#fcf0f0"/></g>
+      <!-- Curved springboard platform -->
+      <path d="M 244 294 Q 368 294 456 248" fill="none" stroke="#60ca90" stroke-width="14" stroke-linecap="round"/>
+      <polygon points="292,366 322,292 352,366" fill="#321c1e" stroke="#fcf0f0" stroke-width="2.5"/>
+      <!-- Launching arc trail -->
+      <path d="M 464 238 Q 534 114 636 106" fill="none" stroke="#60ca90" stroke-width="4" stroke-dasharray="7 7"/>
+      <!-- Soaring glowing talent figure -->
+      <circle cx="646" cy="118" r="66" fill="#60ca90" opacity="0.18"/><circle cx="646" cy="118" r="47.5" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.5"/>
+      <g transform="translate(646, 118) rotate(24) scale(0.76)">
+        <g opacity="1.0"><circle cx="0" cy="-48" r="22.0" fill="#fcf0f0"/><path d="M -30.0 56.0 L -30.0 12.0 A 30.0 30.0 0 0 1 30.0 12.0 L 30.0 56.0 Z" fill="#fcf0f0"/><rect x="-22.0" y="54.0" width="18.0" height="68.0" rx="5.0" fill="#fcf0f0"/><rect x="4.0" y="54.0" width="18.0" height="68.0" rx="5.0" fill="#fcf0f0"/></g>
+      </g>
+      <polygon points="710,66 713.36,74.64 722,78 713.36,81.36 710,90 706.64,81.36 698,78 706.64,74.64" fill="#60ca90"/>
+      <polygon points="584,63 586.52,69.48 593,72 586.52,74.52 584,81 581.48,74.52 575,72 581.48,69.48" fill="#fcf0f0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

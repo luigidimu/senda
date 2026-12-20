@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s152-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s152-1-sfondo)"/><g class="opera">
+      <!-- Warm arched window frame -->
+      <rect x="0" y="0" width="800" height="450" fill="#1e2811" opacity="0.32"/>
+      <path d="M 212 412 L 212 204 A 188 188 0 0 1 588 204 L 588 412 Z"
+            fill="#3d4f15" stroke="#f1f5ec" stroke-width="5"/>
+      <!-- Orbit rings floating calmly in sky inside arch -->
+      <ellipse cx="400" cy="158" rx="112" ry="34" transform="rotate(-14 400 158)" fill="none" stroke="#87b0ff" stroke-width="2.5" opacity="0.72"/>
+      <ellipse cx="400" cy="158" rx="74" ry="22" transform="rotate(22 400 158)" fill="none" stroke="#f1f5ec" stroke-width="1.8" opacity="0.5"/>
+      <polygon points="400,140 405.04,152.96 418,158 405.04,163.04 400,176 394.96,163.04 382,158 394.96,152.96" fill="#87b0ff"/>
+      <!-- Rolling hills inside arch -->
+      <path d="M 214 334 Q 320 278 430 338 T 586 322 L 586 410 L 214 410 Z" fill="#1e2811" opacity="0.8"/>
+      <!-- Cypress silhouette -->
+      <ellipse cx="508" cy="296" rx="14" ry="48" fill="#668496"/>
+      <!-- Small open book on windowsill -->
+      <rect x="190" y="396" width="420" height="20" rx="6" fill="#f1f5ec" opacity="0.88"/>
+      <path d="M 294 378 Q 332 364 364 382 Q 396 364 434 378 L 434 396 Q 396 384 364 398 Q 332 384 294 396 Z" fill="#f1f5ec"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

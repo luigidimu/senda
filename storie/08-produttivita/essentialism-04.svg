@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s73-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s73-4-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#14181c" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#14181c" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F4F4F0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Vague anxious reply -->
+      <g opacity="0.65">
+        <path d="M 88 148 Q 124 108 176 132 Q 238 96 292 146 Q 318 202 272 246 Q 214 276 154 248 Q 92 262 88 198 Z"
+              fill="#14181c" stroke="#888b8c" stroke-width="3"/>
+        <polyline points="122,188 156,164 188,208 220,162 256,198 282,174"
+                  fill="none" stroke="#888b8c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="132" cy="296" r="14" fill="#888b8c" opacity="0.5"/>
+        <circle cx="268" cy="296" r="14" fill="#888b8c" opacity="0.5"/>
+      </g>
+      <!-- RIGHT: Graceful crisp firm boundary creating trust -->
+      <g>
+        <circle cx="600" cy="198" r="92" fill="#D95D39" opacity="0.12"/><circle cx="600" cy="198" r="66.2" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.36"/>
+        <g opacity="1.0"><circle cx="516" cy="178" r="17.2" fill="#F4F4F0"/><path d="M 492.6 259.1 L 492.6 224.8 A 23.4 23.4 0 0 1 539.4 224.8 L 539.4 259.1 Z" fill="#F4F4F0"/><rect x="498.8" y="257.1" width="14.0" height="53.0" rx="3.9" fill="#F4F4F0"/><rect x="519.1" y="257.1" width="14.0" height="53.0" rx="3.9" fill="#F4F4F0"/></g>
+        <g opacity="1.0"><circle cx="684" cy="178" r="17.2" fill="#884635"/><path d="M 660.6 259.1 L 660.6 224.8 A 23.4 23.4 0 0 1 707.4 224.8 L 707.4 259.1 Z" fill="#884635"/><rect x="666.8" y="257.1" width="14.0" height="53.0" rx="3.9" fill="#884635"/><rect x="687.1" y="257.1" width="14.0" height="53.0" rx="3.9" fill="#884635"/></g>
+        <!-- Crisp graceful vertical shield line -->
+        <line x1="600" y1="104" x2="600" y2="338" stroke="#D95D39" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="600" cy="104" r="12" fill="#D95D39"/>
+        <!-- Warm respectful trust arc above -->
+        <path d="M 526 132 Q 600 84 674 132" fill="none" stroke="#F4F4F0" stroke-width="3" stroke-dasharray="6 6"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

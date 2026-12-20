@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s155-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s155-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#1e2811" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f1f5ec" stroke-width="1.6" opacity="0.2"/>
+      <!-- Old cracked rigid tablet left -->
+      <g transform="translate(106, 116)">
+        <rect x="0" y="0" width="144" height="218" rx="10" fill="#1e2811" stroke="#939f7c" stroke-width="3"/>
+        <path d="M 38 68 L 76 108 L 58 148 L 106 188" fill="none" stroke="#939f7c" stroke-width="3"/>
+        <line x1="36" y1="42" x2="108" y2="42" stroke="#939f7c" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- Critical testing lens centered -->
+      <g transform="translate(382, 224)">
+        <circle cx="0" cy="0" r="88" fill="#87b0ff" opacity="0.18"/><circle cx="0" cy="0" r="63.4" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.48"/>
+        <circle cx="0" cy="0" r="64" fill="#87b0ff" fill-opacity="0.16" stroke="#f1f5ec" stroke-width="4"/>
+        <line x1="-132" y1="0" x2="-64" y2="0" stroke="#f1f5ec" stroke-width="4" stroke-dasharray="6 6"/>
+        <line x1="64" y1="0" x2="152" y2="0" stroke="#87b0ff" stroke-width="5"/>
+        <polygon points="164,0 138,-14 138,14" fill="#87b0ff"/>
+      </g>
+      <!-- Refined radiant tablet emerging right -->
+      <g transform="translate(556, 108)">
+        <rect x="0" y="0" width="148" height="226" rx="12" fill="#f1f5ec"/>
+        <rect x="28" y="38" width="92" height="10" rx="5" fill="#87b0ff"/>
+        <rect x="28" y="72" width="92" height="8" rx="4" fill="#1e2811" opacity="0.55"/>
+        <rect x="28" y="98" width="76" height="8" rx="4" fill="#1e2811" opacity="0.55"/>
+        <circle cx="74" cy="168" r="24" fill="#87b0ff"/><polyline points="62.5,169.0 71.1,178.1 86.5,159.4" fill="none" stroke="#f1f5ec" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

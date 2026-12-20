@@ -1,0 +1,15 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s138-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s138-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#04282f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <!-- Cell stone wall window -->
+      <rect x="336" y="78" width="166" height="128" rx="10" fill="#ebf6f8" opacity="0.88"/>
+      <rect x="356" y="78" width="10" height="128" rx="4" fill="#04282f"/><rect x="392" y="78" width="10" height="128" rx="4" fill="#04282f"/><rect x="428" y="78" width="10" height="128" rx="4" fill="#04282f"/><rect x="464" y="78" width="10" height="128" rx="4" fill="#04282f"/>
+      <!-- Dramatic moonlight shafts angled down onto floor -->
+      <polygon points="336,206 502,206 396,376 196,376" fill="#ed8ec0" opacity="0.22"/>
+      <!-- Calm seated figure bathed in light holding open glowing book -->
+      <circle cx="328" cy="286" r="82" fill="#ed8ec0" opacity="0.14"/><circle cx="328" cy="286" r="59.0" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.34"/>
+      <circle cx="312" cy="250" r="24" fill="#ebf6f8"/>
+      <path d="M 278 376 L 278 310 A 34 34 0 0 1 346 310 L 346 376 Z" fill="#ebf6f8"/>
+      <!-- Glowing open book in hands -->
+      <path d="M 332 308 Q 354 294 374 308 L 374 342 Q 354 328 332 342 Z" fill="#ed8ec0"/>
+      <path d="M 374 308 Q 394 294 416 308 L 416 342 Q 394 328 374 342 Z" fill="#837393"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s113-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s113-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#242037" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Floating varied seeds drifting down softly -->
+      <circle cx="236" cy="96" r="10" fill="#f4f2fb" opacity="0.72"/>
+      <ellipse cx="326" cy="136" rx="14" ry="8" transform="rotate(-24 326 136)" fill="#9f755a"/>
+      <circle cx="486" cy="88" r="12" fill="#e3a348"/>
+      <ellipse cx="566" cy="148" rx="12" ry="7" transform="rotate(28 566 148)" fill="#f4f2fb" opacity="0.65"/>
+      <circle cx="384" cy="72" r="8" fill="#f4f2fb" opacity="0.5"/>
+      <polygon points="442,134 445.36,142.64 454,146 445.36,149.36 442,158 438.64,149.36 430,146 438.64,142.64" fill="#9f755a"/>
+      <!-- Shallow open woven collector bowl -->
+      <path d="M 192 276 Q 400 398 608 276 Z" fill="#242037" stroke="#f4f2fb" stroke-width="4"/>
+      <ellipse cx="400" cy="276" rx="208" ry="18" fill="#4b3d70" stroke="#e3a348" stroke-width="3"/>
+      <!-- One seed in the center sprouting tall twin leaves -->
+      <circle cx="400" cy="212" r="68" fill="#e3a348" opacity="0.16"/><circle cx="400" cy="212" r="49.0" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.45"/>
+      <line x1="400" y1="274" x2="400" y2="188" stroke="#f4f2fb" stroke-width="4.5" stroke-linecap="round"/>
+      <ellipse cx="372" cy="206" rx="26" ry="12" transform="rotate(-28 372 206)" fill="#e3a348"/>
+      <ellipse cx="428" cy="206" rx="26" ry="12" transform="rotate(28 428 206)" fill="#e3a348"/>
+      <circle cx="400" cy="274" r="11" fill="#e3a348"/>
+      <circle cx="318" cy="278" r="8" fill="#f4f2fb" opacity="0.72"/>
+      <circle cx="486" cy="278" r="9" fill="#9f755a"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

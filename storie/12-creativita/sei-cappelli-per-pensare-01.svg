@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s116-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s116-1-sfondo)"/><g class="opera">
+      <rect x="0" y="382" width="800" height="68" fill="#242037" opacity="0.5"/><line x1="0" y1="382" x2="800" y2="382" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="390" height="450" fill="#242037" opacity="0.45"/><line x1="390" y1="40" x2="390" y2="410" stroke="#f4f2fb" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Tangled colliding arrows (usual debate) -->
+      <g transform="translate(200, 210)" opacity="0.65">
+        <line x1="-110" y1="-80" x2="96" y2="74" stroke="#9c94b3" stroke-width="6" stroke-linecap="round"/>
+        <polygon points="106,82 78,80 94,58" fill="#9c94b3"/>
+        <line x1="100" y1="-78" x2="-88" y2="82" stroke="#746891" stroke-width="6" stroke-linecap="round"/>
+        <polygon points="-98,90 -70,86 -86,64" fill="#746891"/>
+        <line x1="-12" y1="-112" x2="26" y2="104" stroke="#9c94b3" stroke-width="6" stroke-linecap="round"/>
+        <line x1="-120" y1="8" x2="112" y2="-16" stroke="#9f755a" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="0" cy="0" r="24" fill="#242037" stroke="#f4f2fb" stroke-width="3" opacity="0.7"/>
+      </g>
+      <!-- RIGHT: Six parallel aligned arrows sweeping cleanly forward -->
+      <g transform="translate(454, 96)">
+        <circle cx="130" cy="120" r="140" fill="#e3a348" opacity="0.12"/><circle cx="130" cy="120" r="100.8" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.35"/>
+        <g transform="translate(0,0)"><line x1="0" y1="14" x2="210" y2="14" stroke="#e3a348" stroke-width="9" stroke-linecap="round"/><polygon points="236,14 202,-2 202,30" fill="#e3a348"/></g><g transform="translate(0,44)"><line x1="0" y1="14" x2="210" y2="14" stroke="#f4f2fb" stroke-width="9" stroke-linecap="round"/><polygon points="236,14 202,-2 202,30" fill="#f4f2fb"/></g><g transform="translate(0,88)"><line x1="0" y1="14" x2="210" y2="14" stroke="#e3a348" stroke-width="9" stroke-linecap="round"/><polygon points="236,14 202,-2 202,30" fill="#e3a348"/></g><g transform="translate(0,132)"><line x1="0" y1="14" x2="210" y2="14" stroke="#f4f2fb" stroke-width="9" stroke-linecap="round"/><polygon points="236,14 202,-2 202,30" fill="#f4f2fb"/></g><g transform="translate(0,176)"><line x1="0" y1="14" x2="210" y2="14" stroke="#e3a348" stroke-width="9" stroke-linecap="round"/><polygon points="236,14 202,-2 202,30" fill="#e3a348"/></g><g transform="translate(0,220)"><line x1="0" y1="14" x2="210" y2="14" stroke="#f4f2fb" stroke-width="9" stroke-linecap="round"/><polygon points="236,14 202,-2 202,30" fill="#f4f2fb"/></g>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

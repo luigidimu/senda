@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s26-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s26-2-sfondo)"/><g class="opera">
+      <rect x="0" y="382" width="800" height="68" fill="#32131b" opacity="0.5"/><line x1="0" y1="382" x2="800" y2="382" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Distracting phone pushed down to the lower-left outside the frame -->
+      <g transform="translate(88, 228) rotate(-18)" opacity="0.58">
+        <rect x="0" y="0" width="84" height="142" rx="14" fill="#32131b" stroke="#ae8386" stroke-width="3"/>
+        <rect x="12" y="28" width="60" height="22" rx="5" fill="#a06335"/>
+        <rect x="12" y="60" width="60" height="22" rx="5" fill="#ae8386" opacity="0.5"/>
+        <circle cx="78" cy="12" r="10" fill="#C89B3C"/>
+      </g>
+      <!-- Commanding tall golden outer frame dominating the canvas -->
+      <circle cx="432" cy="206" r="178" fill="#C89B3C" opacity="0.12"/><circle cx="432" cy="206" r="128.2" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.36"/>
+      <rect x="242" y="68" width="380" height="278" rx="16" fill="#32131b" stroke="#C89B3C" stroke-width="10"/>
+      <rect x="260" y="86" width="344" height="242" rx="10" fill="none" stroke="#F4EFE6" stroke-width="2" opacity="0.4"/>
+      <!-- Calm closed portfolio binder centered with authority inside the frame -->
+      <g transform="translate(338, 126)">
+        <rect x="0" y="0" width="188" height="160" rx="12" fill="#F4EFE6"/>
+        <rect x="0" y="0" width="26" height="160" rx="6" fill="#6E1F2D"/>
+        <rect x="148" y="64" width="46" height="32" rx="8" fill="#C89B3C"/>
+        <circle cx="164" cy="80" r="6" fill="#F4EFE6"/>
+      </g>
+      <!-- Subtle corner accents on main frame -->
+      <polygon points="622,53 626.2,63.8 637,68 626.2,72.2 622,83 617.8,72.2 607,68 617.8,63.8" fill="#F4EFE6"/>
+      <polygon points="242,335 245.08,342.92 253,346 245.08,349.08 242,357 238.92,349.08 231,346 238.92,342.92" fill="#C89B3C"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

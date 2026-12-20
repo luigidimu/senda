@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s72-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s72-3-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#14181c" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: giant heavy vague fog boulder -->
+      <g transform="translate(214, 210)">
+        <path d="M -112 58 C -132 -18 -74 -102 6 -94 C 82 -102 128 -16 112 58 Z"
+              fill="#14181c" stroke="#888b8c" stroke-width="3"/>
+        <path d="M -42 -24 C -42 -58 24 -58 14 -18 C 6 -4 -10 2 -10 18" fill="none" stroke="#888b8c" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="-10" cy="36" r="6" fill="#888b8c"/>
+      </g>
+      <!-- Arrow breaking fog into concrete physical steps -->
+      <line x1="348" y1="268" x2="424" y2="268" stroke="#D95D39" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="438,268 416,254 416,282" fill="#D95D39"/>
+      <!-- Right: clear ascending physical stepping stones led by glowing first tile -->
+      <g transform="translate(498, 286)">
+        <circle cx="0" cy="-10" r="56" fill="#D95D39" opacity="0.22"/><circle cx="0" cy="-10" r="40.3" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.48"/>
+        <rect x="-36" y="-26" width="72" height="32" rx="10" fill="#D95D39"/>
+        <circle cx="0" cy="-10" r="9" fill="#F4F4F0"/>
+      </g>
+      <rect x="568" y="232" width="66" height="28" rx="8" fill="#F4F4F0" opacity="0.72"/>
+      <rect x="638" y="198" width="66" height="28" rx="8" fill="#F4F4F0" opacity="0.5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

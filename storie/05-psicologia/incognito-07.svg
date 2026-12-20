@@ -1,0 +1,36 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s48-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s48-7-sfondo)"/><g class="opera">
+      <!-- Left Card: Normal pupils -->
+      <g transform="translate(114, 72)">
+        <rect x="0" y="0" width="248" height="306" rx="18" fill="#171827" stroke="#8d8a99" stroke-width="3"/>
+        <circle cx="124" cy="128" r="68" fill="#5d5a71"/>
+        <!-- Eyes: small pupils -->
+        <ellipse cx="98" cy="124" rx="20" ry="12" fill="#F5F3EE"/>
+        <circle cx="98" cy="124" r="4.5" fill="#171827"/>
+        <ellipse cx="150" cy="124" rx="20" ry="12" fill="#F5F3EE"/>
+        <circle cx="150" cy="124" r="4.5" fill="#171827"/>
+        <path d="M 104 162 Q 124 174 144 162" fill="none" stroke="#171827" stroke-width="3.5" stroke-linecap="round"/>
+        <rect x="64" y="232" width="120" height="10" rx="5" fill="#8d8a99" opacity="0.5"/>
+        <rect x="86" y="256" width="76" height="8" rx="4" fill="#8d8a99" opacity="0.35"/>
+      </g>
+      <!-- Right Card: Dilated pupils (preferred) -->
+      <g transform="translate(438, 72)">
+        <circle cx="124" cy="153" r="168" fill="#E07A5F" opacity="0.1"/><circle cx="124" cy="153" r="121.0" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.32"/>
+        <rect x="0" y="0" width="248" height="306" rx="18" fill="#171827" stroke="#E07A5F" stroke-width="4.5"/>
+        <circle cx="124" cy="128" r="68" fill="#F5F3EE"/>
+        <!-- Eyes: wide dilated pupils -->
+        <ellipse cx="98" cy="124" rx="20" ry="12" fill="#222138"/>
+        <circle cx="98" cy="124" r="10.5" fill="#171827"/>
+        <circle cx="101" cy="120" r="3" fill="#F5F3EE"/>
+        <ellipse cx="150" cy="124" rx="20" ry="12" fill="#222138"/>
+        <circle cx="150" cy="124" r="10.5" fill="#171827"/>
+        <circle cx="153" cy="120" r="3" fill="#F5F3EE"/>
+        <path d="M 104 162 Q 124 174 144 162" fill="none" stroke="#171827" stroke-width="3.5" stroke-linecap="round"/>
+        <rect x="64" y="232" width="120" height="10" rx="5" fill="#E07A5F"/>
+        <rect x="86" y="256" width="76" height="8" rx="4" fill="#8f5656"/>
+        <circle cx="224" cy="24" r="20" fill="#E07A5F"/><polyline points="214.4,24.8 221.6,32.4 234.4,16.8" fill="none" stroke="#F5F3EE" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- Magnifying bridge ring -->
+      <circle cx="400" cy="196" r="24" fill="#2D2A4A" stroke="#F5F3EE" stroke-width="2.5"/>
+      <line x1="392" y1="192" x2="408" y2="192" stroke="#F5F3EE" stroke-width="3" stroke-linecap="round"/>
+      <line x1="392" y1="201" x2="408" y2="201" stroke="#F5F3EE" stroke-width="3" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

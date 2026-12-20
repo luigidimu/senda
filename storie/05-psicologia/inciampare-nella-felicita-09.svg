@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s50-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s50-9-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#171827" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Restaurant cloche/dome marked with warning X on far right -->
+      <g transform="translate(632, 276)">
+        <rect x="-66" y="42" width="132" height="12" rx="5" fill="#8d8a99"/>
+        <path d="M -56 42 A 56 56 0 0 1 56 42 Z" fill="#171827" stroke="#8d8a99" stroke-width="4"/>
+        <circle cx="0" cy="-22" r="9" fill="#8d8a99"/>
+        <circle cx="0" cy="-94" r="28" fill="none" stroke="#E07A5F" stroke-width="4"/>
+        <line x1="-14" y1="-108" x2="14" y2="-80" stroke="#E07A5F" stroke-width="4.5" stroke-linecap="round"/>
+        <line x1="14" y1="-108" x2="-14" y2="-80" stroke="#E07A5F" stroke-width="4.5" stroke-linecap="round"/>
+      </g>
+      <!-- Friend on left holding up warning stop lantern/sign -->
+      <g opacity="1.0"><circle cx="152" cy="166" r="19.4" fill="#8d8a99"/><path d="M 125.6 257.5 L 125.6 218.8 A 26.4 26.4 0 0 1 178.4 218.8 L 178.4 257.5 Z" fill="#8d8a99"/><rect x="132.6" y="255.5" width="15.8" height="59.8" rx="4.4" fill="#8d8a99"/><rect x="155.5" y="255.5" width="15.8" height="59.8" rx="4.4" fill="#8d8a99"/></g>
+      <line x1="208" y1="224" x2="296" y2="224" stroke="#8d8a99" stroke-width="3" stroke-dasharray="6 7"/>
+      <polygon points="292,208 268,224 292,240" fill="none" stroke="#8d8a99" stroke-width="3"/>
+      <!-- Footsteps curving away from danger ignored -->
+      <g fill="#8d8a99" opacity="0.45">
+        <ellipse cx="236" cy="340" rx="10" ry="5" transform="rotate(-14 236 340)"/>
+        <ellipse cx="272" cy="332" rx="10" ry="5" transform="rotate(-10 272 332)"/>
+      </g>
+      <!-- Lone figure marching inside isolated glowing uniqueness bubble toward dome -->
+      <g transform="translate(416, 174)">
+        <circle cx="0" cy="62" r="114" fill="#F5F3EE" opacity="0.08"/><circle cx="0" cy="62" r="82.1" fill="none" stroke="#F5F3EE" stroke-width="1.8" opacity="0.42"/>
+        <circle cx="0" cy="62" r="98" fill="none" stroke="#E07A5F" stroke-width="3.5" stroke-dasharray="10 7"/>
+        <g opacity="1.0"><circle cx="0" cy="0" r="18.9" fill="#F5F3EE"/><path d="M -25.8 89.4 L -25.8 51.6 A 25.8 25.8 0 0 1 25.8 51.6 L 25.8 89.4 Z" fill="#F5F3EE"/><rect x="-18.9" y="87.4" width="15.5" height="58.5" rx="4.3" fill="#F5F3EE"/><rect x="3.4" y="87.4" width="15.5" height="58.5" rx="4.3" fill="#F5F3EE"/></g>
+        <!-- Crown / spark above head showing illusion of uniqueness -->
+        <polygon points="0,-64 4.48,-52.480000000000004 16,-48 4.48,-43.519999999999996 0,-32 -4.48,-43.519999999999996 -16,-48 -4.48,-52.480000000000004" fill="#E07A5F"/>
+      </g>
+      <path d="M 508 258 L 560 258" stroke="#E07A5F" stroke-width="4" stroke-dasharray="6 5"/>
+      <polygon points="568,258 550,246 550,270" fill="#E07A5F"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

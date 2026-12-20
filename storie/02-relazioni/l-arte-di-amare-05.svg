@@ -1,0 +1,29 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s20-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s20-5-sfondo)"/><g class="opera">
+      <rect x="0" y="344" width="800" height="106" fill="#512820" opacity="0.5"/><line x1="0" y1="344" x2="800" y2="344" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Underground roots (left tree) -->
+      <g stroke="#F7F3EC" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.65">
+        <path d="M 272 344 Q 246 376 202 396"/>
+        <path d="M 272 344 Q 272 384 260 408"/>
+        <path d="M 272 344 Q 300 374 334 398"/>
+      </g>
+      <!-- Underground roots (right tree) -->
+      <g stroke="#E8846B" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.72">
+        <path d="M 528 344 Q 500 374 466 398"/>
+        <path d="M 528 344 Q 528 384 540 408"/>
+        <path d="M 528 344 Q 554 376 598 396"/>
+      </g>
+      <!-- Left trunk & canopy -->
+      <rect x="256" y="198" width="32" height="148" rx="6" fill="#F7F3EC" opacity="0.92"/>
+      <circle cx="272" cy="166" r="88" fill="#c77765" opacity="0.55"/>
+      <circle cx="242" cy="158" r="64" fill="#F7F3EC" opacity="0.85"/>
+      <!-- Right trunk & canopy -->
+      <rect x="512" y="198" width="32" height="148" rx="6" fill="#E8846B" opacity="0.92"/>
+      <circle cx="528" cy="166" r="88" fill="#d26d55" opacity="0.55"/>
+      <circle cx="558" cy="158" r="64" fill="#E8846B" opacity="0.85"/>
+      <!-- Shared luminous overlap halo between canopies -->
+      <circle cx="400" cy="162" r="62" fill="#F7F3EC" opacity="0.22"/><circle cx="400" cy="162" r="44.6" fill="none" stroke="#F7F3EC" stroke-width="1.8" opacity="0.45"/>
+      <path d="M 400.0 186.8 C 369.6 166.0 368.0 142.0 387.2 138.8 C 396.0 137.2 399.2 145.2 400.0 150.0 C 400.8 145.2 404.0 137.2 412.8 138.8 C 432.0 142.0 430.4 166.0 400.0 186.8 Z" fill="#F7F3EC"/>
+      <!-- Subtle dotted vertical axis showing preserved individuality -->
+      <line x1="272" y1="68" x2="272" y2="344" stroke="#512820" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.28"/>
+      <line x1="528" y1="68" x2="528" y2="344" stroke="#512820" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.28"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

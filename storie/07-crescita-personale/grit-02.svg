@@ -1,0 +1,37 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s64-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s64-2-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#1e2a23" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F6F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Flashy talent stopping early -->
+      <g opacity="0.62">
+        <line x1="92" y1="336" x2="312" y2="336" stroke="#96a193" stroke-width="14" stroke-linecap="round"/>
+        <circle cx="108" cy="336" r="10" fill="#1e2a23" stroke="#96a193" stroke-width="3"/>
+        <circle cx="296" cy="336" r="10" fill="#1e2a23" stroke="#96a193" stroke-width="3"/>
+        <line x1="274" y1="332" x2="292" y2="216" stroke="#96a193" stroke-width="8" stroke-linecap="round"/>
+        <line x1="248" y1="216" x2="310" y2="216" stroke="#96a193" stroke-width="7" stroke-linecap="round"/>
+        <!-- Stopping figure stepping off -->
+        <g opacity="1.0"><circle cx="154" cy="174" r="17.2" fill="#96a193"/><path d="M 130.6 255.1 L 130.6 220.8 A 23.4 23.4 0 0 1 177.4 220.8 L 177.4 255.1 Z" fill="#96a193"/><rect x="136.8" y="253.1" width="14.0" height="53.0" rx="3.9" fill="#96a193"/><rect x="157.1" y="253.1" width="14.0" height="53.0" rx="3.9" fill="#96a193"/></g>
+        <!-- Fading initial burst spark -->
+        <circle cx="212" cy="118" r="24" fill="none" stroke="#96a193" stroke-width="2" stroke-dasharray="4 5"/>
+        <polygon points="212,106 215.36,114.64 224,118 215.36,121.36 212,130 208.64,121.36 200,118 208.64,114.64" fill="#96a193"/>
+      </g>
+      <!-- RIGHT: Steady effort running on glowing treadmill driving a rising flywheel -->
+      <g>
+        <circle cx="604" cy="146" r="84" fill="#D4A03D" opacity="0.14"/><circle cx="604" cy="146" r="60.5" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.42"/>
+        <!-- Rising energy progress bars -->
+        <rect x="466" y="132" width="18" height="44" rx="5" fill="#907f3f" opacity="0.7"/>
+        <rect x="494" y="108" width="18" height="68" rx="5" fill="#907f3f"/>
+        <rect x="522" y="76" width="18" height="100" rx="5" fill="#D4A03D"/>
+        <!-- Treadmill deck -->
+        <line x1="484" y1="336" x2="708" y2="336" stroke="#D4A03D" stroke-width="14" stroke-linecap="round"/>
+        <circle cx="502" cy="336" r="11" fill="#1e2a23" stroke="#F6F3EC" stroke-width="3"/>
+        <circle cx="690" cy="336" r="11" fill="#1e2a23" stroke="#F6F3EC" stroke-width="3"/>
+        <line x1="670" y1="332" x2="688" y2="212" stroke="#F6F3EC" stroke-width="8" stroke-linecap="round"/>
+        <line x1="644" y1="212" x2="706" y2="212" stroke="#F6F3EC" stroke-width="7" stroke-linecap="round"/>
+        <!-- Motion lines -->
+        <line x1="454" y1="252" x2="508" y2="252" stroke="#D4A03D" stroke-width="3.5" stroke-linecap="round"/>
+        <line x1="436" y1="274" x2="496" y2="274" stroke="#F6F3EC" stroke-width="2.5" opacity="0.6" stroke-linecap="round"/>
+        <g opacity="1.0"><circle cx="590" cy="174" r="17.2" fill="#F6F3EC"/><path d="M 566.6 255.1 L 566.6 220.8 A 23.4 23.4 0 0 1 613.4 220.8 L 613.4 255.1 Z" fill="#F6F3EC"/><rect x="572.8" y="253.1" width="14.0" height="53.0" rx="3.9" fill="#F6F3EC"/><rect x="593.1" y="253.1" width="14.0" height="53.0" rx="3.9" fill="#F6F3EC"/></g>
+        <!-- Connected double-effort gear -->
+        <polygon points="730.0,134.0 719.8,141.7 723.5,154.0 710.7,154.2 706.5,166.3 696.0,159.0 685.5,166.3 681.3,154.2 668.5,154.0 672.2,141.7 662.0,134.0 672.2,126.3 668.5,114.0 681.3,113.8 685.5,101.7 696.0,109.0 706.5,101.7 710.7,113.8 723.5,114.0 719.8,126.3" fill="#D4A03D"/><circle cx="696" cy="134" r="11.0" fill="#2e4032"/><circle cx="696" cy="134" r="4.2" fill="#F6F3EC"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s42-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s42-5-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#171827" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#171827" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F5F3EE" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Passive waiting silhouette slumped on couch staring at dim scroll -->
+      <g transform="translate(88, 178)" opacity="0.62">
+        <rect x="0" y="128" width="218" height="62" rx="16" fill="#171827" stroke="#8d8a99" stroke-width="3"/>
+        <circle cx="72" cy="96" r="22" fill="#8d8a99"/>
+        <rect x="52" y="122" width="112" height="32" rx="14" fill="#8d8a99"/>
+        <!-- Glowing dim screen rectangle floating in front -->
+        <rect x="172" y="28" width="44" height="72" rx="8" fill="#222138" stroke="#8d8a99" stroke-width="3"/>
+      </g>
+      <!-- RIGHT: Active figure placing glowing golden keystone into arch -->
+      <g transform="translate(468, 92)">
+        <circle cx="134" cy="96" r="86" fill="#E07A5F" opacity="0.16"/><circle cx="134" cy="96" r="61.9" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.44"/>
+        <!-- Structural arch blocks waiting for keystone -->
+        <rect x="28" y="148" width="44" height="128" rx="6" fill="#F5F3EE" opacity="0.88"/>
+        <rect x="196" y="148" width="44" height="128" rx="6" fill="#F5F3EE" opacity="0.88"/>
+        <path d="M 48 152 A 86 86 0 0 1 102 82" fill="none" stroke="#F5F3EE" stroke-width="26" stroke-linecap="round"/>
+        <path d="M 220 152 A 86 86 0 0 0 166 82" fill="none" stroke="#F5F3EE" stroke-width="26" stroke-linecap="round"/>
+        <!-- Radiant golden keystone snapping into place -->
+        <polygon points="104,58 164,58 156,104 112,104" fill="#E07A5F"/>
+        <polygon points="134,20 137.92,30.08 148,34 137.92,37.92 134,48 130.08,37.92 120,34 130.08,30.08" fill="#E07A5F"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

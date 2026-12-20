@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s34-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s34-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#112726" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Thought cloud drifting upward with stars & dreamy squiggle -->
+      <path d="M 380 124 Q 350 96 310 92 Q 260 44 202 74 Q 158 76 164 114 Q 186 142 260 132 Q 332 140 380 124 Z"
+            fill="#112726" stroke="#F5F2EB" stroke-width="2.5" opacity="0.75"/>
+      <polygon points="224,86 226.8,93.2 234,96 226.8,98.8 224,106 221.2,98.8 214,96 221.2,93.2" fill="#F5F2EB"/>
+      <polygon points="278,78 280.24,83.76 286,86 280.24,88.24 278,94 275.76,88.24 270,86 275.76,83.76" fill="#E09F3E"/>
+      <!-- Floating small device ping icon (Wood's experience-sampling pager) -->
+      <rect x="616" y="76" width="52" height="72" rx="10" fill="#112726" stroke="#E09F3E" stroke-width="3"/>
+      <circle cx="642" cy="112" r="10" fill="#E09F3E"/>
+      <path d="M 596 92 A 30 30 0 0 0 596 132" fill="none" stroke="#E09F3E" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 688 92 A 30 30 0 0 1 688 132" fill="none" stroke="#E09F3E" stroke-width="3" stroke-linecap="round"/>
+      <!-- Central silhouette running smoothly on glowing interlocking autopilot gears -->
+      <circle cx="420" cy="256" r="114" fill="#E09F3E" opacity="0.12"/><circle cx="420" cy="256" r="82.1" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.35"/>
+      <polygon points="400.0,304.0 386.0,316.4 390.1,334.6 371.5,336.4 364.1,353.5 348.0,344.0 331.9,353.5 324.5,336.4 305.9,334.6 310.0,316.4 296.0,304.0 310.0,291.6 305.9,273.4 324.5,271.6 331.9,254.5 348.0,264.0 364.1,254.5 371.5,271.6 390.1,273.4 386.0,291.6" fill="#F5F2EB"/><circle cx="348" cy="304" r="17.6" fill="#183a35"/><circle cx="348" cy="304" r="6.8" fill="#E09F3E"/>
+      <polygon points="484.0,316.0 472.8,327.1 472.9,342.9 457.1,342.8 446.0,354.0 434.9,342.8 419.1,342.9 419.2,327.1 408.0,316.0 419.2,304.9 419.1,289.1 434.9,289.2 446.0,278.0 457.1,289.2 472.9,289.1 472.8,304.9" fill="#E09F3E"/><circle cx="446" cy="316" r="12.8" fill="#183a35"/><circle cx="446" cy="316" r="4.9" fill="#F5F2EB"/>
+      <polygon points="544.0,286.0 534.3,294.4 535.2,307.2 522.4,306.3 514.0,316.0 505.6,306.3 492.8,307.2 493.7,294.4 484.0,286.0 493.7,277.6 492.8,264.8 505.6,265.7 514.0,256.0 522.4,265.7 535.2,264.8 534.3,277.6" fill="#869d95"/><circle cx="514" cy="286" r="9.7" fill="#183a35"/><circle cx="514" cy="286" r="3.7" fill="#F5F2EB"/>
+      <!-- Stylized forward-striding upper silhouette -->
+      <circle cx="430" cy="164" r="24" fill="#F5F2EB"/>
+      <path d="M 382 252 Q 424 198 464 252 Z" fill="#F5F2EB"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

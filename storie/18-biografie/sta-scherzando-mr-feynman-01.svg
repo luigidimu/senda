@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s178-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s178-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321d16" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left jagged loud static waves entering -->
+      <polyline points="54,234 78,192 98,274 120,180 142,280 166,232"
+                fill="none" stroke="#31ccb0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <!-- Mid-century wooden tabletop radio cutaway -->
+      <rect x="184" y="106" width="432" height="248" rx="24" fill="#321d16" stroke="#fbf1ed" stroke-width="4"/>
+      <rect x="214" y="136" width="372" height="162" rx="14" fill="#6d3622"/>
+      <!-- Two glowing glass vacuum tubes inside -->
+      <g transform="translate(324, 246)">
+        <rect x="-32" y="16" width="64" height="24" rx="6" fill="#b19083"/>
+        <path d="M -26 16 L -26 -54 A 26 26 0 0 1 26 -54 L 26 16 Z" fill="#321d16" stroke="#fbf1ed" stroke-width="3.5"/>
+        <circle cx="0" cy="-26" r="12" fill="#31ccb0"/>
+      </g>
+      <g transform="translate(476, 246)">
+        <rect x="-32" y="16" width="64" height="24" rx="6" fill="#b19083"/>
+        <path d="M -26 16 L -26 -54 A 26 26 0 0 1 26 -54 L 26 16 Z" fill="#321d16" stroke="#fbf1ed" stroke-width="3.5"/>
+        <circle cx="0" cy="-26" r="12" fill="#4c8870"/>
+      </g>
+      <!-- Swap arc arrows bridging the two tubes -->
+      <path d="M 332 162 Q 400 116 468 162" fill="none" stroke="#31ccb0" stroke-width="4" stroke-dasharray="6 5"/>
+      <polygon points="476,166 456,166 464,148" fill="#31ccb0"/>
+      <path d="M 468 272 Q 400 302 332 272" fill="none" stroke="#fbf1ed" stroke-width="3" stroke-dasharray="6 5"/>
+      <!-- Right smooth harmonic sine wave flowing cleanly out -->
+      <path d="M 634 234 Q 656 184 678 234 T 722 234 T 756 234"
+            fill="none" stroke="#31ccb0" stroke-width="5.5" stroke-linecap="round"/>
+      <!-- Bottom dials -->
+      <circle cx="352" cy="328" r="12" fill="#fbf1ed"/>
+      <circle cx="448" cy="328" r="12" fill="#31ccb0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

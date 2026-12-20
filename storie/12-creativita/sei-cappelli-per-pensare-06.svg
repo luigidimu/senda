@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s116-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s116-6-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#242037" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="166" r="136" fill="#e3a348" opacity="0.12"/><circle cx="400" cy="166" r="97.9" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.35"/>
+      <!-- Branching creative shoots erupting upward -->
+      <path d="M 400 248 Q 394 176 332 126" fill="none" stroke="#f4f2fb" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 400 248 Q 406 168 474 118" fill="none" stroke="#f4f2fb" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 400 248 L 400 88" fill="none" stroke="#e3a348" stroke-width="6" stroke-linecap="round"/>
+      <!-- Stylized leaves & wild creative buds -->
+      <ellipse cx="316" cy="116" rx="28" ry="14" transform="rotate(-34 316 116)" fill="#e3a348"/>
+      <ellipse cx="486" cy="108" rx="28" ry="14" transform="rotate(34 486 108)" fill="#f4f2fb"/>
+      <ellipse cx="348" cy="166" rx="22" ry="11" transform="rotate(-48 348 166)" fill="#746891"/>
+      <ellipse cx="454" cy="158" rx="22" ry="11" transform="rotate(42 454 158)" fill="#9f755a"/>
+      <circle cx="400" cy="82" r="22" fill="#e3a348"/>
+      <polygon points="400,70 403.36,78.64 412,82 403.36,85.36 400,94 396.64,85.36 388,82 396.64,78.64" fill="#f4f2fb"/>
+      <!-- Floating eccentric shapes connecting random ideas -->
+      <polygon points="222,188 242,158 262,188" fill="#f4f2fb" opacity="0.8"/>
+      <rect x="538" y="162" width="28" height="28" rx="6" transform="rotate(24 552 176)" fill="#e3a348"/>
+      <line x1="258" y1="176" x2="316" y2="122" stroke="#9c94b3" stroke-width="2" stroke-dasharray="5 6"/>
+      <line x1="534" y1="176" x2="486" y2="118" stroke="#9c94b3" stroke-width="2" stroke-dasharray="5 6"/>
+      <!-- Hat base -->
+      <g transform="translate(400,294) scale(1.24)"><ellipse cx="0" cy="36" rx="108" ry="20" fill="#746891" stroke="#f4f2fb" stroke-width="4.3"/><path d="M -68 34 L -58 -24 C -54 -56 54 -56 58 -24 L 68 34 Z" fill="#746891" stroke="#f4f2fb" stroke-width="4.3"/><rect x="-64" y="8" width="128" height="18" rx="4" fill="#e3a348"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

@@ -1,0 +1,43 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s90-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s90-2-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#0f262f" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: dim alarmist megaphone wave cloud -->
+      <g opacity="0.72">
+        <circle cx="152" cy="176" r="56" fill="#0f262f" stroke="#839ca1" stroke-width="2.5" stroke-dasharray="6 6"/>
+        <path d="M 118 164 L 154 146 L 154 206 L 118 188 Z" fill="#839ca1" opacity="0.75"/>
+        <rect x="108" y="166" width="12" height="20" rx="3" fill="#839ca1"/>
+        <path d="M 168 154 Q 186 176 168 198" fill="none" stroke="#839ca1" stroke-width="3" stroke-linecap="round"/>
+        <path d="M 184 140 Q 212 176 184 212" fill="none" stroke="#839ca1" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+        <path d="M 200 128 Q 238 176 200 224" fill="none" stroke="#839ca1" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+        <!-- Deflection barrier line -->
+        <line x1="254" y1="88" x2="254" y2="274" stroke="#D9A441" stroke-width="3" stroke-dasharray="7 7" opacity="0.65"/>
+      </g>
+      <!-- Right: open skeptic's toolkit case -->
+      <rect x="308" y="242" width="408" height="126" rx="14" fill="#0f262f" stroke="#F5F3EC" stroke-width="3"/>
+      <rect x="326" y="260" width="372" height="90" rx="8" fill="#1A4B5C" opacity="0.75"/>
+      <!-- Lid open behind -->
+      <path d="M 308 242 L 328 192 L 696 192 L 716 242 Z" fill="#4f737f" opacity="0.35" stroke="#F5F3EC" stroke-width="2.5"/>
+      <!-- Case handle -->
+      <path d="M 476 242 L 476 226 Q 476 216 488 216 L 536 216 Q 548 216 548 226 L 548 242" fill="none" stroke="#D9A441" stroke-width="4"/>
+      <!-- Three calm verification emblems floating above case -->
+      <!-- 1: Source silhouette -->
+      <circle cx="392" cy="134" r="48" fill="#D9A441" opacity="0.14"/><circle cx="392" cy="134" r="34.6" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.4"/>
+      <circle cx="392" cy="134" r="34" fill="#143845" stroke="#F5F3EC" stroke-width="3"/>
+      <circle cx="392" cy="124" r="10" fill="#F5F3EC"/>
+      <path d="M 374 152 Q 392 136 410 152" fill="#F5F3EC"/>
+      <!-- 2: Independent check / magnifying glass -->
+      <circle cx="512" cy="114" r="52" fill="#D9A441" opacity="0.16"/><circle cx="512" cy="114" r="37.4" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.48"/>
+      <circle cx="512" cy="114" r="36" fill="#143845" stroke="#D9A441" stroke-width="3.5"/>
+      <circle cx="512" cy="114" r="19" fill="#D9A441"/><polyline points="502.9,114.8 509.7,122.0 521.9,107.2" fill="none" stroke="#143845" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- 3: Balanced scale / interest check -->
+      <circle cx="632" cy="134" r="48" fill="#D9A441" opacity="0.14"/><circle cx="632" cy="134" r="34.6" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.4"/>
+      <circle cx="632" cy="134" r="34" fill="#143845" stroke="#F5F3EC" stroke-width="3"/>
+      <line x1="632" y1="114" x2="632" y2="152" stroke="#F5F3EC" stroke-width="3"/>
+      <line x1="610" y1="124" x2="654" y2="124" stroke="#F5F3EC" stroke-width="3"/>
+      <polygon points="610,124 602,140 618,140" fill="#D9A441"/>
+      <polygon points="654,124 646,140 662,140" fill="#D9A441"/>
+      <!-- Small tools tucked inside case -->
+      <rect x="358" y="286" width="76" height="44" rx="6" fill="#0f262f" stroke="#839ca1" stroke-width="2"/>
+      <rect x="462" y="280" width="98" height="54" rx="6" fill="#0f262f" stroke="#D9A441" stroke-width="2"/>
+      <circle cx="511" cy="307" r="14" fill="none" stroke="#D9A441" stroke-width="3"/>
+      <rect x="588" y="286" width="76" height="44" rx="6" fill="#0f262f" stroke="#839ca1" stroke-width="2"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

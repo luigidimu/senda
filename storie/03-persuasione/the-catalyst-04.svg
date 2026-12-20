@@ -1,0 +1,28 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s30-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s30-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Zone of acceptance concentric arcs from left figure -->
+      <path d="M 136 376 A 272 272 0 0 1 408 104" fill="none" stroke="#C89B3C" stroke-width="2.5" stroke-dasharray="6 8" opacity="0.65"/>
+      <path d="M 136 376 A 188 188 0 0 1 324 188" fill="#C89B3C" opacity="0.09"/>
+      <!-- Starting figure -->
+      <g opacity="1.0"><circle cx="118" cy="224" r="19.4" fill="#F4EFE6"/><path d="M 91.6 315.5 L 91.6 276.8 A 26.4 26.4 0 0 1 144.4 276.8 L 144.4 315.5 Z" fill="#F4EFE6"/><rect x="98.6" y="313.5" width="15.8" height="59.8" rx="4.4" fill="#F4EFE6"/><rect x="121.5" y="313.5" width="15.8" height="59.8" rx="4.4" fill="#F4EFE6"/></g>
+      <!-- Reachable stepping stones path inside zone -->
+      <g>
+        <circle cx="256" cy="338" r="28" fill="#C89B3C" opacity="0.16"/><circle cx="256" cy="338" r="20.2" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.45"/>
+        <ellipse cx="256" cy="348" rx="34" ry="11" fill="#C89B3C"/>
+        <ellipse cx="348" cy="316" rx="30" ry="10" fill="#C89B3C" opacity="0.82"/>
+        <ellipse cx="436" cy="284" rx="26" ry="9" fill="#F4EFE6" opacity="0.6"/>
+        <path d="M 164 358 Q 204 318 250 338" fill="none" stroke="#C89B3C" stroke-width="3.5" stroke-dasharray="5 5"/>
+        <path d="M 284 340 Q 312 310 342 312" fill="none" stroke="#C89B3C" stroke-width="3" stroke-dasharray="5 5"/>
+        <circle cx="256" cy="294" r="18" fill="#C89B3C"/><polyline points="247.4,294.7 253.8,301.6 265.4,287.5" fill="none" stroke="#F4EFE6" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- Daunting far mountain peak (outside zone, muted) -->
+      <g opacity="0.48">
+        <polygon points="484,376 626,86 762,376" fill="#32131b" stroke="#ae8386" stroke-width="3"/>
+        <polygon points="585,170 626,86 664,170 640,152 626,174 608,154" fill="#F4EFE6" opacity="0.5"/>
+        <line x1="626" y1="86" x2="626" y2="54" stroke="#ae8386" stroke-width="3"/>
+        <polygon points="626,54 664,66 626,78" fill="#ae8386"/>
+      </g>
+      <!-- Subtle barrier X toward the huge jump -->
+      <line x1="472" y1="126" x2="498" y2="152" stroke="#F4EFE6" stroke-width="3.5" stroke-linecap="round" opacity="0.45"/>
+      <line x1="498" y1="126" x2="472" y2="152" stroke="#F4EFE6" stroke-width="3.5" stroke-linecap="round" opacity="0.45"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s165-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s165-6-sfondo)"/><g class="opera">
+      <!-- Deep underwater shadow section -->
+      <rect x="0" y="206" width="800" height="244" fill="#172439" opacity="0.82"/>
+      <path d="M 0 206 Q 100 194 200 206 T 400 206 T 600 206 T 800 206" fill="none" stroke="#eff4fc" stroke-width="3" opacity="0.7"/>
+      <!-- ABOVE: Two polite small figures & tidy speech bubbles -->
+      <g opacity="1.0"><circle cx="236" cy="98" r="12.3" fill="#eff4fc"/><path d="M 219.2 156.2 L 219.2 131.6 A 16.8 16.8 0 0 1 252.8 131.6 L 252.8 156.2 Z" fill="#eff4fc"/><rect x="223.7" y="154.2" width="10.1" height="38.1" rx="2.8" fill="#eff4fc"/><rect x="238.2" y="154.2" width="10.1" height="38.1" rx="2.8" fill="#eff4fc"/></g>
+      <g opacity="1.0"><circle cx="564" cy="98" r="12.3" fill="#eff4fc"/><path d="M 547.2 156.2 L 547.2 131.6 A 16.8 16.8 0 0 1 580.8 131.6 L 580.8 156.2 Z" fill="#eff4fc"/><rect x="551.7" y="154.2" width="10.1" height="38.1" rx="2.8" fill="#eff4fc"/><rect x="566.2" y="154.2" width="10.1" height="38.1" rx="2.8" fill="#eff4fc"/></g>
+      <rect x="292" y="88" width="86" height="40" rx="12" fill="#172439" stroke="#eff4fc" stroke-width="2.5"/>
+      <line x1="312" y1="108" x2="358" y2="108" stroke="#eff4fc" stroke-width="4" stroke-linecap="round"/>
+      <rect x="422" y="88" width="86" height="40" rx="12" fill="#172439" stroke="#eff4fc" stroke-width="2.5"/>
+      <line x1="442" y1="108" x2="488" y2="108" stroke="#eff4fc" stroke-width="4" stroke-linecap="round"/>
+      <!-- Small tip of iceberg on surface -->
+      <polygon points="338,206 400,158 462,206" fill="#5c7095"/>
+      <!-- BELOW: Massive dramatic glowing subtext iceberg & colliding waves -->
+      <polygon points="242,206 558,206 608,326 400,418 192,326" fill="#f69370" fill-opacity="0.28" stroke="#f69370" stroke-width="4"/>
+      <polygon points="318,246 400,378 482,246" fill="#f69370" opacity="0.45"/>
+      <!-- Bold jagged internal wave arcs -->
+      <polyline points="118,308 188,268 258,332 328,262" fill="none" stroke="#eff4fc" stroke-width="3.5" opacity="0.45"/>
+      <polyline points="472,262 542,332 612,268 682,308" fill="none" stroke="#eff4fc" stroke-width="3.5" opacity="0.45"/>
+      <polygon points="400,292 406.16,307.84 422,314 406.16,320.16 400,336 393.84,320.16 378,314 393.84,307.84" fill="#eff4fc"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

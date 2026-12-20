@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s85-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s85-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0f262f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Giant ornate hollow buzzword balloon -->
+      <ellipse cx="400" cy="166" rx="136" ry="104" fill="#0f262f" fill-opacity="0.45" stroke="#839ca1" stroke-width="4" stroke-dasharray="10 8"/>
+      <!-- Hollow empty floating rings inside (fluff) -->
+      <circle cx="352" cy="144" r="24" fill="none" stroke="#F5F3EC" stroke-width="3" opacity="0.34"/>
+      <circle cx="436" cy="152" r="32" fill="none" stroke="#D9A441" stroke-width="3" opacity="0.42"/>
+      <circle cx="386" cy="206" r="18" fill="none" stroke="#839ca1" stroke-width="2.5" opacity="0.48"/>
+      <!-- Thin strings trailing to tiny empty basket -->
+      <line x1="346" y1="254" x2="378" y2="288" stroke="#839ca1" stroke-width="2"/>
+      <line x1="454" y1="254" x2="422" y2="288" stroke="#839ca1" stroke-width="2"/>
+      <rect x="374" y="288" width="52" height="26" rx="4" fill="#0f262f" stroke="#839ca1" stroke-width="2.5"/>
+      <!-- Three small puzzled figures below pointing in opposite directions -->
+      <g opacity="1.0"><circle cx="208" cy="286" r="10.6" fill="#839ca1"/><path d="M 193.6 335.9 L 193.6 314.8 A 14.4 14.4 0 0 1 222.4 314.8 L 222.4 335.9 Z" fill="#839ca1"/><rect x="197.4" y="333.9" width="8.6" height="32.6" rx="2.4" fill="#839ca1"/><rect x="209.9" y="333.9" width="8.6" height="32.6" rx="2.4" fill="#839ca1"/></g>
+      <g opacity="1.0"><circle cx="400" cy="326" r="7.5" fill="#F5F3EC"/><path d="M 389.8 361.4 L 389.8 346.4 A 10.2 10.2 0 0 1 410.2 346.4 L 410.2 361.4 Z" fill="#F5F3EC"/><rect x="392.5" y="359.4" width="6.1" height="23.1" rx="1.7" fill="#F5F3EC"/><rect x="401.4" y="359.4" width="6.1" height="23.1" rx="1.7" fill="#F5F3EC"/></g>
+      <g opacity="1.0"><circle cx="592" cy="286" r="10.6" fill="#839ca1"/><path d="M 577.6 335.9 L 577.6 314.8 A 14.4 14.4 0 0 1 606.4 314.8 L 606.4 335.9 Z" fill="#839ca1"/><rect x="581.4" y="333.9" width="8.6" height="32.6" rx="2.4" fill="#839ca1"/><rect x="593.9" y="333.9" width="8.6" height="32.6" rx="2.4" fill="#839ca1"/></g>
+      <line x1="184" y1="286" x2="124" y2="286" stroke="#839ca1" stroke-width="2.5" stroke-dasharray="5 5"/>
+      <line x1="616" y1="286" x2="676" y2="286" stroke="#839ca1" stroke-width="2.5" stroke-dasharray="5 5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s67-13-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s67-13-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Chaotic jagged short-term noise needle spikes across frame -->
+      <polyline points="56,288 82,196 108,334 134,158 160,312 186,184 212,326 238,142 264,296 290,168 316,304 342,134 368,266 394,154 420,284 446,122 472,254 498,138 524,264 550,96 576,228 602,112 628,236 654,84 680,192 706,104 736,164"
+                fill="none" stroke="#96a193" stroke-width="2.5" opacity="0.58" stroke-linejoin="round"/>
+      <!-- Thick radiant smooth ascending true signal curve -->
+      <path d="M 64 316 Q 286 286 446 214 T 736 108"
+            fill="none" stroke="#D4A03D" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="736" cy="108" r="42" fill="#D4A03D" opacity="0.22"/><circle cx="736" cy="108" r="30.2" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="736" cy="108" r="14" fill="#F6F3EC"/>
+      <!-- Calm anchor dots on the real trend -->
+      <circle cx="242" cy="274" r="8" fill="#F6F3EC"/>
+      <circle cx="486" cy="196" r="8" fill="#F6F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

@@ -1,0 +1,12 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s116-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s116-7-sfondo)"/><g class="opera">
+      <!-- Orbital process ellipse -->
+      <ellipse cx="400" cy="224" rx="216" ry="128" fill="none" stroke="#f4f2fb" stroke-width="2.5" stroke-dasharray="8 8" opacity="0.45"/>
+      <circle cx="400.0" cy="96.0" r="24" fill="#f4f2fb" stroke="#f4f2fb" stroke-width="2.5"/><circle cx="587.1" cy="160.0" r="24" fill="#e3a348" stroke="#f4f2fb" stroke-width="2.5"/><circle cx="587.1" cy="288.0" r="24" fill="#242037" stroke="#f4f2fb" stroke-width="2.5"/><circle cx="400.0" cy="352.0" r="24" fill="#9f755a" stroke="#f4f2fb" stroke-width="2.5"/><circle cx="212.9" cy="288.0" r="24" fill="#746891" stroke="#f4f2fb" stroke-width="2.5"/><circle cx="212.9" cy="160.0" r="24" fill="#9c94b3" stroke="#f4f2fb" stroke-width="2.5"/>
+      <!-- Central conductor hat -->
+      <circle cx="400" cy="224" r="118" fill="#e3a348" opacity="0.14"/><circle cx="400" cy="224" r="85.0" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.45"/>
+      <g transform="translate(400,218) scale(1.18)"><ellipse cx="0" cy="36" rx="108" ry="20" fill="#4b3d70" stroke="#f4f2fb" stroke-width="4.1"/><path d="M -68 34 L -58 -24 C -54 -56 54 -56 58 -24 L 68 34 Z" fill="#4b3d70" stroke="#f4f2fb" stroke-width="4.1"/><rect x="-64" y="8" width="128" height="18" rx="4" fill="#e3a348"/></g>
+      <!-- Minimalist conductor baton & clock checkmark -->
+      <line x1="454" y1="264" x2="518" y2="306" stroke="#f4f2fb" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="520" cy="308" r="7" fill="#e3a348"/>
+      <circle cx="400" cy="304" r="18" fill="#e3a348"/><polyline points="391.4,304.7 397.8,311.6 409.4,297.5" fill="none" stroke="#f4f2fb" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

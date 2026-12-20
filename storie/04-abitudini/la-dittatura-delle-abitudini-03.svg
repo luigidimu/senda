@@ -1,0 +1,36 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s32-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s32-3-sfondo)"/><g class="opera">
+      <!-- Main golden habit loop ring -->
+      <circle cx="400" cy="222" r="134" fill="none" stroke="#F5F2EB" stroke-width="5" opacity="0.32"/>
+      <path d="M 400 88 A 134 134 0 0 1 534 222" fill="none" stroke="#E09F3E" stroke-width="7"/>
+      <path d="M 400 356 A 134 134 0 0 1 266 222" fill="none" stroke="#E09F3E" stroke-width="7"/>
+      <!-- TOP CUE NODE: Clock kept fixed -->
+      <g transform="translate(400, 88)">
+        <circle cx="0" cy="0" r="38" fill="#112726" stroke="#E09F3E" stroke-width="4"/>
+        <line x1="0" y1="0" x2="0" y2="-18" stroke="#F5F2EB" stroke-width="4" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="14" y2="8" stroke="#E09F3E" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <!-- BOTTOM REWARD NODE: Warm social break bubbles kept fixed -->
+      <g transform="translate(400, 356)">
+        <circle cx="0" cy="0" r="38" fill="#112726" stroke="#E09F3E" stroke-width="4"/>
+        <rect x="-20" y="-14" width="26" height="18" rx="6" fill="#F5F2EB"/>
+        <rect x="-4" y="0" width="26" height="18" rx="6" fill="#E09F3E"/>
+      </g>
+      <!-- LEFT OLD ROUTINE: Crossed out cookie -->
+      <g transform="translate(266, 222)" opacity="0.62">
+        <circle cx="0" cy="0" r="36" fill="#112726" stroke="#869d95" stroke-width="3"/>
+        <circle cx="-10" cy="-8" r="4" fill="#869d95"/>
+        <circle cx="10" cy="-4" r="4" fill="#869d95"/>
+        <circle cx="-2" cy="12" r="4" fill="#869d95"/>
+        <line x1="-26" y1="-26" x2="26" y2="26" stroke="#F5F2EB" stroke-width="4"/>
+      </g>
+      <!-- Swap arrow straight across center -->
+      <line x1="316" y1="222" x2="472" y2="222" stroke="#E09F3E" stroke-width="5" stroke-dasharray="8 6"/>
+      <polygon points="484,222 460,206 460,238" fill="#E09F3E"/>
+      <!-- RIGHT NEW ROUTINE: Friendly coffee cup & walk -->
+      <g transform="translate(534, 222)">
+        <circle cx="0" cy="0" r="56" fill="#E09F3E" opacity="0.2"/><circle cx="0" cy="0" r="40.3" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.5"/>
+        <circle cx="0" cy="0" r="38" fill="#E09F3E"/>
+        <path d="M -16 -8 L 16 -8 L 12 16 L -12 16 Z" fill="#F5F2EB"/>
+        <path d="M 15 -4 Q 24 -4 24 4 Q 24 11 14 11" fill="none" stroke="#F5F2EB" stroke-width="3.5"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

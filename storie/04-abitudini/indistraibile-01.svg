@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s38-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s38-1-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#112726" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="200" r="196" fill="none" stroke="#F5F2EB" stroke-width="1" stroke-dasharray="5 8" opacity="0.14"/>
+      <!-- Laptop with waiting envelope (left desk) -->
+      <g transform="translate(106, 212)">
+        <rect x="0" y="0" width="188" height="122" rx="10" fill="#112726" stroke="#F5F2EB" stroke-width="3"/>
+        <rect x="14" y="14" width="160" height="94" rx="5" fill="#183a35"/>
+        <!-- Waiting email icon -->
+        <rect x="52" y="36" width="84" height="50" rx="5" fill="#1F4E46" stroke="#869d95" stroke-width="2.5"/>
+        <polyline points="54,38 94,65 134,38" fill="none" stroke="#869d95" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M -18 122 L 206 122 L 194 138 L -6 138 Z" fill="#F5F2EB" opacity="0.82"/>
+      </g>
+      <!-- Center figure with glowing internal discomfort ripple in chest -->
+      <circle cx="400" cy="214" r="92" fill="#E09F3E" opacity="0.16"/><circle cx="400" cy="214" r="66.2" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.42"/>
+      <g opacity="1.0"><circle cx="400" cy="134" r="22.0" fill="#F5F2EB"/><path d="M 370.0 238.0 L 370.0 194.0 A 30.0 30.0 0 0 1 430.0 194.0 L 430.0 238.0 Z" fill="#F5F2EB"/><rect x="378.0" y="236.0" width="18.0" height="68.0" rx="5.0" fill="#F5F2EB"/><rect x="404.0" y="236.0" width="18.0" height="68.0" rx="5.0" fill="#F5F2EB"/></g>
+      <circle cx="400" cy="218" r="34" fill="none" stroke="#E09F3E" stroke-width="3" opacity="0.72"/>
+      <circle cx="400" cy="218" r="16" fill="#E09F3E"/>
+      <!-- Internal pull wave curving directly toward silent phone (no notification!) -->
+      <path d="M 434 218 Q 512 186 588 228" fill="none" stroke="#E09F3E" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/>
+      <polygon points="598,233 576,216 580,238" fill="#E09F3E"/>
+      <!-- Silent glowing phone on right (no badges, pure pull) -->
+      <g transform="translate(604, 186)">
+        <rect x="0" y="0" width="86" height="156" rx="14" fill="#112726" stroke="#E09F3E" stroke-width="3.5"/>
+        <rect x="10" y="18" width="66" height="114" rx="6" fill="#183a35"/>
+        <rect x="20" y="34" width="46" height="18" rx="4" fill="#E09F3E" opacity="0.7"/>
+        <rect x="20" y="64" width="46" height="10" rx="3" fill="#869d95" opacity="0.5"/>
+        <rect x="20" y="84" width="34" height="10" rx="3" fill="#869d95" opacity="0.4"/>
+        <circle cx="43" cy="144" r="4" fill="#F5F2EB" opacity="0.55"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

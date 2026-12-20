@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s17-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s17-8-sfondo)"/><g class="opera">
+      <!-- Waterline separating visible self-effort vs hidden team work -->
+      <rect x="0" y="246" width="800" height="204" fill="#512820" opacity="0.62"/>
+      <path d="M 0 246 Q 100 236 200 246 T 400 246 T 600 246 T 800 246" fill="none" stroke="#F7F3EC" stroke-width="2.5" opacity="0.5"/>
+      <!-- Center overlapping circle wedges overflowing 100% -->
+      <circle cx="400" cy="168" r="128" fill="#E8846B" opacity="0.12"/><circle cx="400" cy="168" r="92.2" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.35"/>
+      <!-- Wedge 1 (cream) -->
+      <path d="M 336 168 L 336 86 A 82 82 0 0 1 416 184 Z" fill="#F7F3EC" opacity="0.85"/>
+      <!-- Wedge 2 (accent overlapping past center) -->
+      <path d="M 400 176 L 400 84 A 92 92 0 0 1 486 204 Z" fill="#E8846B" opacity="0.88"/>
+      <!-- Wedge 3 (accent_soft overlapping below) -->
+      <path d="M 464 168 L 464 106 A 76 76 0 0 0 368 232 Z" fill="#d26d55" opacity="0.65" stroke="#F7F3EC" stroke-width="2"/>
+      <!-- Dashed reference ring -->
+      <circle cx="400" cy="168" r="96" fill="none" stroke="#F7F3EC" stroke-width="2" stroke-dasharray="6 6" opacity="0.45"/>
+      <!-- Submerged hidden foundation blocks representing behind-the-scenes work -->
+      <g opacity="0.72">
+        <rect x="242" y="276" width="88" height="44" rx="8" fill="#B8503A" stroke="#F7F3EC" stroke-width="2"/>
+        <rect x="356" y="284" width="96" height="52" rx="8" fill="#B8503A" stroke="#E8846B" stroke-width="2.5"/>
+        <rect x="478" y="276" width="86" height="44" rx="8" fill="#B8503A" stroke="#F7F3EC" stroke-width="2"/>
+        <rect x="296" y="340" width="102" height="40" rx="8" fill="#B8503A" stroke="#d69e8f" stroke-width="2"/>
+        <rect x="418" y="340" width="96" height="40" rx="8" fill="#B8503A" stroke="#d69e8f" stroke-width="2"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

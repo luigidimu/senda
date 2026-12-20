@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s63-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s63-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#1e2a23" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F6F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Central figure dulled by spiky dark complaining orbits -->
+      <g transform="translate(200, 214)">
+        <circle cx="0" cy="0" r="118" fill="none" stroke="#96a193" stroke-width="1.8" stroke-dasharray="5 7" opacity="0.35"/>
+        <circle cx="0" cy="0" r="38" fill="#96a193"/>
+        <polygon points="0,-130 8,-116 22,-118 12,-104 20,-88 2,-96 -12,-86 -10,-102 -22,-110 -8,-116" fill="#1e2a23" stroke="#96a193" stroke-width="2.5"/><polygon points="-102,32 -94,46 -80,44 -90,58 -82,74 -100,66 -114,76 -112,60 -124,52 -110,46" fill="#1e2a23" stroke="#96a193" stroke-width="2.5"/><polygon points="102,32 110,46 124,44 114,58 122,74 104,66 90,76 92,60 80,52 94,46" fill="#1e2a23" stroke="#96a193" stroke-width="2.5"/>
+      </g>
+      <!-- RIGHT: Central figure glowing brightly inside warm harmonious orbit -->
+      <g transform="translate(600, 214)">
+        <circle cx="0" cy="0" r="118" fill="#D4A03D" opacity="0.14"/><circle cx="0" cy="0" r="85.0" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.42"/>
+        <circle cx="0" cy="0" r="42" fill="#D4A03D"/>
+        <line x1="0" y1="0" x2="0" y2="-108" stroke="#D4A03D" stroke-width="2.5" opacity="0.55"/><circle cx="0" cy="-108" r="22" fill="#F6F3EC"/><line x1="0" y1="0" x2="-102" y2="54" stroke="#D4A03D" stroke-width="2.5" opacity="0.55"/><circle cx="-102" cy="54" r="22" fill="#F6F3EC"/><line x1="0" y1="0" x2="102" y2="54" stroke="#D4A03D" stroke-width="2.5" opacity="0.55"/><circle cx="102" cy="54" r="22" fill="#F6F3EC"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

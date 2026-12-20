@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s32-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s32-9-sfondo)"/><g class="opera">
+      <!-- Unified smooth radio wave ribbon flowing behind all three discs -->
+      <path d="M 48 225 Q 140 162 232 225 T 400 225 T 568 225 T 752 225"
+            fill="none" stroke="#897b42" stroke-width="10" opacity="0.45" stroke-linecap="round"/>
+      <!-- Left familiar vinyl record -->
+      <g transform="translate(200, 225)">
+        <circle cx="0" cy="0" r="98" fill="#112726" stroke="#F5F2EB" stroke-width="4"/>
+        <circle cx="0" cy="0" r="72" fill="none" stroke="#869d95" stroke-width="2" opacity="0.5"/>
+        <circle cx="0" cy="0" r="48" fill="none" stroke="#869d95" stroke-width="2" opacity="0.5"/>
+        <circle cx="0" cy="0" r="26" fill="#F5F2EB"/>
+        <circle cx="0" cy="0" r="7" fill="#112726"/>
+      </g>
+      <!-- Right familiar vinyl record -->
+      <g transform="translate(600, 225)">
+        <circle cx="0" cy="0" r="98" fill="#112726" stroke="#F5F2EB" stroke-width="4"/>
+        <circle cx="0" cy="0" r="72" fill="none" stroke="#869d95" stroke-width="2" opacity="0.5"/>
+        <circle cx="0" cy="0" r="48" fill="none" stroke="#869d95" stroke-width="2" opacity="0.5"/>
+        <circle cx="0" cy="0" r="26" fill="#F5F2EB"/>
+        <circle cx="0" cy="0" r="7" fill="#112726"/>
+      </g>
+      <!-- Center bold new star-shaped hit cradled safely between them -->
+      <circle cx="400" cy="225" r="114" fill="#E09F3E" opacity="0.22"/><circle cx="400" cy="225" r="82.1" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="400" cy="225" r="78" fill="#E09F3E" stroke="#F5F2EB" stroke-width="4"/>
+      <polygon points="400,173 414.56,210.44 452,225 414.56,239.56 400,277 385.44,239.56 348,225 385.44,210.44" fill="#F5F2EB"/>
+      <circle cx="400" cy="225" r="14" fill="#112726"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

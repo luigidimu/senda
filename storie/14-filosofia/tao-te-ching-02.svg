@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s136-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s136-2-sfondo)"/><g class="opera">
+      <!-- Huge angular dark boulder split smoothly by gentle water -->
+      <polygon points="104,386 158,158 318,128 344,386" fill="#04282f" stroke="#71a0a7" stroke-width="3"/>
+      <polygon points="456,386 482,128 656,162 706,386" fill="#04282f" stroke="#71a0a7" stroke-width="3"/>
+      <!-- Soft flowing ribbon waterfall carving right down the center -->
+      <path d="M 358 36 C 330 116 382 192 346 296 L 454 296 C 418 192 470 116 442 36 Z"
+            fill="#ebf6f8" opacity="0.86"/>
+      <path d="M 382 36 C 362 124 402 194 378 296 L 422 296 C 398 194 438 124 418 36 Z"
+            fill="#ed8ec0" opacity="0.58"/>
+      <!-- Quiet calm receiving pool below -->
+      <ellipse cx="400" cy="364" rx="284" ry="42" fill="#837393" opacity="0.5"/>
+      <ellipse cx="400" cy="364" rx="204" ry="26" fill="none" stroke="#ebf6f8" stroke-width="2.5" opacity="0.65"/>
+      <ellipse cx="400" cy="364" rx="116" ry="14" fill="none" stroke="#ebf6f8" stroke-width="2.5" opacity="0.85"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

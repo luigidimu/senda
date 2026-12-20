@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s33-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s33-3-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#112726" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Faded overwhelming row of teeth in background -->
+      <g opacity="0.24">
+        <rect x="92" y="176" width="52" height="72" rx="18" fill="#F5F2EB"/><rect x="158" y="176" width="52" height="72" rx="18" fill="#F5F2EB"/><rect x="224" y="176" width="52" height="72" rx="18" fill="#F5F2EB"/><rect x="522" y="176" width="52" height="72" rx="18" fill="#F5F2EB"/><rect x="588" y="176" width="52" height="72" rx="18" fill="#F5F2EB"/><rect x="654" y="176" width="52" height="72" rx="18" fill="#F5F2EB"/>
+      </g>
+      <!-- Hero single tiny sparkling tooth centered -->
+      <circle cx="400" cy="212" r="134" fill="#E09F3E" opacity="0.16"/><circle cx="400" cy="212" r="96.5" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.45"/>
+      <path d="M 332 184 Q 332 122 376 132 Q 400 138 424 132 Q 468 122 468 184 C 468 232 448 256 442 292 C 438 316 416 312 410 282 Q 400 242 390 282 C 384 312 362 316 358 292 C 352 256 332 232 332 184 Z"
+            fill="#F5F2EB" stroke="#E09F3E" stroke-width="4"/>
+      <!-- Delicate golden floss ribbon sweeping around the one tooth -->
+      <path d="M 192 224 Q 272 224 334 212 Q 400 202 466 212 Q 528 224 608 224"
+            fill="none" stroke="#E09F3E" stroke-width="5" stroke-linecap="round"/>
+      <!-- Sparkles around the single win -->
+      <polygon points="314,112 318.48,123.52 330,128 318.48,132.48 314,144 309.52,132.48 298,128 309.52,123.52" fill="#E09F3E"/>
+      <polygon points="492,134 495.36,142.64 504,146 495.36,149.36 492,158 488.64,149.36 480,146 488.64,142.64" fill="#F5F2EB"/>
+      <polygon points="462,284 464.8,291.2 472,294 464.8,296.8 462,304 459.2,296.8 452,294 459.2,291.2" fill="#E09F3E"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

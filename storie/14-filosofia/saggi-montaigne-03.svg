@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s133-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s133-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#04282f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <!-- Soft peaceful concentric rings around falling calm figure -->
+      <circle cx="512" cy="186" r="134" fill="#ed8ec0" opacity="0.14"/><circle cx="512" cy="186" r="96.5" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.36"/>
+      <circle cx="512" cy="186" r="88" fill="none" stroke="#ebf6f8" stroke-width="1.8" stroke-dasharray="5 7" opacity="0.45"/>
+      <!-- Minimalist horse silhouette rearing left -->
+      <g transform="translate(154, 152)" opacity="0.82">
+        <path d="M 48 168 L 56 112 L 26 98 L 34 78 L 88 76 L 136 42 L 166 12 L 182 32 L 162 56 L 154 114 L 186 154 L 172 168 L 132 132 L 92 134 L 74 168 Z"
+              fill="#ebf6f8"/>
+        <line x1="52" y1="168" x2="42" y2="218" stroke="#ebf6f8" stroke-width="12" stroke-linecap="round"/>
+        <line x1="168" y1="166" x2="188" y2="214" stroke="#ebf6f8" stroke-width="12" stroke-linecap="round"/>
+      </g>
+      <!-- Motion arc from saddle to peaceful float -->
+      <path d="M 284 180 Q 388 86 490 156" fill="none" stroke="#ed8ec0" stroke-width="3" stroke-dasharray="6 8" opacity="0.65"/>
+      <!-- Serene floating figure -->
+      <g transform="translate(512, 186) rotate(-24)">
+        <circle cx="-46" cy="-14" r="18" fill="#ebf6f8"/>
+        <rect x="-24" y="-22" width="68" height="24" rx="12" fill="#ed8ec0"/>
+        <line x1="40" y1="-10" x2="88" y2="4" stroke="#ebf6f8" stroke-width="11" stroke-linecap="round"/>
+        <line x1="-10" y1="-16" x2="12" y2="-44" stroke="#ebf6f8" stroke-width="9" stroke-linecap="round"/>
+      </g>
+      <!-- Gentle drifting cloud bars -->
+      <rect x="438" y="294" width="142" height="14" rx="7" fill="#397981" opacity="0.45"/>
+      <rect x="478" y="320" width="96" height="12" rx="6" fill="#397981" opacity="0.32"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

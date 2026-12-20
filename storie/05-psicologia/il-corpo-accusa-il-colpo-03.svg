@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s46-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s46-3-sfondo)"/><g class="opera">
+      <!-- Flat waterline separating verbal surface vs somatic body below -->
+      <rect x="0" y="196" width="800" height="254" fill="#171827" opacity="0.55"/>
+      <line x1="0" y1="196" x2="800" y2="196" stroke="#F5F3EE" stroke-width="2" stroke-dasharray="6 7" opacity="0.4"/>
+      <!-- Above: calm flat speech bubble -->
+      <rect x="448" y="76" width="240" height="72" rx="20" fill="#2D2A4A" stroke="#F5F3EE" stroke-width="2.5"/>
+      <line x1="484" y1="112" x2="652" y2="112" stroke="#F5F3EE" stroke-width="5" stroke-linecap="round" opacity="0.72"/>
+      <!-- Large minimalist profile head & torso crossing waterline -->
+      <circle cx="294" cy="116" r="46" fill="#F5F3EE"/>
+      <path d="M 218 394 L 218 256 A 76 76 0 0 1 370 256 L 370 394 Z" fill="#5d5a71" stroke="#F5F3EE" stroke-width="2.5"/>
+      <!-- Tangled glowing tension knot deep inside chest/throat -->
+      <circle cx="294" cy="286" r="68" fill="#E07A5F" opacity="0.16"/><circle cx="294" cy="286" r="49.0" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.45"/>
+      <path d="M 262 288 C 254 246 334 246 326 292 C 318 334 252 322 274 274 C 296 226 338 292 294 316" fill="none" stroke="#E07A5F" stroke-width="6" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

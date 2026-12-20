@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s82-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s82-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0f262f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="308" r="198" fill="#D9A441" opacity="0.08"/><circle cx="400" cy="308" r="142.6" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.25"/>
+      <!-- Base semicircular track -->
+      <path d="M 238 308 A 162 162 0 0 1 562 308" fill="none" stroke="#0f262f" stroke-width="26" stroke-linecap="round"/>
+      <!-- Shaded calibrated confidence band (55%-85%) -->
+      <path d="M 425.3 148.0 A 162 162 0 0 1 544.3 234.5" fill="none" stroke="#D9A441" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+      <!-- Remaining space for unknowns -->
+      <path d="M 544.3 234.5 A 162 162 0 0 1 562 308" fill="none" stroke="#839ca1" stroke-width="10" stroke-dasharray="6 8" opacity="0.55"/>
+      <line x1="250.0" y1="308.0" x2="226.0" y2="308.0" stroke="#F5F3EC" stroke-width="5" stroke-linecap="round" opacity="0.82"/><line x1="257.3" y1="261.6" x2="234.5" y2="254.2" stroke="#F5F3EC" stroke-width="2.5" stroke-linecap="round" opacity="0.82"/><line x1="278.6" y1="219.8" x2="259.2" y2="205.7" stroke="#F5F3EC" stroke-width="2.5" stroke-linecap="round" opacity="0.82"/><line x1="311.8" y1="186.6" x2="297.7" y2="167.2" stroke="#F5F3EC" stroke-width="2.5" stroke-linecap="round" opacity="0.82"/><line x1="353.6" y1="165.3" x2="346.2" y2="142.5" stroke="#F5F3EC" stroke-width="2.5" stroke-linecap="round" opacity="0.82"/><line x1="400.0" y1="158.0" x2="400.0" y2="134.0" stroke="#F5F3EC" stroke-width="5" stroke-linecap="round" opacity="0.82"/><line x1="446.4" y1="165.3" x2="453.8" y2="142.5" stroke="#F5F3EC" stroke-width="2.5" stroke-linecap="round" opacity="0.82"/><line x1="488.2" y1="186.6" x2="502.3" y2="167.2" stroke="#D9A441" stroke-width="5" stroke-linecap="round" opacity="0.82"/><line x1="521.4" y1="219.8" x2="540.8" y2="205.7" stroke="#F5F3EC" stroke-width="2.5" stroke-linecap="round" opacity="0.82"/><line x1="542.7" y1="261.6" x2="565.5" y2="254.2" stroke="#F5F3EC" stroke-width="2.5" stroke-linecap="round" opacity="0.82"/><line x1="550.0" y1="308.0" x2="574.0" y2="308.0" stroke="#F5F3EC" stroke-width="5" stroke-linecap="round" opacity="0.82"/>
+      <!-- Needle -->
+      <line x1="400" y1="308" x2="477.6" y2="201.2" stroke="#F5F3EC" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="400" cy="308" r="22" fill="#D9A441" stroke="#F5F3EC" stroke-width="5"/>
+      <!-- Floating small warning dot in unknown zone -->
+      <circle cx="624" cy="212" r="14" fill="#0f262f" stroke="#F5F3EC" stroke-width="2.5"/>
+      <circle cx="624" cy="212" r="5" fill="#D9A441"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

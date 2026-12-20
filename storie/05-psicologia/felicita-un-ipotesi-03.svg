@@ -1,0 +1,29 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s47-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s47-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#171827" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Step 1: Radiant newly acquired house/car glowing brightly -->
+      <g transform="translate(96, 174)">
+        <circle cx="82" cy="82" r="108" fill="#E07A5F" opacity="0.18"/><circle cx="82" cy="82" r="77.8" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.48"/>
+        <rect x="20" y="76" width="124" height="126" rx="8" fill="#F5F3EE"/>
+        <polygon points="4,80 82,16 160,80" fill="#E07A5F"/>
+        <rect x="64" y="132" width="36" height="70" rx="4" fill="#171827"/>
+        <polygon points="26,8 29.92,18.08 40,22 29.92,25.92 26,36 22.08,25.92 12,22 22.08,18.08" fill="#E07A5F"/>
+        <polygon points="142,22 145.36,30.64 154,34 145.36,37.36 142,46 138.64,37.36 130,34 138.64,30.64" fill="#F5F3EE"/>
+      </g>
+      <!-- Fading transition arrows -->
+      <line x1="286" y1="274" x2="342" y2="274" stroke="#8d8a99" stroke-width="3" stroke-dasharray="5 6"/>
+      <!-- Step 2: Same house faded half into background -->
+      <g transform="translate(358, 198)" opacity="0.46">
+        <rect x="18" y="68" width="112" height="110" rx="8" fill="#8d8a99"/>
+        <polygon points="4,72 74,14 144,72" fill="#8d8a99"/>
+      </g>
+      <!-- Step 3: Dashed outline chasing the next shiny peak -->
+      <g transform="translate(572, 114)">
+        <rect x="18" y="80" width="118" height="124" rx="8" fill="none" stroke="#E07A5F" stroke-width="3" stroke-dasharray="7 7"/>
+        <polygon points="4,84 77,20 150,84" fill="none" stroke="#E07A5F" stroke-width="3" stroke-dasharray="7 7"/>
+        <circle cx="77" cy="84" r="52" fill="#E07A5F" opacity="0.1"/><circle cx="77" cy="84" r="37.4" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.35"/>
+        <circle cx="77" cy="128" r="10" fill="#E07A5F"/>
+      </g>
+      <!-- Curved eye-gaze line looking ahead to next upgrade -->
+      <path d="M 432 190 Q 504 112 562 128" fill="none" stroke="#F5F3EE" stroke-width="3" stroke-dasharray="6 6" opacity="0.6"/>
+      <polygon points="572,130 552,118 552,140" fill="#F5F3EE"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s110-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s110-2-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="386" height="450" fill="#0c2a1e" opacity="0.45"/><line x1="386" y1="40" x2="386" y2="410" stroke="#edf6f0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Brilliant invention in empty wasteland -->
+      <g opacity="0.72">
+        <circle cx="192" cy="186" r="56" fill="#0c2a1e" stroke="#7ba28f" stroke-width="3" stroke-dasharray="6 6"/>
+        <circle cx="192" cy="182" r="28" fill="#edf6f0" opacity="0.55"/>
+        <rect x="178" y="208" width="28" height="22" rx="4" fill="#7ba28f"/>
+        <ellipse cx="192" cy="326" rx="112" ry="18" fill="none" stroke="#7ba28f" stroke-width="2" stroke-dasharray="6 8"/>
+      </g>
+      <!-- RIGHT: Crowd converging eagerly on real market need -->
+      <circle cx="598" cy="152" r="86" fill="#b7a0fb" opacity="0.16"/><circle cx="598" cy="152" r="61.9" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.45"/>
+      <rect x="556" y="122" width="84" height="60" rx="12" fill="#b7a0fb"/>
+      <path d="M 544 122 L 598 84 L 652 122 Z" fill="#edf6f0"/>
+      <line x1="598" y1="184" x2="598" y2="232" stroke="#edf6f0" stroke-width="4" stroke-dasharray="5 5"/>
+      <circle cx="520" cy="266" r="11" fill="#edf6f0"/><path d="M 507 290 A 13 13 0 0 1 533 290 Z" fill="#edf6f0" opacity="0.86"/><circle cx="566" cy="250" r="11" fill="#edf6f0"/><path d="M 553 274 A 13 13 0 0 1 579 274 Z" fill="#edf6f0" opacity="0.86"/><circle cx="620" cy="254" r="11" fill="#edf6f0"/><path d="M 607 278 A 13 13 0 0 1 633 278 Z" fill="#edf6f0" opacity="0.86"/><circle cx="674" cy="268" r="11" fill="#edf6f0"/><path d="M 661 292 A 13 13 0 0 1 687 292 Z" fill="#edf6f0" opacity="0.86"/><circle cx="544" cy="306" r="11" fill="#edf6f0"/><path d="M 531 330 A 13 13 0 0 1 557 330 Z" fill="#edf6f0" opacity="0.86"/><circle cx="602" cy="294" r="11" fill="#edf6f0"/><path d="M 589 318 A 13 13 0 0 1 615 318 Z" fill="#edf6f0" opacity="0.86"/><circle cx="654" cy="308" r="11" fill="#edf6f0"/><path d="M 641 332 A 13 13 0 0 1 667 332 Z" fill="#edf6f0" opacity="0.86"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

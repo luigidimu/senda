@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s119-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s119-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#242037" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Stage 1: Cluttered dense block -->
+      <g transform="translate(88, 102)">
+        <rect x="0" y="0" width="164" height="236" rx="12" fill="#242037" stroke="#9c94b3" stroke-width="2.5"/>
+        <rect x="20" y="28" width="124" height="8" rx="4" fill="#9c94b3" opacity="0.65"/><rect x="20" y="48" width="98" height="8" rx="4" fill="#9c94b3" opacity="0.65"/><rect x="20" y="68" width="124" height="8" rx="4" fill="#9c94b3" opacity="0.65"/><rect x="20" y="88" width="98" height="8" rx="4" fill="#9c94b3" opacity="0.65"/><rect x="20" y="108" width="124" height="8" rx="4" fill="#9c94b3" opacity="0.65"/><rect x="20" y="128" width="98" height="8" rx="4" fill="#9c94b3" opacity="0.65"/><rect x="20" y="148" width="124" height="8" rx="4" fill="#9c94b3" opacity="0.65"/><rect x="20" y="168" width="98" height="8" rx="4" fill="#9c94b3" opacity="0.65"/><rect x="20" y="188" width="124" height="8" rx="4" fill="#9c94b3" opacity="0.65"/><rect x="20" y="208" width="98" height="8" rx="4" fill="#9c94b3" opacity="0.65"/>
+      </g>
+      <!-- Arrow 1 -->
+      <line x1="266" y1="220" x2="304" y2="220" stroke="#e3a348" stroke-width="4"/>
+      <polygon points="314,220 296,208 296,232" fill="#e3a348"/>
+
+      <!-- Stage 2: Half cut away -->
+      <g transform="translate(322, 102)">
+        <rect x="0" y="0" width="164" height="236" rx="12" fill="#242037" stroke="#f4f2fb" stroke-width="2.5"/>
+        <rect x="20" y="44" width="112" height="10" rx="5" fill="#f4f2fb" opacity="0.72"/><rect x="20" y="78" width="112" height="10" rx="5" fill="#f4f2fb" opacity="0.72"/><rect x="20" y="112" width="112" height="10" rx="5" fill="#f4f2fb" opacity="0.72"/><rect x="20" y="146" width="112" height="10" rx="5" fill="#f4f2fb" opacity="0.72"/>
+        <line x1="16" y1="184" x2="148" y2="184" stroke="#e3a348" stroke-width="3" stroke-dasharray="6 6"/>
+      </g>
+      <!-- Arrow 2 -->
+      <line x1="500" y1="220" x2="538" y2="220" stroke="#e3a348" stroke-width="4"/>
+      <polygon points="548,220 530,208 530,232" fill="#e3a348"/>
+
+      <!-- Stage 3: Pure luminous essence -->
+      <g transform="translate(556, 102)">
+        <circle cx="82" cy="118" r="108" fill="#e3a348" opacity="0.16"/><circle cx="82" cy="118" r="77.8" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.45"/>
+        <rect x="0" y="0" width="164" height="236" rx="14" fill="#f4f2fb"/>
+        <rect x="24" y="88" width="116" height="18" rx="9" fill="#e3a348"/>
+        <rect x="38" y="128" width="88" height="12" rx="6" fill="#242037"/>
+        <polygon points="82,30 86.48,41.519999999999996 98,46 86.48,50.480000000000004 82,62 77.52,50.480000000000004 66,46 77.52,41.519999999999996" fill="#e3a348"/>
+        <circle cx="82" cy="192" r="20" fill="#e3a348"/><polyline points="72.4,192.8 79.6,200.4 92.4,184.8" fill="none" stroke="#f4f2fb" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

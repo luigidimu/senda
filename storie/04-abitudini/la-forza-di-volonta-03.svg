@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s37-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s37-3-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#112726" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Central silhouette with radiant charged core -->
+      <circle cx="400" cy="224" r="118" fill="#E09F3E" opacity="0.12"/><circle cx="400" cy="224" r="85.0" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.35"/>
+      <g opacity="1.0"><circle cx="400" cy="146" r="22.0" fill="#F5F2EB"/><path d="M 370.0 250.0 L 370.0 206.0 A 30.0 30.0 0 0 1 430.0 206.0 L 430.0 250.0 Z" fill="#F5F2EB"/><rect x="378.0" y="248.0" width="18.0" height="68.0" rx="5.0" fill="#F5F2EB"/><rect x="404.0" y="248.0" width="18.0" height="68.0" rx="5.0" fill="#F5F2EB"/></g>
+      <!-- Inner battery glow -->
+      <rect x="382" y="204" width="36" height="58" rx="6" fill="#112726" stroke="#E09F3E" stroke-width="2.5"/>
+      <rect x="387" y="216" width="26" height="41" rx="3" fill="#E09F3E"/>
+      <!-- Pillar 1 (left top): Sleep crescent moon -->
+      <g transform="translate(154, 148)">
+        <circle cx="0" cy="0" r="46" fill="#112726" stroke="#F5F2EB" stroke-width="3"/>
+        <path d="M -4 -24 A 24 24 0 1 0 22 14 A 18 18 0 1 1 -4 -24 Z" fill="#E09F3E"/>
+        <line x1="56" y1="18" x2="146" y2="56" stroke="#E09F3E" stroke-width="2.5" stroke-dasharray="5 6"/>
+      </g>
+      <!-- Pillar 2 (right top): Gentle breath spirals -->
+      <g transform="translate(646, 148)">
+        <circle cx="0" cy="0" r="46" fill="#112726" stroke="#F5F2EB" stroke-width="3"/>
+        <path d="M -22 -4 Q -6 -18 10 -4 Q 20 4 24 -8" fill="none" stroke="#F5F2EB" stroke-width="4" stroke-linecap="round"/>
+        <path d="M -18 12 Q -2 0 14 12" fill="none" stroke="#E09F3E" stroke-width="4" stroke-linecap="round"/>
+        <line x1="-56" y1="18" x2="-146" y2="56" stroke="#E09F3E" stroke-width="2.5" stroke-dasharray="5 6"/>
+      </g>
+      <!-- Pillar 3 (bottom left & right): Walking footsteps arc -->
+      <ellipse cx="222" cy="316" rx="20" ry="9" transform="rotate(-12 222 316)" fill="#E09F3E"/>
+      <ellipse cx="276" cy="296" rx="20" ry="9" transform="rotate(-12 276 296)" fill="#F5F2EB" opacity="0.82"/>
+      <ellipse cx="524" cy="296" rx="20" ry="9" transform="rotate(12 524 296)" fill="#F5F2EB" opacity="0.82"/>
+      <ellipse cx="578" cy="316" rx="20" ry="9" transform="rotate(12 578 316)" fill="#E09F3E"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

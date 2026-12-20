@@ -103,7 +103,9 @@ function controllaBadge() {
 // ---------- disegno ----------
 function disegnaTesta() {
   const l = livelloDa(xpTotale()); const s = serie().n;
-  $('#testa-livello').innerHTML = `${esc(T('liv'))} ${l}` + (s ? `<span class="testa-serie">${ICONE.fiamma}${s}</span>` : '');
+  // in testata solo la serie, piccola: livello e settimana stanno nella Home
+  const t = $('#testa-livello'); t.innerHTML = s ? `${ICONE.fiamma}<span>${s}</span>` : '';
+  t.setAttribute('aria-label', `${T('liv')} ${l}`); t.title = `${T('liv')} ${l}`;
 }
 
 // ---------- la montagna ----------

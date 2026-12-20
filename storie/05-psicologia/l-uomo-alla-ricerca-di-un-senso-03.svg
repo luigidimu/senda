@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s42-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s42-3-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#171827" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Arched Vienna study window -->
+      <path d="M 222 368 L 222 204 A 178 178 0 0 1 578 204 L 578 368" fill="#171827" stroke="#F5F3EE" stroke-width="3.5" opacity="0.68"/>
+      <!-- Constellation of 3 glowing sources of meaning inside the arch -->
+      <line x1="400" y1="108" x2="318" y2="196" stroke="#F5F3EE" stroke-width="2" opacity="0.45"/>
+      <line x1="400" y1="108" x2="482" y2="196" stroke="#F5F3EE" stroke-width="2" opacity="0.45"/>
+      <line x1="318" y1="196" x2="482" y2="196" stroke="#F5F3EE" stroke-width="2" opacity="0.45"/>
+      <!-- Top orb: Love / sacrifice heart -->
+      <circle cx="400" cy="108" r="46" fill="#E07A5F" opacity="0.2"/><circle cx="400" cy="108" r="33.1" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="400" cy="108" r="24" fill="#E07A5F"/>
+      <path d="M 400 121 C 387 111 386 99 394 97 C 397 96 399 99 400 101 C 401 99 403 96 406 97 C 414 99 413 111 400 121 Z" fill="#F5F3EE"/>
+      <!-- Left orb: Meaningful work star -->
+      <circle cx="318" cy="196" r="22" fill="#F5F3EE"/>
+      <polygon points="318,185 321.08,192.92 329,196 321.08,199.08 318,207 314.92,199.08 307,196 314.92,192.92" fill="#171827"/>
+      <!-- Right orb: Courageous attitude flame -->
+      <circle cx="482" cy="196" r="22" fill="#8f5656" stroke="#F5F3EE" stroke-width="2.5"/>
+      <circle cx="482" cy="196" r="8" fill="#F5F3EE"/>
+      <!-- Two calm silhouettes facing each other in dialogue -->
+      <g opacity="1.0"><circle cx="278" cy="224" r="17.2" fill="#F5F3EE"/><path d="M 254.6 305.1 L 254.6 270.8 A 23.4 23.4 0 0 1 301.4 270.8 L 301.4 305.1 Z" fill="#F5F3EE"/><rect x="260.8" y="303.1" width="14.0" height="53.0" rx="3.9" fill="#F5F3EE"/><rect x="281.1" y="303.1" width="14.0" height="53.0" rx="3.9" fill="#F5F3EE"/></g>
+      <g opacity="1.0"><circle cx="522" cy="224" r="17.2" fill="#F5F3EE"/><path d="M 498.6 305.1 L 498.6 270.8 A 23.4 23.4 0 0 1 545.4 270.8 L 545.4 305.1 Z" fill="#F5F3EE"/><rect x="504.8" y="303.1" width="14.0" height="53.0" rx="3.9" fill="#F5F3EE"/><rect x="525.1" y="303.1" width="14.0" height="53.0" rx="3.9" fill="#F5F3EE"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

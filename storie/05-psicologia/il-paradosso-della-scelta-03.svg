@@ -1,0 +1,36 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s49-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s49-3-sfondo)"/><g class="opera">
+      <!-- Warm sunlit mountain sky -->
+      <circle cx="248" cy="126" r="94" fill="#E07A5F" opacity="0.14"/><circle cx="248" cy="126" r="67.7" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.32"/>
+      <circle cx="248" cy="126" r="42" fill="#E07A5F" opacity="0.92"/>
+      <!-- Layered mountains -->
+      <polygon points="40,368 186,162 340,368" fill="#5d5a71" opacity="0.48"/>
+      <polygon points="154,368 318,138 492,368" fill="#8d8a99" opacity="0.58"/>
+      <polygon points="274,368 318,138 358,204 334,204 322,226 300,204" fill="#F5F3EE" opacity="0.35"/>
+      <polygon points="40,368 118,248 214,368" fill="#171827"/>
+      <!-- Pine trees -->
+      <polygon points="94,368 122,272 150,368" fill="#171827"/>
+      <polygon points="152,368 176,288 200,368" fill="#171827"/>
+      <polygon points="222,368 250,256 278,368" fill="#171827" stroke="#F5F3EE" stroke-width="1.5" opacity="0.9"/>
+      <polygon points="330,368 362,276 394,368" fill="#171827"/>
+      <rect x="0" y="368" width="800" height="82" fill="#171827" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Winding serene trail -->
+      <path d="M 192 448 Q 222 406 274 396 Q 312 388 308 368" fill="none" stroke="#F5F3EE" stroke-width="4" stroke-linecap="round" opacity="0.42"/>
+      <!-- Regret dashed rays stealing attention to floating phone -->
+      <line x1="316" y1="186" x2="508" y2="176" stroke="#E07A5F" stroke-width="2.5" stroke-dasharray="6 7" opacity="0.72"/>
+      <line x1="316" y1="238" x2="508" y2="254" stroke="#E07A5F" stroke-width="2.5" stroke-dasharray="6 7" opacity="0.52"/>
+      <!-- Floating glowing phone displaying beach & umbrella -->
+      <g transform="translate(514, 88) rotate(5)">
+        <rect x="-12" y="-12" width="184" height="292" rx="28" fill="#E07A5F" opacity="0.14"/>
+        <rect x="0" y="0" width="160" height="268" rx="22" fill="#171827" stroke="#F5F3EE" stroke-width="4"/>
+        <rect x="54" y="10" width="52" height="6" rx="3" fill="#8d8a99"/>
+        <!-- Screen interior: bright sea waves & beach umbrella -->
+        <rect x="14" y="28" width="132" height="214" rx="10" fill="#2D2A4A"/>
+        <circle cx="108" cy="76" r="22" fill="#E07A5F"/>
+        <path d="M 14 156 Q 48 144 80 156 T 146 156 L 146 196 L 14 196 Z" fill="#5d5a71" opacity="0.7"/>
+        <path d="M 14 192 Q 80 178 146 192 L 146 242 L 14 242 Z" fill="#F5F3EE" opacity="0.82"/>
+        <!-- Umbrella -->
+        <line x1="62" y1="142" x2="52" y2="208" stroke="#171827" stroke-width="4"/>
+        <path d="M 32 146 Q 62 114 92 146 Z" fill="#E07A5F"/>
+        <circle cx="80" cy="255" r="5" fill="#8d8a99"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

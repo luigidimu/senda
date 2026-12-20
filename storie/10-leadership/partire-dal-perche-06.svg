@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s92-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s92-6-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#321c1e" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#fcf0f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle full adoption bell curve (majority muted) -->
+      <path d="M 80 356 L 80.0,351.0 90.0,349.7 100.0,348.1 110.0,346.1 120.0,343.7 130.0,340.9 140.0,337.5 150.0,333.6 160.0,329.0 170.0,323.8 180.0,317.8 190.0,311.1 200.0,303.5 210.0,295.2 220.0,286.1 230.0,276.2 240.0,265.6 250.0,254.3 260.0,242.6 270.0,230.4 280.0,217.9 290.0,205.4 300.0,192.9 310.0,180.8 320.0,169.2 330.0,158.2 340.0,148.3 350.0,139.5 360.0,132.0 370.0,126.0 380.0,121.6 390.0,118.9 400.0,118.0 410.0,118.9 420.0,121.6 430.0,126.0 440.0,132.0 450.0,139.5 460.0,148.3 470.0,158.2 480.0,169.2 490.0,180.8 500.0,192.9 510.0,205.4 520.0,217.9 530.0,230.4 540.0,242.6 550.0,254.3 560.0,265.6 570.0,276.2 580.0,286.1 590.0,295.2 600.0,303.5 610.0,311.1 620.0,317.8 630.0,323.8 640.0,329.0 650.0,333.6 660.0,337.5 670.0,340.9 680.0,343.7 690.0,346.1 700.0,348.1 710.0,349.7 720.0,351.0 L 720 356 Z" fill="#321c1e" stroke="#b28e8e" stroke-width="3"/>
+      <!-- Illuminated first 16% innovators & early adopters slice -->
+      <circle cx="222" cy="266" r="86" fill="#60ca90" opacity="0.18"/><circle cx="222" cy="266" r="61.9" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.48"/>
+      <path d="M 80 356 L 80.0,351.0 90.0,349.7 100.0,348.1 110.0,346.1 120.0,343.7 130.0,340.9 140.0,337.5 150.0,333.6 160.0,329.0 170.0,323.8 180.0,317.8 190.0,311.1 200.0,303.5 210.0,295.2 220.0,286.1 230.0,276.2 240.0,265.6 250.0,254.3 260.0,242.6 L 264 356 Z" fill="#60ca90"/>
+      <!-- Vertical tipping-point threshold line -->
+      <line x1="264" y1="88" x2="264" y2="368" stroke="#fcf0f0" stroke-width="3.5" stroke-dasharray="7 6"/>
+      <!-- Momentum wave arrows crossing tipping point toward majority -->
+      <path d="M 218 198 Q 338 118 456 154" fill="none" stroke="#fcf0f0" stroke-width="4" stroke-dasharray="8 7"/>
+      <polygon points="472,160 448,140 446,166" fill="#fcf0f0"/>
+      <polygon points="264,64 267.92,74.08 278,78 267.92,81.92 264,92 260.08,81.92 250,78 260.08,74.08" fill="#60ca90"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s173-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s173-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321d16" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <!-- Sweeping thick-to-thin calligraphic ribbon stroke -->
+      <path d="M 118 286 C 188 124 316 118 396 224 C 464 312 562 296 636 176"
+            fill="none" stroke="#31ccb0" stroke-width="18" stroke-linecap="round"/>
+      <!-- Subtle bezier control tangent guides -->
+      <line x1="188" y1="124" x2="316" y2="118" stroke="#fbf1ed" stroke-width="2" stroke-dasharray="5 6" opacity="0.5"/>
+      <circle cx="188" cy="124" r="6" fill="#fbf1ed"/>
+      <circle cx="316" cy="118" r="6" fill="#fbf1ed"/>
+      <!-- Minimalist angled calligraphy pen nib on left -->
+      <g transform="translate(116, 286) rotate(-52)">
+        <polygon points="0,0 26,-16 84,-14 84,14 26,16" fill="#fbf1ed"/>
+        <line x1="0" y1="0" x2="48" y2="0" stroke="#321d16" stroke-width="3"/>
+        <circle cx="52" cy="0" r="6" fill="#321d16"/>
+      </g>
+      <!-- Right crisp framed screen displaying harmonious proportional bars -->
+      <circle cx="640" cy="176" r="76" fill="#31ccb0" opacity="0.14"/><circle cx="640" cy="176" r="54.7" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.38"/>
+      <rect x="582" y="122" width="116" height="108" rx="12" fill="#321d16" stroke="#fbf1ed" stroke-width="3.5"/>
+      <rect x="604" y="146" width="72" height="10" rx="5" fill="#31ccb0"/>
+      <rect x="604" y="170" width="52" height="8" rx="4" fill="#fbf1ed"/>
+      <rect x="604" y="192" width="64" height="8" rx="4" fill="#b19083"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

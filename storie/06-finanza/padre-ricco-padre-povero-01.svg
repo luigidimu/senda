@@ -1,0 +1,29 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s58-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s58-1-sfondo)"/><g class="opera">
+      <rect x="0" y="382" width="800" height="68" fill="#0d1820" opacity="0.5"/><line x1="0" y1="382" x2="800" y2="382" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#0d1820" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F6F3EB" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Liability draining money DOWN and OUT -->
+      <g transform="translate(106, 118)">
+        <rect x="0" y="0" width="188" height="122" rx="14" fill="#0d1820" stroke="#828a8f" stroke-width="4"/>
+        <!-- Simple house/car outline inside -->
+        <polygon points="56,64 94,32 132,64" fill="#828a8f"/>
+        <rect x="66" y="64" width="56" height="36" fill="#828a8f"/>
+        <!-- Downward leaking coins -->
+        <line x1="94" y1="132" x2="94" y2="212" stroke="#828a8f" stroke-width="5" stroke-dasharray="6 6"/>
+        <polygon points="94,226 78,200 110,200" fill="#828a8f"/>
+        <circle cx="64" cy="176" r="10" fill="#828a8f" opacity="0.65"/>
+        <circle cx="124" cy="198" r="12" fill="#828a8f" opacity="0.5"/>
+      </g>
+      <!-- RIGHT: Asset pumping bright coins UP and IN -->
+      <g transform="translate(506, 148)">
+        <circle cx="94" cy="48" r="108" fill="#C59B43" opacity="0.16"/><circle cx="94" cy="48" r="77.8" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.42"/>
+        <rect x="0" y="54" width="188" height="122" rx="14" fill="#0d1820" stroke="#C59B43" stroke-width="4"/>
+        <!-- Rising chart icon inside -->
+        <polyline points="38,142 74,112 104,126 150,82" fill="none" stroke="#C59B43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Upward coins pouring into wallet/sky -->
+        <line x1="94" y1="42" x2="94" y2="-46" stroke="#C59B43" stroke-width="6"/>
+        <polygon points="94,-60 76,-32 112,-32" fill="#C59B43"/>
+        <circle cx="58" cy="-16" r="12" fill="#F6F3EB"/>
+        <circle cx="132" cy="-34" r="14" fill="#C59B43"/>
+        <circle cx="100" cy="-84" r="11" fill="#F6F3EB"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

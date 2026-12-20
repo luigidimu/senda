@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s152-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s152-6-sfondo)"/><g class="opera">
+      <rect x="0" y="344" width="800" height="106" fill="#1e2811" opacity="0.5"/><line x1="0" y1="344" x2="800" y2="344" stroke="#f1f5ec" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left hot steaming cup -->
+      <circle cx="222" cy="232" r="102" fill="#87b0ff" opacity="0.16"/><circle cx="222" cy="232" r="73.4" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.45"/>
+      <path d="M 164 216 L 280 216 L 266 312 Q 262 326 244 326 L 200 326 Q 182 326 178 312 Z" fill="#f1f5ec"/>
+      <path d="M 278 232 Q 312 232 312 256 Q 312 280 274 280" fill="none" stroke="#f1f5ec" stroke-width="9" stroke-linecap="round"/>
+      <path d="M 196 184 Q 182 160 198 136" fill="none" stroke="#87b0ff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 224 182 Q 210 156 226 130" fill="none" stroke="#87b0ff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 252 184 Q 238 160 254 136" fill="none" stroke="#87b0ff" stroke-width="5" stroke-linecap="round"/>
+      <!-- Directional heat flow arrow -->
+      <line x1="336" y1="256" x2="466" y2="256" stroke="#87b0ff" stroke-width="5" stroke-dasharray="9 7"/>
+      <polygon points="482,256 454,240 454,272" fill="#87b0ff"/>
+      <!-- Right cool still cup -->
+      <g opacity="0.64">
+        <path d="M 520 216 L 636 216 L 622 312 Q 618 326 600 326 L 556 326 Q 538 326 534 312 Z" fill="#1e2811" stroke="#939f7c" stroke-width="4"/>
+        <path d="M 634 232 Q 668 232 668 256 Q 668 280 630 280" fill="none" stroke="#939f7c" stroke-width="8" stroke-linecap="round"/>
+      </g>
+      <!-- Long unidirectional arrow of time below -->
+      <line x1="120" y1="388" x2="664" y2="388" stroke="#f1f5ec" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="682,388 656,374 656,402" fill="#f1f5ec"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

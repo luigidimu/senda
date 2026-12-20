@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s82-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s82-8-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0f262f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: Polished eye/brain prism beaming clean golden rays -->
+      <g transform="translate(132, 146)">
+        <circle cx="62" cy="74" r="56" fill="#0f262f" stroke="#F5F3EC" stroke-width="4"/>
+        <polygon points="62,36 96,74 62,112 28,74" fill="#F5F3EC"/>
+        <circle cx="62" cy="74" r="14" fill="#D9A441"/>
+      </g>
+      <!-- Projection rays passing through tilted confirmation-bias filter -->
+      <line x1="254" y1="202" x2="366" y2="168" stroke="#F5F3EC" stroke-width="4" opacity="0.7"/>
+      <line x1="254" y1="238" x2="366" y2="272" stroke="#F5F3EC" stroke-width="4" opacity="0.7"/>
+      <!-- Tilted filter pane blocking unfavorable warning dots -->
+      <polygon points="366,104 398,104 398,326 366,326" fill="#D9A441" opacity="0.34" stroke="#D9A441" stroke-width="3"/>
+      <!-- Warning dots bouncing away underneath -->
+      <circle cx="334" cy="296" r="10" fill="#D9A441"/>
+      <circle cx="312" cy="322" r="8" fill="#D9A441" opacity="0.75"/>
+      <circle cx="350" cy="340" r="7" fill="#D9A441" opacity="0.6"/>
+      <!-- Right: Impeccably curated rosy chart -->
+      <g transform="translate(466, 118)">
+        <circle cx="112" cy="102" r="106" fill="#D9A441" opacity="0.1"/><circle cx="112" cy="102" r="76.3" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.3"/>
+        <rect x="0" y="0" width="218" height="206" rx="14" fill="#0f262f" stroke="#F5F3EC" stroke-width="3.5"/>
+        <polyline points="28,162 84,126 132,96 190,46" fill="none" stroke="#F5F3EC" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="190" cy="46" r="11" fill="#D9A441"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

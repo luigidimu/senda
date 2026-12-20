@@ -1,0 +1,32 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s3-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s3-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#111f30" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Top-left: 3 canceled dinner dates -->
+      <g transform="translate(88, 114)">
+        <rect x="0" y="0" width="66" height="66" rx="10" fill="#111f30" stroke="#8692a2" stroke-width="2.5"/>
+        <line x1="18" y1="18" x2="48" y2="48" stroke="#855550" stroke-width="4" stroke-linecap="round"/>
+        <line x1="48" y1="18" x2="18" y2="48" stroke="#855550" stroke-width="4" stroke-linecap="round"/>
+        <rect x="82" y="0" width="66" height="66" rx="10" fill="#111f30" stroke="#8692a2" stroke-width="2.5"/>
+        <line x1="100" y1="18" x2="130" y2="48" stroke="#855550" stroke-width="4" stroke-linecap="round"/>
+        <line x1="130" y1="18" x2="100" y2="48" stroke="#855550" stroke-width="4" stroke-linecap="round"/>
+        <rect x="164" y="0" width="66" height="66" rx="10" fill="#111f30" stroke="#D96B43" stroke-width="3"/>
+        <line x1="182" y1="18" x2="212" y2="48" stroke="#D96B43" stroke-width="4.5" stroke-linecap="round"/>
+        <line x1="212" y1="18" x2="182" y2="48" stroke="#D96B43" stroke-width="4.5" stroke-linecap="round"/>
+      </g>
+      <!-- Calm path: facts -> gentle dotted hypothesis -> open warm doorway -->
+      <path d="M 204 196 L 204 268 L 448 268" fill="none" stroke="#F6F2EA" stroke-width="4" stroke-dasharray="8 8" stroke-linecap="round"/>
+      <circle cx="204" cy="268" r="22" fill="#F6F2EA"/>
+      <rect x="304" y="238" width="94" height="58" rx="16" fill="#1E3A5F" stroke="#D96B43" stroke-width="3.5"/>
+      <circle cx="332" cy="267" r="5" fill="#F6F2EA"/>
+      <circle cx="351" cy="267" r="5" fill="#F6F2EA"/>
+      <circle cx="370" cy="267" r="5" fill="#D96B43"/>
+      <!-- Open warm doorway glowing inside revealing supportive human connection -->
+      <circle cx="586" cy="224" r="124" fill="#D96B43" opacity="0.16"/><circle cx="586" cy="224" r="89.3" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.42"/>
+      <rect x="498" y="102" width="176" height="274" rx="12" fill="#111f30" stroke="#F6F2EA" stroke-width="4"/>
+      <polygon points="512,116 660,116 660,376 512,376" fill="#D96B43" opacity="0.22"/>
+      <!-- Open door leaf swung slightly inward -->
+      <polygon points="512,116 588,136 588,356 512,376" fill="#1E3A5F" stroke="#F6F2EA" stroke-width="3"/>
+      <circle cx="574" cy="252" r="5" fill="#D96B43"/>
+      <!-- Soft warm heart/lantern glow inside -->
+      <circle cx="624" cy="204" r="18" fill="#D96B43"/>
+      <circle cx="624" cy="204" r="6" fill="#F6F2EA"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

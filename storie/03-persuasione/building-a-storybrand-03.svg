@@ -1,0 +1,32 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s29-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s29-3-sfondo)"/><g class="opera">
+      <rect x="0" y="396" width="800" height="54" fill="#32131b" opacity="0.5"/><line x1="0" y1="396" x2="800" y2="396" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Cozy house architectural outer silhouette -->
+      <polygon points="196,154 400,48 604,154" fill="#32131b" stroke="#F4EFE6" stroke-width="3.5" stroke-linejoin="round"/>
+      <rect x="226" y="154" width="348" height="242" fill="#32131b" stroke="#F4EFE6" stroke-width="3.5"/>
+      <!-- LAYER 1 (Top / External): cracked plaster wall -->
+      <rect x="236" y="164" width="328" height="68" fill="#6E1F2D"/>
+      <polyline points="354,164 342,188 358,204 346,232" fill="none" stroke="#F4EFE6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+      <rect x="424" y="182" width="54" height="36" rx="4" fill="#32131b" stroke="#ae8386" stroke-width="2.5"/>
+      <circle cx="290" cy="198" r="10" fill="#8e5159"/>
+      <!-- LAYER 2 (Middle / Internal): warm dining table vs shadow embarrassment cloud -->
+      <line x1="226" y1="234" x2="574" y2="234" stroke="#F4EFE6" stroke-width="3"/>
+      <rect x="236" y="238" width="328" height="72" fill="#4f1924"/>
+      <rect x="336" y="276" width="128" height="10" rx="4" fill="#F4EFE6" opacity="0.8"/>
+      <circle cx="304" cy="272" r="14" fill="#ae8386"/>
+      <circle cx="496" cy="272" r="14" fill="#ae8386"/>
+      <path d="M 380 264 C 370 254 374 242 386 244 C 392 238 408 238 414 244 C 426 242 430 254 420 264 Z"
+            fill="#a06335"/>
+      <!-- LAYER 3 (Foundation / Philosophical): glowing golden heart/balance keystone -->
+      <line x1="226" y1="312" x2="574" y2="312" stroke="#C89B3C" stroke-width="4"/>
+      <circle cx="400" cy="354" r="72" fill="#C89B3C" opacity="0.2"/><circle cx="400" cy="354" r="51.8" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.45"/>
+      <rect x="236" y="316" width="328" height="76" fill="#C89B3C" fill-opacity="0.18"/>
+      <path d="M 400 378 C 368 356 368 332 386 328 C 394 326 398 332 400 338 C 402 332 406 326 414 328 C 432 332 432 356 400 378 Z"
+            fill="#C89B3C"/>
+      <!-- Side level indicator dots -->
+      <circle cx="152" cy="198" r="11" fill="#8e5159"/>
+      <circle cx="152" cy="274" r="11" fill="#a06335"/>
+      <circle cx="152" cy="354" r="14" fill="#C89B3C"/>
+      <line x1="168" y1="198" x2="220" y2="198" stroke="#8e5159" stroke-width="2.5" stroke-dasharray="4 5"/>
+      <line x1="168" y1="274" x2="220" y2="274" stroke="#a06335" stroke-width="2.5" stroke-dasharray="4 5"/>
+      <line x1="168" y1="354" x2="220" y2="354" stroke="#C89B3C" stroke-width="3"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

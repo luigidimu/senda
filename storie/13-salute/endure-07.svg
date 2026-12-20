@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s129-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s129-7-sfondo)"/><g class="opera">
+      <!-- Layered twilight mountain range -->
+      <polygon points="40,368 232,164 424,368" fill="#2e2109" opacity="0.72"/>
+      <polygon points="284,368 518,128 760,368" fill="#2e2109" opacity="0.54"/>
+      <rect x="0" y="368" width="800" height="82" fill="#2e2109" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Radiant expanded inner-potential aura behind runner -->
+      <circle cx="400" cy="214" r="134" fill="#0ec7de" opacity="0.14"/><circle cx="400" cy="214" r="96.5" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.42"/>
+      <circle cx="400" cy="214" r="94" fill="none" stroke="#f9f2eb" stroke-width="2" stroke-dasharray="6 8" opacity="0.45"/>
+      <!-- Center runner figure in dynamic forward pose -->
+      <circle cx="412" cy="176" r="22" fill="#f9f2eb"/>
+      <line x1="406" y1="204" x2="386" y2="268" stroke="#f9f2eb" stroke-width="18" stroke-linecap="round"/>
+      <line x1="398" y1="222" x2="452" y2="210" stroke="#0ec7de" stroke-width="12" stroke-linecap="round"/>
+      <line x1="398" y1="222" x2="352" y2="246" stroke="#0ec7de" stroke-width="12" stroke-linecap="round"/>
+      <line x1="386" y1="268" x2="438" y2="338" stroke="#f9f2eb" stroke-width="14" stroke-linecap="round"/>
+      <line x1="386" y1="268" x2="336" y2="342" stroke="#f9f2eb" stroke-width="14" stroke-linecap="round"/>
+      <polygon points="182,96 185.36,104.64 194,108 185.36,111.36 182,120 178.64,111.36 170,108 178.64,104.64" fill="#f9f2eb"/>
+      <polygon points="628,78 631.92,88.08 642,92 631.92,95.92 628,106 624.08,95.92 614,92 624.08,88.08" fill="#0ec7de"/>
+      <polygon points="520,140 522.24,145.76 528,148 522.24,150.24 520,156 517.76,150.24 512,148 517.76,145.76" fill="#f9f2eb"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

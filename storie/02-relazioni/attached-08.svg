@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s19-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s19-8-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#512820" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Two figures slightly pushed apart -->
+      <g opacity="1.0"><circle cx="176" cy="162" r="19.4" fill="#F7F3EC"/><path d="M 149.6 253.5 L 149.6 214.8 A 26.4 26.4 0 0 1 202.4 214.8 L 202.4 253.5 Z" fill="#F7F3EC"/><rect x="156.6" y="251.5" width="15.8" height="59.8" rx="4.4" fill="#F7F3EC"/><rect x="179.5" y="251.5" width="15.8" height="59.8" rx="4.4" fill="#F7F3EC"/></g>
+      <g opacity="1.0"><circle cx="624" cy="162" r="19.4" fill="#F7F3EC"/><path d="M 597.6 253.5 L 597.6 214.8 A 26.4 26.4 0 0 1 650.4 214.8 L 650.4 253.5 Z" fill="#F7F3EC"/><rect x="604.6" y="251.5" width="15.8" height="59.8" rx="4.4" fill="#F7F3EC"/><rect x="627.5" y="251.5" width="15.8" height="59.8" rx="4.4" fill="#F7F3EC"/></g>
+      <!-- Center glowing heart partially shielded by magnifying glass -->
+      <circle cx="400" cy="204" r="108" fill="#E8846B" opacity="0.1"/><circle cx="400" cy="204" r="77.8" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.25"/>
+      <path d="M 400 248 C 350 214 346 168 378 160 C 392 156 398 168 400 176 C 402 168 408 156 422 160 C 454 168 450 214 400 248 Z"
+            fill="#E8846B" opacity="0.55"/>
+      <!-- Giant magnifying glass zooming artificially on tiny jagged flaw dots -->
+      <circle cx="400" cy="196" r="76" fill="#512820" fill-opacity="0.72" stroke="#F7F3EC" stroke-width="7"/>
+      <line x1="454" y1="250" x2="508" y2="304" stroke="#F7F3EC" stroke-width="14" stroke-linecap="round"/>
+      <!-- Magnified jagged zig-zag flaw specks -->
+      <polygon points="376,178 394,162 402,190 380,198" fill="#E8846B"/>
+      <circle cx="426" cy="186" r="14" fill="#d69e8f" opacity="0.8"/>
+      <circle cx="408" cy="224" r="11" fill="#F7F3EC" opacity="0.75"/>
+      <!-- Brake bar low between them pushing away -->
+      <line x1="254" y1="322" x2="352" y2="322" stroke="#E8846B" stroke-width="5" stroke-linecap="round"/>
+      <polygon points="242,322 262,310 262,334" fill="#E8846B"/>
+      <line x1="448" y1="322" x2="546" y2="322" stroke="#E8846B" stroke-width="5" stroke-linecap="round"/>
+      <polygon points="558,322 538,310 538,334" fill="#E8846B"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

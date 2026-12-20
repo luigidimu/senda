@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s84-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s84-9-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0f262f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Horizontal axis 1 (tight overconfident bracket) -->
+      <line x1="92" y1="158" x2="708" y2="158" stroke="#839ca1" stroke-width="2.5" opacity="0.45"/>
+      <path d="M 326 116 L 326 194 M 446 116 L 446 194" stroke="#839ca1" stroke-width="5" stroke-linecap="round"/>
+      <rect x="326" y="138" width="120" height="40" rx="6" fill="#839ca1" opacity="0.28"/>
+      <!-- Actual outcome dot far outside the tight bracket -->
+      <circle cx="612" cy="158" r="38" fill="#D9A441" opacity="0.22"/><circle cx="612" cy="158" r="27.4" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.65"/>
+      <circle cx="612" cy="158" r="14" fill="#D9A441"/>
+      <!-- Horizontal axis 2 (wide humble interval catching the star) -->
+      <line x1="92" y1="296" x2="708" y2="296" stroke="#F5F3EC" stroke-width="2.5" opacity="0.5"/>
+      <path d="M 164 252 L 164 334 M 656 252 L 656 334" stroke="#F5F3EC" stroke-width="6" stroke-linecap="round"/>
+      <rect x="164" y="272" width="492" height="48" rx="10" fill="#837c4d" opacity="0.32" stroke="#F5F3EC" stroke-width="2"/>
+      <circle cx="612" cy="296" r="42" fill="#D9A441" opacity="0.2"/><circle cx="612" cy="296" r="30.2" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="612" cy="296" r="20" fill="#D9A441"/><polyline points="602.4,296.8 609.6,304.4 622.4,288.8" fill="none" stroke="#F5F3EC" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Vertical connector showing same reality -->
+      <line x1="612" y1="176" x2="612" y2="270" stroke="#D9A441" stroke-width="2.2" stroke-dasharray="5 6" opacity="0.7"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

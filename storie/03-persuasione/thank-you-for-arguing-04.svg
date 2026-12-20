@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s25-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s25-4-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#32131b" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: Acknowledged higher block with calm checkmark -->
+      <g transform="translate(216, 260)">
+        <rect x="-56" y="-42" width="112" height="152" rx="10" fill="#32131b" stroke="#ae8386" stroke-width="3.5"/>
+        <circle cx="0" cy="-64" r="22" fill="#F4EFE6"/>
+        <circle cx="0" cy="-64" r="22" fill="#F4EFE6"/><polyline points="-10.6,-63.1 -2.6,-54.8 11.4,-71.9" fill="none" stroke="#32131b" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- Graceful concession arc rising toward the luminous shield/umbrella -->
+      <path d="M 294 218 Q 386 112 468 182" fill="none" stroke="#C89B3C" stroke-width="5" stroke-dasharray="7 7"/>
+      <polygon points="480,192 464,170 452,188" fill="#C89B3C"/>
+      <!-- Right: Golden umbrella sheltering service value -->
+      <g transform="translate(566, 212)">
+        <circle cx="0" cy="-24" r="118" fill="#C89B3C" opacity="0.16"/><circle cx="0" cy="-24" r="85.0" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.45"/>
+        <path d="M -104 6 A 104 92 0 0 1 104 6 Z" fill="#C89B3C"/>
+        <path d="M -68 6 A 68 88 0 0 1 68 6 Z" fill="#F4EFE6" opacity="0.22"/>
+        <line x1="0" y1="6" x2="0" y2="128" stroke="#F4EFE6" stroke-width="8" stroke-linecap="round"/>
+        <path d="M 0 128 Q 0 152 -24 152 Q -40 152 -40 136" fill="none" stroke="#F4EFE6" stroke-width="8" stroke-linecap="round"/>
+        <polygon points="0,-120 3.3600000000000003,-111.36 12,-108 3.3600000000000003,-104.64 0,-96 -3.3600000000000003,-104.64 -12,-108 -3.3600000000000003,-111.36" fill="#F4EFE6"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

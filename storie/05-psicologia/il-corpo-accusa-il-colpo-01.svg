@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s46-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s46-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#171827" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Cafe window dividing street shock from quiet interior -->
+      <rect x="64" y="54" width="320" height="232" rx="10" fill="#171827" stroke="#F5F3EE" stroke-width="3"/>
+      <!-- Braking van silhouette & red/accent headlight beams outside -->
+      <polygon points="94,196 94,126 244,126 286,162 286,216 94,216" fill="#8d8a99" opacity="0.65"/>
+      <circle cx="136" cy="218" r="18" fill="#222138"/>
+      <circle cx="242" cy="218" r="18" fill="#222138"/>
+      <polygon points="286,184 374,148 374,220" fill="#E07A5F" opacity="0.4"/>
+      <!-- Motion brake streaks -->
+      <line x1="78" y1="248" x2="236" y2="248" stroke="#E07A5F" stroke-width="4" stroke-dasharray="10 6"/>
+      <!-- Seated figure inside café with pounding concentric heart shockwaves -->
+      <rect x="442" y="268" width="128" height="14" rx="5" fill="#F5F3EE" opacity="0.72"/>
+      <g opacity="1.0"><circle cx="636" cy="152" r="17.6" fill="#F5F3EE"/><path d="M 612.0 235.2 L 612.0 200.0 A 24.0 24.0 0 0 1 660.0 200.0 L 660.0 235.2 Z" fill="#F5F3EE"/><rect x="618.4" y="233.2" width="14.4" height="54.4" rx="4.0" fill="#F5F3EE"/><rect x="639.2" y="233.2" width="14.4" height="54.4" rx="4.0" fill="#F5F3EE"/></g>
+      <circle cx="636" cy="224" r="72" fill="#E07A5F" opacity="0.2"/><circle cx="636" cy="224" r="51.8" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.65"/>
+      <circle cx="636" cy="224" r="18" fill="#E07A5F"/>
+      <circle cx="636" cy="224" r="46" fill="none" stroke="#E07A5F" stroke-width="3" opacity="0.55"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

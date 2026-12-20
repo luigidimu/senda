@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s88-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s88-6-sfondo)"/><g class="opera">
+      <!-- Shared lake basin -->
+      <ellipse cx="400" cy="225" rx="340" ry="178" fill="#0f262f" stroke="#F5F3EC" stroke-width="3" opacity="0.92"/>
+      <ellipse cx="400" cy="225" rx="250" ry="128" fill="#1A4B5C" opacity="0.65"/>
+      <!-- Tiny shrinking fish resource in center -->
+      <circle cx="400" cy="225" r="68" fill="#D9A441" opacity="0.16"/><circle cx="400" cy="225" r="49.0" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.5"/>
+      <circle cx="400" cy="225" r="56" fill="none" stroke="#D9A441" stroke-width="2" stroke-dasharray="5 6"/>
+      <g transform="translate(384, 212)">
+        <path d="M 18 0 Q 4 -10 -10 0 Q 4 10 18 0 Z" fill="#D9A441"/>
+        <polygon points="-9,0 -18,-7 -18,7" fill="#D9A441"/>
+      </g>
+      <g transform="translate(418, 238) scale(-0.9, 0.9)">
+        <path d="M 18 0 Q 4 -10 -10 0 Q 4 10 18 0 Z" fill="#F5F3EC"/>
+        <polygon points="-9,0 -18,-7 -18,7" fill="#F5F3EC"/>
+      </g>
+      <!-- Converging boats crowding toward the center -->
+      <g transform="translate(178,128) rotate(32)"><path d="M -26 -10 Q 10 -12 30 0 Q 10 12 -26 10 Z" fill="#F5F3EC" opacity="0.9"/><circle cx="-4" cy="0" r="4" fill="#0f262f"/></g><g transform="translate(326,94) rotate(64)"><path d="M -26 -10 Q 10 -12 30 0 Q 10 12 -26 10 Z" fill="#F5F3EC" opacity="0.9"/><circle cx="-4" cy="0" r="4" fill="#0f262f"/></g><g transform="translate(504,102) rotate(118)"><path d="M -26 -10 Q 10 -12 30 0 Q 10 12 -26 10 Z" fill="#F5F3EC" opacity="0.9"/><circle cx="-4" cy="0" r="4" fill="#0f262f"/></g><g transform="translate(634,174) rotate(152)"><path d="M -26 -10 Q 10 -12 30 0 Q 10 12 -26 10 Z" fill="#F5F3EC" opacity="0.9"/><circle cx="-4" cy="0" r="4" fill="#0f262f"/></g><g transform="translate(618,292) rotate(206)"><path d="M -26 -10 Q 10 -12 30 0 Q 10 12 -26 10 Z" fill="#F5F3EC" opacity="0.9"/><circle cx="-4" cy="0" r="4" fill="#0f262f"/></g><g transform="translate(446,336) rotate(260)"><path d="M -26 -10 Q 10 -12 30 0 Q 10 12 -26 10 Z" fill="#F5F3EC" opacity="0.9"/><circle cx="-4" cy="0" r="4" fill="#0f262f"/></g><g transform="translate(256,322) rotate(302)"><path d="M -26 -10 Q 10 -12 30 0 Q 10 12 -26 10 Z" fill="#F5F3EC" opacity="0.9"/><circle cx="-4" cy="0" r="4" fill="#0f262f"/></g><g transform="translate(144,238) rotate(356)"><path d="M -26 -10 Q 10 -12 30 0 Q 10 12 -26 10 Z" fill="#F5F3EC" opacity="0.9"/><circle cx="-4" cy="0" r="4" fill="#0f262f"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

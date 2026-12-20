@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s146-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#683350"/><stop offset="1" stop-color="#4b273c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4b273c"/><rect class="sfondo" width="800" height="450" fill="url(#s146-6-sfondo)"/><g class="opera">
+      <!-- Deep widening fissure chasm -->
+      <polygon points="318,284 482,284 432,424 368,424" fill="#4b273c"/>
+      <!-- Left plateau -->
+      <polygon points="40,284 318,284 368,424 40,424" fill="#301c2a" stroke="#faf0f5" stroke-width="2.5"/>
+      <!-- Right plateau -->
+      <polygon points="482,284 760,284 760,424 432,424" fill="#301c2a" stroke="#9ebf5f" stroke-width="2.5"/>
+      <g opacity="1.0"><circle cx="148" cy="174" r="17.2" fill="#faf0f5"/><path d="M 124.6 255.1 L 124.6 220.8 A 23.4 23.4 0 0 1 171.4 220.8 L 171.4 255.1 Z" fill="#faf0f5"/><rect x="130.8" y="253.1" width="14.0" height="53.0" rx="3.9" fill="#faf0f5"/><rect x="151.1" y="253.1" width="14.0" height="53.0" rx="3.9" fill="#faf0f5"/></g><g opacity="1.0"><circle cx="228" cy="168" r="18.7" fill="#8b6078"/><path d="M 202.5 256.4 L 202.5 219.0 A 25.5 25.5 0 0 1 253.5 219.0 L 253.5 256.4 Z" fill="#8b6078"/><rect x="209.3" y="254.4" width="15.3" height="57.8" rx="4.2" fill="#8b6078"/><rect x="231.4" y="254.4" width="15.3" height="57.8" rx="4.2" fill="#8b6078"/></g>
+      <g opacity="1.0"><circle cx="572" cy="168" r="18.7" fill="#868058"/><path d="M 546.5 256.4 L 546.5 219.0 A 25.5 25.5 0 0 1 597.5 219.0 L 597.5 256.4 Z" fill="#868058"/><rect x="553.3" y="254.4" width="15.3" height="57.8" rx="4.2" fill="#868058"/><rect x="575.4" y="254.4" width="15.3" height="57.8" rx="4.2" fill="#868058"/></g><g opacity="1.0"><circle cx="652" cy="174" r="17.2" fill="#9ebf5f"/><path d="M 628.6 255.1 L 628.6 220.8 A 23.4 23.4 0 0 1 675.4 220.8 L 675.4 255.1 Z" fill="#9ebf5f"/><rect x="634.8" y="253.1" width="14.0" height="53.0" rx="3.9" fill="#9ebf5f"/><rect x="655.1" y="253.1" width="14.0" height="53.0" rx="3.9" fill="#9ebf5f"/></g>
+      <!-- Opposing outward arrows -->
+      <path d="M 382 142 L 322 142" stroke="#faf0f5" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="308,142 330,128 330,156" fill="#faf0f5"/>
+      <path d="M 418 142 L 478 142" stroke="#9ebf5f" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="492,142 470,128 470,156" fill="#9ebf5f"/>
+      <!-- Lightning bolt fracture down the center -->
+      <polyline points="406,188 386,238 416,256 392,318" fill="none" stroke="#9ebf5f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#faf0f5" stroke-opacity=".13"/></svg>

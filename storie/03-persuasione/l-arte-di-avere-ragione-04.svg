@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s24-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s24-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Calm provocateur on left flicking a tiny dart -->
+      <g opacity="1.0"><circle cx="142" cy="162" r="19.4" fill="#F4EFE6"/><path d="M 115.6 253.5 L 115.6 214.8 A 26.4 26.4 0 0 1 168.4 214.8 L 168.4 253.5 Z" fill="#F4EFE6"/><rect x="122.6" y="251.5" width="15.8" height="59.8" rx="4.4" fill="#F4EFE6"/><rect x="145.5" y="251.5" width="15.8" height="59.8" rx="4.4" fill="#F4EFE6"/></g>
+      <line x1="208" y1="206" x2="366" y2="206" stroke="#C89B3C" stroke-width="3" stroke-dasharray="7 6"/>
+      <polygon points="392,206 364,196 372,206 364,216" fill="#C89B3C"/>
+      <!-- Boiling furious kettle/orb on right erupting steam -->
+      <g transform="translate(556, 268)">
+        <circle cx="0" cy="-18" r="118" fill="#C89B3C" opacity="0.16"/><circle cx="0" cy="-18" r="85.0" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.42"/>
+        <path d="M -86 106 C -96 4 -48 -56 0 -56 C 48 -56 96 4 86 106 Z" fill="#C89B3C"/>
+        <circle cx="0" cy="-64" r="16" fill="#F4EFE6"/>
+        <!-- Explosive jagged anger steam bolts above -->
+        <polyline points="-14,-84 -32,-124 -8,-118 -26,-162" fill="none" stroke="#F4EFE6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <polyline points="16,-84 38,-122 14,-116 32,-160" fill="none" stroke="#F4EFE6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- Scattered logical data cards flying out of control -->
+      <g transform="translate(442,106) rotate(-24)" opacity="0.82"><rect x="-28" y="-18" width="56" height="36" rx="5" fill="#F4EFE6"/><line x1="-16" y1="-4" x2="16" y2="-4" stroke="#32131b" stroke-width="4"/><line x1="-16" y1="8" x2="4" y2="8" stroke="#32131b" stroke-width="3"/></g><g transform="translate(568,78) rotate(18)" opacity="0.82"><rect x="-28" y="-18" width="56" height="36" rx="5" fill="#F4EFE6"/><line x1="-16" y1="-4" x2="16" y2="-4" stroke="#32131b" stroke-width="4"/><line x1="-16" y1="8" x2="4" y2="8" stroke="#32131b" stroke-width="3"/></g><g transform="translate(674,128) rotate(32)" opacity="0.82"><rect x="-28" y="-18" width="56" height="36" rx="5" fill="#F4EFE6"/><line x1="-16" y1="-4" x2="16" y2="-4" stroke="#32131b" stroke-width="4"/><line x1="-16" y1="8" x2="4" y2="8" stroke="#32131b" stroke-width="3"/></g><g transform="translate(696,226) rotate(-18)" opacity="0.82"><rect x="-28" y="-18" width="56" height="36" rx="5" fill="#F4EFE6"/><line x1="-16" y1="-4" x2="16" y2="-4" stroke="#32131b" stroke-width="4"/><line x1="-16" y1="8" x2="4" y2="8" stroke="#32131b" stroke-width="3"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

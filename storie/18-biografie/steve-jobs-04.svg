@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s173-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s173-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321d16" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: dark closed corporate door receding behind -->
+      <rect x="108" y="138" width="128" height="238" rx="6" fill="#321d16" stroke="#b19083" stroke-width="3" opacity="0.72"/>
+      <circle cx="212" cy="262" r="7" fill="#b19083"/>
+      <!-- Launching arc of freedom toward bright new chapters -->
+      <path d="M 244 264 Q 396 86 586 154" fill="none" stroke="#31ccb0" stroke-width="5" stroke-dasharray="8 7"/>
+      <!-- NeXT-style sharp black/accent glowing cube -->
+      <circle cx="448" cy="176" r="62" fill="#31ccb0" opacity="0.16"/><circle cx="448" cy="176" r="44.6" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.42"/>
+      <rect x="406" y="134" width="84" height="84" rx="10" fill="#321d16" stroke="#fbf1ed" stroke-width="4" transform="rotate(-12 448 176)"/>
+      <rect x="424" y="152" width="48" height="48" rx="6" fill="#31ccb0" opacity="0.88" transform="rotate(-12 448 176)"/>
+      <!-- Pixar-inspired playful glowing desk lamp silhouette on right -->
+      <g transform="translate(572, 236)">
+        <rect x="12" y="122" width="76" height="18" rx="6" fill="#fbf1ed"/>
+        <line x1="50" y1="122" x2="26" y2="54" stroke="#fbf1ed" stroke-width="8" stroke-linecap="round"/>
+        <line x1="26" y1="54" x2="66" y2="12" stroke="#fbf1ed" stroke-width="8" stroke-linecap="round"/>
+        <polygon points="56,-6 106,6 76,42" fill="#31ccb0"/>
+        <circle cx="92" cy="28" r="9" fill="#fbf1ed"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

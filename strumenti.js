@@ -28,7 +28,7 @@ function avviaSessione(libro = undefined) {
     salva(); toast(T('sessioneAvviata'));
   }
   const l = S.sessione.libro;
-  filtroCat = l ? metaDi(l).categoria || null : null; filtro = l || null;
+  filtroCat = l ? metaDi(l).categoria || null : filtroBase(); filtro = l || null;
   disegnaFiltri(); disegnaFeed(); mostra('feed');
   disegnaSessione(); partiTick();
 }

@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s76-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s76-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#14181c" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <line x1="400" y1="40" x2="400" y2="410" stroke="#F4F4F0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- Left: Closed book with warm bookmark & crisp end -->
+      <g transform="translate(96, 108)">
+        <circle cx="104" cy="120" r="104" fill="#D95D39" opacity="0.12"/><circle cx="104" cy="120" r="74.9" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.35"/>
+        <rect x="24" y="18" width="160" height="204" rx="12" fill="#F4F4F0"/>
+        <rect x="24" y="18" width="26" height="204" rx="6" fill="#D95D39"/>
+        <rect x="72" y="64" width="84" height="12" rx="4" fill="#14181c"/>
+        <rect x="72" y="90" width="62" height="8" rx="4" fill="#888b8c"/>
+        <polygon points="148,18 168,18 168,84 158,72 148,84" fill="#D95D39"/>
+        <circle cx="104" cy="174" r="22" fill="#D95D39"/><polyline points="93.4,174.9 101.4,183.2 115.4,166.1" fill="none" stroke="#F4F4F0" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Right: Endless infinity pool pouring downward without an edge -->
+      <g transform="translate(454, 88)">
+        <rect x="0" y="34" width="276" height="148" rx="14" fill="#14181c" stroke="#888b8c" stroke-width="2.5"/>
+        <!-- Flowing horizon water lines spilling down over edge -->
+        <line x1="20" y1="74" x2="256" y2="74" stroke="#F4F4F0" stroke-width="3" opacity="0.28"/>
+        <line x1="40" y1="108" x2="236" y2="108" stroke="#F4F4F0" stroke-width="3" opacity="0.38"/>
+        <line x1="20" y1="142" x2="256" y2="142" stroke="#D95D39" stroke-width="4" opacity="0.65"/>
+        <!-- Endless waterfall feed cards dropping past bottom -->
+        <rect x="34" y="182" width="208" height="32" rx="6" fill="#888b8c" opacity="0.52"/>
+        <rect x="50" y="226" width="176" height="28" rx="6" fill="#888b8c" opacity="0.38"/>
+        <rect x="70" y="266" width="136" height="24" rx="6" fill="#888b8c" opacity="0.24"/>
+        <!-- Infinity loop emblem glowing faintly on surface -->
+        <path d="M 96 108 C 96 84 134 84 138 108 C 142 132 180 132 180 108 C 180 84 142 84 138 108 C 134 132 96 132 96 108 Z"
+              fill="none" stroke="#D95D39" stroke-width="5"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

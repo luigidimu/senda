@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s44-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s44-7-sfondo)"/><g class="opera">
+      <!-- Concentric dilated time ripple rings -->
+      <circle cx="400" cy="225" r="184" fill="none" stroke="#F5F3EE" stroke-width="1.5" stroke-dasharray="6 9" opacity="0.22"/>
+      <circle cx="400" cy="225" r="142" fill="none" stroke="#E07A5F" stroke-width="2.5" opacity="0.38"/>
+      <circle cx="400" cy="225" r="108" fill="#E07A5F" opacity="0.14"/><circle cx="400" cy="225" r="77.8" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.45"/>
+      <!-- Subtle clock tick marks around giant ring -->
+      <line x1="400" y1="42" x2="400" y2="62" stroke="#F5F3EE" stroke-width="4"/>
+      <line x1="400" y1="388" x2="400" y2="408" stroke="#F5F3EE" stroke-width="4"/>
+      <line x1="217" y1="225" x2="237" y2="225" stroke="#F5F3EE" stroke-width="4"/>
+      <line x1="563" y1="225" x2="583" y2="225" stroke="#F5F3EE" stroke-width="4"/>
+      <!-- Graceful parabolic leap arc showing dilated micro-moments -->
+      <path d="M 164 316 Q 400 32 636 316" fill="none" stroke="#E07A5F" stroke-width="4" stroke-dasharray="7 8"/>
+      <!-- Step-by-step ghost spheres soaring over the arc -->
+      <circle cx="222" cy="252" r="10" fill="#F5F3EE" opacity="0.25"/>
+      <circle cx="298" cy="186" r="14" fill="#F5F3EE" opacity="0.45"/>
+      <circle cx="400" cy="154" r="24" fill="#F5F3EE"/>
+      <circle cx="502" cy="186" r="14" fill="#E07A5F" opacity="0.58"/>
+      <circle cx="578" cy="252" r="10" fill="#E07A5F" opacity="0.3"/>
+      <!-- Sparkling apex crown -->
+      <polygon points="400,82 403.92,92.08 414,96 403.92,99.92 400,110 396.08,99.92 386,96 396.08,92.08" fill="#E07A5F"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

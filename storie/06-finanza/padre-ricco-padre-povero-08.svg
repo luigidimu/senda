@@ -1,0 +1,29 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s58-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s58-8-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#0d1820" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- LEFT: Long muted conveyor feeding someone else's tall dark silo -->
+      <g opacity="0.52">
+        <rect x="76" y="138" width="96" height="240" rx="8" fill="#0d1820" stroke="#828a8f" stroke-width="3"/>
+        <line x1="176" y1="306" x2="318" y2="306" stroke="#828a8f" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="204" cy="288" r="10" fill="#828a8f"/>
+        <circle cx="256" cy="288" r="10" fill="#828a8f"/>
+        <circle cx="304" cy="288" r="10" fill="#828a8f"/>
+      </g>
+      <!-- RIGHT: Radiant personal asset column stacking tall -->
+      <g transform="translate(466, 0)">
+        <circle cx="104" cy="152" r="134" fill="#C59B43" opacity="0.12"/><circle cx="104" cy="152" r="96.5" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.35"/>
+        <!-- Block 1 (base) -->
+        <rect x="0" y="316" width="208" height="62" rx="10" fill="#0d1820" stroke="#C59B43" stroke-width="3.5"/>
+        <circle cx="42" cy="347" r="14" fill="#C59B43"/>
+        <rect x="72" y="338" width="104" height="18" rx="4" fill="#F6F3EB" opacity="0.8"/>
+        <!-- Block 2 -->
+        <rect x="14" y="246" width="180" height="62" rx="10" fill="#0d1820" stroke="#C59B43" stroke-width="3.5"/>
+        <polygon points="44,292 60,264 76,292" fill="#F6F3EB"/>
+        <rect x="92" y="268" width="76" height="18" rx="4" fill="#C59B43"/>
+        <!-- Block 3 -->
+        <rect x="28" y="176" width="152" height="62" rx="10" fill="#C59B43"/>
+        <polyline points="54,218 84,196 108,208 148,186" fill="none" stroke="#F6F3EB" stroke-width="5" stroke-linecap="round"/>
+        <!-- Radiant star capstone -->
+        <polygon points="104,98 111.84,118.16 132,126 111.84,133.84 104,154 96.16,133.84 76,126 96.16,118.16" fill="#C59B43"/>
+        <polygon points="104,114 107.36,122.64 116,126 107.36,129.36 104,138 100.64,129.36 92,126 100.64,122.64" fill="#F6F3EB"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s114-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s114-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#242037" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: disintegrating studio reel -->
+      <circle cx="192" cy="236" r="88" fill="none" stroke="#9c94b3" stroke-width="4" stroke-dasharray="12 10" opacity="0.58"/>
+      <rect x="164" y="164" width="22" height="22" rx="4" fill="#9c94b3" opacity="0.52"/><rect x="212" y="198" width="22" height="22" rx="4" fill="#9c94b3" opacity="0.52"/><rect x="138" y="242" width="22" height="22" rx="4" fill="#9c94b3" opacity="0.52"/><rect x="192" y="276" width="22" height="22" rx="4" fill="#9c94b3" opacity="0.52"/><rect x="242" y="246" width="22" height="22" rx="4" fill="#9c94b3" opacity="0.52"/><rect x="268" y="174" width="22" height="22" rx="4" fill="#9c94b3" opacity="0.52"/><rect x="112" y="192" width="22" height="22" rx="4" fill="#9c94b3" opacity="0.52"/><rect x="232" y="316" width="22" height="22" rx="4" fill="#9c94b3" opacity="0.52"/>
+      <!-- Golden rescue bridge beam from distant home computer -->
+      <path d="M 556 218 Q 400 112 246 212" fill="none" stroke="#e3a348" stroke-width="5" stroke-dasharray="9 7" stroke-linecap="round"/>
+      <polygon points="232,222 256,218 244,198" fill="#e3a348"/>
+      <!-- Right: cozy house silhouette guarding glowing intact backup reel -->
+      <circle cx="608" cy="246" r="108" fill="#e3a348" opacity="0.16"/><circle cx="608" cy="246" r="77.8" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.42"/>
+      <polygon points="516,204 608,128 700,204" fill="#f4f2fb"/>
+      <rect x="536" y="204" width="144" height="172" rx="8" fill="#242037" stroke="#f4f2fb" stroke-width="3.5"/>
+      <circle cx="608" cy="284" r="46" fill="#e3a348"/>
+      <circle cx="608" cy="284" r="14" fill="#f4f2fb"/>
+      <circle cx="608" cy="254" r="7" fill="#242037"/>
+      <circle cx="608" cy="314" r="7" fill="#242037"/>
+      <circle cx="578" cy="284" r="7" fill="#242037"/>
+      <circle cx="638" cy="284" r="7" fill="#242037"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

@@ -1,0 +1,29 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s132-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s132-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#04282f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <!-- Converging golden curves -->
+      <path d="M 176 296 Q 220 198 378 134" fill="none" stroke="#71a0a7" stroke-width="3" stroke-dasharray="6 7"/>
+      <path d="M 400 296 L 400 156" fill="none" stroke="#ebf6f8" stroke-width="3" stroke-dasharray="6 7" opacity="0.65"/>
+      <path d="M 624 296 Q 580 198 422 134" fill="none" stroke="#71a0a7" stroke-width="3" stroke-dasharray="6 7"/>
+      <!-- Left: goblet (pleasure) -->
+      <g transform="translate(176, 316)">
+        <path d="M -28 -36 L 28 -36 L 18 -6 L -18 -6 Z" fill="#397981"/>
+        <rect x="-5" y="-6" width="10" height="28" fill="#397981"/>
+        <rect x="-22" y="22" width="44" height="8" rx="4" fill="#397981"/>
+      </g>
+      <!-- Center: crown/laurel (honor) -->
+      <g transform="translate(400, 316)">
+        <polygon points="-32,18 -26,-20 -8,-4 0,-28 8,-4 26,-20 32,18" fill="#ebf6f8" opacity="0.88"/>
+        <rect x="-34" y="18" width="68" height="10" rx="4" fill="#ebf6f8"/>
+      </g>
+      <!-- Right: coin stack (wealth) -->
+      <g transform="translate(624, 316)">
+        <ellipse cx="0" cy="20" rx="28" ry="9" fill="#397981"/>
+        <ellipse cx="0" cy="6" rx="28" ry="9" fill="#ebf6f8" opacity="0.72"/>
+        <ellipse cx="0" cy="-8" rx="28" ry="9" fill="#397981"/>
+        <ellipse cx="0" cy="-22" rx="28" ry="9" fill="#ebf6f8" opacity="0.82"/>
+      </g>
+      <!-- Radiant highest good summit -->
+      <circle cx="400" cy="114" r="78" fill="#ed8ec0" opacity="0.22"/><circle cx="400" cy="114" r="56.2" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.6"/>
+      <circle cx="400" cy="114" r="34" fill="#ed8ec0"/>
+      <polygon points="400,90 406.72,107.28 424,114 406.72,120.72 400,138 393.28,120.72 376,114 393.28,107.28" fill="#ebf6f8"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

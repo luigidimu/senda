@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s47-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s47-8-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#171827" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#171827" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F5F3EE" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Other car judged under harsh magnifying glass -->
+      <g>
+        <!-- Stylized car -->
+        <rect x="120" y="226" width="156" height="48" rx="12" fill="#8d8a99"/>
+        <polygon points="148,226 168,186 230,186 250,226" fill="#8d8a99"/>
+        <circle cx="156" cy="276" r="18" fill="#171827" stroke="#F5F3EE" stroke-width="3"/>
+        <circle cx="240" cy="276" r="18" fill="#171827" stroke="#F5F3EE" stroke-width="3"/>
+        <!-- Harsh magnifying ring -->
+        <circle cx="198" cy="226" r="92" fill="none" stroke="#E07A5F" stroke-width="7"/>
+        <line x1="264" y1="292" x2="320" y2="348" stroke="#E07A5F" stroke-width="11" stroke-linecap="round"/>
+      </g>
+      <!-- RIGHT: Identical car framed by forgiving warm halo & cross/clock excuse -->
+      <g>
+        <circle cx="600" cy="224" r="118" fill="#E07A5F" opacity="0.14"/><circle cx="600" cy="224" r="85.0" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.4"/>
+        <rect x="522" y="226" width="156" height="48" rx="12" fill="#F5F3EE"/>
+        <polygon points="550,226 570,186 632,186 652,226" fill="#F5F3EE"/>
+        <circle cx="558" cy="276" r="18" fill="#171827" stroke="#F5F3EE" stroke-width="3"/>
+        <circle cx="642" cy="276" r="18" fill="#171827" stroke="#F5F3EE" stroke-width="3"/>
+        <!-- Gentle hospital cross excuse floating above -->
+        <circle cx="600" cy="122" r="30" fill="#171827" stroke="#F5F3EE" stroke-width="2.5"/>
+        <rect x="594" y="106" width="12" height="32" rx="3" fill="#E07A5F"/>
+        <rect x="584" y="116" width="32" height="12" rx="3" fill="#E07A5F"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

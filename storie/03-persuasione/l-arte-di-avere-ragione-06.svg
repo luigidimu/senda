@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s24-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s24-6-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#32131b" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <line x1="400" y1="40" x2="400" y2="410" stroke="#F4EFE6" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Warm café table with interlocking gentle wave ribbons -->
+      <g transform="translate(76, 106)">
+        <circle cx="124" cy="108" r="118" fill="#C89B3C" opacity="0.12"/><circle cx="124" cy="108" r="85.0" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.36"/>
+        <g opacity="1.0"><circle cx="34" cy="104" r="15.8" fill="#F4EFE6"/><path d="M 12.4 178.9 L 12.4 147.2 A 21.6 21.6 0 0 1 55.6 147.2 L 55.6 178.9 Z" fill="#F4EFE6"/><rect x="18.2" y="176.9" width="13.0" height="49.0" rx="3.6" fill="#F4EFE6"/><rect x="36.9" y="176.9" width="13.0" height="49.0" rx="3.6" fill="#F4EFE6"/></g>
+        <g opacity="1.0"><circle cx="214" cy="104" r="15.8" fill="#C89B3C"/><path d="M 192.4 178.9 L 192.4 147.2 A 21.6 21.6 0 0 1 235.6 147.2 L 235.6 178.9 Z" fill="#C89B3C"/><rect x="198.2" y="176.9" width="13.0" height="49.0" rx="3.6" fill="#C89B3C"/><rect x="216.9" y="176.9" width="13.0" height="49.0" rx="3.6" fill="#C89B3C"/></g>
+        <!-- Interlocking harmonic curves (dialogue) -->
+        <path d="M 70 86 Q 124 30 178 86" fill="none" stroke="#C89B3C" stroke-width="5.5" stroke-linecap="round"/>
+        <path d="M 178 118 Q 124 174 70 118" fill="none" stroke="#F4EFE6" stroke-width="5.5" stroke-linecap="round"/>
+        <!-- Tiny steaming café cups on table -->
+        <rect x="64" y="198" width="120" height="12" rx="4" fill="#F4EFE6"/>
+        <rect x="86" y="178" width="22" height="20" rx="3" fill="#F4EFE6"/>
+        <rect x="140" y="178" width="22" height="20" rx="3" fill="#C89B3C"/>
+      </g>
+      <!-- RIGHT: Heavy brick wall bouncing loud jagged shouts backward -->
+      <g transform="translate(464, 106)" opacity="0.82">
+        <!-- Solid brick wall -->
+        <rect x="184" y="18" width="84" height="244" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="3"/>
+        <line x1="184" y1="68" x2="268" y2="68" stroke="#ae8386" stroke-width="3"/>
+        <line x1="184" y1="118" x2="268" y2="118" stroke="#ae8386" stroke-width="3"/>
+        <line x1="184" y1="168" x2="268" y2="168" stroke="#ae8386" stroke-width="3"/>
+        <line x1="184" y1="218" x2="268" y2="218" stroke="#ae8386" stroke-width="3"/>
+        <line x1="226" y1="18" x2="226" y2="68" stroke="#ae8386" stroke-width="3"/>
+        <line x1="226" y1="118" x2="226" y2="168" stroke="#ae8386" stroke-width="3"/>
+        <!-- Megaphone / bouncing jagged waves -->
+        <polygon points="18,128 74,98 74,174 18,144" fill="#ae8386"/>
+        <polyline points="86,120 132,96 174,132 132,162 94,148" fill="none" stroke="#C89B3C" stroke-width="5" stroke-linejoin="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

@@ -1,0 +1,28 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s64-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s64-7-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#1e2a23" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F6F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Passive hope (closed book + luck die) -->
+      <g opacity="0.62">
+        <rect x="116" y="254" width="176" height="44" rx="8" fill="#1e2a23" stroke="#96a193" stroke-width="3"/>
+        <line x1="116" y1="274" x2="292" y2="274" stroke="#96a193" stroke-width="2.5"/>
+        <!-- Tumbling die above -->
+        <rect x="172" y="136" width="64" height="64" rx="12" fill="#1e2a23" stroke="#96a193" stroke-width="3" transform="rotate(-16 204 168)"/>
+        <circle cx="192" cy="158" r="5" fill="#96a193"/>
+        <circle cx="216" cy="178" r="5" fill="#96a193"/>
+        <circle cx="204" cy="168" r="5" fill="#96a193"/>
+      </g>
+      <!-- RIGHT: Active agency (open study book + rising steps + upward arrow) -->
+      <g>
+        <circle cx="592" cy="166" r="98" fill="#D4A03D" opacity="0.14"/><circle cx="592" cy="166" r="70.6" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.42"/>
+        <!-- Ascending plan steps -->
+        <rect x="466" y="298" width="52" height="70" rx="4" fill="#1e2a23" stroke="#F6F3EC" stroke-width="2"/>
+        <rect x="526" y="252" width="52" height="116" rx="4" fill="#1e2a23" stroke="#907f3f" stroke-width="2.5"/>
+        <rect x="586" y="206" width="52" height="162" rx="4" fill="#1e2a23" stroke="#D4A03D" stroke-width="3"/>
+        <rect x="646" y="156" width="52" height="212" rx="4" fill="#D4A03D"/>
+        <!-- Sweeping action arrow -->
+        <path d="M 464 252 Q 556 176 668 106" fill="none" stroke="#F6F3EC" stroke-width="5" stroke-linecap="round"/>
+        <polygon points="682,98 654,102 668,124" fill="#F6F3EC"/>
+        <!-- Glowing beacon -->
+        <polygon points="672,76 676.48,87.52 688,92 676.48,96.48 672,108 667.52,96.48 656,92 667.52,87.52" fill="#D4A03D"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

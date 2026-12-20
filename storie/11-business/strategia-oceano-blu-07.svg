@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s105-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s105-7-sfondo)"/><g class="opera">
+      <line x1="88" y1="358" x2="718" y2="358" stroke="#edf6f0" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="134" y1="78" x2="134" y2="358" stroke="#7ba28f" stroke-width="1.5" stroke-dasharray="4 7" opacity="0.4"/><line x1="242" y1="78" x2="242" y2="358" stroke="#7ba28f" stroke-width="1.5" stroke-dasharray="4 7" opacity="0.4"/><line x1="350" y1="78" x2="350" y2="358" stroke="#7ba28f" stroke-width="1.5" stroke-dasharray="4 7" opacity="0.4"/><line x1="458" y1="78" x2="458" y2="358" stroke="#7ba28f" stroke-width="1.5" stroke-dasharray="4 7" opacity="0.4"/><line x1="566" y1="78" x2="566" y2="358" stroke="#7ba28f" stroke-width="1.5" stroke-dasharray="4 7" opacity="0.4"/><line x1="674" y1="78" x2="674" y2="358" stroke="#7ba28f" stroke-width="1.5" stroke-dasharray="4 7" opacity="0.4"/>
+      <!-- Clustered lookalike red-ocean competitors -->
+      <polyline points="134,218 242,202 350,224 458,208 566,222 674,204" fill="none" stroke="#7ba28f" stroke-width="4" opacity="0.62"/>
+      <polyline points="134,234 242,218 350,206 458,228 566,210 674,228" fill="none" stroke="#477c62" stroke-width="4" opacity="0.62"/>
+      <!-- Divergent Blue Ocean curve cutting sharply new path -->
+      <polyline points="134,318 242,324 350,148 458,128 566,94 674,122" fill="none" stroke="#b7a0fb" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="566" cy="94" r="42" fill="#b7a0fb" opacity="0.2"/><circle cx="566" cy="94" r="30.2" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.52"/>
+      <circle cx="134" cy="318" r="9" fill="#b7a0fb"/>
+      <circle cx="242" cy="324" r="9" fill="#b7a0fb"/>
+      <circle cx="350" cy="148" r="10" fill="#edf6f0"/>
+      <circle cx="458" cy="128" r="10" fill="#edf6f0"/>
+      <circle cx="566" cy="94" r="14" fill="#b7a0fb"/>
+      <circle cx="674" cy="122" r="10" fill="#edf6f0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s39-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s39-7-sfondo)"/><g class="opera">
+      <!-- Wide sweeping curved balance horizon -->
+      <path d="M 48 338 Q 400 264 752 338" fill="none" stroke="#F5F2EB" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+      <path d="M 48 356 Q 400 282 752 356" fill="none" stroke="#869d95" stroke-width="2" stroke-dasharray="8 8" opacity="0.35"/>
+      <!-- Pendulum counterweight arc above -->
+      <path d="M 196 146 A 204 204 0 0 1 604 146" fill="none" stroke="#E09F3E" stroke-width="3.5" stroke-dasharray="8 8" opacity="0.58"/>
+      <!-- Left & right orbiting counterweight spheres -->
+      <circle cx="196" cy="174" r="46" fill="#F5F2EB" opacity="0.12"/><circle cx="196" cy="174" r="33.1" fill="none" stroke="#F5F2EB" stroke-width="1.8" opacity="0.35"/>
+      <circle cx="196" cy="174" r="24" fill="#F5F2EB"/>
+      <circle cx="604" cy="128" r="56" fill="#E09F3E" opacity="0.18"/><circle cx="604" cy="128" r="40.3" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="604" cy="128" r="32" fill="#E09F3E"/>
+      <!-- Dynamic tilted balancing figure in center stride -->
+      <g transform="translate(400, 198) rotate(8)">
+        <circle cx="0" cy="-64" r="22" fill="#F5F2EB"/>
+        <path d="M -24 -32 L 24 -32 L 32 52 L -16 52 Z" fill="#F5F2EB"/>
+        <!-- Outstretched arms holding balance rod -->
+        <line x1="-186" y1="-8" x2="186" y2="-48" stroke="#E09F3E" stroke-width="6" stroke-linecap="round"/>
+        <!-- Striding legs -->
+        <line x1="-4" y1="50" x2="-46" y2="112" stroke="#F5F2EB" stroke-width="18" stroke-linecap="round"/>
+        <line x1="16" y1="50" x2="62" y2="106" stroke="#F5F2EB" stroke-width="18" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

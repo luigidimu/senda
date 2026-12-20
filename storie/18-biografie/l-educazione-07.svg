@@ -1,0 +1,13 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s176-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s176-7-sfondo)"/><g class="opera">
+      <!-- Sweeping radiant eye / open horizon arcs -->
+      <path d="M 104 204 Q 400 24 696 204" fill="none" stroke="#31ccb0" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 104 204 Q 400 384 696 204" fill="none" stroke="#fbf1ed" stroke-width="2.5" stroke-dasharray="8 8" opacity="0.45"/>
+      <circle cx="400" cy="204" r="118" fill="#31ccb0" opacity="0.16"/><circle cx="400" cy="204" r="85.0" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.44"/>
+      <!-- Mountain ridge crest -->
+      <path d="M 40 416 L 284 268 L 400 292 L 520 264 L 760 416 Z" fill="#321d16" stroke="#fbf1ed" stroke-width="3"/>
+      <!-- Confident tall figure standing clear-eyed on the summit -->
+      <g opacity="1.0"><circle cx="400" cy="146" r="20.7" fill="#fbf1ed"/><path d="M 371.8 243.8 L 371.8 202.4 A 28.2 28.2 0 0 1 428.2 202.4 L 428.2 243.8 Z" fill="#fbf1ed"/><rect x="379.3" y="241.8" width="16.9" height="63.9" rx="4.7" fill="#fbf1ed"/><rect x="403.8" y="241.8" width="16.9" height="63.9" rx="4.7" fill="#fbf1ed"/></g>
+      <!-- Small closed doorway far left behind -->
+      <rect x="116" y="348" width="44" height="58" rx="4" fill="#4e291c" stroke="#b19083" stroke-width="3" opacity="0.65"/>
+      <polygon points="400,66 404.48,77.52 416,82 404.48,86.48 400,98 395.52,86.48 384,82 395.52,77.52" fill="#31ccb0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

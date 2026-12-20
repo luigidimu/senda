@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s122-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s122-3-sfondo)"/><g class="opera">
+      <!-- Gentle horizontal symmetry line -->
+      <line x1="64" y1="224" x2="736" y2="224" stroke="#f9f2eb" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.25"/>
+      <!-- Balanced luminous inhale/exhale sine curve -->
+      <path d="M 64 224 C 148 224 198 76 286 76 C 374 76 426 372 514 372 C 602 372 652 224 736 224"
+            fill="none" stroke="#0ec7de" stroke-width="10" stroke-linecap="round"/>
+      <!-- Center serene concentric breathing orb -->
+      <circle cx="400" cy="224" r="106" fill="#0ec7de" opacity="0.14"/><circle cx="400" cy="224" r="76.3" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.42"/>
+      <circle cx="400" cy="224" r="56" fill="#2e2109" stroke="#f9f2eb" stroke-width="3.5"/>
+      <circle cx="400" cy="224" r="24" fill="#0ec7de"/>
+      <!-- Balance peak markers -->
+      <circle cx="286" cy="76" r="10" fill="#f9f2eb"/>
+      <circle cx="514" cy="372" r="10" fill="#f9f2eb"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

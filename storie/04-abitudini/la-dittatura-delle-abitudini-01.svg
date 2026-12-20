@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s32-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s32-1-sfondo)"/><g class="opera">
+      <!-- T-maze architectural walls -->
+      <path d="M 332 396 L 332 198 L 106 198 L 106 94 L 694 94 L 694 198 L 468 198 L 468 396"
+            fill="#112726" stroke="#F5F2EB" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Subtle dim left dead-end arm -->
+      <circle cx="164" cy="146" r="18" fill="#869d95" opacity="0.28"/>
+      <!-- Start cue ripple click at bottom -->
+      <circle cx="400" cy="358" r="48" fill="#E09F3E" opacity="0.2"/><circle cx="400" cy="358" r="34.6" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.6"/>
+      <circle cx="400" cy="358" r="12" fill="#E09F3E"/>
+      <!-- Smooth golden automated routine path curving right -->
+      <path d="M 400 342 L 400 198 Q 400 146 456 146 L 598 146"
+            fill="none" stroke="#E09F3E" stroke-width="10" stroke-linecap="round"/>
+      <polygon points="612,146 586,130 586,162" fill="#E09F3E"/>
+      <!-- Glowing reward wedge (chocolate) on right arm -->
+      <circle cx="642" cy="146" r="52" fill="#E09F3E" opacity="0.22"/><circle cx="642" cy="146" r="37.4" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.5"/>
+      <rect x="616" y="122" width="52" height="48" rx="8" fill="#F5F2EB"/>
+      <line x1="634" y1="122" x2="634" y2="170" stroke="#112726" stroke-width="3"/>
+      <line x1="652" y1="122" x2="652" y2="170" stroke="#112726" stroke-width="3"/>
+      <line x1="616" y1="146" x2="668" y2="146" stroke="#112726" stroke-width="3"/>
+      <!-- Star glint -->
+      <polygon points="642,64 645.36,72.64 654,76 645.36,79.36 642,88 638.64,79.36 630,76 638.64,72.64" fill="#E09F3E"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

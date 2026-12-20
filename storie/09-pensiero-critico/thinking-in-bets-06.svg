@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s82-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s82-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0f262f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: Hot spiky draft email held before sending -->
+      <g transform="translate(88, 174)">
+        <circle cx="58" cy="42" r="62" fill="#D9A441" opacity="0.16"/><circle cx="58" cy="42" r="44.6" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.45"/>
+        <rect x="0" y="0" width="116" height="82" rx="10" fill="#D9A441"/>
+        <polyline points="4,4 58,48 112,4" fill="none" stroke="#F5F3EC" stroke-width="4" stroke-linejoin="round"/>
+      </g>
+      <!-- Three expanding time horizon gates (10 min / 10 months / 10 years) -->
+      <path d="M 288 376 L 288 124" stroke="#F5F3EC" stroke-width="3" stroke-dasharray="6 8" opacity="0.5"/>
+      <path d="M 468 376 L 468 96" stroke="#F5F3EC" stroke-width="3" stroke-dasharray="6 8" opacity="0.5"/>
+      <path d="M 648 376 L 648 68" stroke="#F5F3EC" stroke-width="3" stroke-dasharray="6 8" opacity="0.5"/>
+      <!-- Emotional temperature line cooling dramatically rightward -->
+      <polyline points="204,214 236,162 262,256 288,186" fill="none" stroke="#D9A441" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 288 186 Q 378 134 468 232" fill="none" stroke="#837c4d" stroke-width="5.5" stroke-linecap="round"/>
+      <path d="M 468 232 Q 558 278 648 286 L 736 286" fill="none" stroke="#F5F3EC" stroke-width="5" stroke-linecap="round"/>
+      <!-- Horizon orb markers -->
+      <circle cx="288" cy="186" r="13" fill="#D9A441" stroke="#F5F3EC" stroke-width="3"/>
+      <circle cx="468" cy="232" r="15" fill="#837c4d" stroke="#F5F3EC" stroke-width="3"/>
+      <circle cx="648" cy="286" r="17" fill="#F5F3EC"/>
+      <polygon points="706,110 711.04,122.96 724,128 711.04,133.04 706,146 700.96,133.04 688,128 700.96,122.96" fill="#F5F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

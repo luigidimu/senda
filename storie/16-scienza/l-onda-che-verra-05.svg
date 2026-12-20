@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s158-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s158-5-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#1e2811" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#f1f5ec" stroke-width="1.6" opacity="0.2"/>
+      <!-- Warning rising wave board behind speaker -->
+      <rect x="78" y="88" width="184" height="126" rx="10" fill="#1e2811" stroke="#87b0ff" stroke-width="3.5"/>
+      <polyline points="104,190 144,164 176,174 236,114" fill="none" stroke="#87b0ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <polygon points="244,108 224,110 236,126" fill="#87b0ff"/>
+      <!-- Speaker standing calmly beside chart -->
+      <g opacity="1.0"><circle cx="292" cy="166" r="19.4" fill="#f1f5ec"/><path d="M 265.6 257.5 L 265.6 218.8 A 26.4 26.4 0 0 1 318.4 218.8 L 318.4 257.5 Z" fill="#f1f5ec"/><rect x="272.6" y="255.5" width="15.8" height="59.8" rx="4.4" fill="#f1f5ec"/><rect x="295.5" y="255.5" width="15.8" height="59.8" rx="4.4" fill="#f1f5ec"/></g>
+      <!-- Round conference table -->
+      <ellipse cx="534" cy="306" rx="164" ry="26" fill="#1e2811" stroke="#f1f5ec" stroke-width="3"/>
+      <!-- Listeners turning away toward glowing distractor orbs -->
+      <g opacity="0.82">
+        <circle cx="486" cy="224" r="24" fill="#939f7c"/>
+        <path d="M 454 294 A 32 32 0 0 1 518 294 Z" fill="#939f7c"/>
+        <circle cx="584" cy="224" r="24" fill="#939f7c"/>
+        <path d="M 552 294 A 32 32 0 0 1 616 294 Z" fill="#939f7c"/>
+      </g>
+      <!-- Bright distracting bubbles pulling gaze rightward -->
+      <circle cx="694" cy="152" r="48" fill="#f1f5ec" opacity="0.14"/><circle cx="694" cy="152" r="34.6" fill="none" stroke="#f1f5ec" stroke-width="1.8" opacity="0.3"/>
+      <circle cx="694" cy="152" r="22" fill="#668496"/>
+      <circle cx="648" cy="108" r="14" fill="#f1f5ec" opacity="0.72"/>
+      <circle cx="718" cy="224" r="12" fill="#f1f5ec" opacity="0.5"/>
+      <line x1="518" y1="214" x2="646" y2="122" stroke="#f1f5ec" stroke-width="2" stroke-dasharray="5 6" opacity="0.45"/>
+      <line x1="612" y1="216" x2="674" y2="168" stroke="#f1f5ec" stroke-width="2" stroke-dasharray="5 6" opacity="0.45"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

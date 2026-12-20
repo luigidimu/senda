@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s159-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s159-1-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#1e2811" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#f1f5ec" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle coordinate axes -->
+      <line x1="94" y1="368" x2="94" y2="72" stroke="#939f7c" stroke-width="2" opacity="0.5"/>
+      <line x1="94" y1="368" x2="724" y2="368" stroke="#939f7c" stroke-width="2" opacity="0.5"/>
+      <!-- Dashed linear slope (1.0) vs luminous sublinear 3/4 power curve -->
+      <line x1="94" y1="368" x2="684" y2="66" stroke="#939f7c" stroke-width="2.5" stroke-dasharray="7 8" opacity="0.5"/>
+      <path d="M 94 368 Q 302 222 694 148" fill="none" stroke="#87b0ff" stroke-width="5" stroke-linecap="round"/>
+      <!-- Tiny mouse silhouette on left -->
+      <g transform="translate(178, 348)">
+        <ellipse cx="0" cy="0" rx="22" ry="13" fill="#f1f5ec"/>
+        <circle cx="14" cy="-12" r="9" fill="#f1f5ec"/>
+        <path d="M -22 2 Q -46 6 -48 -10" fill="none" stroke="#f1f5ec" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <circle cx="178" cy="316" r="20" fill="#87b0ff" opacity="0.2"/><circle cx="178" cy="316" r="14.4" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="178" cy="316" r="6" fill="#87b0ff"/>
+      <!-- Monumental stylized elephant silhouette on right -->
+      <g transform="translate(556, 238)">
+        <rect x="-86" y="42" width="32" height="88" rx="10" fill="#f1f5ec"/>
+        <rect x="-32" y="54" width="32" height="76" rx="10" fill="#f1f5ec"/>
+        <rect x="24" y="48" width="32" height="82" rx="10" fill="#f1f5ec"/>
+        <ellipse cx="-8" cy="6" rx="96" ry="68" fill="#f1f5ec"/>
+        <!-- Head, ear & trunk -->
+        <circle cx="88" cy="-18" r="46" fill="#f1f5ec"/>
+        <ellipse cx="64" cy="-22" rx="24" ry="36" fill="#687749"/>
+        <path d="M 122 -14 Q 146 38 128 84 Q 118 98 104 86" fill="none" stroke="#f1f5ec" stroke-width="20" stroke-linecap="round"/>
+      </g>
+      <circle cx="556" cy="174" r="34" fill="#87b0ff" opacity="0.2"/><circle cx="556" cy="174" r="24.5" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.5"/>
+      <circle cx="556" cy="174" r="10" fill="#87b0ff"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

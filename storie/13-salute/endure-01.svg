@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s129-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s129-1-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#2e2109" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Head/brain silhouette housing governor gauge -->
+      <circle cx="400" cy="152" r="112" fill="#0ec7de" opacity="0.14"/><circle cx="400" cy="152" r="80.6" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.4"/>
+      <circle cx="400" cy="152" r="82" fill="#2e2109" stroke="#f9f2eb" stroke-width="4"/>
+      <path d="M 338 162 A 62 62 0 0 1 462 162" fill="none" stroke="#ab9571" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 338 162 A 62 62 0 0 1 432 108" fill="none" stroke="#0ec7de" stroke-width="8" stroke-linecap="round"/>
+      <line x1="354.0" y1="162.0" x2="342.0" y2="162.0" stroke="#f9f2eb" stroke-width="3"/><line x1="360.2" y1="139.0" x2="349.8" y2="133.0" stroke="#f9f2eb" stroke-width="3"/><line x1="377.0" y1="122.2" x2="371.0" y2="111.8" stroke="#f9f2eb" stroke-width="3"/><line x1="400.0" y1="116.0" x2="400.0" y2="104.0" stroke="#f9f2eb" stroke-width="3"/><line x1="423.0" y1="122.2" x2="429.0" y2="111.8" stroke="#f9f2eb" stroke-width="3"/><line x1="439.8" y1="139.0" x2="450.2" y2="133.0" stroke="#f9f2eb" stroke-width="3"/><line x1="446.0" y1="162.0" x2="458.0" y2="162.0" stroke="#f9f2eb" stroke-width="3"/>
+      <line x1="400" y1="162" x2="432" y2="112" stroke="#f9f2eb" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="400" cy="162" r="9" fill="#0ec7de"/>
+      <!-- Signal lines descending to active muscle bars -->
+      <path d="M 368 234 Q 312 272 288 308" fill="none" stroke="#0ec7de" stroke-width="4" stroke-dasharray="6 6"/>
+      <path d="M 432 234 Q 488 272 512 308" fill="none" stroke="#0ec7de" stroke-width="4" stroke-dasharray="6 6"/>
+      <rect x="206" y="308" width="164" height="34" rx="12" fill="#f9f2eb" opacity="0.88"/>
+      <rect x="430" y="308" width="164" height="34" rx="12" fill="#f9f2eb" opacity="0.88"/>
+      <rect x="216" y="317" width="106" height="16" rx="6" fill="#0ec7de"/>
+      <rect x="440" y="317" width="106" height="16" rx="6" fill="#0ec7de"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

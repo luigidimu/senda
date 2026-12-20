@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s165-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s165-7-sfondo)"/><g class="opera">
+      <!-- Dramatic eclipse sun halo directly behind razor summit -->
+      <circle cx="400" cy="146" r="118" fill="#f69370" opacity="0.2"/><circle cx="400" cy="146" r="85.0" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.48"/>
+      <circle cx="400" cy="146" r="56" fill="#eff4fc"/>
+      <circle cx="400" cy="146" r="46" fill="#f69370"/>
+      <!-- Steep rising mountain ridge silhouette -->
+      <polygon points="40,420 218,256 298,292 400,162 502,292 582,256 760,420" fill="#172439" stroke="#eff4fc" stroke-width="3" stroke-linejoin="round"/>
+      <!-- Highlighted snow/light left ridge leading to peak -->
+      <polygon points="400,162 298,292 362,318 400,214" fill="#eff4fc" opacity="0.16"/>
+      <!-- Sweeping converging dramatic energy arcs bursting at peak -->
+      <path d="M 96 368 Q 282 264 394 156" fill="none" stroke="#f69370" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 704 368 Q 518 264 406 156" fill="none" stroke="#eff4fc" stroke-width="4" stroke-dasharray="8 8"/>
+      <!-- Razor burst flare star at climax point -->
+      <polygon points="400,112 409.52,136.48 434,146 409.52,155.52 400,180 390.48,155.52 366,146 390.48,136.48" fill="#eff4fc"/>
+      <circle cx="400" cy="146" r="10" fill="#172439"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

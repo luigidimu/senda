@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s115-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s115-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#242037" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Faint erratic outcome waves behind window -->
+      <rect x="116" y="66" width="568" height="164" rx="12" fill="#242037" stroke="#9c94b3" stroke-width="2" opacity="0.55"/>
+      <polyline points="148,186 226,102 312,198 408,92 496,192 586,118 652,156"
+                fill="none" stroke="#9c94b3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+      <!-- Focused luminous craft spotlight in foreground -->
+      <circle cx="400" cy="290" r="128" fill="#e3a348" opacity="0.16"/><circle cx="400" cy="290" r="92.2" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.45"/>
+      <!-- Sturdy pedestal table -->
+      <rect x="262" y="318" width="276" height="18" rx="6" fill="#f4f2fb"/>
+      <rect x="302" y="336" width="22" height="40" fill="#242037"/>
+      <rect x="476" y="336" width="22" height="40" fill="#242037"/>
+      <!-- Centered luminous clay vessel / sculpture being shaped steadily -->
+      <path d="M 358 318 C 352 274 338 258 358 232 L 368 206 L 432 206 L 442 232 C 462 258 448 274 442 318 Z"
+            fill="#e3a348"/>
+      <ellipse cx="400" cy="206" rx="34" ry="8" fill="#f4f2fb"/>
+      <!-- Stylized calm shaping hands framing the vessel -->
+      <path d="M 304 268 Q 332 254 352 268 L 352 288 Q 326 286 304 298 Z" fill="#f4f2fb"/>
+      <path d="M 496 268 Q 468 254 448 268 L 448 288 Q 474 286 496 298 Z" fill="#f4f2fb"/>
+      <polygon points="400,153 403.64,162.36 413,166 403.64,169.64 400,179 396.36,169.64 387,166 396.36,162.36" fill="#f4f2fb"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s117-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s117-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#242037" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Perspective hallway walls -->
+      <line x1="40" y1="42" x2="306" y2="132" stroke="#9c94b3" stroke-width="2" opacity="0.35"/>
+      <line x1="760" y1="42" x2="494" y2="132" stroke="#9c94b3" stroke-width="2" opacity="0.35"/>
+      <line x1="40" y1="406" x2="306" y2="338" stroke="#9c94b3" stroke-width="2" opacity="0.35"/>
+      <line x1="760" y1="406" x2="494" y2="338" stroke="#9c94b3" stroke-width="2" opacity="0.35"/>
+      <!-- Left closed latched door -->
+      <polygon points="92,102 222,146 222,356 92,390" fill="#242037" stroke="#9c94b3" stroke-width="3"/>
+      <circle cx="196" cy="252" r="7" fill="#9c94b3"/>
+      <!-- Right closed latched door -->
+      <polygon points="708,102 578,146 578,356 708,390" fill="#242037" stroke="#9c94b3" stroke-width="3"/>
+      <circle cx="604" cy="252" r="7" fill="#9c94b3"/>
+      <!-- Center radiant open doorway spilling golden floor path -->
+      <circle cx="400" cy="218" r="122" fill="#e3a348" opacity="0.14"/><circle cx="400" cy="218" r="87.8" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.42"/>
+      <polygon points="316,338 484,338 564,416 236,416" fill="#e3a348" opacity="0.24"/>
+      <rect x="316" y="106" width="168" height="232" rx="10" fill="#e3a348" stroke="#f4f2fb" stroke-width="3"/>
+      <circle cx="400" cy="202" r="24" fill="#f4f2fb"/>
+      <!-- Determined silhouette walking into the open light -->
+      <g opacity="1.0"><circle cx="400" cy="286" r="12.3" fill="#242037"/><path d="M 383.2 344.2 L 383.2 319.6 A 16.8 16.8 0 0 1 416.8 319.6 L 416.8 344.2 Z" fill="#242037"/><rect x="387.7" y="342.2" width="10.1" height="38.1" rx="2.8" fill="#242037"/><rect x="402.2" y="342.2" width="10.1" height="38.1" rx="2.8" fill="#242037"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

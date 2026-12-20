@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s47-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s47-5-sfondo)"/><g class="opera">
+      <rect x="0" y="344" width="800" height="106" fill="#171827" opacity="0.5"/><line x1="0" y1="344" x2="800" y2="344" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Storm cloud left parting -->
+      <g opacity="0.58">
+        <circle cx="154" cy="118" r="46" fill="#171827" stroke="#8d8a99" stroke-width="2.5"/>
+        <circle cx="212" cy="108" r="56" fill="#171827" stroke="#8d8a99" stroke-width="2.5"/>
+        <circle cx="268" cy="126" r="40" fill="#171827" stroke="#8d8a99" stroke-width="2.5"/>
+        <line x1="158" y1="176" x2="136" y2="226" stroke="#8d8a99" stroke-width="3" stroke-linecap="round"/>
+        <line x1="208" y1="184" x2="186" y2="234" stroke="#8d8a99" stroke-width="3" stroke-linecap="round"/>
+        <line x1="252" y1="176" x2="230" y2="226" stroke="#8d8a99" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <!-- Radiant beam breaking through from top right -->
+      <polygon points="564,0 740,0 500,344 330,344" fill="#E07A5F" opacity="0.14"/>
+      <circle cx="592" cy="92" r="68" fill="#E07A5F" opacity="0.2"/><circle cx="592" cy="92" r="49.0" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="592" cy="92" r="28" fill="#E07A5F"/>
+      <!-- Deep branching roots anchored below ground line -->
+      <path d="M 416 344 Q 386 380 342 402" fill="none" stroke="#F5F3EE" stroke-width="4" opacity="0.6" stroke-linecap="round"/>
+      <path d="M 416 344 Q 446 384 494 404" fill="none" stroke="#F5F3EE" stroke-width="4" opacity="0.6" stroke-linecap="round"/>
+      <path d="M 416 344 L 416 410" fill="none" stroke="#E07A5F" stroke-width="4.5" opacity="0.7" stroke-linecap="round"/>
+      <!-- Resilient blooming tree sprout -->
+      <line x1="416" y1="344" x2="416" y2="176" stroke="#F5F3EE" stroke-width="8" stroke-linecap="round"/>
+      <ellipse cx="378" cy="252" rx="34" ry="16" transform="rotate(-28 378 252)" fill="#F5F3EE"/>
+      <ellipse cx="454" cy="228" rx="34" ry="16" transform="rotate(28 454 228)" fill="#E07A5F"/>
+      <ellipse cx="386" cy="192" rx="28" ry="13" transform="rotate(-32 386 192)" fill="#E07A5F"/>
+      <circle cx="416" cy="166" r="20" fill="#E07A5F"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

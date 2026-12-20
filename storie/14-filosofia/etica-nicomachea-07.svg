@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s132-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s132-7-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#04282f" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <!-- Dimmed lantern of knowledge on upper left -->
+      <g transform="translate(178, 128)" opacity="0.58">
+        <circle cx="0" cy="0" r="38" fill="#04282f" stroke="#ebf6f8" stroke-width="3"/>
+        <circle cx="0" cy="0" r="16" fill="#71a0a7"/>
+        <rect x="-14" y="42" width="28" height="12" rx="4" fill="#71a0a7"/>
+      </g>
+      <!-- Center figure leaning toward the sweet pedestal -->
+      <g opacity="1.0"><circle cx="346" cy="168" r="19.8" fill="#ebf6f8"/><path d="M 319.0 261.6 L 319.0 222.0 A 27.0 27.0 0 0 1 373.0 222.0 L 373.0 261.6 Z" fill="#ebf6f8"/><rect x="326.2" y="259.6" width="16.2" height="61.2" rx="4.5" fill="#ebf6f8"/><rect x="349.6" y="259.6" width="16.2" height="61.2" rx="4.5" fill="#ebf6f8"/></g>
+      <!-- Magnetic wave pulling figure right -->
+      <path d="M 412 224 Q 464 202 512 224" fill="none" stroke="#ed8ec0" stroke-width="3.5" stroke-dasharray="6 7"/>
+      <path d="M 416 254 Q 464 274 510 254" fill="none" stroke="#ed8ec0" stroke-width="3.5" stroke-dasharray="6 7"/>
+      <!-- Glowing frosted sweet/cake on pedestal -->
+      <rect x="524" y="286" width="144" height="82" rx="8" fill="#04282f" stroke="#ebf6f8" stroke-width="2.5"/>
+      <circle cx="596" cy="224" r="92" fill="#ed8ec0" opacity="0.2"/><circle cx="596" cy="224" r="66.2" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.55"/>
+      <path d="M 544 276 L 544 236 Q 596 208 648 236 L 648 276 Z" fill="#ebf6f8"/>
+      <path d="M 540 242 Q 560 264 580 242 Q 600 264 620 242 Q 640 264 652 242 L 648 228 Q 596 198 544 228 Z" fill="#ed8ec0"/>
+      <circle cx="596" cy="202" r="11" fill="#ed8ec0"/>
+      <polygon points="662,134 665.36,142.64 674,146 665.36,149.36 662,158 658.64,149.36 650,146 658.64,142.64" fill="#ebf6f8"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

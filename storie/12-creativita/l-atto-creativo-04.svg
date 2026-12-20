@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s113-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s113-4-sfondo)"/><g class="opera">
+      <rect x="0" y="382" width="800" height="68" fill="#242037" opacity="0.5"/><line x1="0" y1="382" x2="800" y2="382" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Top: predictable linear wave -->
+      <path d="M 96 142 Q 192 92 288 142 T 480 142 T 672 142" fill="none" stroke="#9c94b3" stroke-width="5" stroke-linecap="round"/>
+      <!-- Center dashed mirror reflection axis -->
+      <line x1="74" y1="224" x2="726" y2="224" stroke="#f4f2fb" stroke-width="2" stroke-dasharray="6 8" opacity="0.32"/>
+      <!-- Bottom: bold inverted/mirrored experimental wave bursting into radiant chord -->
+      <circle cx="400" cy="306" r="92" fill="#e3a348" opacity="0.16"/><circle cx="400" cy="306" r="66.2" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.48"/>
+      <path d="M 96 306 Q 192 356 288 306 T 480 306 T 672 306" fill="none" stroke="#e3a348" stroke-width="7" stroke-linecap="round"/>
+      <!-- Flip curved arrow on the left -->
+      <path d="M 118 168 Q 74 224 118 280" fill="none" stroke="#f4f2fb" stroke-width="3.5" stroke-linecap="round"/>
+      <polygon points="122,286 104,274 126,266" fill="#f4f2fb"/>
+      <!-- Breakthrough spark bursts on the experimental wave -->
+      <polygon points="384,284 390.16,299.84 406,306 390.16,312.16 384,328 377.84,312.16 362,306 377.84,299.84" fill="#f4f2fb"/>
+      <polygon points="576,268 579.92,278.08 590,282 579.92,285.92 576,296 572.08,285.92 562,282 572.08,278.08" fill="#e3a348"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

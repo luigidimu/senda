@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s25-10-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s25-10-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#32131b" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Outer soft halo -->
+      <circle cx="400" cy="206" r="152" fill="#C89B3C" opacity="0.1"/><circle cx="400" cy="206" r="109.4" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.3"/>
+      <!-- Main three-quarter golden ring -->
+      <path d="M 400 72 A 134 134 0 1 1 266 206" fill="none" stroke="#F4EFE6" stroke-width="24" stroke-linecap="round"/>
+      <!-- Missing final quarter arc gliding smoothly into place -->
+      <path d="M 278 164 A 134 134 0 0 1 356 80" fill="none" stroke="#C89B3C" stroke-width="24" stroke-linecap="round" stroke-dasharray="14 14"/>
+      <circle cx="310" cy="116" r="14" fill="#C89B3C"/>
+      <!-- Subtle open notebook motif inside lower ring -->
+      <rect x="336" y="182" width="60" height="72" rx="4" fill="#32131b" stroke="#F4EFE6" stroke-width="3"/>
+      <rect x="404" y="182" width="60" height="72" rx="4" fill="#32131b" stroke="#F4EFE6" stroke-width="3"/>
+      <line x1="350" y1="204" x2="384" y2="204" stroke="#ae8386" stroke-width="3"/>
+      <line x1="350" y1="222" x2="384" y2="222" stroke="#ae8386" stroke-width="3"/>
+      <line x1="418" y1="204" x2="452" y2="204" stroke="#C89B3C" stroke-width="3"/>
+      <line x1="418" y1="222" x2="444" y2="222" stroke="#C89B3C" stroke-width="3"/>
+      <polygon points="400,134 403.36,142.64 412,146 403.36,149.36 400,158 396.64,149.36 388,146 396.64,142.64" fill="#C89B3C"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

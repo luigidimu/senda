@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s37-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s37-9-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#112726" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Concentric radiating ripple rings from center -->
+      <circle cx="400" cy="212" r="96" fill="none" stroke="#E09F3E" stroke-width="2.5" opacity="0.65"/>
+      <circle cx="400" cy="212" r="168" fill="none" stroke="#E09F3E" stroke-width="2" stroke-dasharray="6 8" opacity="0.45"/>
+      <circle cx="400" cy="212" r="244" fill="none" stroke="#F5F2EB" stroke-width="1.5" opacity="0.22"/>
+      <!-- Center radiant mentor figure -->
+      <circle cx="400" cy="146" r="76" fill="#E09F3E" opacity="0.2"/><circle cx="400" cy="146" r="54.7" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.5"/>
+      <g opacity="1.0"><circle cx="400" cy="152" r="22.9" fill="#E09F3E"/><path d="M 368.8 260.2 L 368.8 214.4 A 31.2 31.2 0 0 1 431.2 214.4 L 431.2 260.2 Z" fill="#E09F3E"/><rect x="377.1" y="258.2" width="18.7" height="70.7" rx="5.2" fill="#E09F3E"/><rect x="404.2" y="258.2" width="18.7" height="70.7" rx="5.2" fill="#E09F3E"/></g>
+      <!-- Flanking figures catching the glow (mid tone to bright) -->
+      <g opacity="0.9"><circle cx="242" cy="184" r="18.5" fill="#F5F2EB"/><path d="M 216.8 271.4 L 216.8 234.4 A 25.2 25.2 0 0 1 267.2 234.4 L 267.2 271.4 Z" fill="#F5F2EB"/><rect x="223.5" y="269.4" width="15.1" height="57.1" rx="4.2" fill="#F5F2EB"/><rect x="245.4" y="269.4" width="15.1" height="57.1" rx="4.2" fill="#F5F2EB"/></g>
+      <g opacity="0.9"><circle cx="558" cy="184" r="18.5" fill="#F5F2EB"/><path d="M 532.8 271.4 L 532.8 234.4 A 25.2 25.2 0 0 1 583.2 234.4 L 583.2 271.4 Z" fill="#F5F2EB"/><rect x="539.5" y="269.4" width="15.1" height="57.1" rx="4.2" fill="#F5F2EB"/><rect x="561.4" y="269.4" width="15.1" height="57.1" rx="4.2" fill="#F5F2EB"/></g>
+      <g opacity="0.6"><circle cx="116" cy="214" r="15.0" fill="#869d95"/><path d="M 95.6 284.7 L 95.6 254.8 A 20.4 20.4 0 0 1 136.4 254.8 L 136.4 284.7 Z" fill="#869d95"/><rect x="101.0" y="282.7" width="12.2" height="46.2" rx="3.4" fill="#869d95"/><rect x="118.7" y="282.7" width="12.2" height="46.2" rx="3.4" fill="#869d95"/></g>
+      <g opacity="0.6"><circle cx="684" cy="214" r="15.0" fill="#869d95"/><path d="M 663.6 284.7 L 663.6 254.8 A 20.4 20.4 0 0 1 704.4 254.8 L 704.4 284.7 Z" fill="#869d95"/><rect x="669.0" y="282.7" width="12.2" height="46.2" rx="3.4" fill="#869d95"/><rect x="686.7" y="282.7" width="12.2" height="46.2" rx="3.4" fill="#869d95"/></g>
+      <!-- Small sparks connecting them -->
+      <polygon points="322,138 324.8,145.2 332,148 324.8,150.8 322,158 319.2,150.8 312,148 319.2,145.2" fill="#F5F2EB"/>
+      <polygon points="478,138 480.8,145.2 488,148 480.8,150.8 478,158 475.2,150.8 468,148 475.2,145.2" fill="#F5F2EB"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

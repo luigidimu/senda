@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s160-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s160-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#1e2811" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f1f5ec" stroke-width="1.6" opacity="0.2"/>
+      <!-- Interlocking analytical engine gears -->
+      <g transform="translate(0, 0)">
+        <polygon points="344.0,224.0 321.4,243.7 331.1,272.0 301.7,277.7 296.0,307.1 267.7,297.4 248.0,320.0 228.3,297.4 200.0,307.1 194.3,277.7 164.9,272.0 174.6,243.7 152.0,224.0 174.6,204.3 164.9,176.0 194.3,170.3 200.0,140.9 228.3,150.6 248.0,128.0 267.7,150.6 296.0,140.9 301.7,170.3 331.1,176.0 321.4,204.3" fill="#f1f5ec"/><circle cx="248" cy="224" r="33.4" fill="#1e2811"/><circle cx="248" cy="224" r="12.9" fill="#87b0ff"/>
+        <polygon points="460.0,162.0 443.1,178.4 445.5,201.9 422.0,203.6 408.8,223.1 389.7,209.3 367.0,215.7 361.2,192.9 339.7,183.2 350.0,162.0 339.7,140.8 361.2,131.1 367.0,108.3 389.7,114.7 408.8,100.9 422.0,120.4 445.5,122.1 443.1,145.6" fill="#87b0ff"/><circle cx="398" cy="162" r="21.1" fill="#1e2811"/><circle cx="398" cy="162" r="8.2" fill="#f1f5ec"/>
+        <polygon points="438.0,294.0 423.0,309.3 422.8,330.8 401.3,331.0 386.0,346.0 370.7,331.0 349.2,330.8 349.0,309.3 334.0,294.0 349.0,278.7 349.2,257.2 370.7,257.0 386.0,242.0 401.3,257.0 422.8,257.2 423.0,278.7" fill="#687749"/><circle cx="386" cy="294" r="17.6" fill="#1e2811"/><circle cx="386" cy="294" r="6.8" fill="#87b0ff"/>
+      </g>
+      <!-- Symbolic music & code ribbons blooming outward to the right -->
+      <path d="M 468 162 Q 560 96 688 128" fill="none" stroke="#87b0ff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 462 214 Q 582 224 714 196" fill="none" stroke="#f1f5ec" stroke-width="4" stroke-dasharray="8 8" stroke-linecap="round"/>
+      <path d="M 442 294 Q 560 326 686 278" fill="none" stroke="#668496" stroke-width="4.5" stroke-linecap="round"/>
+      <!-- Floating musical note & geometric spark symbols -->
+      <g fill="#f1f5ec">
+        <ellipse cx="614" cy="126" rx="11" ry="8" transform="rotate(-18 614 126)"/>
+        <rect x="623" y="80" width="4" height="46" rx="2"/>
+        <path d="M 623 80 Q 648 90 642 110 Q 636 96 623 92 Z"/>
+      </g>
+      <polygon points="664,194 669.04,206.96 682,212 669.04,217.04 664,230 658.96,217.04 646,212 658.96,206.96" fill="#87b0ff"/>
+      <polygon points="572.0,272.0 588.0,294.0 572.0,316.0 556.0,294.0" fill="#f1f5ec"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

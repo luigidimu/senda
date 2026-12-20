@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s170-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s170-1-sfondo)"/><g class="opera">
+      <rect x="0" y="386" width="800" height="64" fill="#172439" opacity="0.5"/><line x1="0" y1="386" x2="800" y2="386" stroke="#eff4fc" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="212" r="168" fill="#f69370" opacity="0.12"/><circle cx="400" cy="212" r="121.0" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.35"/>
+      <!-- Clean minimalist human profile silhouette -->
+      <path d="M 276 386 L 276 286 C 244 268 232 230 232 192 C 232 108 308 58 400 58 C 488 58 538 112 538 186 L 568 228 L 538 242 L 536 282 C 534 310 508 326 474 326 L 444 386 Z"
+            fill="#172439" stroke="#eff4fc" stroke-width="4" stroke-linejoin="round"/>
+      <!-- Miniature illuminated theater arch inside the mind -->
+      <rect x="296" y="114" width="194" height="148" rx="16" fill="#2e4675" stroke="#f69370" stroke-width="4"/>
+      <!-- Tiny hills, crescent moon, & winding story path inside -->
+      <circle cx="446" cy="154" r="18" fill="#f69370"/>
+      <path d="M 298 228 Q 348 176 410 218 T 488 214 L 488 260 L 298 260 Z" fill="#5c7095" opacity="0.65"/>
+      <path d="M 328 260 Q 388 228 432 198" fill="none" stroke="#eff4fc" stroke-width="4" stroke-dasharray="5 5"/>
+      <circle cx="432" cy="198" r="7" fill="#eff4fc"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

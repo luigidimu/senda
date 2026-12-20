@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s85-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s85-7-sfondo)"/><g class="opera">
+      <!-- Earth horizon arc bottom-left -->
+      <circle cx="96" cy="488" r="218" fill="#0f262f" stroke="#F5F3EC" stroke-width="3" stroke-opacity="0.48"/>
+      <!-- Radiant Moon at top-right -->
+      <circle cx="664" cy="114" r="78" fill="#D9A441" opacity="0.16"/><circle cx="664" cy="114" r="56.2" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="664" cy="114" r="46" fill="#F5F3EC"/>
+      <circle cx="648" cy="98" r="9" fill="#839ca1" opacity="0.28"/>
+      <circle cx="678" cy="130" r="12" fill="#839ca1" opacity="0.22"/>
+      <!-- Curved orbital trajectory linking intermediate milestones -->
+      <path d="M 192 292 C 266 208 338 258 418 192 C 492 132 560 156 616 124"
+            fill="none" stroke="#D9A441" stroke-width="5" stroke-dasharray="10 8"/>
+      <!-- Three clear proximate milestone nodes -->
+      <circle cx="246" cy="252" r="22" fill="#0f262f" stroke="#837c4d" stroke-width="4"/>
+      <circle cx="246" cy="252" r="8" fill="#F5F3EC"/>
+      <circle cx="388" cy="212" r="26" fill="#0f262f" stroke="#D9A441" stroke-width="4"/>
+      <circle cx="388" cy="212" r="16" fill="#D9A441"/><polyline points="380.3,212.6 386.1,218.7 396.3,206.2" fill="none" stroke="#F5F3EC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="526" cy="152" r="24" fill="#0f262f" stroke="#F5F3EC" stroke-width="4"/>
+      <polygon points="526,136 538,162 514,162" fill="#D9A441"/>
+      <!-- Star accents -->
+      <polygon points="328,92 330.8,99.2 338,102 330.8,104.8 328,112 325.2,104.8 318,102 325.2,99.2" fill="#F5F3EC"/>
+      <polygon points="472,68 474.24,73.76 480,76 474.24,78.24 472,84 469.76,78.24 464,76 469.76,73.76" fill="#837c4d"/>
+      <polygon points="174,139 176.52,145.48 183,148 176.52,150.52 174,157 171.48,150.52 165,148 171.48,145.48" fill="#839ca1"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

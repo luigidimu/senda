@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s80-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s80-6-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#14181c" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: athlete/learner with slight misaligned posture arc -->
+      <g opacity="1.0"><circle cx="236" cy="152" r="20.2" fill="#F4F4F0"/><path d="M 208.4 247.7 L 208.4 207.2 A 27.6 27.6 0 0 1 263.6 207.2 L 263.6 247.7 Z" fill="#F4F4F0"/><rect x="215.8" y="245.7" width="16.6" height="62.6" rx="4.6" fill="#F4F4F0"/><rect x="239.7" y="245.7" width="16.6" height="62.6" rx="4.6" fill="#F4F4F0"/></g>
+      <!-- Misaligned faint angle arc -->
+      <path d="M 188 196 L 236 196 L 198 136" fill="none" stroke="#888b8c" stroke-width="3" stroke-dasharray="5 5"/>
+      <line x1="236" y1="196" x2="274" y2="128" stroke="#D95D39" stroke-width="4" stroke-linecap="round"/>
+      <!-- Right: coach figure projecting calm lens beam -->
+      <g opacity="1.0"><circle cx="568" cy="132" r="22.0" fill="#D95D39"/><path d="M 538.0 236.0 L 538.0 192.0 A 30.0 30.0 0 0 1 598.0 192.0 L 598.0 236.0 Z" fill="#D95D39"/><rect x="546.0" y="234.0" width="18.0" height="68.0" rx="5.0" fill="#D95D39"/><rect x="572.0" y="234.0" width="18.0" height="68.0" rx="5.0" fill="#D95D39"/></g>
+      <!-- Coaching optical beam -->
+      <polygon points="528,132 232,96 232,216" fill="#D95D39" opacity="0.14"/>
+      <line x1="528" y1="132" x2="274" y2="128" stroke="#D95D39" stroke-width="2.5" stroke-dasharray="6 6"/>
+      <!-- Magnifying lens hovering at midpoint -->
+      <g transform="translate(402, 146)">
+        <circle cx="0" cy="0" r="52" fill="#D95D39" opacity="0.16"/><circle cx="0" cy="0" r="37.4" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.45"/>
+        <circle cx="0" cy="0" r="32" fill="#14181c" fill-opacity="0.5" stroke="#F4F4F0" stroke-width="4"/>
+        <line x1="22" y1="22" x2="48" y2="48" stroke="#F4F4F0" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="0" cy="0" r="14" fill="#D95D39"/><polyline points="-6.7,0.6 -1.7,5.9 7.3,-5.0" fill="none" stroke="#F4F4F0" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

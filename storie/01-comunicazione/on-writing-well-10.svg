@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s9-10-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s9-10-sfondo)"/><g class="opera">
+      <!-- TOP: Four monotone rigid equal-length bars -->
+      <g opacity="0.48">
+        <rect x="116" y="102" width="124" height="36" rx="6" fill="#8692a2"/>
+        <rect x="262" y="102" width="124" height="36" rx="6" fill="#8692a2"/>
+        <rect x="408" y="102" width="124" height="36" rx="6" fill="#8692a2"/>
+        <rect x="554" y="102" width="124" height="36" rx="6" fill="#8692a2"/>
+      </g>
+      <line x1="88" y1="186" x2="712" y2="186" stroke="#F6F2EA" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.28"/>
+      <!-- BOTTOM: Dynamic varied musical rhythm cadence radiating from speaker -->
+      <circle cx="174" cy="294" r="62" fill="#D96B43" opacity="0.14"/><circle cx="174" cy="294" r="44.6" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.4"/>
+      <circle cx="152" cy="294" r="34" fill="#F6F2EA"/>
+      <!-- Flowing varied wave & rhythmic varied sentence bars -->
+      <path d="M 214 294 Q 254 242 294 294 T 384 294 T 474 294 T 614 294 T 706 294"
+            fill="none" stroke="#D96B43" stroke-width="7" stroke-linecap="round"/>
+      <rect x="224" y="348" width="52" height="16" rx="6" fill="#F6F2EA"/>
+      <rect x="296" y="348" width="154" height="16" rx="6" fill="#D96B43"/>
+      <rect x="470" y="348" width="42" height="16" rx="6" fill="#F6F2EA"/>
+      <rect x="532" y="348" width="186" height="16" rx="6" fill="#D96B43"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

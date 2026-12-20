@@ -1,0 +1,15 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s165-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s165-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#172439" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#eff4fc" stroke-width="1.6" opacity="0.2"/>
+      <!-- Pressing dark walls closing symmetrically from both sides -->
+      <polygon points="0,0 184,84 184,376 0,450" fill="#172439" opacity="0.88"/>
+      <polygon points="800,0 616,84 616,376 800,450" fill="#172439" opacity="0.88"/>
+      <!-- Narrow dramatic overhead spotlight cone -->
+      <polygon points="344,0 456,0 562,376 238,376" fill="#eff4fc" opacity="0.12"/>
+      <!-- Two diverging choice portals left & right -->
+      <rect x="218" y="138" width="96" height="148" rx="48" fill="none" stroke="#8b9ab6" stroke-width="6"/>
+      <rect x="486" y="138" width="96" height="148" rx="48" fill="#f69370" fill-opacity="0.24" stroke="#f69370" stroke-width="6"/>
+      <polygon points="534,188 539.04,200.96 552,206 539.04,211.04 534,224 528.96,211.04 516,206 528.96,200.96" fill="#f69370"/>
+      <!-- Lone figure poised at center crossroads -->
+      <circle cx="400" cy="232" r="68" fill="#f69370" opacity="0.16"/><circle cx="400" cy="232" r="49.0" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.44"/>
+      <g opacity="1.0"><circle cx="400" cy="174" r="18.7" fill="#eff4fc"/><path d="M 374.5 262.4 L 374.5 225.0 A 25.5 25.5 0 0 1 425.5 225.0 L 425.5 262.4 Z" fill="#eff4fc"/><rect x="381.3" y="260.4" width="15.3" height="57.8" rx="4.2" fill="#eff4fc"/><rect x="403.4" y="260.4" width="15.3" height="57.8" rx="4.2" fill="#eff4fc"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

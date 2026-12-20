@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s120-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s120-7-sfondo)"/><g class="opera">
+      <!-- Layered valley landscape -->
+      <path d="M 0 338 Q 200 264 400 318 T 800 296 L 800 450 L 0 450 Z" fill="#242037" opacity="0.58"/>
+      <path d="M 0 378 Q 260 328 520 388 T 800 356 L 800 450 L 0 450 Z" fill="#372e53" opacity="0.72"/>
+      <!-- Winding original long path climbing from left -->
+      <path d="M 96 364 C 156 266 232 332 318 258 C 402 184 488 228 576 168"
+            fill="none" stroke="#9c94b3" stroke-width="4.5" stroke-dasharray="6 7"/>
+      <!-- Newly discovered luminous shortcut arc seen from above -->
+      <path d="M 96 364 Q 312 186 576 168"
+            fill="none" stroke="#e3a348" stroke-width="5" stroke-linecap="round"/>
+      <!-- Summit cliff & figure looking calmly backward -->
+      <path d="M 526 450 L 568 182 L 734 182 L 776 450 Z" fill="#242037" stroke="#f4f2fb" stroke-width="2.5"/>
+      <circle cx="646" cy="126" r="76" fill="#e3a348" opacity="0.16"/><circle cx="646" cy="126" r="54.7" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.4"/>
+      <g opacity="1.0"><circle cx="646" cy="86" r="15.8" fill="#f4f2fb"/><path d="M 624.4 160.9 L 624.4 129.2 A 21.6 21.6 0 0 1 667.6 129.2 L 667.6 160.9 Z" fill="#f4f2fb"/><rect x="630.2" y="158.9" width="13.0" height="49.0" rx="3.6" fill="#f4f2fb"/><rect x="648.9" y="158.9" width="13.0" height="49.0" rx="3.6" fill="#f4f2fb"/></g>
+      <!-- Glowing sightline cone looking back across valley -->
+      <polygon points="628,96 144,296 226,374" fill="#e3a348" opacity="0.1"/>
+      <circle cx="96" cy="364" r="10" fill="#f4f2fb"/>
+      <polygon points="576,156 579.36,164.64 588,168 579.36,171.36 576,180 572.64,171.36 564,168 572.64,164.64" fill="#e3a348"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

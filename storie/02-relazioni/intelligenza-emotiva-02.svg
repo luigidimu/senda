@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s14-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s14-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Jagged racing heartbeat behind -->
+      <polyline points="48,224 140,224 168,184 196,262 224,132 252,298 282,196 314,224 486,224 514,186 544,264 574,142 602,292 630,204 662,224 752,224"
+                fill="none" stroke="#d26d55" stroke-width="2.5" opacity="0.4"/>
+      <!-- Muted rational dome sidelined high -->
+      <g opacity="0.42">
+        <path d="M 332 108 C 332 58 468 58 468 108 L 468 122 L 332 122 Z" fill="#c77765" stroke="#F7F3EC" stroke-width="2.5"/>
+        <line x1="400" y1="68" x2="400" y2="122" stroke="#F7F3EC" stroke-width="2"/>
+      </g>
+      <!-- Large central steering wheel tilted abruptly -->
+      <g transform="translate(400, 244) rotate(24)">
+        <circle cx="0" cy="0" r="106" fill="none" stroke="#F7F3EC" stroke-width="18"/>
+        <circle cx="0" cy="0" r="106" fill="none" stroke="#512820" stroke-width="4" opacity="0.4"/>
+        <line x1="-98" y1="0" x2="98" y2="0" stroke="#F7F3EC" stroke-width="14" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="0" y2="98" stroke="#F7F3EC" stroke-width="14" stroke-linecap="round"/>
+        <circle cx="0" cy="0" r="30" fill="#512820" stroke="#F7F3EC" stroke-width="4"/>
+      </g>
+      <!-- Fiery hijacking orb grabbing left rim -->
+      <circle cx="298" cy="198" r="66" fill="#E8846B" opacity="0.25"/><circle cx="298" cy="198" r="47.5" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.65"/>
+      <circle cx="298" cy="198" r="28" fill="#E8846B"/>
+      <polygon points="298,176 286,204 300,204 294,220 314,192 299,192" fill="#F7F3EC"/>
+      <!-- Regret chat bubble ticking right -->
+      <g transform="translate(556, 86)">
+        <rect x="0" y="0" width="144" height="66" rx="14" fill="#512820" stroke="#F7F3EC" stroke-width="2.5" opacity="0.85"/>
+        <polygon points="26,66 44,66 18,90" fill="#512820" stroke="#F7F3EC" stroke-width="2.5"/>
+        <line x1="22" y1="24" x2="120" y2="24" stroke="#E8846B" stroke-width="5" stroke-linecap="round"/>
+        <line x1="22" y1="42" x2="88" y2="42" stroke="#d69e8f" stroke-width="4" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

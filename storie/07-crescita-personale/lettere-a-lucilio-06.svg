@@ -1,0 +1,32 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s63-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s63-6-sfondo)"/><g class="opera">
+      <rect x="0" y="344" width="800" height="106" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="344" x2="800" y2="344" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Arched bedroom window looking at night sky -->
+      <path d="M 272 344 L 272 152 A 128 118 0 0 1 528 152 L 528 344 Z" fill="#1e2a23" stroke="#F6F3EC" stroke-width="3.5"/>
+      <!-- Crescent moon -->
+      <g transform="translate(442, 134)">
+        <circle cx="0" cy="0" r="34" fill="#F6F3EC"/>
+        <circle cx="14" cy="-10" r="30" fill="#1e2a23"/>
+      </g>
+      <polygon points="344,109 347.08,116.92 355,120 347.08,123.08 344,131 340.92,123.08 333,120 340.92,116.92" fill="#D4A03D"/>
+      <polygon points="388,166 390.24,171.76 396,174 390.24,176.24 388,182 385.76,176.24 380,174 385.76,171.76" fill="#F6F3EC"/>
+      <!-- Window sill -->
+      <rect x="248" y="334" width="304" height="16" rx="5" fill="#F6F3EC"/>
+      <!-- Calm open journal resting in moonlight -->
+      <g transform="translate(400, 312)">
+        <path d="M -78 -12 Q -38 -24 0 -8 Q 38 -24 78 -12 L 78 22 Q 38 10 0 24 Q -38 10 -78 22 Z" fill="#F6F3EC"/>
+        <line x1="0" y1="-8" x2="0" y2="24" stroke="#D4A03D" stroke-width="4"/>
+      </g>
+      <!-- Bedside quiet lamp on left -->
+      <g transform="translate(152, 244)">
+        <circle cx="0" cy="-14" r="72" fill="#D4A03D" opacity="0.14"/><circle cx="0" cy="-14" r="51.8" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.35"/>
+        <polygon points="-32,-38 32,-38 48,14 -48,14" fill="#D4A03D"/>
+        <rect x="-6" y="14" width="12" height="72" fill="#F6F3EC"/>
+        <rect x="-34" y="86" width="68" height="14" rx="5" fill="#F6F3EC"/>
+      </g>
+      <!-- Small glowing reflection orb on right -->
+      <g transform="translate(652, 252)">
+        <circle cx="0" cy="0" r="56" fill="#D4A03D" opacity="0.14"/><circle cx="0" cy="0" r="40.3" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.42"/>
+        <circle cx="0" cy="0" r="26" fill="#3E5641" stroke="#F6F3EC" stroke-width="3"/>
+        <circle cx="0" cy="0" r="18" fill="#D4A03D"/><polyline points="-8.6,0.7 -2.2,7.6 9.4,-6.5" fill="none" stroke="#F6F3EC" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

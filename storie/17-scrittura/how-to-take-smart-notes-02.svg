@@ -1,0 +1,33 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s169-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s169-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#172439" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#eff4fc" stroke-width="1.6" opacity="0.2"/>
+      <!-- 1. Fleeting note fluttering left -->
+      <g transform="translate(152, 224) rotate(-14)">
+        <rect x="-56" y="-70" width="112" height="140" rx="6" fill="#172439" stroke="#8b9ab6" stroke-width="3" stroke-dasharray="7 6"/>
+        <line x1="-34" y1="-34" x2="26" y2="-28" stroke="#eff4fc" stroke-width="4" opacity="0.5"/>
+        <line x1="-34" y1="0" x2="18" y2="-6" stroke="#eff4fc" stroke-width="4" opacity="0.5"/>
+      </g>
+      <!-- Arrow 1 -> 2 -->
+      <line x1="234" y1="224" x2="288" y2="224" stroke="#eff4fc" stroke-width="4" stroke-dasharray="6 6"/>
+      <polygon points="300,224 282,212 282,236" fill="#eff4fc"/>
+      <!-- 2. Literature note beside open book -->
+      <g transform="translate(400, 224)">
+        <path d="M -64 -76 Q -32 -88 0 -76 Q 32 -88 64 -76 L 64 -38 Q 32 -50 0 -38 Q -32 -50 -64 -38 Z" fill="#9c7072"/>
+        <rect x="-58" y="-22" width="116" height="114" rx="8" fill="#172439" stroke="#eff4fc" stroke-width="3"/>
+        <line x1="-36" y1="8" x2="36" y2="8" stroke="#eff4fc" stroke-width="4" opacity="0.8"/>
+        <line x1="-36" y1="34" x2="24" y2="34" stroke="#eff4fc" stroke-width="4" opacity="0.6"/>
+        <line x1="-36" y1="60" x2="32" y2="60" stroke="#eff4fc" stroke-width="4" opacity="0.6"/>
+      </g>
+      <!-- Arrow 2 -> 3 -->
+      <line x1="484" y1="224" x2="538" y2="224" stroke="#f69370" stroke-width="4" stroke-dasharray="6 6"/>
+      <polygon points="550,224 532,212 532,236" fill="#f69370"/>
+      <!-- 3. Permanent glowing anchored card -->
+      <g transform="translate(648, 224)">
+        <circle cx="0" cy="0" r="92" fill="#f69370" opacity="0.16"/><circle cx="0" cy="0" r="66.2" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.45"/>
+        <rect x="-64" y="-82" width="128" height="164" rx="10" fill="#eff4fc" stroke="#f69370" stroke-width="4"/>
+        <rect x="-40" y="-54" width="66" height="12" rx="4" fill="#f69370"/>
+        <rect x="-40" y="-24" width="80" height="8" rx="4" fill="#172439" opacity="0.5"/>
+        <rect x="-40" y="0" width="68" height="8" rx="4" fill="#172439" opacity="0.5"/>
+        <rect x="-40" y="24" width="76" height="8" rx="4" fill="#172439" opacity="0.5"/>
+        <circle cx="0" cy="54" r="15" fill="#f69370"/><polyline points="-7.2,54.6 -1.8,60.3 7.8,48.6" fill="none" stroke="#eff4fc" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

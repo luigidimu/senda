@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s27-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s27-8-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#32131b" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Bell curve mass (muted majority) -->
+      <path d="M 74 368 C 190 368 250 112 400 112 C 550 112 610 368 726 368 Z" fill="#32131b" stroke="#ae8386" stroke-width="2.5"/>
+      <!-- Glowing left innovator tail highlight -->
+      <path d="M 74 368 C 148 368 188 264 226 244 L 226 368 Z" fill="#C89B3C" opacity="0.88"/>
+      <line x1="226" y1="244" x2="226" y2="368" stroke="#F4EFE6" stroke-width="2.5" stroke-dasharray="5 5"/>
+      <!-- Sleek glowing e-reader floating above early adopters -->
+      <circle cx="166" cy="152" r="68" fill="#C89B3C" opacity="0.16"/><circle cx="166" cy="152" r="49.0" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.45"/>
+      <rect x="132" y="106" width="68" height="92" rx="10" fill="#F4EFE6" stroke="#C89B3C" stroke-width="3"/>
+      <rect x="142" y="118" width="48" height="58" rx="4" fill="#32131b"/>
+      <line x1="148" y1="132" x2="180" y2="132" stroke="#F4EFE6" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="148" y1="146" x2="174" y2="146" stroke="#F4EFE6" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="148" y1="160" x2="178" y2="160" stroke="#C89B3C" stroke-width="3.5" stroke-linecap="round"/>
+      <!-- Wave ripples spreading right across curve -->
+      <path d="M 244 218 Q 332 184 422 218" fill="none" stroke="#C89B3C" stroke-width="3.5" stroke-dasharray="7 6" stroke-linecap="round"/>
+      <path d="M 438 228 Q 528 210 618 278" fill="none" stroke="#F4EFE6" stroke-width="2.5" stroke-dasharray="6 7" opacity="0.5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

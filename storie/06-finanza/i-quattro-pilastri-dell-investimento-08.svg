@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s57-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s57-8-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0d1820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Protective tranquil dome shielding investor -->
+      <circle cx="400" cy="286" r="138" fill="#C59B43" opacity="0.1"/><circle cx="400" cy="286" r="99.4" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.35"/>
+      <path d="M 244 376 A 156 156 0 0 1 556 376" fill="#0d1820" fill-opacity="0.7" stroke="#C59B43" stroke-width="4"/>
+      <g opacity="1.0"><circle cx="400" cy="232" r="15.8" fill="#F6F3EB"/><path d="M 378.4 306.9 L 378.4 275.2 A 21.6 21.6 0 0 1 421.6 275.2 L 421.6 306.9 Z" fill="#F6F3EB"/><rect x="384.2" y="304.9" width="13.0" height="49.0" rx="3.6" fill="#F6F3EB"/><rect x="402.9" y="304.9" width="13.0" height="49.0" rx="3.6" fill="#F6F3EB"/></g>
+      <!-- Falling chaotic news sheets & sharp alerts bouncing harmlessly off dome -->
+      <g opacity="0.68">
+        <rect x="136" y="76" width="84" height="58" rx="6" fill="#828a8f" transform="rotate(-18 178 105)"/>
+        <rect x="278" y="42" width="92" height="56" rx="6" fill="#F6F3EB" opacity="0.45" transform="rotate(14 324 70)"/>
+        <rect x="468" y="52" width="86" height="54" rx="6" fill="#828a8f" transform="rotate(-12 511 79)"/>
+        <rect x="598" y="108" width="82" height="56" rx="6" fill="#F6F3EB" opacity="0.38" transform="rotate(20 639 136)"/>
+        <!-- Sharp bounce sparks -->
+        <line x1="256" y1="184" x2="224" y2="152" stroke="#C59B43" stroke-width="3.5" stroke-linecap="round"/>
+        <line x1="544" y1="184" x2="576" y2="152" stroke="#C59B43" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

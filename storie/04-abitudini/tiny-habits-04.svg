@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s33-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s33-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#112726" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: Existing routine anchor symbol -->
+      <g transform="translate(226, 206)">
+        <circle cx="0" cy="0" r="118" fill="#E09F3E" opacity="0.12"/><circle cx="0" cy="0" r="85.0" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.38"/>
+        <circle cx="0" cy="-76" r="18" fill="none" stroke="#F5F2EB" stroke-width="8"/>
+        <line x1="0" y1="-58" x2="0" y2="96" stroke="#F5F2EB" stroke-width="10" stroke-linecap="round"/>
+        <line x1="-44" y1="-26" x2="44" y2="-26" stroke="#F5F2EB" stroke-width="9" stroke-linecap="round"/>
+        <path d="M -78 44 A 78 78 0 0 0 78 44" fill="none" stroke="#E09F3E" stroke-width="10" stroke-linecap="round"/>
+      </g>
+      <!-- Linking golden chain arcs -->
+      <rect x="334" y="196" width="54" height="24" rx="12" fill="none" stroke="#E09F3E" stroke-width="6"/>
+      <rect x="372" y="196" width="54" height="24" rx="12" fill="none" stroke="#F5F2EB" stroke-width="6"/>
+      <rect x="410" y="196" width="54" height="24" rx="12" fill="none" stroke="#E09F3E" stroke-width="6"/>
+      <!-- Right: New tiny exercise bar & radiant checkmark -->
+      <g transform="translate(574, 212)">
+        <rect x="-78" y="-78" width="156" height="156" rx="22" fill="#112726" stroke="#E09F3E" stroke-width="4"/>
+        <!-- Minimalist push-up / movement icon -->
+        <circle cx="-32" cy="-20" r="14" fill="#F5F2EB"/>
+        <line x1="-18" y1="-6" x2="36" y2="28" stroke="#F5F2EB" stroke-width="10" stroke-linecap="round"/>
+        <line x1="-22" y1="-2" x2="-22" y2="38" stroke="#E09F3E" stroke-width="8" stroke-linecap="round"/>
+        <line x1="36" y1="28" x2="54" y2="38" stroke="#F5F2EB" stroke-width="8" stroke-linecap="round"/>
+        <line x1="-52" y1="44" x2="62" y2="44" stroke="#869d95" stroke-width="4" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s78-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s78-6-sfondo)"/><g class="opera">
+      <!-- Musical staff lines -->
+      <line x1="68" y1="134" x2="732" y2="134" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/><line x1="68" y1="168" x2="732" y2="168" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/><line x1="68" y1="202" x2="732" y2="202" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/><line x1="68" y1="236" x2="732" y2="236" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/><line x1="68" y1="270" x2="732" y2="270" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Smooth ideal target line -->
+      <line x1="68" y1="202" x2="732" y2="202" stroke="#F4F4F0" stroke-width="2.5" stroke-dasharray="7 8" opacity="0.4"/>
+      <!-- Vocal wave: good -> dips flat -> corrected upward into crisp gold -->
+      <path d="M 78 202 Q 140 144 202 202 T 318 202"
+            fill="none" stroke="#F4F4F0" stroke-width="7" stroke-linecap="round"/>
+      <!-- Flat dipping error section -->
+      <path d="M 318 202 Q 368 294 420 282 Q 464 274 494 218"
+            fill="none" stroke="#888b8c" stroke-width="7" stroke-dasharray="8 6" stroke-linecap="round"/>
+      <!-- Corrected resonant wave -->
+      <path d="M 494 202 Q 554 142 614 202 T 722 202"
+            fill="none" stroke="#D95D39" stroke-width="8" stroke-linecap="round"/>
+      <!-- Feedback ring catching the flat note & arrow lifting it up -->
+      <circle cx="400" cy="282" r="54" fill="#D95D39" opacity="0.16"/><circle cx="400" cy="282" r="38.9" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.65"/>
+      <circle cx="400" cy="282" r="14" fill="#888b8c" stroke="#D95D39" stroke-width="4"/>
+      <line x1="400" y1="264" x2="400" y2="178" stroke="#D95D39" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="400,158 384,186 416,186" fill="#D95D39"/>
+      <circle cx="400" cy="140" r="16" fill="#D95D39"/>
+      <!-- Tuning fork accent on right -->
+      <g transform="translate(668, 72)" opacity="0.85">
+        <path d="M -14 0 L -14 38 A 14 14 0 0 0 14 38 L 14 0" fill="none" stroke="#F4F4F0" stroke-width="4.5" stroke-linecap="round"/>
+        <line x1="0" y1="52" x2="0" y2="74" stroke="#F4F4F0" stroke-width="4.5" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

@@ -1,0 +1,37 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s108-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s108-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="128" r="126" fill="#b7a0fb" opacity="0.14"/><circle cx="400" cy="128" r="90.7" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.36"/>
+      <!-- Fraction bar -->
+      <rect x="172" y="216" width="456" height="10" rx="5" fill="#edf6f0"/>
+      <!-- NUMERATOR LEFT: Big Dream Outcome star -->
+      <g transform="translate(292, 134)">
+        <circle cx="0" cy="0" r="56" fill="#b7a0fb"/>
+        <polygon points="0,-32 8.96,-8.96 32,0 8.96,8.96 0,32 -8.96,8.96 -32,0 -8.96,-8.96" fill="#edf6f0"/>
+        <!-- Up arrow -->
+        <path d="M -78 24 L -78 -28" stroke="#edf6f0" stroke-width="5" stroke-linecap="round"/>
+        <polygon points="-78,-42 -90,-22 -66,-22" fill="#edf6f0"/>
+      </g>
+      <!-- NUMERATOR RIGHT: High Likelihood checkmark -->
+      <g transform="translate(508, 134)">
+        <circle cx="0" cy="0" r="52" fill="#edf6f0"/><polyline points="-25.0,2.1 -6.2,21.8 27.0,-18.7" fill="none" stroke="#0c2a1e" stroke-width="11.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 78 24 L 78 -28" stroke="#b7a0fb" stroke-width="5" stroke-linecap="round"/>
+        <polygon points="78,-42 66,-22 90,-22" fill="#b7a0fb"/>
+      </g>
+      <!-- DENOMINATOR LEFT: Shrinking hourglass (time delay) -->
+      <g transform="translate(292, 298)" opacity="0.78">
+        <polygon points="-24,-34 24,-34 0,0" fill="#7ba28f"/>
+        <polygon points="0,0 24,34 -24,34" fill="#477c62"/>
+        <rect x="-28" y="-38" width="56" height="8" rx="3" fill="#edf6f0"/>
+        <rect x="-28" y="30" width="56" height="8" rx="3" fill="#edf6f0"/>
+        <!-- Down arrow -->
+        <path d="M -68 -24 L -68 24" stroke="#477c62" stroke-width="4" stroke-linecap="round"/>
+        <polygon points="-68,36 -78,18 -58,18" fill="#477c62"/>
+      </g>
+      <!-- DENOMINATOR RIGHT: Shrinking heavy weight (effort) -->
+      <g transform="translate(508, 298)" opacity="0.78">
+        <circle cx="0" cy="-22" r="14" fill="none" stroke="#edf6f0" stroke-width="5"/>
+        <polygon points="-28,-8 28,-8 36,34 -36,34" fill="#7ba28f"/>
+        <path d="M 68 -24 L 68 24" stroke="#477c62" stroke-width="4" stroke-linecap="round"/>
+        <polygon points="68,36 58,18 78,18" fill="#477c62"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

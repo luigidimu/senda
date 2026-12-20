@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s139-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s139-7-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#04282f" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#04282f" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#ebf6f8" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- Left: Stiff figure staring into a mirror frame, stumbling on a block -->
+      <g transform="translate(88, 0)" opacity="0.78">
+        <rect x="28" y="96" width="84" height="222" rx="10" fill="#04282f" stroke="#71a0a7" stroke-width="5"/>
+        <line x1="48" y1="128" x2="92" y2="172" stroke="#ebf6f8" stroke-width="2.5" opacity="0.35"/>
+        <line x1="56" y1="168" x2="88" y2="200" stroke="#ebf6f8" stroke-width="2.5" opacity="0.25"/>
+        <g opacity="1.0"><circle cx="188" cy="152" r="18.7" fill="#71a0a7"/><path d="M 162.5 240.4 L 162.5 203.0 A 25.5 25.5 0 0 1 213.5 203.0 L 213.5 240.4 Z" fill="#71a0a7"/><rect x="169.3" y="238.4" width="15.3" height="57.8" rx="4.2" fill="#71a0a7"/><rect x="191.4" y="238.4" width="15.3" height="57.8" rx="4.2" fill="#71a0a7"/></g>
+        <!-- Stumble block under foot -->
+        <rect x="138" y="346" width="44" height="22" rx="4" fill="#ed8ec0" opacity="0.8"/>
+        <path d="M 164 152 L 116 152" fill="none" stroke="#71a0a7" stroke-width="3" stroke-dasharray="5 5"/>
+      </g>
+
+      <!-- Right: Free graceful dancer spinning with flowing motion arcs -->
+      <g transform="translate(600, 0)">
+        <circle cx="0" cy="212" r="118" fill="#ed8ec0" opacity="0.14"/><circle cx="0" cy="212" r="85.0" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.36"/>
+        <path d="M -92 268 Q -48 112 72 138" fill="none" stroke="#ed8ec0" stroke-width="4" stroke-linecap="round"/>
+        <path d="M -72 308 Q 22 332 98 202" fill="none" stroke="#ebf6f8" stroke-width="3.5" stroke-dasharray="8 8" opacity="0.65"/>
+        <!-- Graceful tilted dancer silhouette -->
+        <g transform="translate(0, 198) rotate(12)">
+          <circle cx="0" cy="-64" r="20" fill="#ebf6f8"/>
+          <polygon points="-16,-36 16,-36 42,58 -42,58" fill="#ed8ec0"/>
+          <line x1="-14" y1="-26" x2="-68" y2="-66" stroke="#ebf6f8" stroke-width="10" stroke-linecap="round"/>
+          <line x1="14" y1="-26" x2="66" y2="-52" stroke="#ebf6f8" stroke-width="10" stroke-linecap="round"/>
+          <line x1="-12" y1="58" x2="-24" y2="128" stroke="#ebf6f8" stroke-width="11" stroke-linecap="round"/>
+          <line x1="16" y1="58" x2="54" y2="112" stroke="#ebf6f8" stroke-width="11" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

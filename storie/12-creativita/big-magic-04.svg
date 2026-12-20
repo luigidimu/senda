@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s118-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s118-4-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#242037" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Lower solid steady foundation platform -->
+      <rect x="128" y="294" width="218" height="18" rx="6" fill="#f4f2fb"/>
+      <rect x="158" y="312" width="16" height="66" fill="#9c94b3"/>
+      <rect x="300" y="312" width="16" height="66" fill="#9c94b3"/>
+      <!-- Coffee cup resting solidly on table -->
+      <path d="M 192 238 L 258 238 L 250 292 L 200 292 Z" fill="#746891"/>
+      <path d="M 256 248 Q 280 248 280 264 Q 280 280 252 280" fill="none" stroke="#746891" stroke-width="6"/>
+      <!-- Right: Untethered glowing open book floating effortlessly -->
+      <g transform="translate(534, 174)">
+        <circle cx="0" cy="0" r="126" fill="#e3a348" opacity="0.14"/><circle cx="0" cy="0" r="90.7" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.42"/>
+        <path d="M -108 -34 Q -54 -64 0 -30 L 0 64 Q -54 32 -108 60 Z" fill="#f4f2fb"/>
+        <path d="M 108 -34 Q 54 -64 0 -30 L 0 64 Q 54 32 108 60 Z" fill="#f4f2fb" opacity="0.92"/>
+        <line x1="0" y1="-30" x2="0" y2="64" stroke="#e3a348" stroke-width="5"/>
+        <polygon points="-62,-108 -58.64,-99.36 -50,-96 -58.64,-92.64 -62,-84 -65.36,-92.64 -74,-96 -65.36,-99.36" fill="#e3a348"/>
+        <polygon points="76,-100 79.92,-89.92 90,-86 79.92,-82.08 76,-72 72.08,-82.08 62,-86 72.08,-89.92" fill="#f4f2fb"/>
+      </g>
+      <!-- Gentle dotted vertical support gap showing freedom from financial pressure -->
+      <path d="M 358 292 Q 416 254 446 218" fill="none" stroke="#e3a348" stroke-width="3" stroke-dasharray="6 8" opacity="0.6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

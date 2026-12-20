@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s115-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s115-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#242037" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Swirling grey excuse bubbles entering top -->
+      <circle cx="294" cy="96" r="24" fill="#9c94b3" opacity="0.55"/>
+      <circle cx="358" cy="78" r="20" fill="#9c94b3" opacity="0.45"/>
+      <circle cx="436" cy="86" r="28" fill="#9c94b3" opacity="0.6"/>
+      <circle cx="502" cy="108" r="18" fill="#9c94b3" opacity="0.4"/>
+      <polygon points="400,56 414,76 400,96 386,76" fill="#e3a348"/>
+      <!-- Wide crisp glowing sorting funnel / sieve -->
+      <polygon points="242,148 558,148 446,246 354,246" fill="#242037" stroke="#f4f2fb" stroke-width="4" stroke-linejoin="round"/>
+      <line x1="354" y1="246" x2="354" y2="282" stroke="#f4f2fb" stroke-width="4"/>
+      <line x1="446" y1="246" x2="446" y2="282" stroke="#f4f2fb" stroke-width="4"/>
+      <!-- Sieve mesh bar inside -->
+      <line x1="296" y1="196" x2="504" y2="196" stroke="#e3a348" stroke-width="4" stroke-dasharray="10 8"/>
+      <!-- Decoy excuse stones deflected cleanly aside to the left -->
+      <path d="M 288 228 Q 204 256 154 328" fill="none" stroke="#9c94b3" stroke-width="3" stroke-dasharray="6 6"/>
+      <circle cx="144" cy="348" r="18" fill="#9c94b3" opacity="0.55"/>
+      <circle cx="192" cy="356" r="13" fill="#9c94b3" opacity="0.4"/>
+      <!-- One brilliant true diamond emerging straight downward into glowing spotlight -->
+      <circle cx="400" cy="336" r="56" fill="#e3a348" opacity="0.2"/><circle cx="400" cy="336" r="40.3" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.55"/>
+      <polygon points="400,296 434,330 400,364 366,330" fill="#e3a348" stroke="#f4f2fb" stroke-width="2.5"/>
+      <polygon points="462,294 465.36,302.64 474,306 465.36,309.36 462,318 458.64,309.36 450,306 458.64,302.64" fill="#f4f2fb"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

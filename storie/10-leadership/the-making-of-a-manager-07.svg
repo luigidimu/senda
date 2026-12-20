@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s97-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s97-7-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#321c1e" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#fcf0f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Warm expanding supportive rings -->
+      <circle cx="400" cy="212" r="168" fill="none" stroke="#fcf0f0" stroke-width="1.5" stroke-dasharray="5 8" opacity="0.22"/>
+      <!-- Center real figure with mask tilted gently aside -->
+      <circle cx="400" cy="182" r="74" fill="#60ca90" opacity="0.16"/><circle cx="400" cy="182" r="53.3" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.44"/>
+      <g opacity="1.0"><circle cx="400" cy="168" r="20.2" fill="#fcf0f0"/><path d="M 372.4 263.7 L 372.4 223.2 A 27.6 27.6 0 0 1 427.6 223.2 L 427.6 263.7 Z" fill="#fcf0f0"/><rect x="379.8" y="261.7" width="16.6" height="62.6" rx="4.6" fill="#fcf0f0"/><rect x="403.7" y="261.7" width="16.6" height="62.6" rx="4.6" fill="#fcf0f0"/></g>
+      <!-- Slipping mask off to the side -->
+      <g transform="translate(476, 118) rotate(22)" opacity="0.72">
+        <rect x="-24" y="-28" width="48" height="56" rx="18" fill="#321c1e" stroke="#b28e8e" stroke-width="3"/>
+        <circle cx="-9" cy="-6" r="3.5" fill="#b28e8e"/>
+        <circle cx="9" cy="-6" r="3.5" fill="#b28e8e"/>
+        <line x1="-10" y1="12" x2="10" y2="12" stroke="#b28e8e" stroke-width="3"/>
+      </g>
+      <!-- Two trusted allies/coaches flanking warmly -->
+      <g opacity="1.0"><circle cx="184" cy="198" r="17.2" fill="#60ca90"/><path d="M 160.6 279.1 L 160.6 244.8 A 23.4 23.4 0 0 1 207.4 244.8 L 207.4 279.1 Z" fill="#60ca90"/><rect x="166.8" y="277.1" width="14.0" height="53.0" rx="3.9" fill="#60ca90"/><rect x="187.1" y="277.1" width="14.0" height="53.0" rx="3.9" fill="#60ca90"/></g>
+      <g opacity="1.0"><circle cx="616" cy="198" r="17.2" fill="#60ca90"/><path d="M 592.6 279.1 L 592.6 244.8 A 23.4 23.4 0 0 1 639.4 244.8 L 639.4 279.1 Z" fill="#60ca90"/><rect x="598.8" y="277.1" width="14.0" height="53.0" rx="3.9" fill="#60ca90"/><rect x="619.1" y="277.1" width="14.0" height="53.0" rx="3.9" fill="#60ca90"/></g>
+      <path d="M 224 238 Q 300 202 356 232" fill="none" stroke="#60ca90" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+      <path d="M 576 238 Q 500 202 444 232" fill="none" stroke="#60ca90" stroke-width="3" stroke-dasharray="6 6" opacity="0.7"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

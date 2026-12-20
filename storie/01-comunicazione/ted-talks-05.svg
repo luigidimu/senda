@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s4-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s4-5-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#111f30" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#111f30" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F6F2EA" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Sales pitch podium with price tags & audience checking phones -->
+      <g transform="translate(86, 84)" opacity="0.72">
+        <rect x="64" y="138" width="96" height="142" rx="8" fill="#111f30" stroke="#8692a2" stroke-width="3"/>
+        <circle cx="112" cy="84" r="22" fill="#8692a2"/>
+        <!-- Floating megaphone/tag icon -->
+        <polygon points="154,68 202,48 202,102 154,82" fill="#8692a2"/>
+        <rect x="208" y="64" width="38" height="22" rx="4" fill="#111f30" stroke="#8692a2" stroke-width="2.5"/>
+        <!-- Audience members staring down at tiny glowing phone screens -->
+        <circle cx="48" cy="242" r="14" fill="#8692a2"/>
+        <rect x="38" y="256" width="20" height="24" rx="4" fill="#F6F2EA" opacity="0.45"/>
+        <circle cx="196" cy="242" r="14" fill="#8692a2"/>
+        <rect x="186" y="256" width="20" height="24" rx="4" fill="#F6F2EA" opacity="0.45"/>
+      </g>
+      <!-- RIGHT: Honest speaker sharing 3 flawed blocks + admiring queue -->
+      <g transform="translate(446, 82)">
+        <circle cx="102" cy="108" r="92" fill="#D96B43" opacity="0.14"/><circle cx="102" cy="108" r="66.2" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.42"/>
+        <g opacity="1.0"><circle cx="102" cy="92" r="19.4" fill="#F6F2EA"/><path d="M 75.6 183.5 L 75.6 144.8 A 26.4 26.4 0 0 1 128.4 144.8 L 128.4 183.5 Z" fill="#F6F2EA"/><rect x="82.6" y="181.5" width="15.8" height="59.8" rx="4.4" fill="#F6F2EA"/><rect x="105.5" y="181.5" width="15.8" height="59.8" rx="4.4" fill="#F6F2EA"/></g>
+        <!-- Three honest cracked/puzzle blocks floating beside speaker -->
+        <rect x="172" y="68" width="38" height="38" rx="7" fill="#D96B43" transform="rotate(-8 191 87)"/>
+        <rect x="220" y="96" width="38" height="38" rx="7" fill="#F6F2EA" transform="rotate(10 239 115)"/>
+        <rect x="182" y="132" width="38" height="38" rx="7" fill="#855550" stroke="#F6F2EA" stroke-width="2.5"/>
+        <!-- Magnetized queue of people walking eagerly toward speaker -->
+        <g opacity="1.0"><circle cx="230" cy="198" r="12.3" fill="#F6F2EA"/><path d="M 213.2 256.2 L 213.2 231.6 A 16.8 16.8 0 0 1 246.8 231.6 L 246.8 256.2 Z" fill="#F6F2EA"/><rect x="217.7" y="254.2" width="10.1" height="38.1" rx="2.8" fill="#F6F2EA"/><rect x="232.2" y="254.2" width="10.1" height="38.1" rx="2.8" fill="#F6F2EA"/></g>
+        <g opacity="1.0"><circle cx="276" cy="198" r="12.3" fill="#D96B43"/><path d="M 259.2 256.2 L 259.2 231.6 A 16.8 16.8 0 0 1 292.8 231.6 L 292.8 256.2 Z" fill="#D96B43"/><rect x="263.7" y="254.2" width="10.1" height="38.1" rx="2.8" fill="#D96B43"/><rect x="278.2" y="254.2" width="10.1" height="38.1" rx="2.8" fill="#D96B43"/></g>
+        <g opacity="0.78"><circle cx="316" cy="198" r="10.6" fill="#F6F2EA"/><path d="M 301.6 247.9 L 301.6 226.8 A 14.4 14.4 0 0 1 330.4 226.8 L 330.4 247.9 Z" fill="#F6F2EA"/><rect x="305.4" y="245.9" width="8.6" height="32.6" rx="2.4" fill="#F6F2EA"/><rect x="317.9" y="245.9" width="8.6" height="32.6" rx="2.4" fill="#F6F2EA"/></g>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

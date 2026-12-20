@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s147-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#683350"/><stop offset="1" stop-color="#4b273c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4b273c"/><rect class="sfondo" width="800" height="450" fill="url(#s147-6-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#301c2a" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#faf0f5" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="316" height="450" fill="#301c2a" opacity="0.45"/><line x1="316" y1="40" x2="316" y2="410" stroke="#faf0f5" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Dim coal pile fading into past -->
+      <g opacity="0.58">
+        <polygon points="94,378 148,298 214,312 268,378" fill="#301c2a" stroke="#ae8e9f" stroke-width="2.5"/>
+        <circle cx="172" cy="348" r="18" fill="#ae8e9f"/>
+        <circle cx="206" cy="356" r="14" fill="#ae8e9f"/>
+        <rect x="132" y="184" width="28" height="114" fill="#ae8e9f"/>
+        <circle cx="146" cy="154" r="18" fill="#ae8e9f" opacity="0.45"/>
+      </g>
+      <!-- RIGHT: Persian desert oil derrick & ship funnel -->
+      <path d="M 332 378 Q 486 308 648 378 Z" fill="#868058" opacity="0.32"/>
+      <!-- Steel oil derrick lattice -->
+      <polygon points="404,368 446,118 470,118 512,368" fill="none" stroke="#faf0f5" stroke-width="5"/>
+      <line x1="418" y1="286" x2="498" y2="286" stroke="#faf0f5" stroke-width="4"/>
+      <line x1="430" y1="214" x2="486" y2="214" stroke="#faf0f5" stroke-width="4"/>
+      <line x1="440" y1="158" x2="476" y2="158" stroke="#faf0f5" stroke-width="4"/>
+      <!-- Radiant golden oil droplet surging upward -->
+      <circle cx="458" cy="92" r="46" fill="#9ebf5f" opacity="0.2"/><circle cx="458" cy="92" r="33.1" fill="none" stroke="#9ebf5f" stroke-width="1.8" opacity="0.52"/>
+      <path d="M 458 58 C 482 92 482 118 458 118 C 434 118 434 92 458 58 Z" fill="#9ebf5f"/>
+      <!-- Pipeline feeding sleek modern navy ship silhouette -->
+      <path d="M 498 298 L 604 298" stroke="#9ebf5f" stroke-width="8" stroke-linecap="round"/>
+      <polygon points="618,298 594,284 594,312" fill="#9ebf5f"/>
+      <path d="M 622 332 L 736 332 L 718 374 L 638 374 Z" fill="#faf0f5"/>
+      <rect x="656" y="290" width="24" height="42" fill="#9ebf5f"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#faf0f5" stroke-opacity=".13"/></svg>

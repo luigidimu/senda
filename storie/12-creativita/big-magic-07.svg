@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s118-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s118-7-sfondo)"/><g class="opera">
+      <rect x="0" y="384" width="800" height="66" fill="#242037" opacity="0.5"/><line x1="0" y1="384" x2="800" y2="384" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="420" cy="152" r="138" fill="#e3a348" opacity="0.12"/><circle cx="420" cy="152" r="99.4" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.34"/>
+      <!-- Floating glowing balloon -->
+      <circle cx="420" cy="146" r="64" fill="#e3a348"/>
+      <polygon points="410,208 430,208 420,224" fill="#e3a348"/>
+      <path d="M 420 224 Q 402 276 428 326 T 412 384" fill="none" stroke="#f4f2fb" stroke-width="3" stroke-dasharray="4 4" opacity="0.72"/>
+      <!-- Paper plane 1 soaring left-up -->
+      <g transform="translate(206, 174) rotate(-22)">
+        <polygon points="0,0 108,-26 78,22 46,6" fill="#f4f2fb"/>
+        <polygon points="0,0 78,22 46,6" fill="#9f755a"/>
+      </g>
+      <path d="M 88 266 Q 146 244 198 198" fill="none" stroke="#f4f2fb" stroke-width="2.5" stroke-dasharray="6 8" opacity="0.5"/>
+      <!-- Paper plane 2 gliding right-up -->
+      <g transform="translate(560, 212) rotate(-14)">
+        <polygon points="0,0 118,-28 84,26 52,8" fill="#f4f2fb"/>
+        <polygon points="0,0 84,26 52,8" fill="#9c94b3"/>
+      </g>
+      <polygon points="276,86 279.36,94.64 288,98 279.36,101.36 276,110 272.64,101.36 264,98 272.64,94.64" fill="#e3a348"/>
+      <polygon points="618,92 622.48,103.52 634,108 622.48,112.48 618,124 613.52,112.48 602,108 613.52,103.52" fill="#f4f2fb"/>
+      <polygon points="328,239 330.52,245.48 337,248 330.52,250.52 328,257 325.48,250.52 319,248 325.48,245.48" fill="#f4f2fb"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s138-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s138-7-sfondo)"/><g class="opera">
+      <!-- Distant sunlit horizon hills -->
+      <path d="M 0 282 Q 200 202 420 264 T 800 220 L 800 450 L 0 450 Z" fill="#04282f"/>
+      <!-- Rising sun over new paths ahead -->
+      <circle cx="632" cy="166" r="98" fill="#ed8ec0" opacity="0.16"/><circle cx="632" cy="166" r="70.6" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.44"/>
+      <circle cx="632" cy="166" r="46" fill="#ed8ec0"/>
+      <!-- Winding path from small cabin left out toward horizon -->
+      <path d="M 164 316 Q 286 352 408 326 T 644 268" fill="none" stroke="#ebf6f8" stroke-width="18" stroke-linecap="round" opacity="0.32"/>
+      <path d="M 164 316 Q 286 352 408 326 T 644 268" fill="none" stroke="#ed8ec0" stroke-width="4" stroke-dasharray="10 10"/>
+      <!-- Small cabin left behind in woods -->
+      <rect x="96" y="254" width="84" height="54" fill="#04282f" stroke="#71a0a7" stroke-width="3"/>
+      <polygon points="84,256 138,216 192,256" fill="#71a0a7"/>
+      <rect x="128" y="274" width="20" height="22" fill="#837393"/>
+      <!-- Traveler stepping forward -->
+      <g opacity="1.0"><circle cx="396" cy="224" r="17.2" fill="#ebf6f8"/><path d="M 372.6 305.1 L 372.6 270.8 A 23.4 23.4 0 0 1 419.4 270.8 L 419.4 305.1 Z" fill="#ebf6f8"/><rect x="378.8" y="303.1" width="14.0" height="53.0" rx="3.9" fill="#ebf6f8"/><rect x="399.1" y="303.1" width="14.0" height="53.0" rx="3.9" fill="#ebf6f8"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

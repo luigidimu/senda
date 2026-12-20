@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s69-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s69-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Faint huge risky arc overhead crossed out subtly -->
+      <path d="M 122 256 Q 400 18 678 256" fill="none" stroke="#96a193" stroke-width="3" stroke-dasharray="6 10" opacity="0.38"/>
+      <!-- Left platform -->
+      <rect x="64" y="256" width="118" height="120" rx="8" fill="#1e2a23" stroke="#96a193" stroke-width="2.5"/>
+      <!-- Right destination platform -->
+      <rect x="618" y="206" width="118" height="170" rx="8" fill="#1e2a23" stroke="#D4A03D" stroke-width="3"/>
+      <circle cx="676" cy="152" r="52" fill="#D4A03D" opacity="0.2"/><circle cx="676" cy="152" r="37.4" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.45"/>
+      <polygon points="676,126 683.28,144.72 702,152 683.28,159.28 676,178 668.72,159.28 650,152 668.72,144.72" fill="#D4A03D"/>
+      <!-- Small illuminated stepping stones / experiments bridging the gap -->
+      <ellipse cx="236" cy="276" rx="34" ry="14" fill="#F6F3EC"/>
+      <ellipse cx="322" cy="248" rx="34" ry="14" fill="#F6F3EC"/>
+      <ellipse cx="408" cy="264" rx="34" ry="14" fill="#6a7c6a"/>
+      <ellipse cx="490" cy="228" rx="36" ry="15" fill="#D4A03D"/>
+      <ellipse cx="570" cy="212" rx="36" ry="15" fill="#D4A03D"/>
+      <!-- Small hops connecting stones -->
+      <path d="M 176 256 Q 206 232 232 260" fill="none" stroke="#D4A03D" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 244 260 Q 280 218 318 232" fill="none" stroke="#D4A03D" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 332 234 Q 372 216 404 248" fill="none" stroke="#D4A03D" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 418 248 Q 452 204 486 212" fill="none" stroke="#D4A03D" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 500 212 Q 534 188 566 196" fill="none" stroke="#D4A03D" stroke-width="3" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

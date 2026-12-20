@@ -1,0 +1,44 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s98-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s98-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321c1e" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fcf0f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Faint discarded chess knight silhouette far left background -->
+      <g transform="translate(120, 286) rotate(-18)" opacity="0.22">
+        <path d="M -22 72 L 22 72 L 16 14 Q 26 -14 14 -36 L -8 -44 L -26 -18 L -10 -4 L -22 22 Z" fill="#b28e8e"/>
+        <rect x="-30" y="72" width="60" height="12" rx="4" fill="#b28e8e"/>
+      </g>
+      <!-- Central figure tending garden bed -->
+      <g opacity="1.0"><circle cx="292" cy="152" r="20.7" fill="#fcf0f0"/><path d="M 263.8 249.8 L 263.8 208.4 A 28.2 28.2 0 0 1 320.2 208.4 L 320.2 249.8 Z" fill="#fcf0f0"/><rect x="271.3" y="247.8" width="16.9" height="63.9" rx="4.7" fill="#fcf0f0"/><rect x="295.8" y="247.8" width="16.9" height="63.9" rx="4.7" fill="#fcf0f0"/></g>
+      <!-- Watering can tilted pouring droplets -->
+      <g transform="translate(364, 214) rotate(22)">
+        <rect x="-26" y="-18" width="52" height="36" rx="8" fill="#60ca90"/>
+        <path d="M 26 -6 L 56 -22 L 62 -10 L 26 8 Z" fill="#fcf0f0"/>
+        <path d="M -26 -8 A 14 16 0 0 0 -26 12" fill="none" stroke="#fcf0f0" stroke-width="5"/>
+      </g>
+      <!-- Gentle droplet arcs -->
+      <circle cx="442" cy="236" r="4" fill="#668667"/>
+      <circle cx="458" cy="256" r="4.5" fill="#fcf0f0"/>
+      <circle cx="476" cy="240" r="3.5" fill="#60ca90"/>
+      <circle cx="496" cy="264" r="4" fill="#668667"/>
+      <circle cx="524" cy="244" r="4" fill="#fcf0f0"/>
+      <!-- Terraced fertile garden bed -->
+      <rect x="404" y="330" width="308" height="46" rx="8" fill="#321c1e" stroke="#fcf0f0" stroke-width="2.5"/>
+      <!-- Diverse thriving plants connected by glowing roots/arc -->
+      <g transform="translate(466, 330)">
+        <line x1="0" y1="0" x2="0" y2="-62" stroke="#fcf0f0" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="-16" cy="-32" rx="14" ry="8" transform="rotate(-28 -16 -32)" fill="#60ca90"/>
+        <ellipse cx="16" cy="-42" rx="14" ry="8" transform="rotate(28 16 -42)" fill="#668667"/>
+        <circle cx="0" cy="-68" r="10" fill="#60ca90"/>
+      </g>
+      <g transform="translate(558, 330)">
+        <circle cx="0" cy="-104" r="62" fill="#60ca90" opacity="0.14"/><circle cx="0" cy="-104" r="44.6" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.4"/>
+        <line x1="0" y1="0" x2="0" y2="-102" stroke="#fcf0f0" stroke-width="5" stroke-linecap="round"/>
+        <ellipse cx="-22" cy="-46" rx="18" ry="9" transform="rotate(-32 -22 -46)" fill="#60ca90"/>
+        <ellipse cx="22" cy="-60" rx="18" ry="9" transform="rotate(32 22 -60)" fill="#fcf0f0"/>
+        <circle cx="0" cy="-108" r="14" fill="#60ca90"/>
+      </g>
+      <g transform="translate(650, 330)">
+        <line x1="0" y1="0" x2="0" y2="-74" stroke="#fcf0f0" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="-16" cy="-38" rx="14" ry="8" transform="rotate(-26 -16 -38)" fill="#fcf0f0"/>
+        <ellipse cx="16" cy="-48" rx="14" ry="8" transform="rotate(26 16 -48)" fill="#60ca90"/>
+        <circle cx="0" cy="-80" r="11" fill="#668667"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

@@ -1,0 +1,39 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s7-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s7-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#111f30" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <line x1="400" y1="40" x2="400" y2="410" stroke="#F6F2EA" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Deductive vertical chain (Premise -> Premise -> Conclusion) -->
+      <circle cx="204" cy="306" r="68" fill="#D96B43" opacity="0.16"/><circle cx="204" cy="306" r="49.0" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.42"/>
+      <rect x="116" y="74" width="176" height="56" rx="10" fill="#111f30" stroke="#F6F2EA" stroke-width="2.5"/>
+      <rect x="142" y="96" width="124" height="10" rx="5" fill="#F6F2EA" opacity="0.82"/>
+      <!-- Link arrow down -->
+      <line x1="204" y1="130" x2="204" y2="162" stroke="#F6F2EA" stroke-width="3.5"/>
+      <polygon points="204,168 195,154 213,154" fill="#F6F2EA"/>
+      <rect x="116" y="170" width="176" height="56" rx="10" fill="#1E3A5F" stroke="#F6F2EA" stroke-width="2.5"/>
+      <rect x="142" y="192" width="124" height="10" rx="5" fill="#F6F2EA"/>
+      <!-- Link arrow down to conclusion -->
+      <line x1="204" y1="226" x2="204" y2="262" stroke="#D96B43" stroke-width="4"/>
+      <polygon points="204,270 194,254 214,254" fill="#D96B43"/>
+      <rect x="104" y="272" width="200" height="68" rx="12" fill="#D96B43"/>
+      <rect x="134" y="300" width="140" height="12" rx="6" fill="#F6F2EA"/>
+      <!-- RIGHT: Inductive parallel pillars lifting one shared conclusion beam -->
+      <circle cx="596" cy="114" r="78" fill="#D96B43" opacity="0.16"/><circle cx="596" cy="114" r="56.2" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.42"/>
+      <rect x="466" y="78" width="260" height="66" rx="12" fill="#D96B43"/>
+      <rect x="514" y="105" width="164" height="12" rx="6" fill="#F6F2EA"/>
+      <!-- Three parallel upward arrows -->
+      <line x1="504" y1="210" x2="504" y2="156" stroke="#F6F2EA" stroke-width="3.5"/>
+      <polygon points="504,148 494,164 514,164" fill="#F6F2EA"/>
+      <line x1="596" y1="210" x2="596" y2="156" stroke="#F6F2EA" stroke-width="3.5"/>
+      <polygon points="596,148 586,164 606,164" fill="#F6F2EA"/>
+      <line x1="688" y1="210" x2="688" y2="156" stroke="#F6F2EA" stroke-width="3.5"/>
+      <polygon points="688,148 678,164 698,164" fill="#F6F2EA"/>
+      <!-- Three equal parallel reason cards -->
+      <rect x="468" y="216" width="72" height="124" rx="10" fill="#111f30" stroke="#F6F2EA" stroke-width="2.5"/>
+      <circle cx="504" cy="258" r="13" fill="#F6F2EA"/>
+      <rect x="484" y="290" width="40" height="7" rx="3.5" fill="#8692a2"/>
+      <rect x="560" y="216" width="72" height="124" rx="10" fill="#111f30" stroke="#F6F2EA" stroke-width="2.5"/>
+      <circle cx="596" cy="258" r="13" fill="#F6F2EA"/>
+      <rect x="576" y="290" width="40" height="7" rx="3.5" fill="#8692a2"/>
+      <rect x="652" y="216" width="72" height="124" rx="10" fill="#111f30" stroke="#F6F2EA" stroke-width="2.5"/>
+      <circle cx="688" cy="258" r="13" fill="#F6F2EA"/>
+      <rect x="668" y="290" width="40" height="7" rx="3.5" fill="#8692a2"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s153-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s153-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#1e2811" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f1f5ec" stroke-width="1.6" opacity="0.2"/>
+      <!-- Bottom row: defeated jagged conflicting strategies -->
+      <polyline points="116,336 164,316 212,344 260,318 308,342" fill="none" stroke="#939f7c" stroke-width="4" opacity="0.5"/>
+      <polyline points="492,342 540,318 588,344 636,316 684,336" fill="none" stroke="#939f7c" stroke-width="4" opacity="0.5"/>
+      <!-- Rising podium center -->
+      <rect x="268" y="254" width="264" height="122" rx="10" fill="#1e2811" stroke="#87b0ff" stroke-width="3"/>
+      <!-- Two cooperative nodes exchanging symmetric mirror arcs -->
+      <circle cx="400" cy="174" r="128" fill="#87b0ff" opacity="0.14"/><circle cx="400" cy="174" r="92.2" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.38"/>
+      <circle cx="294" cy="174" r="36" fill="#f1f5ec"/>
+      <circle cx="506" cy="174" r="36" fill="#87b0ff"/>
+      <!-- Reciprocal mirror loop -->
+      <path d="M 332 148 Q 400 102 468 148" fill="none" stroke="#87b0ff" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 468 200 Q 400 246 332 200" fill="none" stroke="#f1f5ec" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="400,156 405.04,168.96 418,174 405.04,179.04 400,192 394.96,179.04 382,174 394.96,168.96" fill="#f1f5ec"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

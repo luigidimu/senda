@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s47-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s47-6-sfondo)"/><g class="opera">
+      <rect x="0" y="344" width="800" height="106" fill="#171827" opacity="0.5"/><line x1="0" y1="344" x2="800" y2="344" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Warm sun rays top -->
+      <circle cx="400" cy="84" r="72" fill="#E07A5F" opacity="0.16"/><circle cx="400" cy="84" r="51.8" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.42"/>
+      <circle cx="400" cy="84" r="30" fill="#E07A5F"/>
+      <!-- Two silhouettes tending plant from both sides -->
+      <g opacity="1.0"><circle cx="184" cy="178" r="19.8" fill="#F5F3EE"/><path d="M 157.0 271.6 L 157.0 232.0 A 27.0 27.0 0 0 1 211.0 232.0 L 211.0 271.6 Z" fill="#F5F3EE"/><rect x="164.2" y="269.6" width="16.2" height="61.2" rx="4.5" fill="#F5F3EE"/><rect x="187.6" y="269.6" width="16.2" height="61.2" rx="4.5" fill="#F5F3EE"/></g>
+      <g opacity="1.0"><circle cx="616" cy="178" r="19.8" fill="#F5F3EE"/><path d="M 589.0 271.6 L 589.0 232.0 A 27.0 27.0 0 0 1 643.0 232.0 L 643.0 271.6 Z" fill="#F5F3EE"/><rect x="596.2" y="269.6" width="16.2" height="61.2" rx="4.5" fill="#F5F3EE"/><rect x="619.6" y="269.6" width="16.2" height="61.2" rx="4.5" fill="#F5F3EE"/></g>
+      <!-- Center blooming plant uniting soil roots + stem + sun -->
+      <polygon points="348,292 452,292 436,344 364,344" fill="#171827" stroke="#F5F3EE" stroke-width="3"/>
+      <path d="M 384 344 Q 360 380 326 400" fill="none" stroke="#E07A5F" stroke-width="3.5" opacity="0.65"/>
+      <path d="M 416 344 Q 440 380 474 400" fill="none" stroke="#E07A5F" stroke-width="3.5" opacity="0.65"/>
+      <line x1="400" y1="292" x2="400" y2="152" stroke="#F5F3EE" stroke-width="6.5" stroke-linecap="round"/>
+      <ellipse cx="364" cy="240" rx="30" ry="13" transform="rotate(-28 364 240)" fill="#E07A5F"/>
+      <ellipse cx="436" cy="240" rx="30" ry="13" transform="rotate(28 436 240)" fill="#E07A5F"/>
+      <ellipse cx="370" cy="188" rx="26" ry="12" transform="rotate(-26 370 188)" fill="#F5F3EE"/>
+      <ellipse cx="430" cy="188" rx="26" ry="12" transform="rotate(26 430 188)" fill="#F5F3EE"/>
+      <!-- Gentle connecting arcs showing the "between" -->
+      <path d="M 242 214 Q 312 184 360 222" fill="none" stroke="#E07A5F" stroke-width="2.5" stroke-dasharray="5 6"/>
+      <path d="M 558 214 Q 488 184 440 222" fill="none" stroke="#E07A5F" stroke-width="2.5" stroke-dasharray="5 6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

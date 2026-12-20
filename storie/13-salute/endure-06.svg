@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s129-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s129-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#2e2109" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#2e2109" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#f9f2eb" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Over-drinking stack weighing heavily down -->
+      <g opacity="0.68" transform="translate(116, 134)">
+        <rect x="0" y="72" width="52" height="148" rx="10" fill="#ab9571"/>
+        <rect x="14" y="54" width="24" height="18" rx="4" fill="#ab9571"/>
+        <rect x="64" y="42" width="52" height="178" rx="10" fill="#ab9571" opacity="0.8"/>
+        <rect x="78" y="24" width="24" height="18" rx="4" fill="#ab9571" opacity="0.8"/>
+        <rect x="128" y="88" width="52" height="132" rx="10" fill="#ab9571" opacity="0.65"/>
+        <rect x="142" y="70" width="24" height="18" rx="4" fill="#ab9571" opacity="0.65"/>
+      </g>
+      <!-- RIGHT: Calm balanced droplet + centered sweet-spot gauge -->
+      <circle cx="598" cy="178" r="92" fill="#0ec7de" opacity="0.16"/><circle cx="598" cy="178" r="66.2" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.42"/>
+      <path d="M 598 106 Q 644 170 644 202 A 46 46 0 1 1 552 202 Q 552 170 598 106 Z" fill="#0ec7de"/>
+      <path d="M 578 202 A 20 20 0 0 0 598 222" fill="none" stroke="#f9f2eb" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+      <!-- Balance gauge centered below -->
+      <rect x="498" y="294" width="200" height="24" rx="12" fill="#2e2109" stroke="#f9f2eb" stroke-width="2.5"/>
+      <rect x="568" y="298" width="60" height="16" rx="8" fill="#0ec7de"/>
+      <polygon points="598,280 588,294 608,294" fill="#f9f2eb"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s119-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s119-6-sfondo)"/><g class="opera">
+      <!-- Stylized open car trunk / spotlight frame -->
+      <path d="M 86 382 L 122 146 Q 134 86 196 86 L 604 86 Q 666 86 678 146 L 714 382 Z"
+            fill="#242037" opacity="0.55" stroke="#9c94b3" stroke-width="3"/>
+      <!-- Glowing wireframe webpage inside trunk view -->
+      <rect x="176" y="114" width="448" height="242" rx="14" fill="#4b3d70" stroke="#f4f2fb" stroke-width="3.5"/>
+      <!-- 4 glowing navigation landmarks -->
+      <!-- 1: Site ID (top left) -->
+      <rect x="196" y="132" width="84" height="32" rx="8" fill="#e3a348"/>
+      <!-- 2: Primary nav bar (top right) -->
+      <rect x="296" y="138" width="66" height="20" rx="6" fill="#f4f2fb" opacity="0.88"/>
+      <rect x="376" y="138" width="66" height="20" rx="6" fill="#f4f2fb" opacity="0.5"/>
+      <rect x="456" y="138" width="66" height="20" rx="6" fill="#f4f2fb" opacity="0.5"/>
+      <!-- 3: Local page title / content -->
+      <rect x="196" y="190" width="212" height="20" rx="6" fill="#f4f2fb"/>
+      <rect x="196" y="226" width="388" height="14" rx="5" fill="#9c94b3" opacity="0.55"/>
+      <rect x="196" y="256" width="318" height="14" rx="5" fill="#9c94b3" opacity="0.55"/>
+      <!-- 4: You-are-here glowing beacon pin -->
+      <circle cx="548" cy="304" r="52" fill="#e3a348" opacity="0.2"/><circle cx="548" cy="304" r="37.4" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="548" cy="304" r="18" fill="#e3a348"/>
+      <circle cx="548" cy="304" r="7" fill="#f4f2fb"/>
+      <!-- Compass crosshair framing -->
+      <circle cx="400" cy="234" r="184" fill="none" stroke="#e3a348" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.32"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

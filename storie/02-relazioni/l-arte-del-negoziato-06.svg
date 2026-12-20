@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s13-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s13-6-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#512820" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- TOP: Rigid tug-of-war markers pulling opposite ways -->
+      <g opacity="0.64">
+        <line x1="160" y1="112" x2="640" y2="112" stroke="#d69e8f" stroke-width="6" stroke-dasharray="10 6"/>
+        <polygon points="132,112 168,94 168,130" fill="#d69e8f"/>
+        <polygon points="668,112 632,94 632,130" fill="#d69e8f"/>
+        <circle cx="322" cy="112" r="18" fill="#512820" stroke="#d69e8f" stroke-width="4"/>
+        <circle cx="478" cy="112" r="18" fill="#512820" stroke="#d69e8f" stroke-width="4"/>
+      </g>
+      <!-- Divider between approaches -->
+      <line x1="120" y1="176" x2="680" y2="176" stroke="#F7F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.22"/>
+      <!-- BOTTOM: Phased milestone ascending steps delivering smoothly -->
+      <circle cx="400" cy="286" r="152" fill="#E8846B" opacity="0.08"/><circle cx="400" cy="286" r="109.4" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.25"/>
+      <rect x="134" y="302" width="150" height="76" rx="10" fill="#512820" stroke="#F7F3EC" stroke-width="3"/>
+      <rect x="325" y="256" width="150" height="122" rx="10" fill="#512820" stroke="#E8846B" stroke-width="3.5"/>
+      <rect x="516" y="208" width="150" height="170" rx="10" fill="#E8846B"/>
+      <!-- Flowing delivery arc across steps -->
+      <path d="M 209 282 Q 300 220 398 238 Q 492 178 591 190" fill="none" stroke="#F7F3EC" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="209" cy="340" r="18" fill="#E8846B"/><polyline points="200.4,340.7 206.8,347.6 218.4,333.5" fill="none" stroke="#F7F3EC" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="400" cy="314" r="18" fill="#E8846B"/><polyline points="391.4,314.7 397.8,321.6 409.4,307.5" fill="none" stroke="#F7F3EC" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="591" cy="286" r="20" fill="#F7F3EC"/><polyline points="581.4,286.8 588.6,294.4 601.4,278.8" fill="none" stroke="#E8846B" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

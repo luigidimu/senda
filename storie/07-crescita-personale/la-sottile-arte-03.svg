@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s66-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s66-3-sfondo)"/><g class="opera">
+      <rect x="0" y="0" width="412" height="450" fill="#1e2a23" opacity="0.45"/><line x1="412" y1="44" x2="412" y2="406" stroke="#F6F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: tightening concentric feedback spiral -->
+      <g transform="translate(216, 224)">
+        <circle cx="0" cy="0" r="134" fill="none" stroke="#96a193" stroke-width="6" stroke-dasharray="62 18" opacity="0.52"/>
+        <circle cx="0" cy="0" r="98" fill="none" stroke="#6a7c6a" stroke-width="7" stroke-dasharray="48 16" opacity="0.72"/>
+        <circle cx="0" cy="0" r="64" fill="none" stroke="#907f3f" stroke-width="8" stroke-dasharray="36 14"/>
+        <!-- Arrow tips driving loop -->
+        <polygon points="134,-4 122,-22 146,-20" fill="#96a193"/>
+        <polygon points="-98,4 -110,22 -86,20" fill="#6a7c6a"/>
+        <polygon points="64,-2 52,-18 76,-16" fill="#907f3f"/>
+        <!-- Knotted central core -->
+        <circle cx="0" cy="0" r="30" fill="#1e2a23" stroke="#F6F3EC" stroke-width="3"/>
+        <path d="M -14 -8 L 14 8 M 14 -8 L -14 8" stroke="#D4A03D" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- RIGHT: calm open release wave -->
+      <g transform="translate(454, 224)">
+        <circle cx="152" cy="0" r="118" fill="#D4A03D" opacity="0.14"/><circle cx="152" cy="0" r="85.0" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.36"/>
+        <path d="M 0 0 C 48 -78 106 78 158 0 C 206 -72 252 -42 292 -42" fill="none" stroke="#F6F3EC" stroke-width="6" stroke-linecap="round" opacity="0.88"/>
+        <path d="M 0 34 C 58 -24 114 96 172 34 C 218 -14 258 4 292 4" fill="none" stroke="#D4A03D" stroke-width="4" stroke-dasharray="8 8" stroke-linecap="round" opacity="0.72"/>
+        <circle cx="152" cy="0" r="24" fill="#D4A03D"/>
+        <circle cx="152" cy="0" r="9" fill="#F6F3EC"/>
+        <polygon points="278,-83 282.2,-72.2 293,-68 282.2,-63.8 278,-53 273.8,-63.8 263,-68 273.8,-72.2" fill="#D4A03D"/>
+        <polygon points="92,-99 95.08,-91.08 103,-88 95.08,-84.92 92,-77 88.92,-84.92 81,-88 88.92,-91.08" fill="#F6F3EC"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

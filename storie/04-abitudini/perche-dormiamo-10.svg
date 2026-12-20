@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s40-10-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s40-10-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#112726" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="142" r="118" fill="#E09F3E" opacity="0.12"/><circle cx="400" cy="142" r="85.0" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.35"/>
+      <!-- Sweeping luminous dream arc linking two distant worlds -->
+      <path d="M 192 178 Q 400 34 602 178" fill="none" stroke="#E09F3E" stroke-width="5" stroke-dasharray="10 8"/>
+      <polygon points="400,88 405.04,100.96 418,106 405.04,111.04 400,124 394.96,111.04 382,106 394.96,100.96" fill="#E09F3E"/>
+      <!-- LEFT ISLAND: Musical melody / note -->
+      <circle cx="192" cy="228" r="88" fill="#112726" stroke="#F5F2EB" stroke-width="3.5"/>
+      <line x1="166" y1="264" x2="166" y2="184" stroke="#F5F2EB" stroke-width="6" stroke-linecap="round"/>
+      <line x1="224" y1="252" x2="224" y2="172" stroke="#F5F2EB" stroke-width="6" stroke-linecap="round"/>
+      <line x1="166" y1="184" x2="224" y2="172" stroke="#E09F3E" stroke-width="10" stroke-linecap="round"/>
+      <ellipse cx="154" cy="264" rx="16" ry="11" fill="#E09F3E"/>
+      <ellipse cx="212" cy="252" rx="16" ry="11" fill="#F5F2EB"/>
+      <!-- RIGHT ISLAND: Periodic grid matrix -->
+      <circle cx="602" cy="228" r="88" fill="#112726" stroke="#F5F2EB" stroke-width="3.5"/>
+      <rect x="560" y="166" width="36" height="36" rx="7" fill="#112726" stroke="#F5F2EB" stroke-width="2.5"/><rect x="608" y="166" width="36" height="36" rx="7" fill="#112726" stroke="#F5F2EB" stroke-width="2.5"/><rect x="584" y="206" width="36" height="36" rx="7" fill="#E09F3E" stroke="#F5F2EB" stroke-width="2.5"/><rect x="536" y="206" width="36" height="36" rx="7" fill="#112726" stroke="#F5F2EB" stroke-width="2.5"/><rect x="632" y="206" width="36" height="36" rx="7" fill="#112726" stroke="#F5F2EB" stroke-width="2.5"/><rect x="560" y="246" width="36" height="36" rx="7" fill="#112726" stroke="#F5F2EB" stroke-width="2.5"/><rect x="608" y="246" width="36" height="36" rx="7" fill="#112726" stroke="#F5F2EB" stroke-width="2.5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s14-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s14-9-sfondo)"/><g class="opera">
+      <!-- Distant faint clock fading into background -->
+      <g transform="translate(658, 112)" opacity="0.32">
+        <circle cx="0" cy="0" r="46" fill="none" stroke="#F7F3EC" stroke-width="3.5" stroke-dasharray="6 6"/>
+        <line x1="0" y1="0" x2="0" y2="-28" stroke="#F7F3EC" stroke-width="3.5" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="22" y2="10" stroke="#F7F3EC" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+      <!-- Concentric luminous flow wave rings -->
+      <circle cx="400" cy="222" r="192" fill="#E8846B" opacity="0.06"/>
+      <circle cx="400" cy="222" r="76" fill="none" stroke="#E8846B" stroke-width="3.2" opacity="0.52"/><circle cx="400" cy="222" r="114" fill="none" stroke="#F7F3EC" stroke-width="2.8" opacity="0.44"/><circle cx="400" cy="222" r="152" fill="none" stroke="#E8846B" stroke-width="2.3" opacity="0.36"/><circle cx="400" cy="222" r="190" fill="none" stroke="#F7F3EC" stroke-width="1.9" opacity="0.28"/>
+      <!-- Floating spark accents -->
+      <polygon points="220,112 223.36,120.64 232,124 223.36,127.36 220,136 216.64,127.36 208,124 216.64,120.64" fill="#E8846B"/>
+      <polygon points="584,294 586.8,301.2 594,304 586.8,306.8 584,314 581.2,306.8 574,304 581.2,301.2" fill="#F7F3EC"/>
+      <polygon points="268,317 270.52,323.48 277,326 270.52,328.52 268,335 265.48,328.52 259,326 265.48,323.48" fill="#F7F3EC"/>
+      <!-- Central glowing creative desk/sheet & absorbed figure -->
+      <g transform="translate(400, 222)">
+        <circle cx="0" cy="-58" r="24" fill="#F7F3EC"/>
+        <path d="M -42 36 Q -42 -22 0 -22 Q 42 -22 42 36 Z" fill="#F7F3EC"/>
+        <!-- Glowing open work surface right in front -->
+        <polygon points="-86,36 86,36 108,84 -108,84" fill="#E8846B"/>
+        <line x1="-58" y1="54" x2="58" y2="54" stroke="#F7F3EC" stroke-width="4" stroke-linecap="round"/>
+        <line x1="-42" y1="68" x2="42" y2="68" stroke="#F7F3EC" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

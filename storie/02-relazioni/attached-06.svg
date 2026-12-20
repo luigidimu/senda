@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s19-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s19-6-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#512820" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="86" y="322" width="88" height="48" rx="10" fill="#d69e8f" opacity="0.45"/><rect x="246" y="306" width="88" height="64" rx="10" fill="#d69e8f" opacity="0.57"/><rect x="406" y="290" width="88" height="80" rx="10" fill="#c77765" opacity="0.69"/><rect x="566" y="274" width="88" height="96" rx="10" fill="#E8846B" opacity="0.92"/>
+      <!-- Progressive wave morphing from high alarm to gentle flat calm -->
+      <path d="M 76 198 L 100 106 L 122 256 L 144 96 L 168 242 L 194 148 L 220 226 L 252 152 L 284 222 L 316 168 L 352 212 Q 396 176 440 198 T 540 198 T 690 198"
+            fill="none" stroke="#F7F3EC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Glowing calm destination beacon at right -->
+      <circle cx="610" cy="198" r="92" fill="#E8846B" opacity="0.18"/><circle cx="610" cy="198" r="66.2" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.48"/>
+      <circle cx="610" cy="198" r="24" fill="#E8846B"/>
+      <circle cx="610" cy="198" r="24" fill="#E8846B"/><polyline points="598.5,199.0 607.1,208.1 622.5,189.4" fill="none" stroke="#F7F3EC" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Subtle steady anchor dots along right side -->
+      <circle cx="450" cy="198" r="7" fill="#F7F3EC"/>
+      <circle cx="530" cy="198" r="7" fill="#E8846B"/>
+      <polygon points="690,114 693.36,122.64 702,126 693.36,129.36 690,138 686.64,129.36 678,126 686.64,122.64" fill="#E8846B"/>
+      <polygon points="548,100 550.24,105.76 556,108 550.24,110.24 548,116 545.76,110.24 540,108 545.76,105.76" fill="#F7F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

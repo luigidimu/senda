@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s3-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s3-2-sfondo)"/><g class="opera">
+      <rect x="0" y="384" width="800" height="66" fill="#111f30" opacity="0.5"/><line x1="0" y1="384" x2="800" y2="384" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Two figures on upper ledges facing the shared pool -->
+      <g opacity="1.0"><circle cx="152" cy="134" r="18.9" fill="#F6F2EA"/><path d="M 126.2 223.4 L 126.2 185.6 A 25.8 25.8 0 0 1 177.8 185.6 L 177.8 223.4 Z" fill="#F6F2EA"/><rect x="133.1" y="221.4" width="15.5" height="58.5" rx="4.3" fill="#F6F2EA"/><rect x="155.4" y="221.4" width="15.5" height="58.5" rx="4.3" fill="#F6F2EA"/></g>
+      <g opacity="1.0"><circle cx="648" cy="134" r="18.9" fill="#855550"/><path d="M 622.2 223.4 L 622.2 185.6 A 25.8 25.8 0 0 1 673.8 185.6 L 673.8 223.4 Z" fill="#855550"/><rect x="629.1" y="221.4" width="15.5" height="58.5" rx="4.3" fill="#855550"/><rect x="651.4" y="221.4" width="15.5" height="58.5" rx="4.3" fill="#855550"/></g>
+      <!-- Wide luminous shared meaning basin -->
+      <path d="M 192 276 L 608 276 L 574 368 Q 400 384 226 368 Z" fill="#111f30" stroke="#F6F2EA" stroke-width="4"/>
+      <!-- Water only half-filled because key truth didn't enter -->
+      <path d="M 212 318 Q 306 306 400 318 Q 494 330 588 318 L 574 366 Q 400 380 226 366 Z" fill="#D96B43" opacity="0.72"/>
+      <!-- Left flowing stream entering pool openly -->
+      <path d="M 198 168 Q 272 178 292 316" fill="none" stroke="#F6F2EA" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="292" cy="318" r="14" fill="#F6F2EA"/>
+      <!-- Right vital insight orb trapped inside a locked floating bubble above the pool -->
+      <circle cx="524" cy="178" r="62" fill="#D96B43" opacity="0.16"/><circle cx="524" cy="178" r="44.6" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="524" cy="178" r="34" fill="#172c47" stroke="#D96B43" stroke-width="3.5" stroke-dasharray="6 5"/>
+      <polygon points="524,162 528.48,173.52 540,178 528.48,182.48 524,194 519.52,182.48 508,178 519.52,173.52" fill="#D96B43"/>
+      <!-- Blocked X line keeping it from pouring down -->
+      <line x1="484" y1="234" x2="564" y2="234" stroke="#F6F2EA" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+      <line x1="524" y1="248" x2="524" y2="294" stroke="#8692a2" stroke-width="3" stroke-dasharray="4 6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

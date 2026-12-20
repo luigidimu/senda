@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s132-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s132-5-sfondo)"/><g class="opera">
+      <!-- Top Left: Utility friendship (interlocked gear) -->
+      <g transform="translate(216, 134)">
+        <circle cx="-36" cy="0" r="24" fill="#71a0a7" opacity="0.6"/>
+        <circle cx="36" cy="0" r="24" fill="#71a0a7" opacity="0.6"/>
+        <polygon points="26.0,0.0 16.6,6.9 18.4,18.4 6.9,16.6 0.0,26.0 -6.9,16.6 -18.4,18.4 -16.6,6.9 -26.0,0.0 -16.6,-6.9 -18.4,-18.4 -6.9,-16.6 -0.0,-26.0 6.9,-16.6 18.4,-18.4 16.6,-6.9" fill="#397981"/><circle cx="0" cy="0" r="7.9" fill="#033c45"/>
+      </g>
+      <!-- Top Right: Pleasure friendship (festive spark orbs) -->
+      <g transform="translate(584, 134)">
+        <circle cx="-36" cy="0" r="24" fill="#ebf6f8" opacity="0.58"/>
+        <circle cx="36" cy="0" r="24" fill="#ebf6f8" opacity="0.58"/>
+        <polygon points="0,-24 6.720000000000001,-6.720000000000001 24,0 6.720000000000001,6.720000000000001 0,24 -6.720000000000001,6.720000000000001 -24,0 -6.720000000000001,-6.720000000000001" fill="#837393"/>
+      </g>
+      <!-- Connecting soft lines down to central noble friendship -->
+      <line x1="216" y1="186" x2="340" y2="262" stroke="#71a0a7" stroke-width="2" stroke-dasharray="5 7" opacity="0.4"/>
+      <line x1="584" y1="186" x2="460" y2="262" stroke="#71a0a7" stroke-width="2" stroke-dasharray="5 7" opacity="0.4"/>
+      <!-- Bottom Center: Friendship of the good (radiant shared halo & heart) -->
+      <circle cx="400" cy="286" r="128" fill="#ed8ec0" opacity="0.18"/><circle cx="400" cy="286" r="92.2" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.52"/>
+      <circle cx="348" cy="286" r="46" fill="#ebf6f8" opacity="0.94"/>
+      <circle cx="452" cy="286" r="46" fill="#ebf6f8" opacity="0.94"/>
+      <circle cx="400" cy="286" r="42" fill="#ed8ec0"/>
+      <path d="M 400 308 C 378 292 374 272 388 268 C 394 266 398 271 400 276 C 402 271 406 266 412 268 C 426 272 422 292 400 308 Z"
+            fill="#ebf6f8"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

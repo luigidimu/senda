@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s24-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s24-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Cast diagonal shadow from the towering pillar onto the tiny bulb -->
+      <polygon points="416,84 596,84 188,376 68,376" fill="#32131b" opacity="0.62"/>
+      <!-- Giant classical marble authority column -->
+      <g transform="translate(468, 128)">
+        <rect x="-14" y="0" width="168" height="22" rx="4" fill="#F4EFE6"/>
+        <rect x="6" y="22" width="128" height="206" fill="#32131b" stroke="#F4EFE6" stroke-width="3.5"/>
+        <line x1="38" y1="22" x2="38" y2="228" stroke="#ae8386" stroke-width="3" opacity="0.6"/>
+        <line x1="70" y1="22" x2="70" y2="228" stroke="#ae8386" stroke-width="3" opacity="0.6"/>
+        <line x1="102" y1="22" x2="102" y2="228" stroke="#ae8386" stroke-width="3" opacity="0.6"/>
+        <rect x="-18" y="228" width="176" height="20" rx="4" fill="#F4EFE6"/>
+        <!-- Giant heavy closed ancient tome perched atop -->
+        <circle cx="70" cy="-48" r="86" fill="#C89B3C" opacity="0.14"/><circle cx="70" cy="-48" r="61.9" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.35"/>
+        <rect x="2" y="-64" width="136" height="64" rx="8" fill="#C89B3C"/>
+        <rect x="14" y="-52" width="112" height="40" rx="4" fill="#32131b" opacity="0.35"/>
+        <polygon points="70,-48 74.48,-36.480000000000004 86,-32 74.48,-27.52 70,-16 65.52,-27.52 54,-32 65.52,-36.480000000000004" fill="#F4EFE6"/>
+      </g>
+      <!-- Tiny humble practical lightbulb silenced on far left -->
+      <g transform="translate(182, 286)">
+        <circle cx="0" cy="0" r="34" fill="#32131b" stroke="#F4EFE6" stroke-width="3" opacity="0.72"/>
+        <path d="M -12 30 L 12 30 L 10 52 L -10 52 Z" fill="#ae8386"/>
+        <path d="M -8 6 Q 0 -18 8 6" fill="none" stroke="#F4EFE6" stroke-width="3" opacity="0.65"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

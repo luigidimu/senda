@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s82-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s82-2-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#0f262f" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#0f262f" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F5F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Chessboard (everything visible) -->
+      <rect x="104" y="130" width="192" height="192" rx="8" fill="#0f262f" stroke="#F5F3EC" stroke-width="3.5"/>
+      <rect x="108" y="134" width="46" height="46" fill="#F5F3EC" opacity="0.82"/><rect x="154" y="134" width="46" height="46" fill="#143845"/><rect x="200" y="134" width="46" height="46" fill="#F5F3EC" opacity="0.82"/><rect x="246" y="134" width="46" height="46" fill="#143845"/><rect x="108" y="180" width="46" height="46" fill="#143845"/><rect x="154" y="180" width="46" height="46" fill="#F5F3EC" opacity="0.82"/><rect x="200" y="180" width="46" height="46" fill="#143845"/><rect x="246" y="180" width="46" height="46" fill="#F5F3EC" opacity="0.82"/><rect x="108" y="226" width="46" height="46" fill="#F5F3EC" opacity="0.82"/><rect x="154" y="226" width="46" height="46" fill="#143845"/><rect x="200" y="226" width="46" height="46" fill="#F5F3EC" opacity="0.82"/><rect x="246" y="226" width="46" height="46" fill="#143845"/><rect x="108" y="272" width="46" height="46" fill="#143845"/><rect x="154" y="272" width="46" height="46" fill="#F5F3EC" opacity="0.82"/><rect x="200" y="272" width="46" height="46" fill="#143845"/><rect x="246" y="272" width="46" height="46" fill="#F5F3EC" opacity="0.82"/>
+      <!-- Minimal chess pawn silhouettes -->
+      <circle cx="154" cy="202" r="11" fill="#D9A441"/>
+      <polygon points="142,248 166,248 158,214 150,214" fill="#D9A441"/>
+      <circle cx="246" cy="156" r="11" fill="#0f262f" stroke="#F5F3EC" stroke-width="2"/>
+      <!-- RIGHT: Poker cards fan (hidden information + bet chip) -->
+      <g transform="translate(602, 224)">
+        <circle cx="0" cy="-14" r="122" fill="#D9A441" opacity="0.14"/><circle cx="0" cy="-14" r="87.8" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.4"/>
+        <!-- Hidden back cards -->
+        <rect x="-112" y="-76" width="96" height="144" rx="12" transform="rotate(-18 -64 -4)" fill="#0f262f" stroke="#839ca1" stroke-width="3.5"/>
+        <rect x="-98" y="-62" width="68" height="116" rx="6" transform="rotate(-18 -64 -4)" fill="none" stroke="#839ca1" stroke-width="2" stroke-dasharray="5 5"/>
+        <rect x="16" y="-76" width="96" height="144" rx="12" transform="rotate(18 64 -4)" fill="#0f262f" stroke="#839ca1" stroke-width="3.5"/>
+        <!-- Front face-up glowing card -->
+        <rect x="-48" y="-88" width="96" height="148" rx="12" fill="#F5F3EC"/>
+        <polygon points="0,-48 26,-14 0,20 -26,-14" fill="#D9A441"/>
+        <!-- Bet chip in front -->
+        <circle cx="48" cy="72" r="32" fill="#D9A441" stroke="#F5F3EC" stroke-width="4" stroke-dasharray="10 6"/>
+        <circle cx="48" cy="72" r="18" fill="none" stroke="#F5F3EC" stroke-width="2.5"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s85-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s85-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0f262f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Lofty wish flag floating disconnected high above -->
+      <circle cx="562" cy="108" r="66" fill="#D9A441" opacity="0.12"/><circle cx="562" cy="108" r="47.5" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.4"/>
+      <line x1="562" y1="74" x2="562" y2="174" stroke="#D9A441" stroke-width="4" stroke-dasharray="6 6"/>
+      <polygon points="562,74 646,102 562,130" fill="#D9A441"/>
+      <!-- Presenter / figure cheering left -->
+      <g opacity="1.0"><circle cx="148" cy="224" r="17.2" fill="#F5F3EC"/><path d="M 124.6 305.1 L 124.6 270.8 A 23.4 23.4 0 0 1 171.4 270.8 L 171.4 305.1 Z" fill="#F5F3EC"/><rect x="130.8" y="303.1" width="14.0" height="53.0" rx="3.9" fill="#F5F3EC"/><rect x="151.1" y="303.1" width="14.0" height="53.0" rx="3.9" fill="#F5F3EC"/></g>
+      <path d="M 192 224 Q 344 108 504 114" fill="none" stroke="#F5F3EC" stroke-width="2.5" stroke-dasharray="5 8" opacity="0.5"/>
+      <!-- Massive solid dark brick obstacle wall blocking ground reality -->
+      <rect x="336" y="216" width="166" height="160" rx="6" fill="#0f262f" stroke="#F5F3EC" stroke-width="3"/>
+      <line x1="336" y1="256" x2="502" y2="256" stroke="#839ca1" stroke-width="2.5"/>
+      <line x1="336" y1="296" x2="502" y2="296" stroke="#839ca1" stroke-width="2.5"/>
+      <line x1="336" y1="336" x2="502" y2="336" stroke="#839ca1" stroke-width="2.5"/>
+      <line x1="418" y1="216" x2="418" y2="256" stroke="#839ca1" stroke-width="2.5"/>
+      <line x1="378" y1="256" x2="378" y2="296" stroke="#839ca1" stroke-width="2.5"/>
+      <line x1="458" y1="256" x2="458" y2="296" stroke="#839ca1" stroke-width="2.5"/>
+      <line x1="418" y1="296" x2="418" y2="336" stroke="#839ca1" stroke-width="2.5"/>
+      <!-- Ground path dead-ending squarely at the wall -->
+      <line x1="208" y1="348" x2="320" y2="348" stroke="#D9A441" stroke-width="6" stroke-linecap="round"/>
+      <line x1="310" y1="334" x2="326" y2="362" stroke="#D9A441" stroke-width="5" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

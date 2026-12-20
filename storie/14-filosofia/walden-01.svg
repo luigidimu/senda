@@ -1,0 +1,28 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s138-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s138-1-sfondo)"/><g class="opera">
+      <!-- Sky moon -->
+      <circle cx="618" cy="96" r="48" fill="#ebf6f8" opacity="0.14"/><circle cx="618" cy="96" r="34.6" fill="none" stroke="#ebf6f8" stroke-width="1.8" opacity="0.35"/>
+      <circle cx="618" cy="96" r="26" fill="#ebf6f8"/>
+      <!-- Pine silhouettes -->
+      <polygon points="146,272 192,136 238,272" fill="#04282f"/>
+      <polygon points="196,272 234,162 272,272" fill="#033c45"/>
+      <polygon points="552,272 596,144 640,272" fill="#04282f"/>
+      <polygon points="622,272 674,116 726,272" fill="#04282f"/>
+      <!-- Walden shore -->
+      <rect x="0" y="264" width="800" height="14" fill="#ebf6f8" opacity="0.28"/>
+      <!-- Calm mirror lake -->
+      <rect x="0" y="278" width="800" height="172" fill="#04282f"/>
+      <!-- Iconic wooden cabin -->
+      <rect x="312" y="184" width="176" height="84" fill="#04282f" stroke="#ebf6f8" stroke-width="3"/>
+      <polygon points="292,188 400,118 508,188" fill="#ebf6f8" opacity="0.9"/>
+      <!-- Chimney -->
+      <rect x="444" y="122" width="18" height="36" fill="#71a0a7"/>
+      <!-- Warm glowing window & door -->
+      <rect x="342" y="208" width="40" height="34" rx="3" fill="#ed8ec0"/>
+      <rect x="418" y="208" width="34" height="60" rx="3" fill="#837393"/>
+      <!-- Lake reflection shimmer -->
+      <rect x="342" y="302" width="40" height="12" rx="4" fill="#ed8ec0" opacity="0.45"/>
+      <rect x="336" y="326" width="52" height="8" rx="4" fill="#ed8ec0" opacity="0.28"/>
+      <rect x="348" y="346" width="28" height="6" rx="3" fill="#ed8ec0" opacity="0.18"/>
+      <line x1="120" y1="306" x2="278" y2="306" stroke="#ebf6f8" stroke-width="2" opacity="0.22"/>
+      <line x1="518" y1="336" x2="690" y2="336" stroke="#ebf6f8" stroke-width="2" opacity="0.22"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s167-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s167-3-sfondo)"/><g class="opera">
+      <rect x="120" y="148" width="110" height="270" fill="#172439" stroke="#eff4fc" stroke-width="2.5"/><rect x="212" y="192" width="110" height="226" fill="#172439" stroke="#eff4fc" stroke-width="2.5"/><rect x="304" y="236" width="110" height="182" fill="#172439" stroke="#eff4fc" stroke-width="2.5"/><rect x="396" y="280" width="110" height="138" fill="#172439" stroke="#eff4fc" stroke-width="2.5"/><rect x="488" y="324" width="110" height="94" fill="#172439" stroke="#eff4fc" stroke-width="2.5"/><rect x="580" y="368" width="110" height="50" fill="#172439" stroke="#eff4fc" stroke-width="2.5"/>
+      <!-- Bouncing motion arc trail -->
+      <path d="M 166 108 Q 262 34 342 134 Q 422 72 496 184" fill="none" stroke="#f69370" stroke-width="4" stroke-dasharray="7 7" opacity="0.72"/>
+      <!-- Giant surreal cheese wheel tumbling down -->
+      <g transform="translate(468, 198) rotate(24)">
+        <circle cx="0" cy="0" r="96" fill="#f69370" opacity="0.18"/><circle cx="0" cy="0" r="69.1" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.45"/>
+        <circle cx="0" cy="0" r="68" fill="#f69370"/>
+        <polygon points="0,0 68,-18 68,18" fill="#223456"/>
+        <circle cx="-26" cy="-22" r="11" fill="#2e4675" opacity="0.7"/>
+        <circle cx="-18" cy="24" r="14" fill="#2e4675" opacity="0.7"/>
+        <circle cx="16" cy="-34" r="8" fill="#2e4675" opacity="0.7"/>
+      </g>
+      <polygon points="328,100 331.92,110.08 342,114 331.92,117.92 328,128 324.08,117.92 314,114 324.08,110.08" fill="#eff4fc"/>
+      <polygon points="582,112 586.48,123.52 598,128 586.48,132.48 582,144 577.52,132.48 566,128 577.52,123.52" fill="#eff4fc"/>
+      <polygon points="594,232 596.8,239.2 604,242 596.8,244.8 594,252 591.2,244.8 584,242 591.2,239.2" fill="#f69370"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

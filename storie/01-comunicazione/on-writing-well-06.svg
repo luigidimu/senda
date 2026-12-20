@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s9-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s9-6-sfondo)"/><g class="opera">
+      <!-- Manuscript frame -->
+      <rect x="164" y="64" width="472" height="322" rx="14" fill="#111f30" stroke="#F6F2EA" stroke-width="3.5"/>
+      <!-- Faded unnecessary throat-clearing lines skipped -->
+      <line x1="214" y1="104" x2="544" y2="104" stroke="#8692a2" stroke-width="6" stroke-dasharray="8 8" opacity="0.34"/>
+      <line x1="214" y1="132" x2="494" y2="132" stroke="#8692a2" stroke-width="6" stroke-dasharray="8 8" opacity="0.34"/>
+      <!-- Strong glowing hook grabbing directly at the live opening -->
+      <path d="M 104 42 L 104 166 Q 104 198 140 198 Q 166 198 166 174" fill="none" stroke="#D96B43" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="166" cy="174" r="9" fill="#D96B43"/>
+      <!-- Vibrant live opening & body bars -->
+      <rect x="214" y="172" width="368" height="16" rx="5" fill="#D96B43"/>
+      <rect x="214" y="212" width="344" height="12" rx="5" fill="#F6F2EA" opacity="0.88"/>
+      <rect x="214" y="244" width="368" height="12" rx="5" fill="#F6F2EA" opacity="0.88"/>
+      <rect x="214" y="276" width="298" height="12" rx="5" fill="#F6F2EA" opacity="0.88"/>
+      <!-- Crisp diamond stop mark closing the piece decisively -->
+      <circle cx="548" cy="326" r="38" fill="#D96B43" opacity="0.2"/><circle cx="548" cy="326" r="27.4" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.45"/>
+      <polygon points="548,302 572,326 548,350 524,326" fill="#D96B43"/>
+      <line x1="214" y1="326" x2="508" y2="326" stroke="#F6F2EA" stroke-width="14" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s133-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s133-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#04282f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <!-- Distant rolling Bordeaux hills -->
+      <path d="M 40 376 Q 190 288 360 332 T 760 318 L 760 376 Z" fill="#04282f" opacity="0.62"/>
+      <!-- Quiet crescent moon above tower -->
+      <circle cx="196" cy="108" r="30" fill="#ebf6f8" opacity="0.86"/>
+      <circle cx="210" cy="100" r="26" fill="#033c45"/>
+      <!-- Tall circular castle tower -->
+      <rect x="336" y="128" width="128" height="248" fill="#04282f" stroke="#ebf6f8" stroke-width="3"/>
+      <!-- Conical roof -->
+      <polygon points="312,130 400,48 488,130" fill="#837393" stroke="#ebf6f8" stroke-width="3"/>
+      <!-- Glowing top library window cutaway -->
+      <circle cx="400" cy="198" r="92" fill="#ed8ec0" opacity="0.18"/><circle cx="400" cy="198" r="66.2" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.45"/>
+      <path d="M 358 242 L 358 178 A 42 42 0 0 1 442 178 L 442 242 Z" fill="#ed8ec0"/>
+      <!-- Engraved ceiling beam lines inside arched window -->
+      <line x1="366" y1="168" x2="434" y2="168" stroke="#04282f" stroke-width="3"/>
+      <line x1="360" y1="186" x2="440" y2="186" stroke="#04282f" stroke-width="3"/>
+      <!-- Small desk & quill silhouette -->
+      <rect x="374" y="218" width="52" height="24" rx="2" fill="#04282f"/>
+      <line x1="416" y1="218" x2="430" y2="196" stroke="#ebf6f8" stroke-width="3" stroke-linecap="round"/>
+      <!-- Lower narrow stone slits -->
+      <rect x="394" y="286" width="12" height="32" rx="6" fill="#033c45"/>
+      <rect x="394" y="336" width="12" height="40" rx="6" fill="#033c45"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

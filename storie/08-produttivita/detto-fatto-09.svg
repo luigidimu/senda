@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s72-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s72-9-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#14181c" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#14181c" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F4F4F0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Crisp grounded today list -->
+      <g transform="translate(200, 228)">
+        <rect x="-98" y="-116" width="196" height="232" rx="14" fill="#14181c" stroke="#F4F4F0" stroke-width="3"/>
+        <circle cx="-54" cy="-54" r="12" fill="#D95D39"/><line x1="-26" y1="-54" x2="66" y2="-54" stroke="#F4F4F0" stroke-width="7" stroke-linecap="round"/><circle cx="-54" cy="0" r="12" fill="#D95D39"/><line x1="-26" y1="0" x2="66" y2="0" stroke="#F4F4F0" stroke-width="7" stroke-linecap="round"/><circle cx="-54" cy="54" r="12" fill="#D95D39"/><line x1="-26" y1="54" x2="66" y2="54" stroke="#F4F4F0" stroke-width="7" stroke-linecap="round"/>
+      </g>
+      <!-- RIGHT: Dreamy someday jar holding future dreams gently -->
+      <g transform="translate(600, 212)">
+        <circle cx="0" cy="-10" r="114" fill="#D95D39" opacity="0.14"/><circle cx="0" cy="-10" r="82.1" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.4"/>
+        <rect x="-96" y="-92" width="192" height="204" rx="28" fill="#D95D39" opacity="0.12"/><rect x="-55.0" y="-100" width="110.1" height="18" rx="6" fill="none" stroke="#D95D39" stroke-width="4"/><rect x="-86" y="-82" width="172" height="188" rx="20" fill="#14181c" fill-opacity="0.58" stroke="#D95D39" stroke-width="4"/><line x1="-70" y1="-58" x2="-70" y2="82" stroke="#D95D39" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+        <!-- Tiny ceramic vase inside -->
+        <ellipse cx="-26" cy="48" rx="22" ry="28" fill="#F4F4F0"/>
+        <rect x="-38" y="8" width="24" height="16" rx="4" fill="#F4F4F0"/>
+        <!-- Tiny sailboat inside -->
+        <polygon points="10,48 56,48 46,66 18,66" fill="#D95D39"/>
+        <polygon points="34,48 34,-6 62,38" fill="#F4F4F0"/>
+        <polygon points="0,-48 3.9200000000000004,-37.92 14,-34 3.9200000000000004,-30.08 0,-20 -3.9200000000000004,-30.08 -14,-34 -3.9200000000000004,-37.92" fill="#D95D39"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

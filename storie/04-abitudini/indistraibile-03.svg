@@ -1,0 +1,32 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s38-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s38-3-sfondo)"/><g class="opera">
+      <rect x="0" y="386" width="800" height="64" fill="#112726" opacity="0.5"/><line x1="0" y1="386" x2="800" y2="386" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Calendar frame -->
+      <rect x="110" y="58" width="580" height="314" rx="16" fill="#112726" stroke="#F5F2EB" stroke-width="3"/>
+      <rect x="110" y="58" width="580" height="44" rx="16" fill="#1F4E46"/>
+      <rect x="110" y="86" width="580" height="16" fill="#1F4E46"/>
+      <!-- Header binding rings -->
+      <rect x="188" y="44" width="12" height="28" rx="6" fill="#E09F3E"/><rect x="298" y="44" width="12" height="28" rx="6" fill="#E09F3E"/><rect x="408" y="44" width="12" height="28" rx="6" fill="#E09F3E"/><rect x="518" y="44" width="12" height="28" rx="6" fill="#E09F3E"/><rect x="608" y="44" width="12" height="28" rx="6" fill="#E09F3E"/>
+      <line x1="132" y1="92" x2="132" y2="366" stroke="#869d95" stroke-width="1.2" opacity="0.24"/><line x1="244" y1="92" x2="244" y2="366" stroke="#869d95" stroke-width="1.2" opacity="0.24"/><line x1="356" y1="92" x2="356" y2="366" stroke="#869d95" stroke-width="1.2" opacity="0.24"/><line x1="468" y1="92" x2="468" y2="366" stroke="#869d95" stroke-width="1.2" opacity="0.24"/><line x1="580" y1="92" x2="580" y2="366" stroke="#869d95" stroke-width="1.2" opacity="0.24"/>
+      <line x1="126" y1="154" x2="674" y2="154" stroke="#869d95" stroke-width="1" opacity="0.2"/><line x1="126" y1="210" x2="674" y2="210" stroke="#869d95" stroke-width="1" opacity="0.2"/><line x1="126" y1="266" x2="674" y2="266" stroke="#869d95" stroke-width="1" opacity="0.2"/><line x1="126" y1="322" x2="674" y2="322" stroke="#869d95" stroke-width="1" opacity="0.2"/>
+      <!-- Time-boxed blocks: Work (cream), Play/Child (accent glow), Rest (soft), Social (small dot block) -->
+      <rect x="142" y="114" width="90" height="84" rx="10" fill="#F5F2EB" opacity="0.9"/>
+      <rect x="254" y="114" width="90" height="46" rx="10" fill="#52756e"/>
+      <rect x="254" y="172" width="90" height="84" rx="10" fill="#F5F2EB" opacity="0.88"/>
+      <!-- Highlighted family/play block with heart -->
+      <circle cx="411" cy="240" r="62" fill="#E09F3E" opacity="0.2"/><circle cx="411" cy="240" r="44.6" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.48"/>
+      <rect x="366" y="172" width="90" height="134" rx="12" fill="#E09F3E"/>
+      <path d="M 411 258 C 390 242 388 224 402 220 C 407 219 410 223 411 227 C 412 223 415 219 420 220 C 434 224 432 242 411 258 Z" fill="#F5F2EB"/>
+      <!-- Rest block with crescent moon -->
+      <rect x="478" y="220" width="90" height="86" rx="10" fill="#897b42"/>
+      <path d="M 526 244 A 20 20 0 1 0 546 272 A 15 15 0 1 1 526 244 Z" fill="#F5F2EB"/>
+      <!-- Scheduled social mini-block -->
+      <rect x="590" y="122" width="82" height="58" rx="10" fill="#1F4E46" stroke="#E09F3E" stroke-width="2.5"/>
+      <circle cx="614" cy="151" r="7" fill="#E09F3E"/>
+      <circle cx="634" cy="151" r="7" fill="#F5F2EB" opacity="0.8"/>
+      <circle cx="654" cy="151" r="7" fill="#52756e"/>
+      <!-- Bottom row balance blocks -->
+      <rect x="142" y="222" width="90" height="122" rx="10" fill="#52756e" opacity="0.85"/>
+      <rect x="590" y="202" width="82" height="138" rx="10" fill="#F5F2EB" opacity="0.86"/>
+      <rect x="366" y="114" width="90" height="44" rx="10" fill="#52756e" opacity="0.72"/>
+      <circle cx="631" cy="271" r="20" fill="#E09F3E"/><polyline points="621.4,271.8 628.6,279.4 641.4,263.8" fill="none" stroke="#F5F2EB" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

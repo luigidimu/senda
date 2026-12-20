@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s129-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s129-4-sfondo)"/><g class="opera">
+      <!-- Steep ascending slope -->
+      <polygon points="64,376 736,126 736,410 64,410" fill="#2e2109" opacity="0.68"/>
+      <line x1="64" y1="376" x2="736" y2="126" stroke="#f9f2eb" stroke-width="4"/>
+      <!-- Summit star -->
+      <circle cx="704" cy="108" r="48" fill="#0ec7de" opacity="0.2"/><circle cx="704" cy="108" r="34.6" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.45"/>
+      <polygon points="704,88 709.6,102.4 724,108 709.6,113.6 704,128 698.4,113.6 684,108 698.4,102.4" fill="#f9f2eb"/>
+      <!-- Minimalist cyclist rising along slope -->
+      <g transform="translate(328, 256) rotate(-20)">
+        <circle cx="-48" cy="14" r="28" fill="none" stroke="#f9f2eb" stroke-width="5"/>
+        <circle cx="48" cy="14" r="28" fill="none" stroke="#f9f2eb" stroke-width="5"/>
+        <polyline points="-48,14 -8,-24 38,-24 48,14" fill="none" stroke="#0ec7de" stroke-width="6" stroke-linejoin="round"/>
+        <circle cx="14" cy="-58" r="16" fill="#f9f2eb"/>
+      </g>
+      <!-- Uplifting rhythmic voice arcs radiating upward from head -->
+      <path d="M 366 172 A 40 40 0 0 1 434 212" fill="none" stroke="#0ec7de" stroke-width="4" stroke-linecap="round" opacity="0.88"/><path d="M 390 156 A 66 66 0 0 1 456 204" fill="none" stroke="#0ec7de" stroke-width="4" stroke-linecap="round" opacity="0.68"/><path d="M 414 140 A 92 92 0 0 1 478 196" fill="none" stroke="#0ec7de" stroke-width="4" stroke-linecap="round" opacity="0.48"/><path d="M 438 124 A 118 118 0 0 1 500 188" fill="none" stroke="#0ec7de" stroke-width="4" stroke-linecap="round" opacity="0.28"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

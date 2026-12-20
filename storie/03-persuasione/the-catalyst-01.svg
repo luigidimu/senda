@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s30-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s30-1-sfondo)"/><g class="opera">
+      <!-- Gentle downward slope -->
+      <polygon points="40,180 760,378 760,416 40,416" fill="#32131b" opacity="0.7"/>
+      <line x1="40" y1="180" x2="760" y2="378" stroke="#F4EFE6" stroke-width="2.5" opacity="0.45"/>
+      <!-- Dashed roll trajectory ahead -->
+      <path d="M 355 215 Q 500 220 658 296" fill="none" stroke="#C89B3C" stroke-width="3" stroke-dasharray="7 8" opacity="0.7"/>
+      <polygon points="668,302 646,304 655,283" fill="#C89B3C"/>
+      <!-- Massive boulder -->
+      <circle cx="280" cy="178" r="108" fill="#F4EFE6" opacity="0.06"/><circle cx="280" cy="178" r="77.8" fill="none" stroke="#F4EFE6" stroke-width="1.8" opacity="0.16"/>
+      <circle cx="280" cy="178" r="82" fill="#ae8386" stroke="#F4EFE6" stroke-width="3"/>
+      <path d="M 226 140 Q 272 112 324 134" fill="none" stroke="#F4EFE6" stroke-width="3" opacity="0.32" stroke-linecap="round"/>
+      <!-- Tiny glowing wedge pulled out -->
+      <g transform="translate(362, 266) rotate(16)">
+        <circle cx="18" cy="0" r="38" fill="#C89B3C" opacity="0.18"/><circle cx="18" cy="0" r="27.4" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.5"/>
+        <polygon points="-24,12 24,12 24,-10" fill="#C89B3C"/>
+        <line x1="34" y1="2" x2="76" y2="2" stroke="#C89B3C" stroke-width="4" stroke-linecap="round"/>
+        <polygon points="86,2 68,-8 68,12" fill="#C89B3C"/>
+      </g>
+      <!-- Faint wasted push lines behind boulder -->
+      <g opacity="0.32">
+        <line x1="126" y1="168" x2="180" y2="168" stroke="#F4EFE6" stroke-width="4" stroke-linecap="round"/>
+        <line x1="138" y1="194" x2="186" y2="194" stroke="#F4EFE6" stroke-width="4" stroke-linecap="round"/>
+        <line x1="116" y1="184" x2="128" y2="168" stroke="#F4EFE6" stroke-width="3"/>
+      </g>
+      <!-- Ghost future boulder -->
+      <circle cx="672" cy="272" r="48" fill="none" stroke="#C89B3C" stroke-width="2" stroke-dasharray="5 6" opacity="0.45"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

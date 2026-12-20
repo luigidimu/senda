@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s175-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s175-3-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#321d16" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <!-- Centered luminous hero jar -->
+      <rect x="266" y="90" width="268" height="288" rx="28" fill="#31ccb0" opacity="0.12"/><rect x="320.6" y="82" width="158.7" height="18" rx="6" fill="none" stroke="#31ccb0" stroke-width="4"/><rect x="276" y="100" width="248" height="272" rx="20" fill="#321d16" fill-opacity="0.58" stroke="#31ccb0" stroke-width="4"/><line x1="292" y1="124" x2="292" y2="348" stroke="#31ccb0" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+      <!-- Victory keepsake tokens stacked inside the jar -->
+      <polygon points="344,294 349.6,308.4 364,314 349.6,319.6 344,334 338.4,319.6 324,314 338.4,308.4" fill="#31ccb0"/>
+      <polygon points="418,334 456,282 494,334" fill="#fbf1ed"/>
+      <circle cx="386" cy="264" r="24" fill="#31ccb0"/>
+      <circle cx="386" cy="264" r="14" fill="#fbf1ed"/><polyline points="379.3,264.6 384.3,269.9 393.3,259.0" fill="none" stroke="#31ccb0" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="316" y="218" width="44" height="24" rx="12" fill="#fbf1ed" opacity="0.88"/>
+      <polygon points="434,202 464,184 484,218 450,234" fill="#31ccb0"/>
+      <polygon points="388,146 392.48,157.52 404,162 392.48,166.48 388,178 383.52,166.48 372,162 383.52,157.52" fill="#fbf1ed"/>
+      <!-- Floating spark outside lid -->
+      <polygon points="224,136 227.36,144.64 236,148 227.36,151.36 224,160 220.64,151.36 212,148 220.64,144.64" fill="#31ccb0"/>
+      <polygon points="584,156 586.8,163.2 594,166 586.8,168.8 584,176 581.2,168.8 574,166 581.2,163.2" fill="#fbf1ed"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

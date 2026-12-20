@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s88-10-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s88-10-sfondo)"/><g class="opera">
+      <!-- Layered sweeping river across frame -->
+      <path d="M 0 270 Q 160 198 340 272 T 680 264 L 800 242 L 800 374 Q 620 402 440 356 T 0 364 Z"
+            fill="#0f262f" opacity="0.8"/>
+      <path d="M 0 296 Q 160 228 340 296 T 680 290 L 800 268" fill="none" stroke="#837c4d" stroke-width="5" opacity="0.85"/>
+      <path d="M 0 326 Q 170 258 360 326 T 720 318 L 800 302" fill="none" stroke="#F5F3EC" stroke-width="2.5" opacity="0.5"/>
+      <!-- Graceful rhythm arcs above the river -->
+      <path d="M 160 146 Q 290 66 420 142 T 680 128" fill="none" stroke="#D9A441" stroke-width="3" stroke-dasharray="8 9" opacity="0.72"/>
+      <circle cx="400" cy="178" r="96" fill="#D9A441" opacity="0.12"/><circle cx="400" cy="178" r="69.1" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.35"/>
+      <!-- Center dancing balanced figure riding the rhythm -->
+      <g opacity="1.0"><circle cx="400" cy="118" r="20.2" fill="#F5F3EC"/><path d="M 372.4 213.7 L 372.4 173.2 A 27.6 27.6 0 0 1 427.6 173.2 L 427.6 213.7 Z" fill="#F5F3EC"/><rect x="379.8" y="211.7" width="16.6" height="62.6" rx="4.6" fill="#F5F3EC"/><rect x="403.7" y="211.7" width="16.6" height="62.6" rx="4.6" fill="#F5F3EC"/></g>
+      <!-- Flowing ribbon scarf trailing with current -->
+      <path d="M 374 166 Q 318 140 256 178 T 156 154" fill="none" stroke="#D9A441" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 426 166 Q 486 126 552 162 T 658 134" fill="none" stroke="#D9A441" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+      <!-- Stepping ripples on water -->
+      <ellipse cx="400" cy="306" rx="68" ry="12" fill="none" stroke="#F5F3EC" stroke-width="2" opacity="0.55"/>
+      <ellipse cx="400" cy="306" rx="108" ry="18" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.4"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

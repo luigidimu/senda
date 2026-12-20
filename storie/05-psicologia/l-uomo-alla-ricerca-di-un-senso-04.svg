@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s42-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s42-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#171827" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Night window moon upper left -->
+      <path d="M 148 76 A 38 38 0 1 0 192 132 A 28 28 0 1 1 148 76 Z" fill="#F5F3EE" opacity="0.78"/>
+      <polygon points="268,82 270.8,89.2 278,92 270.8,94.8 268,102 265.2,94.8 258,92 265.2,89.2" fill="#5d5a71"/>
+      <polygon points="664,104 667.36,112.64 676,116 667.36,119.36 664,128 660.64,119.36 652,116 660.64,112.64" fill="#F5F3EE"/>
+      <!-- Open peaceful book resting calmly at bottom -->
+      <g transform="translate(262, 286)">
+        <path d="M 0 18 Q 70 -10 138 18 L 138 82 Q 70 54 0 82 Z" fill="#F5F3EE"/>
+        <path d="M 276 18 Q 206 -10 138 18 L 138 82 Q 206 54 276 82 Z" fill="#F5F3EE" opacity="0.9"/>
+        <line x1="138" y1="18" x2="138" y2="82" stroke="#171827" stroke-width="3"/>
+      </g>
+      <!-- Gentle dotted spiral floating down unforced -->
+      <path d="M 604 102 Q 524 146 474 176 Q 416 208 400 264" fill="none" stroke="#E07A5F" stroke-width="3.5" stroke-dasharray="6 8" stroke-linecap="round"/>
+      <!-- Delicate golden dove/bird landing calmly on the book -->
+      <circle cx="432" cy="186" r="62" fill="#E07A5F" opacity="0.16"/><circle cx="432" cy="186" r="44.6" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.44"/>
+      <path d="M 382 192 Q 418 158 468 176 Q 438 198 462 216 Q 416 226 382 192 Z" fill="#E07A5F"/>
+      <circle cx="404" cy="186" r="4" fill="#F5F3EE"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

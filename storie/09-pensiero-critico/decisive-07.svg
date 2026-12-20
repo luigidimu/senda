@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s89-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s89-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0f262f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left board -->
+      <g transform="translate(96, 118) rotate(-5)">
+        <rect x="0" y="0" width="176" height="224" rx="14" fill="#0f262f" stroke="#F5F3EC" stroke-width="3"/>
+        <circle cx="88" cy="96" r="38" fill="#4f737f"/>
+        <rect x="34" y="158" width="108" height="12" rx="5" fill="#839ca1"/>
+        <rect x="52" y="182" width="72" height="10" rx="5" fill="#839ca1" opacity="0.6"/>
+      </g>
+      <!-- Center featured board -->
+      <g transform="translate(312, 86)">
+        <circle cx="88" cy="124" r="126" fill="#D9A441" opacity="0.14"/><circle cx="88" cy="124" r="90.7" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.42"/>
+        <rect x="0" y="0" width="176" height="248" rx="14" fill="#F5F3EC"/>
+        <polygon points="88,46 134,126 42,126" fill="#D9A441"/>
+        <rect x="34" y="156" width="108" height="14" rx="5" fill="#0f262f" opacity="0.65"/>
+        <rect x="46" y="182" width="84" height="10" rx="5" fill="#0f262f" opacity="0.4"/>
+        <circle cx="142" cy="34" r="20" fill="#D9A441"/><polyline points="132.4,34.8 139.6,42.4 152.4,26.8" fill="none" stroke="#F5F3EC" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- Right board -->
+      <g transform="translate(528, 118) rotate(5)">
+        <rect x="0" y="0" width="176" height="224" rx="14" fill="#0f262f" stroke="#F5F3EC" stroke-width="3"/>
+        <rect x="48" y="60" width="80" height="72" rx="12" fill="#837c4d"/>
+        <rect x="34" y="158" width="108" height="12" rx="5" fill="#839ca1"/>
+        <rect x="52" y="182" width="72" height="10" rx="5" fill="#839ca1" opacity="0.6"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

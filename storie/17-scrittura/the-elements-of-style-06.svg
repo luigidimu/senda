@@ -1,0 +1,15 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s166-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s166-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#172439" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#eff4fc" stroke-width="1.6" opacity="0.2"/>
+      <!-- Understated opening & middle blocks -->
+      <rect x="108" y="316" width="92" height="58" rx="10" fill="#8b9ab6" opacity="0.72"/>
+      <rect x="224" y="294" width="92" height="80" rx="10" fill="#5c7095"/>
+      <rect x="340" y="272" width="92" height="102" rx="10" fill="#eff4fc" opacity="0.85"/>
+      <rect x="456" y="250" width="92" height="124" rx="10" fill="#eff4fc"/>
+      <!-- Towering powerful radiant end-position block -->
+      <circle cx="632" cy="198" r="118" fill="#f69370" opacity="0.18"/><circle cx="632" cy="198" r="85.0" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.5"/>
+      <rect x="576" y="128" width="112" height="246" rx="14" fill="#f69370"/>
+      <polygon points="632,58 639.84,78.16 660,86 639.84,93.84 632,114 624.16,93.84 604,86 624.16,78.16" fill="#f69370"/>
+      <polygon points="632,74 635.36,82.64 644,86 635.36,89.36 632,98 628.64,89.36 620,86 628.64,82.64" fill="#eff4fc"/>
+      <!-- Ascending momentum line connecting cadence tops -->
+      <path d="M 154 294 L 502 226 L 614 106" fill="none" stroke="#eff4fc" stroke-width="3" stroke-dasharray="6 6" opacity="0.65"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

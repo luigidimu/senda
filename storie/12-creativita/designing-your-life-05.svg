@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s117-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#4b3d70"/><stop offset="1" stop-color="#372e53"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#372e53"/><rect class="sfondo" width="800" height="450" fill="url(#s117-5-sfondo)"/><g class="opera">
+      <rect x="0" y="362" width="800" height="88" fill="#242037" opacity="0.5"/><line x1="0" y1="362" x2="800" y2="362" stroke="#f4f2fb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Warm window frame behind table hinting at future path -->
+      <rect x="292" y="72" width="216" height="158" rx="14" fill="#242037" stroke="#f4f2fb" stroke-width="3"/>
+      <circle cx="400" cy="148" r="72" fill="#e3a348" opacity="0.16"/><circle cx="400" cy="148" r="51.8" fill="none" stroke="#e3a348" stroke-width="1.8" opacity="0.4"/>
+      <circle cx="400" cy="138" r="24" fill="#e3a348" opacity="0.85"/>
+      <path d="M 314 216 Q 368 172 414 198 T 486 184 L 486 216 Z" fill="#f4f2fb" opacity="0.35"/>
+      <!-- Small round café table -->
+      <rect x="336" y="274" width="128" height="12" rx="5" fill="#f4f2fb"/>
+      <rect x="394" y="286" width="12" height="76" fill="#f4f2fb" opacity="0.72"/>
+      <!-- Two steaming cups -->
+      <rect x="358" y="252" width="24" height="22" rx="4" fill="#e3a348"/>
+      <rect x="418" y="252" width="24" height="22" rx="4" fill="#f4f2fb"/>
+      <!-- Left and right minimalist chairs / silhouettes -->
+      <g opacity="1.0"><circle cx="236" cy="178" r="18.0" fill="#f4f2fb"/><path d="M 211.4 263.3 L 211.4 227.2 A 24.6 24.6 0 0 1 260.6 227.2 L 260.6 263.3 Z" fill="#f4f2fb"/><rect x="218.0" y="261.3" width="14.8" height="55.8" rx="4.1" fill="#f4f2fb"/><rect x="239.3" y="261.3" width="14.8" height="55.8" rx="4.1" fill="#f4f2fb"/></g>
+      <g opacity="1.0"><circle cx="564" cy="178" r="18.0" fill="#e3a348"/><path d="M 539.4 263.3 L 539.4 227.2 A 24.6 24.6 0 0 1 588.6 227.2 L 588.6 263.3 Z" fill="#e3a348"/><rect x="546.0" y="261.3" width="14.8" height="55.8" rx="4.1" fill="#e3a348"/><rect x="567.3" y="261.3" width="14.8" height="55.8" rx="4.1" fill="#e3a348"/></g>
+      <!-- Gentle conversation wave -->
+      <path d="M 294 186 Q 400 132 506 186" fill="none" stroke="#e3a348" stroke-width="3" stroke-dasharray="6 6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f4f2fb" stroke-opacity=".13"/></svg>

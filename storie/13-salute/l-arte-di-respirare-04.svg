@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s122-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s122-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#2e2109" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#2e2109" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#f9f2eb" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Frantic rapid high-amplitude spiky bursts -->
+      <g transform="translate(88, 224)" opacity="0.68">
+        <polyline points="0,0 18,-68 36,68 54,-74 72,74 90,-68 108,68 126,-74 144,74 162,-68 180,68 198,-64 216,64"
+                  fill="none" stroke="#ab9571" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <!-- RIGHT: Calm floating feather gliding effortlessly over gentle pause line -->
+      <g transform="translate(600, 214)">
+        <circle cx="0" cy="-12" r="106" fill="#0ec7de" opacity="0.16"/><circle cx="0" cy="-12" r="76.3" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.42"/>
+        <path d="M -52 28 C -22 -48 48 -68 74 -48 C 48 -14 14 26 -52 28 Z" fill="#f9f2eb"/>
+        <line x1="-68" y1="42" x2="64" y2="-42" stroke="#0ec7de" stroke-width="4" stroke-linecap="round"/>
+        <!-- Wide serene calm pause ribbon underneath -->
+        <line x1="-116" y1="88" x2="116" y2="88" stroke="#0ec7de" stroke-width="6" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

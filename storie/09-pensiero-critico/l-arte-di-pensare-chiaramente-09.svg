@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s87-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s87-9-sfondo)"/><g class="opera">
+      <rect x="0" y="384" width="800" height="66" fill="#0f262f" opacity="0.5"/><line x1="0" y1="384" x2="800" y2="384" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Tilted asymmetric balance scale -->
+      <polygon points="400,206 368,384 432,384" fill="#0f262f" stroke="#F5F3EC" stroke-width="3"/>
+      <line x1="126" y1="158" x2="674" y2="288" stroke="#F5F3EC" stroke-width="9" stroke-linecap="round"/>
+      <!-- LEFT: modest gain banknote rising lightly -->
+      <g transform="translate(186, 128)">
+        <rect x="-56" y="-28" width="112" height="56" rx="8" fill="#F5F3EC" stroke="#D9A441" stroke-width="3"/>
+        <circle cx="0" cy="0" r="14" fill="#D9A441"/>
+        <path d="M -18 -56 Q 0 -76 18 -56" fill="none" stroke="#D9A441" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <!-- RIGHT: identical loss banknote plunging heavily with shadow ripples -->
+      <g transform="translate(612, 312)">
+        <circle cx="0" cy="0" r="74" fill="#839ca1" opacity="0.14"/><circle cx="0" cy="0" r="53.3" fill="none" stroke="#839ca1" stroke-width="1.8" opacity="0.35"/>
+        <rect x="-56" y="-28" width="112" height="56" rx="8" fill="#0f262f" stroke="#D9A441" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="14" fill="#839ca1"/>
+        <!-- Heavy downward pull arrows -->
+        <line x1="-24" y1="-64" x2="-24" y2="-36" stroke="#D9A441" stroke-width="4" stroke-linecap="round"/>
+        <line x1="24" y1="-64" x2="24" y2="-36" stroke="#D9A441" stroke-width="4" stroke-linecap="round"/>
+        <polygon points="-24,-30 -32,-44 -16,-44" fill="#D9A441"/>
+        <polygon points="24,-30 16,-44 32,-44" fill="#D9A441"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

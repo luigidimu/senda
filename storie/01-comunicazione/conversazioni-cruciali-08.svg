@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s3-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s3-8-sfondo)"/><g class="opera">
+      <rect x="0" y="382" width="800" height="68" fill="#111f30" opacity="0.5"/><line x1="0" y1="382" x2="800" y2="382" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Bottom-center anchor: bare neutral fact (unanswered phone) -->
+      <rect x="366" y="294" width="68" height="72" rx="12" fill="#F6F2EA"/>
+      <rect x="378" y="308" width="44" height="38" rx="5" fill="#172c47"/>
+      <circle cx="400" cy="356" r="4" fill="#172c47"/>
+      <!-- Branching dotted paths rising left (stormy story) and right (true explanation) -->
+      <path d="M 380 288 Q 290 250 228 214" fill="none" stroke="#8692a2" stroke-width="4" stroke-dasharray="7 7"/>
+      <path d="M 420 288 Q 510 250 572 214" fill="none" stroke="#D96B43" stroke-width="4.5" stroke-linecap="round"/>
+      <!-- LEFT: Dark stormy assumption cloud -->
+      <g opacity="0.72">
+        <path d="M 118 198 L 314 198 A 34 34 0 0 0 306 130 A 48 48 0 0 0 218 110 A 42 42 0 0 0 118 198 Z"
+              fill="#111f30" stroke="#8692a2" stroke-width="3.5"/>
+        <polygon points="212,138 192,172 210,172 202,202 228,162 210,162" fill="#855550"/>
+      </g>
+      <!-- RIGHT: Calm sunlit alternative reality bubble (broken phone + travel plane) -->
+      <circle cx="576" cy="152" r="114" fill="#D96B43" opacity="0.16"/><circle cx="576" cy="152" r="82.1" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.44"/>
+      <circle cx="576" cy="152" r="82" fill="#F6F2EA"/>
+      <!-- Little airplane silhouette -->
+      <polygon points="528,128 614,108 584,148 564,138" fill="#D96B43"/>
+      <!-- Cracked phone silhouette -->
+      <rect x="556" y="156" width="38" height="58" rx="6" fill="#1E3A5F"/>
+      <polyline points="576,158 568,176 582,188 572,208" fill="none" stroke="#D96B43" stroke-width="3"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

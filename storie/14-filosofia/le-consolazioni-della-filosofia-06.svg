@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s140-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s140-6-sfondo)"/><g class="opera">
+      <!-- Radiant dawn sun behind jagged alpine range -->
+      <circle cx="512" cy="114" r="96" fill="#ed8ec0" opacity="0.18"/><circle cx="512" cy="114" r="69.1" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.42"/>
+      <circle cx="512" cy="114" r="46" fill="#ed8ec0"/>
+      <!-- Far mountain peaks -->
+      <polygon points="44,398 228,158 382,398" fill="#04282f" opacity="0.72"/>
+      <polygon points="246,398 486,126 756,398" fill="#033c45"/>
+      <polygon points="486,126 426,216 486,192 544,226" fill="#ebf6f8" opacity="0.82"/>
+      <!-- Winding trail climbing toward crest -->
+      <path d="M 144 402 C 254 326 322 356 382 288 C 436 226 456 178 486 126"
+            fill="none" stroke="#ed8ec0" stroke-width="5" stroke-dasharray="9 7"/>
+      <!-- Foreground dark thorny roots anchoring directly into bright alpine bloom -->
+      <g transform="translate(226, 304)">
+        <path d="M 0 0 C -36 36 -74 34 -98 76" fill="none" stroke="#71a0a7" stroke-width="6" stroke-linecap="round"/>
+        <path d="M 0 0 C 32 34 68 42 96 76" fill="none" stroke="#71a0a7" stroke-width="6" stroke-linecap="round"/>
+        <polygon points="-44,32 -54,18 -36,24" fill="#71a0a7"/>
+        <polygon points="40,30 56,22 44,40" fill="#71a0a7"/>
+        <line x1="0" y1="0" x2="0" y2="-76" stroke="#ebf6f8" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="0" cy="-86" r="42" fill="#ed8ec0" opacity="0.2"/><circle cx="0" cy="-86" r="30.2" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.45"/>
+        <circle cx="0" cy="-86" r="20" fill="#ed8ec0"/>
+        <polygon points="0,-98 3.3600000000000003,-89.36 12,-86 3.3600000000000003,-82.64 0,-74 -3.3600000000000003,-82.64 -12,-86 -3.3600000000000003,-89.36" fill="#ebf6f8"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

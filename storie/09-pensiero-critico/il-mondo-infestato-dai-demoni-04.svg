@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s90-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s90-4-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#0f262f" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#0f262f" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F5F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Subjective endless debate -->
+      <g opacity="0.72">
+        <rect x="74" y="106" width="166" height="74" rx="20" fill="#0f262f" stroke="#839ca1" stroke-width="2.5"/>
+        <path d="M 102 143 Q 118 128 134 143 T 166 143 T 198 143" fill="none" stroke="#839ca1" stroke-width="4" stroke-linecap="round"/>
+        <rect x="164" y="212" width="166" height="74" rx="20" fill="#0f262f" stroke="#839ca1" stroke-width="2.5"/>
+        <path d="M 192 249 Q 214 264 236 249 T 280 249" fill="none" stroke="#839ca1" stroke-width="4" stroke-linecap="round"/>
+        <!-- Circular looping arrow (going nowhere) -->
+        <path d="M 118 228 A 42 42 0 0 1 118 190" fill="none" stroke="#4f737f" stroke-width="2.5" stroke-dasharray="5 5"/>
+        <path d="M 284 164 A 42 42 0 0 1 284 202" fill="none" stroke="#4f737f" stroke-width="2.5" stroke-dasharray="5 5"/>
+        <circle cx="116" cy="322" r="18" fill="#839ca1" opacity="0.5"/>
+        <circle cx="282" cy="322" r="18" fill="#839ca1" opacity="0.5"/>
+      </g>
+      <!-- RIGHT: Real measurement — stopwatch + crisp bar chart -->
+      <circle cx="504" cy="128" r="56" fill="#D9A441" opacity="0.14"/><circle cx="504" cy="128" r="40.3" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.42"/>
+      <!-- Stopwatch -->
+      <rect x="492" y="68" width="24" height="10" rx="3" fill="#F5F3EC"/>
+      <circle cx="504" cy="128" r="44" fill="#143845" stroke="#F5F3EC" stroke-width="4"/>
+      <line x1="504" y1="128" x2="504" y2="98" stroke="#D9A441" stroke-width="4" stroke-linecap="round"/>
+      <line x1="504" y1="128" x2="528" y2="140" stroke="#F5F3EC" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="504" cy="128" r="5" fill="#D9A441"/>
+      <!-- Dashboard chart panel -->
+      <rect x="486" y="182" width="240" height="168" rx="12" fill="#0f262f" stroke="#F5F3EC" stroke-width="2.5"/>
+      <line x1="506" y1="334" x2="708" y2="334" stroke="#F5F3EC" stroke-width="2" opacity="0.7"/>
+      <line x1="506" y1="262" x2="708" y2="262" stroke="#D9A441" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.55"/>
+      <rect x="518" y="286" width="36" height="48" rx="5" fill="#839ca1" opacity="0.9"/><rect x="566" y="250" width="36" height="84" rx="5" fill="#4f737f" opacity="0.9"/><rect x="614" y="198" width="36" height="136" rx="5" fill="#D9A441" opacity="0.9"/><rect x="662" y="228" width="36" height="106" rx="5" fill="#F5F3EC" opacity="0.9"/>
+      <circle cx="688" cy="128" r="22" fill="#D9A441"/><polyline points="677.4,128.9 685.4,137.2 699.4,120.1" fill="none" stroke="#143845" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

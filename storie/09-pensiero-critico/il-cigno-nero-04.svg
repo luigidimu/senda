@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s84-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s84-4-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#0f262f" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Retro TV frame -->
+      <line x1="340" y1="84" x2="292" y2="44" stroke="#F5F3EC" stroke-width="3.5" stroke-linecap="round" opacity="0.65"/>
+      <line x1="460" y1="84" x2="508" y2="44" stroke="#F5F3EC" stroke-width="3.5" stroke-linecap="round" opacity="0.65"/>
+      <rect x="144" y="84" width="512" height="262" rx="22" fill="#0f262f" stroke="#F5F3EC" stroke-width="3.5"/>
+      <rect x="174" y="112" width="452" height="206" rx="12" fill="#143845" stroke="#839ca1" stroke-width="2"/>
+      <!-- Subtle chart grid -->
+      <line x1="190" y1="148" x2="610" y2="148" stroke="#839ca1" stroke-width="1" opacity="0.18"/><line x1="190" y1="184" x2="610" y2="184" stroke="#839ca1" stroke-width="1" opacity="0.18"/><line x1="190" y1="220" x2="610" y2="220" stroke="#839ca1" stroke-width="1" opacity="0.18"/><line x1="190" y1="256" x2="610" y2="256" stroke="#839ca1" stroke-width="1" opacity="0.18"/><line x1="190" y1="292" x2="610" y2="292" stroke="#839ca1" stroke-width="1" opacity="0.18"/>
+      <!-- Wild erratic market noise -->
+      <polyline points="190,224 218,248 242,192 266,272 290,210 318,284 344,186 368,256 394,230 420,172 444,290 468,244 494,218 520,268 548,196 574,242 608,214"
+                fill="none" stroke="#839ca1" stroke-width="3" stroke-linejoin="round" opacity="0.62"/>
+      <!-- Tidy artificial stitched story curve overlaid -->
+      <path d="M 242 192 Q 344 122 420 172 T 608 214" fill="none" stroke="#D9A441" stroke-width="6" stroke-dasharray="10 8" stroke-linecap="round"/>
+      <circle cx="242" cy="192" r="9" fill="#D9A441"/>
+      <circle cx="420" cy="172" r="9" fill="#D9A441"/>
+      <circle cx="608" cy="214" r="9" fill="#D9A441"/>
+      <!-- Stand feet -->
+      <rect x="236" y="346" width="52" height="24" rx="5" fill="#839ca1" opacity="0.7"/>
+      <rect x="512" y="346" width="52" height="24" rx="5" fill="#839ca1" opacity="0.7"/>
+      <!-- Broadcast glow dots -->
+      <circle cx="606" cy="364" r="6" fill="#D9A441"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

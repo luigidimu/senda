@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s4-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s4-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#111f30" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Top-left: quiet train window silhouette & overloaded timer -->
+      <g transform="translate(76, 82)" opacity="0.68">
+        <rect x="0" y="0" width="218" height="148" rx="16" fill="#111f30" stroke="#8692a2" stroke-width="3"/>
+        <rect x="24" y="24" width="170" height="72" rx="10" fill="#172c47"/>
+        <!-- Jagged tangled silent inner line -->
+        <polyline points="36,78 58,42 74,84 96,38 112,82 136,46 156,78 182,40"
+                  fill="none" stroke="#8692a2" stroke-width="3.5" stroke-linejoin="round"/>
+        <circle cx="110" cy="126" r="10" fill="none" stroke="#8692a2" stroke-width="2.5"/>
+        <line x1="110" y1="126" x2="110" y2="119" stroke="#8692a2" stroke-width="2.5"/>
+      </g>
+      <!-- Arrow transitioning to spoken rehearsal -->
+      <line x1="316" y1="156" x2="368" y2="156" stroke="#D96B43" stroke-width="4" stroke-dasharray="6 6"/>
+      <polygon points="380,156 360,145 360,167" fill="#D96B43"/>
+      <!-- Right: speaker projecting three crisp harmonic sound waves to listener -->
+      <circle cx="576" cy="212" r="134" fill="#D96B43" opacity="0.12"/><circle cx="576" cy="212" r="96.5" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.35"/>
+      <g opacity="1.0"><circle cx="434" cy="152" r="20.2" fill="#F6F2EA"/><path d="M 406.4 247.7 L 406.4 207.2 A 27.6 27.6 0 0 1 461.6 207.2 L 461.6 247.7 Z" fill="#F6F2EA"/><rect x="413.8" y="245.7" width="16.6" height="62.6" rx="4.6" fill="#F6F2EA"/><rect x="437.7" y="245.7" width="16.6" height="62.6" rx="4.6" fill="#F6F2EA"/></g>
+      <g opacity="1.0"><circle cx="700" cy="152" r="19.4" fill="#D96B43"/><path d="M 673.6 243.5 L 673.6 204.8 A 26.4 26.4 0 0 1 726.4 204.8 L 726.4 243.5 Z" fill="#D96B43"/><rect x="680.6" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#D96B43"/><rect x="703.5" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#D96B43"/></g>
+      <!-- Three smooth rhythmic rehearsal wave arcs -->
+      <path d="M 488 158 Q 512 126 512 158 Q 512 190 488 158" fill="none" stroke="#D96B43" stroke-width="0"/>
+      <path d="M 498 116 A 56 56 0 0 1 498 200" fill="none" stroke="#F6F2EA" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 532 96 A 84 84 0 0 1 532 220" fill="none" stroke="#D96B43" stroke-width="5.5" stroke-linecap="round"/>
+      <path d="M 566 76 A 112 112 0 0 1 566 240" fill="none" stroke="#F6F2EA" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+      <!-- Bottom 3 rehearsal rhythm pills with checkmarks -->
+      <circle cx="224" cy="318" r="22" fill="#D96B43"/><polyline points="213.4,318.9 221.4,327.2 235.4,310.1" fill="none" stroke="#F6F2EA" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="324" cy="318" r="22" fill="#D96B43"/><polyline points="313.4,318.9 321.4,327.2 335.4,310.1" fill="none" stroke="#F6F2EA" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="424" cy="318" r="22" fill="#D96B43"/><polyline points="413.4,318.9 421.4,327.2 435.4,310.1" fill="none" stroke="#F6F2EA" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="252" y1="318" x2="296" y2="318" stroke="#F6F2EA" stroke-width="3" opacity="0.4"/>
+      <line x1="352" y1="318" x2="396" y2="318" stroke="#F6F2EA" stroke-width="3" opacity="0.4"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

@@ -1,0 +1,32 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s13-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s13-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle balanced scale beam behind -->
+      <line x1="220" y1="98" x2="580" y2="98" stroke="#F7F3EC" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+      <polygon points="400,66 382,98 418,98" fill="#E8846B"/>
+      <circle cx="220" cy="98" r="10" fill="#F7F3EC" opacity="0.72"/>
+      <circle cx="580" cy="98" r="10" fill="#F7F3EC" opacity="0.72"/>
+      <!-- Minimalist car silhouette centered -->
+      <g transform="translate(274, 128)">
+        <path d="M 38 44 L 78 6 L 178 6 L 216 44 L 250 48 Q 262 50 262 66 L 262 84 L 0 84 L 0 60 Q 0 46 18 44 Z"
+              fill="#F7F3EC"/>
+        <polygon points="84,16 122,16 122,42 54,42" fill="#833b2d"/>
+        <polygon points="132,16 172,16 202,42 132,42" fill="#833b2d"/>
+        <circle cx="58" cy="84" r="24" fill="#512820" stroke="#E8846B" stroke-width="5"/>
+        <circle cx="204" cy="84" r="24" fill="#512820" stroke="#E8846B" stroke-width="5"/>
+      </g>
+      <!-- Open neutral reference ledger below -->
+      <g transform="translate(292, 248)">
+        <circle cx="108" cy="62" r="96" fill="#E8846B" opacity="0.14"/><circle cx="108" cy="62" r="69.1" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.35"/>
+        <rect x="0" y="0" width="106" height="114" rx="8" fill="#512820" stroke="#F7F3EC" stroke-width="3.5"/>
+        <rect x="110" y="0" width="106" height="114" rx="8" fill="#512820" stroke="#F7F3EC" stroke-width="3.5"/>
+        <line x1="20" y1="30" x2="86" y2="30" stroke="#F7F3EC" stroke-width="4" opacity="0.7"/>
+        <line x1="20" y1="54" x2="86" y2="54" stroke="#d69e8f" stroke-width="4"/>
+        <line x1="20" y1="78" x2="72" y2="78" stroke="#d69e8f" stroke-width="4"/>
+        <line x1="130" y1="30" x2="196" y2="30" stroke="#E8846B" stroke-width="5"/>
+        <line x1="130" y1="54" x2="196" y2="54" stroke="#d69e8f" stroke-width="4"/>
+        <circle cx="163" cy="84" r="15" fill="#E8846B"/><polyline points="155.8,84.6 161.2,90.3 170.8,78.6" fill="none" stroke="#F7F3EC" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- Two calm silhouettes checking the same book together -->
+      <g opacity="1.0"><circle cx="154" cy="200" r="17.2" fill="#F7F3EC"/><path d="M 130.6 281.1 L 130.6 246.8 A 23.4 23.4 0 0 1 177.4 246.8 L 177.4 281.1 Z" fill="#F7F3EC"/><rect x="136.8" y="279.1" width="14.0" height="53.0" rx="3.9" fill="#F7F3EC"/><rect x="157.1" y="279.1" width="14.0" height="53.0" rx="3.9" fill="#F7F3EC"/></g>
+      <g opacity="1.0"><circle cx="646" cy="200" r="17.2" fill="#E8846B"/><path d="M 622.6 281.1 L 622.6 246.8 A 23.4 23.4 0 0 1 669.4 246.8 L 669.4 281.1 Z" fill="#E8846B"/><rect x="628.8" y="279.1" width="14.0" height="53.0" rx="3.9" fill="#E8846B"/><rect x="649.1" y="279.1" width="14.0" height="53.0" rx="3.9" fill="#E8846B"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

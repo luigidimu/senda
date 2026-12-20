@@ -1,0 +1,35 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s17-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s17-5-sfondo)"/><g class="opera">
+      <!-- Inner ring: close familiar ties (dimmer) -->
+      <circle cx="400" cy="225" r="96" fill="none" stroke="#d69e8f" stroke-width="1.6" stroke-dasharray="4 6" opacity="0.45"/>
+      <!-- Outer ring: dormant distant ties -->
+      <circle cx="400" cy="225" r="188" fill="none" stroke="#E8846B" stroke-width="1.8" stroke-dasharray="6 8" opacity="0.35"/>
+      <!-- Inner familiar nodes -->
+      <line x1="400" y1="225" x2="322" y2="176" stroke="#d69e8f" stroke-width="2.5" opacity="0.55"/>
+      <line x1="400" y1="225" x2="476" y2="172" stroke="#d69e8f" stroke-width="2.5" opacity="0.55"/>
+      <line x1="400" y1="225" x2="400" y2="320" stroke="#d69e8f" stroke-width="2.5" opacity="0.55"/>
+      <circle cx="322" cy="176" r="16" fill="#512820" stroke="#d69e8f" stroke-width="2.5"/>
+      <circle cx="476" cy="172" r="16" fill="#512820" stroke="#d69e8f" stroke-width="2.5"/>
+      <circle cx="400" cy="320" r="16" fill="#512820" stroke="#d69e8f" stroke-width="2.5"/>
+      <!-- Long glowing bridges reactivating distant dormant ties -->
+      <path d="M 400 225 Q 260 112 146 142" fill="none" stroke="#E8846B" stroke-width="3.5" stroke-dasharray="7 6"/>
+      <path d="M 400 225 Q 540 94 648 134" fill="none" stroke="#E8846B" stroke-width="3.5" stroke-dasharray="7 6"/>
+      <path d="M 400 225 Q 248 332 162 344" fill="none" stroke="#E8846B" stroke-width="3.5" stroke-dasharray="7 6"/>
+      <path d="M 400 225 Q 560 326 654 334" fill="none" stroke="#E8846B" stroke-width="3.5" stroke-dasharray="7 6"/>
+      <!-- Distant bright idea nodes -->
+      <circle cx="146" cy="142" r="34" fill="#E8846B" opacity="0.16"/><circle cx="146" cy="142" r="24.5" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="146" cy="142" r="20" fill="#F7F3EC"/>
+      <polygon points="146,131 149.08,138.92 157,142 149.08,145.08 146,153 142.92,145.08 135,142 142.92,138.92" fill="#E8846B"/>
+      <circle cx="648" cy="134" r="34" fill="#E8846B" opacity="0.16"/><circle cx="648" cy="134" r="24.5" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="648" cy="134" r="20" fill="#F7F3EC"/>
+      <polygon points="648,123 651.08,130.92 659,134 651.08,137.08 648,145 644.92,137.08 637,134 644.92,130.92" fill="#E8846B"/>
+      <circle cx="162" cy="344" r="34" fill="#E8846B" opacity="0.16"/><circle cx="162" cy="344" r="24.5" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="162" cy="344" r="20" fill="#F7F3EC"/>
+      <polygon points="162,333 165.08,340.92 173,344 165.08,347.08 162,355 158.92,347.08 151,344 158.92,340.92" fill="#E8846B"/>
+      <circle cx="654" cy="334" r="34" fill="#E8846B" opacity="0.16"/><circle cx="654" cy="334" r="24.5" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="654" cy="334" r="20" fill="#F7F3EC"/>
+      <polygon points="654,323 657.08,330.92 665,334 657.08,337.08 654,345 650.92,337.08 643,334 650.92,330.92" fill="#E8846B"/>
+      <!-- Center self -->
+      <circle cx="400" cy="225" r="52" fill="#E8846B" opacity="0.16"/><circle cx="400" cy="225" r="37.4" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="400" cy="225" r="28" fill="#E8846B"/>
+      <circle cx="400" cy="225" r="10" fill="#F7F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

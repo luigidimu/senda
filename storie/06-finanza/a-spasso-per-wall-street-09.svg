@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s52-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s52-9-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#0d1820" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Spotless tilted ledger / report sheet -->
+      <g transform="translate(300, 224) rotate(-8)">
+        <rect x="-152" y="-128" width="248" height="264" rx="12" fill="#F6F3EB"/>
+        <rect x="-124" y="-96" width="128" height="16" rx="4" fill="#0d1820"/>
+        <rect x="-124" y="-58" width="192" height="10" rx="4" fill="#828a8f" opacity="0.6"/><rect x="-124" y="-32" width="164" height="10" rx="4" fill="#828a8f" opacity="0.6"/><rect x="-124" y="-6" width="184" height="10" rx="4" fill="#828a8f" opacity="0.6"/><rect x="-124" y="20" width="146" height="10" rx="4" fill="#828a8f" opacity="0.6"/>
+        <rect x="-124" y="56" width="192" height="52" rx="6" fill="#C59B43" opacity="0.22"/>
+        <circle cx="42" cy="82" r="18" fill="#C59B43"/><polyline points="33.4,82.7 39.8,89.6 51.4,75.5" fill="none" stroke="#F6F3EB" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- Incoming sudden lightning / surprise gear storm from right -->
+      <g transform="translate(596, 198)">
+        <circle cx="0" cy="0" r="108" fill="#C59B43" opacity="0.16"/><circle cx="0" cy="0" r="77.8" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.45"/>
+        <polygon points="74.0,0.0 53.3,17.3 59.9,43.5 32.9,45.3 22.9,70.4 0.0,56.0 -22.9,70.4 -32.9,45.3 -59.9,43.5 -53.3,17.3 -74.0,0.0 -53.3,-17.3 -59.9,-43.5 -32.9,-45.3 -22.9,-70.4 -0.0,-56.0 22.9,-70.4 32.9,-45.3 59.9,-43.5 53.3,-17.3" fill="#0d1820"/><circle cx="0" cy="0" r="24.6" fill="#12212d"/><circle cx="0" cy="0" r="9.5" fill="#C59B43"/>
+        <!-- Surprise bolt splitting past forecast -->
+        <polygon points="-24,-88 22,-88 -4,-14 34,-14 -32,88 -8,14 -42,14" fill="#C59B43"/>
+      </g>
+      <!-- Forecast cone dashed lines shattering outward -->
+      <line x1="420" y1="158" x2="508" y2="112" stroke="#F6F3EB" stroke-width="2.5" stroke-dasharray="5 6" opacity="0.5"/>
+      <line x1="420" y1="242" x2="508" y2="288" stroke="#F6F3EB" stroke-width="2.5" stroke-dasharray="5 6" opacity="0.5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

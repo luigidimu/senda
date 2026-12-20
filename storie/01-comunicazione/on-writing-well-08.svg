@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s9-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s9-8-sfondo)"/><g class="opera">
+      <!-- TOP: Fragmented chaotic jumps -->
+      <g opacity="0.62">
+        <rect x="116" y="88" width="128" height="44" rx="8" fill="#8692a2"/>
+        <rect x="336" y="138" width="128" height="44" rx="8" fill="#526680"/>
+        <rect x="556" y="74" width="128" height="44" rx="8" fill="#8692a2"/>
+        <polyline points="244,110 336,160 464,160 556,96" fill="none" stroke="#F6F2EA" stroke-width="4" stroke-dasharray="7 6"/>
+      </g>
+      <!-- Dividing baseline -->
+      <line x1="74" y1="226" x2="726" y2="226" stroke="#F6F2EA" stroke-width="1.5" stroke-dasharray="4 8" opacity="0.28"/>
+      <!-- BOTTOM: Continuous luminous straight line threading 3 aligned rings -->
+      <circle cx="400" cy="314" r="148" fill="#D96B43" opacity="0.08"/><circle cx="400" cy="314" r="106.6" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.28"/>
+      <line x1="94" y1="314" x2="706" y2="314" stroke="#D96B43" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="196" cy="314" r="34" fill="#111f30" stroke="#F6F2EA" stroke-width="5"/>
+      <circle cx="400" cy="314" r="34" fill="#111f30" stroke="#D96B43" stroke-width="5"/>
+      <circle cx="604" cy="314" r="34" fill="#111f30" stroke="#F6F2EA" stroke-width="5"/>
+      <circle cx="196" cy="314" r="10" fill="#F6F2EA"/>
+      <circle cx="400" cy="314" r="10" fill="#D96B43"/>
+      <circle cx="604" cy="314" r="10" fill="#F6F2EA"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

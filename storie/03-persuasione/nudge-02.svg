@@ -1,0 +1,29 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s23-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s23-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#32131b" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F4EFE6" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Opt-in empty box + few dots filled -->
+      <g transform="translate(96, 86)">
+        <rect x="0" y="0" width="208" height="176" rx="14" fill="#32131b" stroke="#ae8386" stroke-width="3"/>
+        <rect x="28" y="36" width="42" height="42" rx="8" fill="none" stroke="#ae8386" stroke-width="3.5"/>
+        <rect x="88" y="46" width="92" height="10" rx="5" fill="#ae8386"/>
+        <rect x="88" y="66" width="64" height="8" rx="4" fill="#ae8386" opacity="0.5"/>
+        <rect x="28" y="108" width="152" height="10" rx="5" fill="#ae8386" opacity="0.4"/>
+        <rect x="28" y="132" width="124" height="10" rx="5" fill="#ae8386" opacity="0.4"/>
+        <!-- Low participation bar -->
+        <rect x="0" y="216" width="208" height="24" rx="12" fill="#32131b"/>
+        <rect x="0" y="216" width="46" height="24" rx="12" fill="#ae8386"/>
+      </g>
+      <!-- RIGHT: Pre-checked glowing default box + nearly full bar -->
+      <g transform="translate(496, 86)">
+        <circle cx="104" cy="88" r="128" fill="#C89B3C" opacity="0.14"/><circle cx="104" cy="88" r="92.2" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.36"/>
+        <rect x="0" y="0" width="208" height="176" rx="14" fill="#32131b" stroke="#C89B3C" stroke-width="4"/>
+        <circle cx="49" cy="57" r="22" fill="#C89B3C"/><polyline points="38.4,57.9 46.4,66.2 60.4,49.1" fill="none" stroke="#F4EFE6" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="88" y="46" width="92" height="10" rx="5" fill="#F4EFE6"/>
+        <rect x="88" y="66" width="72" height="8" rx="4" fill="#8e5159"/>
+        <rect x="28" y="108" width="152" height="10" rx="5" fill="#F4EFE6" opacity="0.65"/>
+        <rect x="28" y="132" width="132" height="10" rx="5" fill="#F4EFE6" opacity="0.65"/>
+        <!-- High participation bar -->
+        <rect x="0" y="216" width="208" height="24" rx="12" fill="#32131b"/>
+        <rect x="0" y="216" width="188" height="24" rx="12" fill="#C89B3C"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

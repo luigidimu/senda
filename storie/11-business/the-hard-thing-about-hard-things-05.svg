@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s103-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s103-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#0c2a1e" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#edf6f0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Peacetime smooth horizon & gentle sailing arc -->
+      <g opacity="0.88">
+        <circle cx="204" cy="146" r="46" fill="#6d7ea2" opacity="0.45"/>
+        <path d="M 48 296 Q 124 274 204 296 T 360 296" fill="none" stroke="#edf6f0" stroke-width="3.5" opacity="0.65"/>
+        <path d="M 48 334 Q 124 316 204 334 T 360 334" fill="none" stroke="#7ba28f" stroke-width="2.5"/>
+        <!-- Calm drifting sailboat -->
+        <polygon points="196,268 196,192 246,258" fill="#edf6f0"/>
+        <path d="M 164 274 L 248 274 L 234 292 L 178 292 Z" fill="#6d7ea2"/>
+      </g>
+      <!-- RIGHT: Wartime sharp fortress battlements & decisive laser focus -->
+      <g>
+        <circle cx="600" cy="146" r="78" fill="#b7a0fb" opacity="0.16"/><circle cx="600" cy="146" r="56.2" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.48"/>
+        <!-- Fortress ramparts -->
+        <path d="M 448 376 L 448 228 L 484 228 L 484 256 L 520 256 L 520 228 L 556 228 L 556 256 L 644 256 L 644 228 L 680 228 L 680 256 L 716 256 L 716 228 L 752 228 L 752 376 Z"
+              fill="#0c2a1e" stroke="#edf6f0" stroke-width="3"/>
+        <!-- Sharp decisive diagonal beam -->
+        <line x1="600" y1="256" x2="600" y2="86" stroke="#b7a0fb" stroke-width="8" stroke-linecap="round"/>
+        <polygon points="600,66 576,108 624,108" fill="#b7a0fb"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

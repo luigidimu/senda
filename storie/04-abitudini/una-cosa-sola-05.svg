@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s39-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s39-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#112726" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Central fulcrum -->
+      <polygon points="400,264 358,376 442,376" fill="#112726" stroke="#F5F2EB" stroke-width="3.5" stroke-linejoin="round"/>
+      <!-- Tilted balance beam (heavy on left dragging right up/down) -->
+      <g transform="rotate(11 400 264)">
+        <rect x="136" y="254" width="528" height="20" rx="8" fill="#F5F2EB"/>
+        <!-- Left plate: small tempting invitation block adding hidden weight -->
+        <rect x="176" y="196" width="110" height="58" rx="12" fill="#869d95" stroke="#F5F2EB" stroke-width="3"/>
+        <circle cx="231" cy="225" r="13" fill="#112726"/>
+        <!-- Extra small drop arrow showing weight -->
+        <line x1="231" y1="126" x2="231" y2="178" stroke="#F5F2EB" stroke-width="3.5" stroke-dasharray="5 5"/>
+        <polygon points="231,188 219,170 243,170" fill="#F5F2EB"/>
+        <!-- Right plate: tall glowing main priority pillar losing height -->
+        <rect x="514" y="138" width="110" height="116" rx="14" fill="#E09F3E"/>
+        <rect x="514" y="88" width="110" height="36" rx="10" fill="none" stroke="#E09F3E" stroke-width="3" stroke-dasharray="7 6" opacity="0.72"/>
+        <polygon points="569,174 575.16,189.84 591,196 575.16,202.16 569,218 562.84,202.16 547,196 562.84,189.84" fill="#F5F2EB"/>
+      </g>
+      <circle cx="400" cy="264" r="16" fill="#E09F3E" stroke="#F5F2EB" stroke-width="3.5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>
