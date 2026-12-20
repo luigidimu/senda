@@ -101,56 +101,64 @@
         "titolo": "Non cercare l'ago, compra il pagliaio",
         "testo": "Invece di indovinare le poche aziende vincenti, conviene possedere l'intero mercato tramite un fondo indice ampio. Rinunci alla caccia all'affare raro, ma elimini il rischio di scegliere i cavalli sbagliati.",
         "storia": "Nel 1976 John Bogle lanciò il primo fondo indice aperto al pubblico e molti colleghi lo derisero definendolo «anti-americano». Pochi credevano in un prodotto noioso, senza gestori stellari a caccia di titoli segreti. Eppure quel semplice paniere dell'intero mercato diventò uno strumento decisivo per milioni di risparmiatori.",
-        "pratica": "Verifica qual è l'indice più ampio ed economico con cui puoi coprire il mercato azionario che ti interessa."
+        "pratica": "Verifica qual è l'indice più ampio ed economico con cui puoi coprire il mercato azionario che ti interessa.",
+        "immagine": "storie/06-finanza/il-piccolo-libro-dell-investimento-01.webp"
       },
       {
         "tema": "investimenti",
         "titolo": "I costi si mangiano il rendimento",
         "testo": "Il rendimento che ti resta è quello del mercato meno i costi. Un punto percentuale di costi all'anno, su 30 anni, può portarsi via una parte molto grande del risultato finale.",
         "storia": "Bogle amava contrapporre la magia dell'interesse composto alla tirannia dei costi composti. A prima vista una commissione annua sembra una goccia innocua rispetto al capitale investito. Decennio dopo decennio, però, quelle gocce non si fermano mai: sottraggono denaro che avrebbe potuto crescere e moltiplicarsi per te.",
-        "pratica": "Leggi la voce di costo annuo totale di ogni tuo fondo e annota quanto paghi in euro ogni anno."
+        "pratica": "Leggi la voce di costo annuo totale di ogni tuo fondo e annota quanto paghi in euro ogni anno.",
+        "immagine": "storie/06-finanza/il-piccolo-libro-dell-investimento-02.webp"
       },
       {
         "tema": "investimenti",
         "titolo": "La matematica è semplice",
         "testo": "Prima dei costi, gli investitori nel loro insieme ottengono esattamente il rendimento del mercato. Dopo i costi, la media finisce per forza sotto: pagare meno commissioni è il vantaggio più certo.",
         "storia": "Bogle racconta la famiglia Gotrocks, proprietaria di tutte le aziende e felice di incassarne i dividendi. Poi arrivano degli intermediari che la convincono a scambiarsi le quote di continuo, chiedendo una commissione su ogni operazione. La ricchezza prodotta resta identica, ma la fetta della famiglia si assottiglia.",
-        "pratica": "Prima di cambiare fondo o strategia, calcola quanto guadagna l'intermediario su quel movimento."
+        "pratica": "Prima di cambiare fondo o strategia, calcola quanto guadagna l'intermediario su quel movimento.",
+        "immagine": "storie/06-finanza/il-piccolo-libro-dell-investimento-03.webp"
       },
       {
         "tema": "investimenti",
         "titolo": "Il tempo lavora per te",
         "testo": "Restare investiti a lungo lascia agire l'interesse composto e riduce gli errori di tempismo. Entrare e uscire dal mercato costa spesso molto più delle oscillazioni che vorremmo evitare.",
         "storia": "Durante un anno agitato, Luca controlla l'app ogni mattina e vende tutto in attesa di tempi sereni. Chiara lascia attivo il suo acquisto mensile e si occupa d'altro, senza inseguire il giorno perfetto. Quando torna il sereno, Chiara possiede più quote e ha colto il rimbalzo fin dall'inizio.",
-        "pratica": "Riduci a una volta al trimestre il controllo del portafoglio per evitare reazioni impulsive alle notizie."
+        "pratica": "Riduci a una volta al trimestre il controllo del portafoglio per evitare reazioni impulsive alle notizie.",
+        "immagine": "storie/06-finanza/il-piccolo-libro-dell-investimento-04.webp"
       },
       {
         "tema": "investimenti",
         "titolo": "Chi ha vinto ieri non vince domani",
         "testo": "I fondi con i risultati migliori in un periodo tendono a tornare nella media nei periodi successivi. Scegliere in base ai rendimenti passati è un criterio debole.",
         "storia": "Sulla vetrina di ogni banca compare spesso la pubblicità del fondo arrivato primo negli ultimi tre anni, con un grafico che punta dritto al cielo. Chi sposta lì i propri risparmi arriva di solito alla fine della corsa, proprio quando il vento cambia. La storia dimostra che i campioni di ieri tornano spesso nella media, lasciando delusi gli ultimi arrivati.",
-        "pratica": "Ignora la classifica dell'ultimo anno quando valuti un fondo e guarda prima costi, diversificazione e coerenza."
+        "pratica": "Ignora la classifica dell'ultimo anno quando valuti un fondo e guarda prima costi, diversificazione e coerenza.",
+        "immagine": "storie/06-finanza/il-piccolo-libro-dell-investimento-05.webp"
       },
       {
         "tema": "investimenti",
         "titolo": "Guarda il rendimento reale",
         "testo": "Conta quanto cresce il tuo potere d'acquisto, cioè il rendimento meno l'inflazione, le tasse e i costi. È quello il numero che cambia la tua vita.",
         "storia": "Al tavolo di cucina Marco festeggia guardando il rendiconto della banca: il saldo è salito rispetto all'anno prima. Poi però controlla lo scontrino della spesa, il conto dell'energia e la ritenuta fiscale sugli interessi. Se il carrello costa molto di più di dodici mesi fa, quella cifra verde in realtà sta comprando meno vita di prima.",
-        "pratica": "Quando valuti un rendimento, sottrai sempre inflazione del periodo, tasse e costi di gestione."
+        "pratica": "Quando valuti un rendimento, sottrai sempre inflazione del periodo, tasse e costi di gestione.",
+        "immagine": "storie/06-finanza/il-piccolo-libro-dell-investimento-06.webp"
       },
       {
         "tema": "investimenti",
         "titolo": "Gli utili battono la speculazione",
         "storia": "Bogle divide i guadagni azionari in due forze: da una parte dividendi e crescita degli utili aziendali, dall'altra la variazione speculativa dei prezzi spinta dall'umore del pubblico. L'umore salta su e giù come le onde del mare. Sotto la superficie, però, la corrente duratura la decidono i profitti.",
         "testo": "Nel breve periodo la speculazione può far oscillare molto le quotazioni. Nel lungo periodo il risultato di un portafoglio azionario converge verso l'economia reale delle imprese che possiedi.",
-        "pratica": "Quando i prezzi ballano forte, ricorda che possiedi quote di imprese produttive e non biglietti della lotteria."
+        "pratica": "Quando i prezzi ballano forte, ricorda che possiedi quote di imprese produttive e non biglietti della lotteria.",
+        "immagine": "storie/06-finanza/il-piccolo-libro-dell-investimento-07.webp"
       },
       {
         "tema": "investimenti",
         "titolo": "Attento agli ETF usati come scommesse",
         "storia": "Bogle paragonava un ETF ben costruito a uno strumento potente che dipende interamente da come lo impugni. Chi lo usa per comprare e tenere tutto il mercato ottiene semplicità e costi bassissimi. Chi invece compra ETF settoriali alla moda e li scambia ogni settimana rientra nella stessa trappola speculativa.",
         "testo": "Un contenitore efficiente non rende automaticamente saggia la strategia. Lo strumento indicizzato funziona quando serve a restare investiti con calma, non ad alimentare il trading frenetico sulle notizie del giorno.",
-        "pratica": "Controlla quanti movimenti fai all'anno sugli ETF: meno ne fai, più sfrutti il loro vantaggio."
+        "pratica": "Controlla quanti movimenti fai all'anno sugli ETF: meno ne fai, più sfrutti il loro vantaggio.",
+        "immagine": "storie/06-finanza/il-piccolo-libro-dell-investimento-08.webp"
       }
     ],
     "idLibreria": 53
@@ -264,70 +272,80 @@
         "titolo": "Spendi tanto su ciò che ami",
         "testo": "Scegli con cura le poche cose che ti danno gioia vera e spendici senza rimorsi. Poi taglia senza esitazione tutto ciò che paghi solo per inerzia o abitudine.",
         "storia": "Marco taglia ogni sfizio ma continua a pagare una palestra che non usa da mesi, sentendosi in colpa persino per un dolce. Lucia disdice subito ciò che non la entusiasma e guida un'auto modesta, ma viaggia e cena fuori serenamente. La differenza sta nelle priorità.",
-        "pratica": "Scegli due piaceri che ami e cancella oggi stesso un abbonamento o spesa che non ti dà nulla."
+        "pratica": "Scegli due piaceri che ami e cancella oggi stesso un abbonamento o spesa che non ti dà nulla.",
+        "immagine": "storie/06-finanza/i-will-teach-you-to-be-rich-01.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Contano le grandi voci",
         "testo": "Il caffè al bar non cambia la tua vita finanziaria. Contano casa, auto, investimenti e stipendio. Concentrati su poche decisioni grandi invece che su mille piccole.",
         "storia": "Capita spesso di arrovellarsi per risparmiare cinquanta centesimi sul caffè d'asporto al mattino. Poi, nel pomeriggio, si firma il contratto dell'affitto o il finanziamento dell'auto senza confrontare due alternative. Un solo sbaglio su una grande voce mensile spazza via anni di rinunce minuscole.",
-        "pratica": "Rivedi le tue tre spese più grandi del mese e cerca un solo miglioramento strutturale che duri nel tempo."
+        "pratica": "Rivedi le tue tre spese più grandi del mese e cerca un solo miglioramento strutturale che duri nel tempo.",
+        "immagine": "storie/06-finanza/i-will-teach-you-to-be-rich-02.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Automatizza tutto",
         "testo": "Fai partire in automatico, appena arriva lo stipendio, i bonifici per risparmio e investimenti. Così non devi decidere ogni mese, e quello che resta è tuo da spendere.",
         "storia": "Davide si ripromette ogni mese di mettere da parte «quello che avanza» prima dello stipendio successivo, ma il 28 il conto è sempre quasi vuoto. Elena imposta un bonifico automatico il giorno dopo l'accredito verso risparmi e investimenti. Non ha più forza di volontà di Davide: ha semplicemente tolto la decisione dalla routine.",
-        "pratica": "Imposta un bonifico ricorrente automatico per il risparmio fissato al giorno successivo al tuo stipendio."
+        "pratica": "Imposta un bonifico ricorrente automatico per il risparmio fissato al giorno successivo al tuo stipendio.",
+        "immagine": "storie/06-finanza/i-will-teach-you-to-be-rich-03.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Un piano di spesa consapevole",
         "testo": "Sethi suggerisce di dividere il reddito netto in quattro parti: costi fissi (circa 50-60%), investimenti (circa 10%), risparmi per obiettivi (5-10%) e spese libere (il resto). Le percentuali sono un punto di partenza da adattare.",
         "storia": "Una coppia smette di litigare davanti agli scontrini del supermercato quando disegna il mese in quattro contenitori chiari. Le bollette, il risparmio futuro e gli obiettivi hanno già il loro spazio protetto dal primo giorno. La parte che resta può essere spesa senza sensi di colpa né giustificazioni reciproche.",
-        "pratica": "Dividi le tue entrate mensili nette in quattro voci su un foglio per vedere subito la tua quota libera."
+        "pratica": "Dividi le tue entrate mensili nette in quattro voci su un foglio per vedere subito la tua quota libera.",
+        "immagine": "storie/06-finanza/i-will-teach-you-to-be-rich-04.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Inizia ora, anche con poco",
         "testo": "Il tempo vale più della cifra: chi investe poco ma presto spesso finisce con più di chi investe tanto ma tardi. Non aspettare di sapere tutto.",
         "storia": "Un neolaureato rimanda l'apertura del conto d'investimento dicendosi che inizierà quando prenderà uno stipendio più alto o capirà ogni dettaglio. I mesi diventano anni e l'abitudine non nasce mai. Una collega che parte subito con una piccola cifra prende confidenza presto e mette il tempo a lavorare a proprio favore.",
-        "pratica": "Scegli una cifra piccola ma sostenibile e fai partire questa settimana il tuo primo versamento automatico."
+        "pratica": "Scegli una cifra piccola ma sostenibile e fai partire questa settimana il tuo primo versamento automatico.",
+        "immagine": "storie/06-finanza/i-will-teach-you-to-be-rich-05.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Negozia",
         "testo": "Stipendio, abbonamenti, commissioni: molte cifre si possono trattare. Una telefonata o una richiesta di aumento preparata bene possono valere più di anni di piccoli risparmi.",
         "storia": "Molti spendono ore a confrontare i prezzi dei pomodori ma si imbarazzano a fare una telefonata da cinque minuti alla propria banca o al gestore telefonico. Allo stesso modo, accettano il primo stipendio offerto senza preparare i risultati ottenuti. Chiedere con educazione e dati alla mano resta uno dei modi più rapidi per liberare risorse.",
-        "pratica": "Prepara tre dati sui tuoi risultati o offerte concorrenti e rinegozia questa settimana una tariffa o un compenso."
+        "pratica": "Prepara tre dati sui tuoi risultati o offerte concorrenti e rinegozia questa settimana una tariffa o un compenso.",
+        "immagine": "storie/06-finanza/i-will-teach-you-to-be-rich-06.webp"
       },
       {
         "tema": "soldi",
         "titolo": "La regola dell'85%",
         "storia": "Un giovane vuole iniziare a investire ma passa mesi a confrontare due prodotti quasi identici su decine di forum. Aspetta di sapere ogni minimo dettaglio e intanto rimanda ancora l'apertura del conto. Una collega parte con una scelta buona all'ottantacinque per cento e accumula mesi di vantaggio.",
         "testo": "Agire in modo buono ma imperfetto oggi batte restare paralizzati cercando la perfezione assoluta. Nei soldi personali, iniziare presto e migliorare strada facendo produce risultati enormemente superiori rispetto all'analisi infinita.",
-        "pratica": "Scegli una decisione finanziaria rimandata da settimane e falla partire questa settimana anche senza il 100% di certezza."
+        "pratica": "Scegli una decisione finanziaria rimandata da settimane e falla partire questa settimana anche senza il 100% di certezza.",
+        "immagine": "storie/06-finanza/i-will-teach-you-to-be-rich-07.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Definisci la tua vita ricca",
         "storia": "Una coppia risparmia con rigore ogni mese, ma litiga appena si parla di spendere perché non ha mai chiarito per quale scopo lo sta facendo. Quando mette su un foglio le proprie priorità, come viaggi sereni e libertà lavorativa, smette di inseguire modelli presi in prestito.",
         "testo": "La «vita ricca» non è uno standard uguale per tutti fatto di orologi o auto sportive. Definire cosa significa per te rende subito più facile dire sì a ciò che ami e no al resto.",
-        "pratica": "Scrivi tre cose concrete che renderebbero la tua vita più ricca e allinea a quelle il tuo budget."
+        "pratica": "Scrivi tre cose concrete che renderebbero la tua vita più ricca e allinea a quelle il tuo budget.",
+        "immagine": "storie/06-finanza/i-will-teach-you-to-be-rich-08.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Le banche devono lavorare per te",
         "storia": "Molti tengono lo stesso conto aperto da ragazzi per pura pigrizia, pagando canoni mensili, commissioni sui bonifici e interessi quasi nulli sulla liquidità. Sanno di poter trovare di meglio, ma rimandano sempre il cambio. Bastano un pomeriggio e due controlli per smettere di regalare denaro.",
         "testo": "Le banche competono per i tuoi risparmi: accontentarsi di condizioni scadenti è una tassa volontaria sulla distrazione. Un conto trasparente, economico e ben organizzato sostiene tutto il resto del sistema automatico.",
-        "pratica": "Controlla sull'ultimo estratto conto tutte le spese bancarie dell'anno e confrontale con due alternative gratuite o chiare."
+        "pratica": "Controlla sull'ultimo estratto conto tutte le spese bancarie dell'anno e confrontale con due alternative gratuite o chiare.",
+        "immagine": "storie/06-finanza/i-will-teach-you-to-be-rich-09.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Il debito si attacca con metodo",
         "storia": "Di fronte a vecchie rate sparse e a una carta di credito quasi piena, la tentazione più forte è chiudere il cassetto e non aprire gli estratti conto. Quando invece scrivi ogni cifra su una riga con il suo tasso d'interesse, l'ansia lascia il posto a un calendario finito.",
         "testo": "I debiti di consumo costano carissimo e bloccano la libertà futura. Uscirne non richiede vergogna ma un piano chiaro: smettere di crearne di nuovi e automatizzare il rimborso finché il saldo arriva a zero.",
-        "pratica": "Elenca eventuali debiti con saldo e tasso d'interesse, poi fissa una rata automatica fissa per estinguere il più oneroso."
+        "pratica": "Elenca eventuali debiti con saldo e tasso d'interesse, poi fissa una rata automatica fissa per estinguere il più oneroso.",
+        "immagine": "storie/06-finanza/i-will-teach-you-to-be-rich-10.webp"
       }
     ],
     "idLibreria": 55
@@ -555,70 +573,80 @@
         "titolo": "Risparmiare o investire?",
         "testo": "All'inizio conta soprattutto aumentare la cifra che riesci a mettere da parte. Quando il patrimonio cresce, il peso maggiore si sposta su come è investito e diversificato.",
         "storia": "Chi ha pochi risparmi spesso passa ore a confrontare fondi quasi identici, ignorando uno spreco costante nel bilancio mensile. Chi possiede già un grande capitale vede oscillare in una sola giornata più di quanto risparmia in un mese. Fasi diverse richiedono attenzioni completamente diverse.",
-        "pratica": "Confronta quanto risparmi in un anno con il possibile rendimento del tuo portafoglio per capire su cosa puntare ora."
+        "pratica": "Confronta quanto risparmi in un anno con il possibile rendimento del tuo portafoglio per capire su cosa puntare ora.",
+        "immagine": "storie/06-finanza/just-keep-buying-01.webp"
       },
       {
         "tema": "soldi",
         "titolo": "La regola del doppio",
         "testo": "Maggiulli propone: prima di comprare qualcosa di superfluo, investi la stessa cifra. Se non te la senti di mettere da parte il doppio, forse non vale la spesa.",
         "storia": "Davanti alla vetrina un paio di scarpe ti tenta moltissimo: il cartellino sembra quasi ragionevole. Prova allora a immaginare di trasferire la stessa identica cifra nel tuo conto di investimenti nello stesso istante. Se il doppio non ti pesa, compra pure con leggerezza; se esiti, hai appena scoperto che la voglia era passeggera.",
-        "pratica": "Prima di un acquisto superfluo, verifica se sei disposto a investire subito una somma uguale."
+        "pratica": "Prima di un acquisto superfluo, verifica se sei disposto a investire subito una somma uguale.",
+        "immagine": "storie/06-finanza/just-keep-buying-02.webp"
       },
       {
         "tema": "investimenti",
         "titolo": "Tutto subito o un po' alla volta",
         "testo": "I dati storici mostrano che investire subito una somma ha battuto l'ingresso graduale circa due volte su tre, perché i mercati più spesso salgono. Entrare a rate però riduce il rimpianto se arriva un ribasso.",
         "storia": "Immagina di ricevere una somma importante tutta insieme e di temere che domani il mercato possa scendere. I dati storici danno spesso ragione a chi entra subito, perché il tempo passato ad aspettare tende a giocare contro. Tuttavia, se dividere l'ingresso in poche rate ti impedisce di restare bloccato in contanti per anni, è una mediazione ragionevole.",
-        "pratica": "Se hai liquidità ferma per paura di un calo, fissa oggi un calendario breve e preciso per investirla."
+        "pratica": "Se hai liquidità ferma per paura di un calo, fissa oggi un calendario breve e preciso per investirla.",
+        "immagine": "storie/06-finanza/just-keep-buying-03.webp"
       },
       {
         "tema": "investimenti",
         "titolo": "Aspettare il calo non conviene",
         "testo": "Tenere liquidità ferma sperando nello sconto perfetto spesso costa più del ribasso stesso. Comprare con regolarità batte nella maggior parte dei casi l'attesa del momento ideale.",
         "storia": "Maggiulli immagina un investitore capace di conoscere in anticipo il minimo esatto di ogni futuro ribasso. Anche con questo potere irreale, spesso fatica a battere chi compra regolarmente ogni mese. Mentre i soldi restano fermi in attesa, il mercato può salire ben oltre il futuro minimo.",
-        "pratica": "Rinuncia a indovinare il prossimo calo e mantieni attiva la tua data mensile di acquisto."
+        "pratica": "Rinuncia a indovinare il prossimo calo e mantieni attiva la tua data mensile di acquisto.",
+        "immagine": "storie/06-finanza/just-keep-buying-04.webp"
       },
       {
         "tema": "investimenti",
         "titolo": "Continua a comprare",
         "testo": "Il principio di Maggiulli è continuare a investire in ogni fase del ciclo. Stare nel mercato con disciplina conta molto più che tentare di indovinare la data perfetta.",
         "storia": "Investire con costanza assomiglia a fare la spesa ogni settimana: non smetti solo perché il cielo è nuvoloso o qualche prodotto è rincarato. Nei mesi sereni cresce ciò che già possiedi; nei mesi difficili raccogli più quote a prezzo minore. Il mercato smette così di dettarti l'umore.",
-        "pratica": "Scegli una cadenza fissa compatibile con il tuo bilancio e rispettala in automatico per i prossimi dodici mesi."
+        "pratica": "Scegli una cadenza fissa compatibile con il tuo bilancio e rispettala in automatico per i prossimi dodici mesi.",
+        "immagine": "storie/06-finanza/just-keep-buying-05.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Quando la spesa è giusta",
         "testo": "Maggiulli suggerisce di non sentirsi in colpa per le spese, purché il risparmio sia già garantito. Spendere ciò che resta dopo aver risparmiato è libertà, non spreco.",
         "storia": "Una coppia prenota finalmente la vacanza che sognava da tempo, ma appena arriva la conferma spunta un piccolo senso di colpa. Poi controlla che i risparmi automatici e gli investimenti dell'anno siano già partiti puntuali. A quel punto il viaggio smette di sembrare un lusso imprudente e diventa il frutto sano di buone abitudini.",
-        "pratica": "Se i tuoi obiettivi di risparmio sono già automatici e coperti, concediti una spesa pianificata senza rimorsi."
+        "pratica": "Se i tuoi obiettivi di risparmio sono già automatici e coperti, concediti una spesa pianificata senza rimorsi.",
+        "immagine": "storie/06-finanza/just-keep-buying-06.webp"
       },
       {
         "tema": "soldi",
         "titolo": "C'è un limite a quanto puoi tagliare",
         "storia": "Un giovane passa le serate a cancellare piccole spese dal foglio Excel cercando di spremere ancora qualche euro dal bilancio. Dopo un po' arriva però all'osso e resta solo frustrazione. Quando invece dedica parte di quella stessa energia a migliorare reddito e competenze, il margine si apre subito.",
         "testo": "Risparmiare conta, ma i tagli hanno un pavimento naturale: non puoi scendere sotto lo zero. Aumentare la capacità di guadagno non ha lo stesso limite rigido e accelera molto il risparmio.",
-        "pratica": "Oltre a evitare sprechi inutili, dedica tempo questa settimana a un'azione concreta capace di aumentare le tue entrate."
+        "pratica": "Oltre a evitare sprechi inutili, dedica tempo questa settimana a un'azione concreta capace di aumentare le tue entrate.",
+        "immagine": "storie/06-finanza/just-keep-buying-07.webp"
       },
       {
         "tema": "investimenti",
         "titolo": "Quando ha senso vendere davvero",
         "storia": "Spesso si vende un investimento per l'unico motivo sbagliato: la paura nata da un titolo catastrofico letto sullo smartphone. Maggiulli capovolge la domanda chiedendo quando abbia senso cedere quote in modo sano. La risposta esce sempre dalla strategia personale o dalla vita reale, non dal telegiornale.",
         "testo": "Ci sono tre ragioni sensate per vendere: ribilanciare il portafoglio, ridurre una posizione troppo concentrata e rischiosa, oppure finanziare un obiettivo di vita concreto. Tutto il resto assomiglia a una reazione impulsiva.",
-        "pratica": "Se pensi di vendere un investimento, verifica per iscritto se rientra in uno dei tre motivi strategici appena elencati."
+        "pratica": "Se pensi di vendere un investimento, verifica per iscritto se rientra in uno dei tre motivi strategici appena elencati.",
+        "immagine": "storie/06-finanza/just-keep-buying-08.webp"
       },
       {
         "tema": "investimenti",
         "titolo": "Anche chi fa tutto bene può avere sfortuna",
         "storia": "Due risparmiatori lavorano con la stessa serietà e versano la stessa quota mensile, ma uno vive il decennio più favorevole della borsa e l'altro inizia proprio prima di una lunga crisi. A parità di disciplina e intelligenza, il punto di arrivo può cambiare molto per pura sequenza storica.",
         "testo": "Riconoscere il peso della fortuna insegna umiltà verso i successi e indulgenza verso le difficoltà altrui. Non puoi scegliere i venti che soffiano sui mercati, ma soltanto l'assetto della tua barca.",
-        "pratica": "Giudica le tue scelte finanziarie dalla qualità del processo seguito, non soltanto dal risultato dell'ultimo anno."
+        "pratica": "Giudica le tue scelte finanziarie dalla qualità del processo seguito, non soltanto dal risultato dell'ultimo anno.",
+        "immagine": "storie/06-finanza/just-keep-buying-09.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Il bene più raro resta il tempo",
         "storia": "Immagina di arrivare in età avanzata con il conto pieno ma il rimpianto di aver sacrificato anni sereni e persone care solo per aggiungere un altro zero. Puoi sempre lavorare di più o aspettare il mercato per guadagnare nuovi euro. Non esiste invece alcun modo di ricomprare un anno vissuto.",
         "testo": "Maggiulli ricorda che il denaro è un mezzo, mai il punteggio della vita. Oltre una certa soglia, conviene usare i risparmi per esperienze, salute e tempo libero.",
-        "pratica": "Identifica una spesa ragionevole che questa settimana potrebbe restituirti ore di tempo o ricordi veri con chi ami."
+        "pratica": "Identifica una spesa ragionevole che questa settimana potrebbe restituirti ore di tempo o ricordi veri con chi ami.",
+        "immagine": "storie/06-finanza/just-keep-buying-10.webp"
       }
     ],
     "idLibreria": 59
@@ -633,49 +661,56 @@
         "titolo": "Paga prima te stesso",
         "testo": "Di tutto ciò che guadagni, tieni per te almeno un decimo prima di pagare qualsiasi altra cosa. È la regola centrale di Clason, e funziona proprio perché è semplice.",
         "storia": "Nella celebre parabola di Clason, lo scriba Arkad chiede al ricco prestatore Algamish come abbia accumulato tanta fortuna. La risposta è semplice: «Una parte di tutto ciò che guadagni ti appartiene e devi tenerla per te». Prima di pagare il fornaio, il sarto o il mercante, Arkad metteva da parte almeno una moneta d'oro su dieci.",
-        "pratica": "Appena incassi un compenso o lo stipendio, separa subito almeno un decimo prima di ogni altra spesa."
+        "pratica": "Appena incassi un compenso o lo stipendio, separa subito almeno un decimo prima di ogni altra spesa.",
+        "immagine": "storie/06-finanza/l-uomo-piu-ricco-di-babilonia-01.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Controlla le spese",
         "testo": "Le uscite tendono naturalmente a eguagliare ciò che guadagniamo. Distinguere con onestà tra necessità essenziali e sfizi automatici protegge il risparmio anche quando il reddito aumenta.",
         "storia": "Quando i cittadini di Babilonia chiedono ad Arkad come risparmiare se lo stipendio basta appena a vivere, lui sorride. Fa notare che quasi tutti chiamano «bisogni» quelli che in realtà sono desideri diventati abitudine. Senza un confine chiaro, la spesa cresce fino a riempire ogni entrata.",
-        "pratica": "Rileggi le spese dell'ultimo mese e segna accanto a ciascuna se è un bisogno vero o un desiderio abitudinario."
+        "pratica": "Rileggi le spese dell'ultimo mese e segna accanto a ciascuna se è un bisogno vero o un desiderio abitudinario.",
+        "immagine": "storie/06-finanza/l-uomo-piu-ricco-di-babilonia-02.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Fai lavorare i soldi",
         "testo": "Il risparmio da solo si ferma; va impiegato in modo che produca altri guadagni nel tempo. È la forza dell'interesse composto raccontata con un'immagine semplice e intramontabile.",
         "storia": "Arkad spiega che le monete messe da parte non devono restare immobili dentro un forziere. Le paragona a lavoratori infaticabili: ogni moneta impiegata con prudenza genera un piccolo guadagno, che a sua volta può essere rimesso al lavoro. Nel tempo nasce un flusso continuo.",
-        "pratica": "Evita di lasciare oltre al fondo d'emergenza troppi risparmi fermi su un conto che non rende nulla."
+        "pratica": "Evita di lasciare oltre al fondo d'emergenza troppi risparmi fermi su un conto che non rende nulla.",
+        "immagine": "storie/06-finanza/l-uomo-piu-ricco-di-babilonia-03.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Proteggi il capitale",
         "testo": "Non affidare i risparmi a chi non conosce il campo e diffida delle promesse di guadagni facili. Perdere il capitale è peggio che guadagnare poco.",
         "storia": "Il primo anno in cui risparmiò con disciplina, Arkad fece un errore classico: affidò i suoi risparmi a un fabbricante di mattoni diretto in viaggio per comprare gioielli rari dai Fenici. L'artigiano non si intendeva di pietre preziose, finì truffato e Arkad perse tutto. Da allora chiese consigli soltanto a chi conosceva a fondo il proprio mestiere.",
-        "pratica": "Prima di affidare i tuoi soldi a un progetto, verifica se chi lo guida ha esperienza reale e dimostrabile in quel campo."
+        "pratica": "Prima di affidare i tuoi soldi a un progetto, verifica se chi lo guida ha esperienza reale e dimostrabile in quel campo.",
+        "immagine": "storie/06-finanza/l-uomo-piu-ricco-di-babilonia-04.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Assicura il futuro",
         "testo": "Prevedere gli anni in cui non potrai lavorare fa parte della costruzione della ricchezza. Proteggere il reddito futuro e chi dipende da te evita che una crisi cancelli tutto.",
         "storia": "Un mercante saggio sfrutta le stagioni favorevoli per costruire riserve e mettere al sicuro la famiglia prima dei periodi difficili. Il vicino spende tutto mentre gode di salute e buoni raccolti, convinto che dureranno sempre. Quando arriva l'imprevisto, solo chi si è preparato resta sereno.",
-        "pratica": "Verifica quest'anno se il tuo fondo d'emergenza e le tue coperture essenziali proteggerebbero chi dipende da te."
+        "pratica": "Verifica quest'anno se il tuo fondo d'emergenza e le tue coperture essenziali proteggerebbero chi dipende da te.",
+        "immagine": "storie/06-finanza/l-uomo-piu-ricco-di-babilonia-05.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Aumenta la tua capacità di guadagnare",
         "testo": "Migliorare le proprie capacità aumenta la forza del lavoro da cui nasce ogni altro risparmio. Continuare a imparare resta l'investimento iniziale più solido e controllabile.",
         "storia": "Nelle botteghe di Babilonia due apprendisti ripetono lo stesso lavoro lamentandosi della paga bassa. Uno guarda soltanto l'ora di uscire; l'altro osserva il maestro, affina i dettagli e impara ciò che rende un mestiere prezioso. Presto sono i clienti stessi a cercarlo e pagarlo di più.",
-        "pratica": "Investi questa settimana almeno un'ora mirata a migliorare una competenza che può aumentare il valore del tuo lavoro."
+        "pratica": "Investi questa settimana almeno un'ora mirata a migliorare una competenza che può aumentare il valore del tuo lavoro.",
+        "immagine": "storie/06-finanza/l-uomo-piu-ricco-di-babilonia-06.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Rendi la tua casa un porto sicuro",
         "storia": "Nella quinta regola di Arkad, i cittadini scoprono che pagare a vita un affitto troppo alto o caricare le spalle con una dimora sproporzionata svuota la borsa in silenzio. Una casa sostenibile, acquistata o scelta secondo le proprie forze, abbassa il peso fisso e dona pace alla famiglia.",
         "testo": "Clason invita a ridurre il costo strutturale dell'abitazione invece di usarla per ostentare ricchezza. Quando il tetto sopra la testa pesa meno sulle entrate mensili, resta molto più margine per risparmiare e vivere bene.",
-        "pratica": "Calcola quanto pesa la casa sul tuo reddito netto mensile e valuta se ti lascia abbastanza respiro per risparmiare."
+        "pratica": "Calcola quanto pesa la casa sul tuo reddito netto mensile e valuta se ti lascia abbastanza respiro per risparmiare.",
+        "immagine": "storie/06-finanza/l-uomo-piu-ricco-di-babilonia-07.webp"
       }
     ],
     "idLibreria": 60

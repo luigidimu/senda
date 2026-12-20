@@ -9,98 +9,112 @@
         "titolo": "Sistema 1 e Sistema 2",
         "testo": "La mente lavora su due marce: il Sistema 1 è rapido, automatico e intuitivo; il Sistema 2 è lento, faticoso e analitico. Per risparmiare energie ci affidiamo quasi sempre al primo, che sbaglia in modi prevedibili.",
         "storia": "Nell'indovinello di Kahneman, una mazza e una pallina costano 1,10 € e la mazza costa 1 € più della pallina. Al volo il Sistema 1 urla «10 centesimi». Solo se rallenti e attivi il Sistema 2 vedi che il conto torna con 5 centesimi per la pallina e 1,05 € per la mazza.",
-        "pratica": "Quando una risposta ti sembra ovvia subito, fermati dieci secondi e verificala con un rapido calcolo."
+        "pratica": "Quando una risposta ti sembra ovvia subito, fermati dieci secondi e verificala con un rapido calcolo.",
+        "immagine": "storie/05-psicologia/pensieri-lenti-e-veloci-01.webp"
       },
       {
         "tema": "mente",
         "titolo": "Quello che vedi è tutto quello che c'è",
         "testo": "Il nostro cervello cuce subito una storia coerente con i pochi indizi disponibili e ignora ciò che resta fuori campo. È così che nascono giudizi affrettati accompagnati da una falsa sensazione di certezza.",
         "storia": "Kahneman chiede: «Lucia sarà una brava direttrice? È intelligente e determinata». Quasi tutti rispondono subito di sì, sedotti da quei due aggettivi. Nessuno chiede cosa manchi all'appello, per esempio se Lucia sia onesta, capace di ascoltare o addirittura crudele.",
-        "pratica": "Prima di giudicare una persona o una proposta, scrivi quale informazione decisiva potrebbe ancora mancare."
+        "pratica": "Prima di giudicare una persona o una proposta, scrivi quale informazione decisiva potrebbe ancora mancare.",
+        "immagine": "storie/05-psicologia/pensieri-lenti-e-veloci-02.webp"
       },
       {
         "tema": "decisioni",
         "titolo": "L'ancoraggio",
         "testo": "Qualunque numero visto in partenza, anche del tutto casuale, diventa il riferimento con cui pesiamo ogni stima successiva. Riconoscere questa ancora mentale aiuta a non farsi trascinare dal primo prezzo offerto.",
         "storia": "In un celebre esperimento, Kahneman e Tversky fecero girare una ruota truccata che si fermava solo sul 10 o sul 65. Subito dopo chiesero la percentuale di Paesi ONU africani. Pur sapendo che la ruota era casuale, chi aveva visto il 65 diede stime molto più alte di chi aveva visto il 10.",
-        "pratica": "Prima di guardare il prezzo iniziale in una trattativa, annota quanto vale quel bene."
+        "pratica": "Prima di guardare il prezzo iniziale in una trattativa, annota quanto vale quel bene.",
+        "immagine": "storie/05-psicologia/pensieri-lenti-e-veloci-03.webp"
       },
       {
         "tema": "soldi",
         "titolo": "Le perdite pesano di più",
         "testo": "Una perdita fa più male di quanto un guadagno equivalente faccia piacere: nelle ricerche di Kahneman, circa il doppio. Questa asimmetria spiega perché difendiamo lo status quo e tardiamo a tagliare scelte che non funzionano.",
         "storia": "Prova il test di Kahneman: accetteresti il lancio di una moneta in cui perdi 100 € con croce e vinci 150 € con testa? Anche se sulla carta conviene, moltissimi rifiutano. Il fastidio di perdere frena il cervello finché il guadagno possibile non si avvicina al doppio.",
-        "pratica": "Esiti a chiudere una posizione in perdita? Chiediti se oggi la ricompreresti allo stesso prezzo."
+        "pratica": "Esiti a chiudere una posizione in perdita? Chiediti se oggi la ricompreresti allo stesso prezzo.",
+        "immagine": "storie/05-psicologia/pensieri-lenti-e-veloci-04.webp"
       },
       {
         "tema": "lavoro",
         "titolo": "La fallacia della pianificazione",
         "testo": "Quando stimiamo tempi e costi di un progetto guardiamo quasi sempre al nostro scenario ideale, sottovalutando gli imprevisti. Il rimedio più solido è la visione esterna: controllare quanto ci hanno messo progetti simili.",
         "storia": "Coordinando una squadra per scrivere un manuale scolastico sulle decisioni, Kahneman chiese quanto ci sarebbe voluto. Tutti stimarono un paio d'anni. Un collega esperto spiegò però che team simili mollavano a metà o impiegavano sette-dieci anni; il manuale ne richiese otto.",
-        "pratica": "Prima di fissare una scadenza, chiedi a chi ha già chiuso un progetto simile quanto è durato."
+        "pratica": "Prima di fissare una scadenza, chiedi a chi ha già chiuso un progetto simile quanto è durato.",
+        "immagine": "storie/05-psicologia/pensieri-lenti-e-veloci-05.webp"
       },
       {
         "tema": "mente",
         "titolo": "Il sé che ricorda",
         "testo": "Non giudichiamo un'esperienza dalla media di ogni minuto vissuto, ma soprattutto dal suo picco più intenso e dal finale. Per questo un'uscita curata o un epilogo sereno cambiano il ricordo di tutto il percorso.",
         "storia": "In uno studio sulla colonscopia citato da Kahneman, alcuni pazienti fecero un esame più lungo, ma con due minuti finali di fastidio lieve. Sorprendentemente, chi aveva subito la prova più lunga la ricordava come meno dolorosa. La memoria non somma i minuti: fotografa il picco e il finale.",
-        "pratica": "Chiudi ogni riunione o giornata intensa dedicando gli ultimi minuti a un gesto chiaro e disteso."
+        "pratica": "Chiudi ogni riunione o giornata intensa dedicando gli ultimi minuti a un gesto chiaro e disteso.",
+        "immagine": "storie/05-psicologia/pensieri-lenti-e-veloci-06.webp"
       },
       {
         "tema": "mente",
         "titolo": "L'euristica della disponibilità",
         "storia": "Kahneman chiede spesso alle coppie che vivono insieme quale percentuale dei lavori domestici svolge ciascuno. Puntualmente la somma supera di gran lunga il cento per cento. Non è malafede: ciascuno ricorda con nitidezza la propria spazzatura buttata ieri e nota molto meno i gesti silenziosi dell'altro.",
         "testo": "Stimiamo la frequenza di un evento da quanto facilmente ci tornano in mente esempi vividi. Le notizie drammatiche o i nostri sforzi recenti distorcono la percezione reale, facendoci sovrastimare ciò che salta di più all'occhio.",
-        "pratica": "Prima di giudicare quanto è probabile un rischio, controlla i dati reali invece dei titoli recenti."
+        "pratica": "Prima di giudicare quanto è probabile un rischio, controlla i dati reali invece dei titoli recenti.",
+        "immagine": "storie/05-psicologia/pensieri-lenti-e-veloci-07.webp"
       },
       {
         "tema": "mente",
         "titolo": "La storia di Linda e la probabilità",
         "storia": "Nel celebre test di Kahneman e Tversky, Linda è brillante, laureata in filosofia e molto attenta alla giustizia sociale. Quasi tutti ritengono più probabile che sia «impiegata di banca e attivista femminista» invece che soltanto «impiegata di banca». La storia suona così coerente da battere la logica elementare.",
         "testo": "Un racconto ricco di dettagli plausibili sembra sempre più probabile di una descrizione generica, anche quando è logicamente impossibile. Il Sistema 1 confonde la coerenza narrativa con la probabilità matematica, cadendo nella fallacia della congiunzione.",
-        "pratica": "Quando una teoria ti convince per i suoi dettagli vividi, chiediti se un'ipotesi più semplice basta."
+        "pratica": "Quando una teoria ti convince per i suoi dettagli vividi, chiediti se un'ipotesi più semplice basta.",
+        "immagine": "storie/05-psicologia/pensieri-lenti-e-veloci-08.webp"
       },
       {
         "tema": "mente",
         "titolo": "La regressione verso la media",
         "storia": "Addestrando i piloti israeliani, Kahneman sentì un istruttore giurare che lodare un atterraggio perfetto portava male, perché il tentativo dopo peggiorava sempre. Al contrario, gridare dopo uno scarso portava miglioramenti. In realtà entrambi i piloti stavano semplicemente tornando verso il proprio livello medio abituale.",
         "testo": "Dopo una prestazione eccezionale o disastrosa, il risultato successivo tende naturalmente a riavvicinarsi alla media per puro caso. Dimenticando questa legge statistica, inventiamo cause inesistenti e finiamo per premiare i rimproveri più degli incoraggiamenti.",
-        "pratica": "Dopo un picco improvviso o un crollo isolato, osserva tre risultati di fila prima di cambiare metodo."
+        "pratica": "Dopo un picco improvviso o un crollo isolato, osserva tre risultati di fila prima di cambiare metodo.",
+        "immagine": "storie/05-psicologia/pensieri-lenti-e-veloci-09.webp"
       },
       {
         "tema": "mente",
         "titolo": "L'effetto alone",
         "storia": "Correggendo gli esami dei suoi studenti, Kahneman notò che leggere tutti i temi dello stesso ragazzo alterava il suo voto: un primo buon paragrafo migliorava il giudizio anche sugli errori finali. Iniziò a valutare domanda per domanda, scoprendo di diventare molto più equo e coerente.",
         "testo": "Una prima impressione forte colora l'intera valutazione di una persona, di un prodotto o di una squadra. L'effetto alone semplifica il compito del Sistema 1, ma nasconde difetti concreti e amplifica sia le simpatie sia le antipatie.",
-        "pratica": "Quando valuti candidati o idee, giudica un solo criterio alla volta prima di fare la somma."
+        "pratica": "Quando valuti candidati o idee, giudica un solo criterio alla volta prima di fare la somma.",
+        "immagine": "storie/05-psicologia/pensieri-lenti-e-veloci-10.webp"
       },
       {
         "tema": "decisioni",
         "titolo": "Come è incorniciata una scelta",
         "storia": "Kahneman mette a confronto due medici che comunicano lo stesso esito di un intervento rischioso. Il primo dice: «A un mese dall'operazione, novanta pazienti su cento sono ancora vivi». Il secondo avverte: «Dieci su cento muoiono». I numeri coincidono, ma quasi tutti scelgono di farsi operare solo dal primo.",
         "testo": "Il modo in cui una scelta viene formulata guida l'emozione prima che intervenga la ragione. Guardare una proposta come guadagno o come perdita può capovolgere le nostre preferenze, anche quando i fatti oggettivi restano identici.",
-        "pratica": "Davanti a una decisione delicata, riscrivi i dati sia in termini di guadagno sia di perdita."
+        "pratica": "Davanti a una decisione delicata, riscrivi i dati sia in termini di guadagno sia di perdita.",
+        "immagine": "storie/05-psicologia/pensieri-lenti-e-veloci-11.webp"
       },
       {
         "tema": "decisioni",
         "titolo": "Pensare in senso ampio",
         "storia": "Se un collega rifiuta una singola scommessa in cui perde cento euro o ne vince duecento, sembra prudente. Se però rifiuta di ripeterla cento volte di fila, sta rinunciando a un guadagno quasi certo. Guardare ogni rischio isolato inganna anche chi ragiona con attenzione.",
         "testo": "Affrontare una scelta per volta fa sembrare ogni piccolo rischio intollerabile. Allargare l'inquadratura e valutare l'insieme di decisioni simili riduce l'avversione alle perdite e aiuta a cogliere opportunità vantaggiose nel lungo periodo.",
-        "pratica": "Controlla investimenti e progetti sul lungo periodo invece di reagire ogni giorno alle singole oscillazioni."
+        "pratica": "Controlla investimenti e progetti sul lungo periodo invece di reagire ogni giorno alle singole oscillazioni.",
+        "immagine": "storie/05-psicologia/pensieri-lenti-e-veloci-12.webp"
       },
       {
         "tema": "decisioni",
         "titolo": "Il premortem per vedere i rischi",
         "storia": "Prima di varare un piano aziendale, tutti al tavolo sorridono e annuiscono per non guastare l'atmosfera. Kahneman consiglia allora l'esercizio di Gary Klein: immaginare di essere avanti di un anno e scoprire che il progetto è miseramente fallito. In pochi minuti affiorano dubbi che nessuno osava dire.",
         "testo": "Il premortem legittima il dissenso quando tutti sono ancora innamorati dell'idea. Cambiare prospettiva e cercare le cause di un ipotetico disastro spezza l'ottimismo di gruppo e svela punti deboli che resterebbero nascosti.",
-        "pratica": "Prima di avviare un piano importante, scrivi per cinque minuti tre motivi concreti per cui fallirebbe."
+        "pratica": "Prima di avviare un piano importante, scrivi per cinque minuti tre motivi concreti per cui fallirebbe.",
+        "immagine": "storie/05-psicologia/pensieri-lenti-e-veloci-13.webp"
       },
       {
         "tema": "lavoro",
         "titolo": "Quando l'intuizione è affidabile",
         "storia": "Durante un incendio in una casa, un comandante esperto ordinò di uscire di colpo senza sapere perché: un attimo dopo il pavimento crollò. Kahneman studiò casi come questo scoprendo che quell'istinto non era magia, ma riconoscimento silenzioso di segnali reali come calore anomalo e silenzio del fuoco.",
         "testo": "L'intuizione degli esperti merita fiducia solo in presenza di due condizioni: un contesto abbastanza regolare e un riscontro rapido e chiaro sugli errori passati. Dove regna il caso puro, come nel breve termine in borsa, la sicurezza non prova competenza.",
-        "pratica": "Prima di fidarti di un «sesto senso», chiediti se in quel campo hai ricevuto feedback frequenti."
+        "pratica": "Prima di fidarti di un «sesto senso», chiediti se in quel campo hai ricevuto feedback frequenti.",
+        "immagine": "storie/05-psicologia/pensieri-lenti-e-veloci-14.webp"
       }
     ],
     "idLibreria": 41

@@ -19,6 +19,11 @@ for b in lib['books']:
     if esiste and not b['hasCover']:
         print(f"Nota: {b['coverPath']} c'è già ma hasCover è false (resta il placeholder)")
 
+# illustrazioni delle schede: dati/immagini.json ("idLibreria|titolo" -> percorso). Sta fuori da dati/<lingua>/
+# perché da_testo.py riscrive quei json e cancellerebbe il campo. Vince l'immagine scritta nella scheda, se c'è.
+P_IMM = os.path.join(QUI, 'immagini.json')
+immagini = json.load(open(P_IMM, encoding='utf-8')) if os.path.exists(P_IMM) else {}
+
 for cartella in sorted(glob.glob(os.path.join(QUI, '*', ''))):
     lingua = os.path.basename(os.path.dirname(cartella))
     if len(lingua) != 2:  # solo cartelle lingua (it, en...); dati/testi/ contiene le bozze in testo
@@ -30,6 +35,10 @@ for cartella in sorted(glob.glob(os.path.join(QUI, '*', ''))):
             assert p['id'] not in usati, ('libro doppio', p['title'])
             assert l['schede'] and all(s.get('titolo') and s.get('testo') for s in l['schede']), p['title']
             usati.add(p['id'])
+            for sc in l['schede']:
+                im = sc.get('immagine') or immagini.get(f"{p['id']}|{sc['titolo']}", '')
+                if im and os.path.exists(os.path.join(RADICE, im)): sc['immagine'] = im
+                elif im: print(f"ATTENZIONE: manca l'immagine {im}"); sc.pop('immagine', None)
             c = categorie[p['category']]
             out.append({
                 'id': p['id'], 'lingua': lingua,
@@ -47,4 +56,5 @@ for cartella in sorted(glob.glob(os.path.join(QUI, '*', ''))):
     json.dump(out, open(os.path.join(RADICE, f'libri-{lingua}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     mancanti = [p['title'] for i, p in libri_pack.items() if i not in usati]
     print(f"{lingua}: {len(out)} libri, {sum(len(l['schede']) for l in out)} schede, "
-          f"{sum(1 for l in out if l['copertina'])} con copertina" + (f"; senza schede: {mancanti}" if mancanti else ''))
+          f"{sum(1 for l in out if l['copertina'])} con copertina, "
+          f"{sum(1 for l in out for x in l['schede'] if x.get('immagine'))} schede illustrate" + (f"; senza schede: {mancanti}" if mancanti else ''))

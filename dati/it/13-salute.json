@@ -1,572 +1,586 @@
 [
- {
-  "idLibreria": 121,
-  "categoria": "Salute",
-  "libro": "Outlive",
-  "autore": "Peter Attia, Bill Gifford",
-  "schede": [
-   {
-    "tema": "prevenzione",
-    "titolo": "Il medico che non si sentiva malato",
-    "storia": "Peter Attia aveva nuotato per anni in acque libere su lunghe distanze. Sui 35 anni, con una bambina appena nata, fece le analisi e scoprì di essere insulino-resistente, con il fegato grasso. Si sentiva in forma. Da lì cominciò a studiare come rallentare le malattie prima che si vedano.",
-    "testo": "Le malattie croniche cominciano anni prima dei sintomi. Sentirsi bene non basta per sapere come si sta.",
-    "pratica": "Prenota le analisi del sangue che rimandi da più di un anno."
-   },
-   {
-    "tema": "prevenzione",
-    "titolo": "Medicina 2.0 e 3.0",
-    "storia": "La medicina che conosciamo interviene quando la malattia è già lì: infarto, tumore, diabete conclamato. Attia la chiama medicina 2.0. Propone una medicina 3.0 che parte decenni prima, misura i fattori di rischio presto e li corregge su misura della persona.",
-    "testo": "Agire sui rischi quando si è ancora sani conta più che curare tardi. La prevenzione deve cominciare a 30 o 40 anni.",
-    "pratica": "Chiedi al tuo medico quali fattori di rischio dovresti controllare alla tua età."
-   },
-   {
-    "tema": "malattie",
-    "titolo": "I quattro cavalieri",
-    "storia": "Attia chiama quattro cavalieri le malattie che uccidono la maggior parte delle persone nei paesi ricchi: malattie del cuore, tumori, malattie neurodegenerative come l'Alzheimer e malattie metaboliche come il diabete di tipo 2. Hanno radici comuni, soprattutto nel metabolismo.",
-    "testo": "Le grandi malattie della vecchiaia condividono le stesse cause. Le abitudini che proteggono da una spesso proteggono anche dalle altre.",
-    "pratica": "Scegli un'abitudine che protegge da tutte, come muoverti ogni giorno, e comincia da quella."
-   },
-   {
-    "tema": "esercizio",
-    "titolo": "Il decathlon del centenario",
-    "storia": "Attia chiede ai pazienti di elencare cosa vogliono saper fare a 90 anni: sollevare un nipote, portare la spesa su per le scale, alzarsi da terra senza aiuto. Poi lavora all'indietro: per riuscirci da vecchi, oggi bisogna avere molta più forza e fiato di così.",
-    "testo": "La forza e la resistenza calano con gli anni. Per restare autonomi da anziani serve allenarsi per obiettivi concreti adesso.",
-    "pratica": "Scrivi tre cose che vuoi saper fare a 90 anni e chiediti che allenamento servono oggi."
-   },
-   {
-    "tema": "esercizio",
-    "titolo": "La zona 2",
-    "storia": "Attia dedica diverse ore alla settimana a un allenamento lento: bicicletta o camminata veloce a un ritmo che permette ancora di parlare, anche se con fatica. Questo lavoro, chiamato zona 2, migliora il modo in cui i mitocondri bruciano grassi e zuccheri.",
-    "testo": "L'allenamento aerobico moderato e regolare è la base della salute metabolica. Non serve sfinirsi per ottenere benefici.",
-    "pratica": "Fai tre uscite di quaranta minuti questa settimana a un ritmo in cui riesci ancora a parlare."
-   },
-   {
-    "tema": "esercizio",
-    "titolo": "Il fiato e la forza",
-    "storia": "Nei grandi studi citati da Attia, chi ha un VO2max alto, cioè una grande capacità di usare ossigeno sotto sforzo, vive in media molto più a lungo di chi lo ha basso. Anche la forza della presa e la massa muscolare sono legate a una vita più lunga.",
-    "testo": "Fiato e muscoli sono tra i segnali più affidabili di longevità. Allenarli conviene a qualsiasi età.",
-    "pratica": "Aggiungi una seduta di forza alla settimana, anche con il solo peso del corpo."
-   },
-   {
-    "tema": "emozioni",
-    "titolo": "La salute emotiva",
-    "storia": "Nell'ultima parte del libro Attia racconta la sua rabbia, le crisi in famiglia e la decisione di entrare in un programma di cura residenziale. Si era occupato per anni di come vivere a lungo senza chiedersi se stava vivendo bene.",
-    "testo": "Una vita lunga ha poco valore se è piena di ansia o di rabbia. La salute emotiva va curata con la stessa serietà del cuore.",
-    "pratica": "Pensa a una tensione che porti con te da tempo e scegli una persona con cui parlarne."
-   }
-  ]
- },
- {
-  "idLibreria": 122,
-  "categoria": "Salute",
-  "libro": "L'arte di respirare",
-  "autore": "James Nestor",
-  "schede": [
-   {
-    "tema": "respiro",
-    "titolo": "Dieci giorni con il naso tappato",
-    "storia": "Nel 2019 James Nestor partecipò a un esperimento a Stanford: per dieci giorni respirò solo con la bocca, con il naso chiuso da tappi. La pressione salì, cominciò a russare forte e ad avere apnee notturne. Nei dieci giorni successivi, respirando dal naso, i valori tornarono normali.",
-    "testo": "Respirare con la bocca per lungo tempo peggiora sonno e salute. Il naso filtra, scalda e umidifica l'aria.",
-    "pratica": "Durante la giornata controlla ogni tanto se respiri con la bocca e chiudila."
-   },
-   {
-    "tema": "respiro",
-    "titolo": "Il naso lavora",
-    "storia": "Il naso non è un tubo: al suo interno strutture ossee fanno girare l'aria, la riscaldano e la filtrano. Nei seni paranasali si produce anche ossido nitrico, che aiuta a dilatare i vasi. Nestor racconta che molte tradizioni lo sapevano da secoli.",
-    "testo": "Respirare dal naso porta aria più pulita e più facile da usare per i polmoni. È il modo per cui siamo fatti.",
-    "pratica": "Durante una camminata prova a respirare solo dal naso per tutto il tragitto."
-   },
-   {
-    "tema": "respiro",
-    "titolo": "Respirare lento",
-    "storia": "Nestor descrive un ritmo semplice: circa cinque secondi e mezzo per inspirare e altrettanti per espirare, poco più di cinque respiri al minuto. Molte preghiere e mantra, notarono alcuni ricercatori, portano naturalmente a un ritmo simile. Il corpo si calma e il cuore si regola.",
-    "testo": "Rallentare il respiro calma il sistema nervoso. Bastano pochi minuti per sentire la differenza.",
-    "pratica": "Prima di dormire fai cinque minuti di respiro lento, contando fino a cinque dentro e fuori."
-   },
-   {
-    "tema": "respiro",
-    "titolo": "Respirare meno",
-    "storia": "Il medico ucraino Konstantin Buteyko notò che molti malati di asma respiravano troppo, in modo rapido e affannoso. Insegnò loro a respirare meno aria, con pause dopo l'espirazione. Molti di loro, racconta Nestor, trovarono sollievo.",
-    "testo": "Respirare troppo è comune quanto respirare poco. Un respiro più leggero aumenta la tolleranza all'anidride carbonica e calma l'affanno.",
-    "pratica": "Dopo un'espirazione normale, aspetta qualche secondo prima di inspirare di nuovo."
-   },
-   {
-    "tema": "corpo",
-    "titolo": "Le bocche si sono ristrette",
-    "storia": "Nelle catacombe di Parigi Nestor osservò crani di centinaia di anni fa: denti dritti, mascelle larghe, vie aeree ampie. Oggi molte persone hanno denti storti e bocche strette. Una delle cause indicate è il cibo morbido e lavorato, che si mastica poco fin da bambini.",
-    "testo": "La masticazione modella la bocca e le vie respiratorie. Mangiare cibi più duri aiuta lo sviluppo della mascella.",
-    "pratica": "Inserisci nei pasti cibi da masticare a lungo, come verdure crude e frutta secca."
-   },
-   {
-    "tema": "respiro",
-    "titolo": "Espirare fino in fondo",
-    "storia": "Carl Stough lavorava con malati di enfisema che riuscivano a malapena a respirare. Invece di insegnare loro a prendere più aria, li aiutava a svuotare del tutto i polmoni. Molti migliorarono. Lo chiamarono poi ad allenare cantanti e atleti.",
-    "testo": "Un'espirazione completa prepara un'inspirazione migliore. Spesso il problema è l'aria vecchia che resta nei polmoni.",
-    "pratica": "Fai tre respiri lenti in cui butti fuori l'aria fino in fondo, senza forzare."
-   },
-   {
-    "tema": "respiro",
-    "titolo": "Respiri potenti",
-    "storia": "Nestor prova anche tecniche opposte, come il metodo di Wim Hof e il Tummo tibetano: serie di respiri profondi e veloci seguite da una lunga pausa. Sono stress brevi e voluti, che allenano il corpo a reagire. Vanno fatti seduti o sdraiati, mai in acqua.",
-    "testo": "Respirare in modo intenso per poco tempo può aumentare energia e tolleranza allo stress. Sono pratiche potenti, da usare con prudenza.",
-    "pratica": "Se vuoi provare queste tecniche, fallo seduto, a terra, mai alla guida o in acqua."
-   }
-  ]
- },
- {
-  "idLibreria": 123,
-  "categoria": "Salute",
-  "libro": "Spark",
-  "autore": "John J. Ratey",
-  "schede": [
-   {
-    "tema": "cervello",
-    "titolo": "La lezione di educazione fisica",
-    "storia": "Nel liceo di Naperville, vicino a Chicago, gli studenti potevano fare un'ora di attività fisica intensa prima delle lezioni, con cardiofrequenzimetro e obiettivi personali. Il programma fu associato a miglioramenti in lettura. Nel 1999 gli studenti del distretto parteciparono al test internazionale TIMSS e furono primi al mondo in scienze.",
-    "testo": "Il movimento prepara il cervello a imparare. Fare attività fisica prima di studiare o lavorare migliora attenzione e memoria.",
-    "pratica": "Fai una camminata veloce o un po' di esercizio prima del lavoro che richiede più concentrazione."
-   },
-   {
-    "tema": "cervello",
-    "titolo": "Il fertilizzante del cervello",
-    "storia": "Ratey descrive il BDNF, una proteina che aiuta i neuroni a crescere e a collegarsi tra loro. Lui lo chiama fertilizzante per il cervello. L'esercizio aerobico ne aumenta la produzione, soprattutto nell'ippocampo, la zona legata alla memoria.",
-    "testo": "Muoversi produce sostanze che aiutano il cervello a formare nuove connessioni. Il corpo allenato aiuta la mente a imparare.",
-    "pratica": "Programma l'allenamento nei giorni in cui devi imparare qualcosa di nuovo."
-   },
-   {
-    "tema": "umore",
-    "titolo": "Esercizio contro la depressione",
-    "storia": "Ratey racconta uno studio della Duke University: persone con depressione furono divise in tre gruppi, uno con un antidepressivo, uno con esercizio aerobico, uno con entrambi. Dopo quattro mesi i miglioramenti erano simili nei tre gruppi. Nei mesi seguenti chi continuava a muoversi ebbe meno ricadute.",
-    "testo": "L'esercizio regolare ha un effetto concreto sull'umore. Non sostituisce le cure decise con un medico, ma le può affiancare.",
-    "pratica": "Nelle giornate pesanti esci per venti minuti di camminata veloce prima di decidere altro."
-   },
-   {
-    "tema": "ansia",
-    "titolo": "Esercizio contro l'ansia",
-    "storia": "Durante uno sforzo il cuore batte forte e il respiro accelera, gli stessi segnali di un attacco d'ansia. Ratey spiega che chi si allena si abitua a queste sensazioni e impara che non sono pericolose. In più l'esercizio riduce la tensione muscolare.",
-    "testo": "Allenarsi insegna al corpo che il batticuore non è un allarme. È un modo pratico per abbassare l'ansia.",
-    "pratica": "Quando senti salire l'ansia prova dieci minuti di movimento, come salire e scendere le scale."
-   },
-   {
-    "tema": "attenzione",
-    "titolo": "Attenzione e movimento",
-    "storia": "Ratey, psichiatra, lavora da anni con persone con disturbo dell'attenzione. Racconta che molti stanno meglio dopo una corsa o un allenamento: per qualche ora riescono a concentrarsi di più. L'esercizio agisce su dopamina e noradrenalina, gli stessi sistemi su cui lavorano alcuni farmaci.",
-    "testo": "Il movimento aumenta i segnali chimici che servono per l'attenzione. Una pausa attiva può aiutare chi fatica a concentrarsi.",
-    "pratica": "Quando non riesci a concentrarti alzati e muoviti per cinque minuti prima di riprovare."
-   },
-   {
-    "tema": "età",
-    "titolo": "Il cervello che invecchia",
-    "storia": "Ratey riporta studi su persone anziane che hanno cominciato a camminare con regolarità. Dopo alcuni mesi le loro capacità di pianificare e ricordare erano migliorate. In alcune ricerche è stato misurato anche un aumento del volume di alcune aree del cervello.",
-    "testo": "Muoversi protegge il cervello anche in età avanzata. Non è mai troppo tardi per cominciare.",
-    "pratica": "Proponi a un genitore o a un nonno una camminata insieme ogni settimana."
-   },
-   {
-    "tema": "esercizio",
-    "titolo": "Movimento e abilità",
-    "storia": "Ratey consiglia di unire l'esercizio aerobico ad attività che richiedono coordinazione e apprendimento: danza, tennis, arti marziali, arrampicata. Il cervello lavora due volte, per sostenere lo sforzo e per imparare movimenti nuovi.",
-    "testo": "Le attività che combinano fatica e tecnica stimolano di più il cervello. Imparare un movimento nuovo è anche allenamento mentale.",
-    "pratica": "Prova uno sport o un ballo che non conosci, anche solo per una lezione."
-   }
-  ]
- },
- {
-  "idLibreria": 124,
-  "categoria": "Salute",
-  "libro": "Perché alle zebre non viene l'ulcera?",
-  "autore": "Robert M. Sapolsky",
-  "schede": [
-   {
-    "tema": "stress",
-    "titolo": "La zebra e il leone",
-    "storia": "Una zebra inseguita da un leone attiva in pochi secondi tutta la risposta allo stress: cuore veloce, zuccheri nel sangue, digestione ferma. Se sopravvive, dopo pochi minuti torna a brucare tranquilla. Sapolsky nota che noi accendiamo la stessa risposta per il mutuo, il traffico o una riunione.",
-    "testo": "La risposta allo stress è fatta per emergenze brevi. Tenerla accesa per settimane o anni, per problemi che non finiscono, fa ammalare.",
-    "pratica": "Fai una lista delle preoccupazioni che ti tengono in allarme da più di un mese."
-   },
-   {
-    "tema": "stress",
-    "titolo": "Stress cronico e corpo",
-    "storia": "Sapolsky spiega che gli ormoni dello stress, utili per scappare, a lungo andare alzano la pressione, ostacolano la digestione, indeboliscono il sistema immunitario e disturbano il sonno. Il corpo non distingue un leone da un capo che urla.",
-    "testo": "Molte malattie moderne sono aggravate da uno stress che non si spegne. La risposta utile per un momento diventa dannosa se dura troppo.",
-    "pratica": "Scegli un momento fisso della giornata per staccare del tutto, senza telefono né lavoro."
-   },
-   {
-    "tema": "controllo",
-    "titolo": "Il segnale prima della scossa",
-    "storia": "In alcuni esperimenti descritti da Sapolsky, due ratti ricevevano le stesse scosse elettriche. Uno sentiva un segnale prima di ogni scossa, l'altro no. Il ratto avvertito sviluppava molte meno ulcere. Sapere cosa sta per succedere riduceva il danno.",
-    "testo": "Prevedibilità e senso di controllo riducono gli effetti dello stress. A parità di problema, conta quanto ci sentiamo in grado di anticiparlo.",
-    "pratica": "Davanti a una situazione incerta, cerca informazioni su cosa succederà e quando."
-   },
-   {
-    "tema": "sfogo",
-    "titolo": "Uno sfogo",
-    "storia": "Negli stessi esperimenti, un ratto che dopo la scossa poteva rosicchiare un pezzo di legno si ammalava meno di uno che non aveva nulla da fare. Uno sfogo fisico riduceva gli effetti dello stress. Sapolsky nota che a volte lo sfogo è prendersela con un altro, cosa meno simpatica.",
-    "testo": "Avere una valvola di sfogo protegge dallo stress. Conviene sceglierne una sana, come il movimento o il gioco.",
-    "pratica": "Dopo una giornata tesa scegli uno sfogo fisico, come una corsa o una partita."
-   },
-   {
-    "tema": "società",
-    "titolo": "I babbuini di rango basso",
-    "storia": "Sapolsky ha studiato per decenni i babbuini in Kenya. I maschi di rango basso, sempre attaccati e senza controllo sulla propria vita, avevano livelli più alti di ormoni dello stress e una salute peggiore. Il rango sociale lasciava segni nel sangue.",
-    "testo": "La posizione sociale influenza la salute anche attraverso lo stress. Sentirsi senza potere pesa sul corpo.",
-    "pratica": "Individua una parte della tua giornata su cui puoi avere più controllo e prenditela."
-   },
-   {
-    "tema": "società",
-    "titolo": "I dipendenti pubblici inglesi",
-    "storia": "Lo studio Whitehall seguì per anni migliaia di dipendenti pubblici britannici. Tutti avevano un lavoro stabile e accesso alle cure. Eppure chi stava ai gradini più bassi della carriera si ammalava di cuore più spesso di chi stava in alto. Sapolsky lo usa per parlare di stress e disuguaglianza.",
-    "testo": "La salute peggiora a ogni gradino più in basso della scala sociale, anche a parità di cure. Lo stress legato al poco controllo ha un ruolo.",
-    "pratica": "Pensa a dove ti senti con meno margine di scelta e a un passo per ampliarlo."
-   },
-   {
-    "tema": "relazioni",
-    "titolo": "L'aiuto degli altri",
-    "storia": "Negli esperimenti sui primati, un animale stressato che ha vicino un compagno con cui ha un legame mostra una risposta allo stress più debole. Sapolsky racconta risultati simili anche negli esseri umani: il sostegno sociale protegge.",
-    "testo": "Avere persone vicine attenua gli effetti dello stress. Le relazioni sono una forma di cura.",
-    "pratica": "Chiama oggi una persona che ti fa stare bene, senza un motivo particolare."
-   }
-  ]
- },
- {
-  "idLibreria": 125,
-  "categoria": "Salute",
-  "libro": "Il codice circadiano",
-  "autore": "Satchin Panda",
-  "schede": [
-   {
-    "tema": "orologio",
-    "titolo": "I topi e la finestra dei pasti",
-    "storia": "Nel laboratorio di Satchin Panda due gruppi di topi mangiavano lo stesso cibo grasso, con le stesse calorie. Il primo poteva mangiare in qualsiasi momento, il secondo solo in una finestra di otto ore. Il primo ingrassò e si ammalò, il secondo rimase molto più sano.",
-    "testo": "Conta anche quando si mangia, non solo cosa e quanto. Concentrare i pasti in una finestra di ore aiuta il metabolismo.",
-    "pratica": "Prova per una settimana a fare colazione e cena entro dodici ore."
-   },
-   {
-    "tema": "orologio",
-    "titolo": "Un orologio in ogni organo",
-    "storia": "Ogni organo ha un proprio orologio interno: il fegato, l'intestino, i muscoli lavorano meglio in certe ore. Panda spiega che questi orologi si regolano su luce, pasti e movimento. Se mangiamo a orari sempre diversi, si disallineano.",
-    "testo": "Il corpo segue ritmi di 24 ore. Orari regolari per pasti, sonno e attività li tengono sincronizzati.",
-    "pratica": "Scegli un orario fisso per la colazione e rispettalo anche nel weekend."
-   },
-   {
-    "tema": "luce",
-    "titolo": "La luce del mattino",
-    "storia": "Al mattino la luce del sole, anche in una giornata nuvolosa, è molto più intensa di quella di un ufficio illuminato. Panda spiega che segnala all'orologio centrale del cervello l'inizio del giorno e aiuta a dormire meglio la sera.",
-    "testo": "Prendere luce naturale al mattino regola il ritmo sonno veglia. È uno dei modi più semplici per migliorare il sonno.",
-    "pratica": "Passa almeno dieci minuti all'aperto nella prima ora dopo il risveglio."
-   },
-   {
-    "tema": "luce",
-    "titolo": "La luce della sera",
-    "storia": "La sera schermi e lampade forti dicono al cervello che è ancora giorno. La produzione di melatonina, l'ormone che prepara al sonno, viene rimandata. Panda consiglia di abbassare le luci nelle ultime ore della giornata.",
-    "testo": "La luce intensa di sera ritarda il sonno. Luci basse e calde aiutano il corpo a prepararsi.",
-    "pratica": "Nell'ultima ora prima di dormire abbassa le luci di casa e la luminosità del telefono."
-   },
-   {
-    "tema": "pasti",
-    "titolo": "Mangiamo per troppe ore",
-    "storia": "Il gruppo di Panda chiese a molti adulti di fotografare con un'app tutto ciò che mangiavano e bevevano. Più della metà mangiava in un arco di quindici ore o più al giorno, dal caffè del mattino all'ultimo spuntino della sera.",
-    "testo": "Molti di noi mangiano quasi sempre, senza accorgersene. Accorciare la finestra dei pasti dà al corpo ore di riposo digestivo.",
-    "pratica": "Annota per tre giorni l'ora del primo e dell'ultimo cibo o bevanda non d'acqua."
-   },
-   {
-    "tema": "sonno",
-    "titolo": "L'ultimo pasto",
-    "storia": "Mangiare tardi obbliga il corpo a digerire quando dovrebbe prepararsi al sonno. Panda consiglia di chiudere i pasti almeno due o tre ore prima di andare a letto. Molti suoi volontari dicevano di dormire meglio dopo averlo fatto.",
-    "testo": "Cenare presto aiuta sia la digestione sia il sonno. Lo spuntino di mezzanotte va contro i ritmi del corpo.",
-    "pratica": "Stasera finisci di mangiare almeno due ore prima di andare a dormire."
-   },
-   {
-    "tema": "lavoro",
-    "titolo": "I turni di notte",
-    "storia": "Infermieri, operai e autisti che lavorano di notte vivono contro il proprio orologio interno. Panda cita ricerche che associano i turni notturni a più problemi metabolici e di sonno. Anche chi fa tardi al computer, scrive, si comporta in parte come un lavoratore notturno.",
-    "testo": "Vivere a orari opposti alla luce del giorno pesa sulla salute. Chi non può evitarlo può almeno proteggere il sonno e la regolarità dei pasti.",
-    "pratica": "Se fai spesso tardi, scegli due sere a settimana in cui andare a letto un'ora prima."
-   }
-  ]
- },
- {
-  "idLibreria": 126,
-  "categoria": "Salute",
-  "libro": "Cibo ultraprocessato",
-  "autore": "Chris van Tulleken",
-  "schede": [
-   {
-    "tema": "cibo",
-    "titolo": "Un mese di cibo ultraprocessato",
-    "storia": "Il medico Chris van Tulleken decise di prendere l'80 per cento delle calorie da cibi ultraprocessati per un mese, quanto mangia un inglese su cinque. Ingrassò di diversi chili, dormiva male, aveva più ansia e fame continua. Diceva che il cibo non lo saziava.",
-    "testo": "I cibi ultraprocessati sono fatti per essere mangiati in fretta e in grandi quantità. Il corpo non riceve i segnali di sazietà come con il cibo vero.",
-    "pratica": "Per una settimana sostituisci uno spuntino confezionato con frutta o frutta secca."
-   },
-   {
-    "tema": "cibo",
-    "titolo": "Cos'è l'ultraprocessato",
-    "storia": "Il ricercatore brasiliano Carlos Monteiro creò la classificazione NOVA, che divide i cibi in base a quanto sono lavorati. Van Tulleken ne dà una regola semplice: se c'è anche un solo ingrediente che non troveresti nella cucina di casa, come emulsionanti o aromi, è ultraprocessato.",
-    "testo": "Il problema dei cibi ultraprocessati non è solo un nutriente. È il modo in cui sono costruiti, con ingredienti e processi industriali.",
-    "pratica": "Leggi l'etichetta di tre prodotti che compri spesso e cerca gli ingredienti che non useresti a casa."
-   },
-   {
-    "tema": "ricerca",
-    "titolo": "L'esperimento di Kevin Hall",
-    "storia": "Nel 2019 il ricercatore Kevin Hall tenne venti adulti in un centro di ricerca dei National Institutes of Health per un mese. Per due settimane mangiarono cibi ultraprocessati, per due settimane cibi non lavorati, liberi di prenderne quanto volevano. Con la dieta ultraprocessata mangiarono circa 500 calorie in più al giorno.",
-    "testo": "A parità di zuccheri e grassi disponibili, i cibi ultraprocessati spingono a mangiare di più. Si mangia più in fretta e si è sazi più tardi.",
-    "pratica": "Mangia lentamente il prossimo pasto e fermati quando non hai più fame."
-   },
-   {
-    "tema": "famiglia",
-    "titolo": "I due gemelli",
-    "storia": "Chris van Tulleken ha un gemello identico, Xand. Stessi geni, stesso cibo da bambini. Xand visse anni negli Stati Uniti, mangiò più cibo veloce e ingrassò molto più del fratello. Il confronto mostra quanto conti l'ambiente in cui si mangia.",
-    "testo": "Il peso dipende molto dall'ambiente alimentare, oltre che dai geni. Cambiare ciò che abbiamo intorno aiuta più della forza di volontà.",
-    "pratica": "Togli dalla tua dispensa i prodotti che mangi senza fame e sostituiscili con cibi semplici."
-   },
-   {
-    "tema": "consistenza",
-    "titolo": "Cibi morbidi e veloci",
-    "storia": "Molti prodotti ultraprocessati sono morbidi e si sciolgono in bocca, come il pane in cassetta o le merendine. Si masticano poco e si finiscono presto. Van Tulleken spiega che il cervello ha bisogno di tempo per accorgersi di quanto abbiamo mangiato.",
-    "testo": "La velocità con cui si mangia influenza la quantità. I cibi da masticare a lungo danno al corpo il tempo di sentirsi sazio.",
-    "pratica": "Scegli per un pasto al giorno cibi da masticare a lungo, come verdure, legumi o pane integrale."
-   },
-   {
-    "tema": "industria",
-    "titolo": "Pubblicità e salute",
-    "storia": "Van Tulleken racconta come le grandi aziende alimentari finanzino ricerche, associazioni e campagne che spostano l'attenzione sull'esercizio fisico o su singoli nutrienti. Le confezioni riportano spesso scritte come fonte di vitamine o senza zuccheri aggiunti.",
-    "testo": "Le scritte salutari sulle confezioni sono spesso marketing. Un cibo che ha bisogno di dire che fa bene merita una lettura attenta.",
-    "pratica": "Quando un prodotto vanta un beneficio per la salute, leggi la lista degli ingredienti prima di comprarlo."
-   },
-   {
-    "tema": "cucina",
-    "titolo": "Cucinare semplice",
-    "storia": "Van Tulleken non propone diete complicate. Il suo consiglio è cucinare più spesso con ingredienti semplici e accettare che il cibo vero costi un po' più di tempo. Riconosce che per molte famiglie povere è difficile, e che servono anche regole pubbliche.",
-    "testo": "Cucinare con ingredienti base riduce naturalmente i cibi ultraprocessati. Anche piatti semplici fanno la differenza.",
-    "pratica": "Prepara questa settimana due pasti da ingredienti crudi, anche molto semplici."
-   }
-  ]
- },
- {
-  "idLibreria": 127,
-  "categoria": "Salute",
-  "libro": "In difesa del cibo",
-  "autore": "Michael Pollan",
-  "schede": [
-   {
-    "tema": "cibo",
-    "titolo": "Sette parole",
-    "storia": "Pollan riassume il libro in poche parole: mangia cibo, non troppo, soprattutto piante. Sembra banale, ma la prima regola è la più difficile: buona parte di quello che si trova al supermercato, scrive, sono prodotti alimentari più che cibo.",
-    "testo": "Una dieta sana può essere semplice. Il cibo vero, in quantità moderate e con molti vegetali, copre gran parte di ciò che serve.",
-    "pratica": "Al prossimo pasto riempi metà del piatto di verdure."
-   },
-   {
-    "tema": "nutrizionismo",
-    "titolo": "I nutrienti al posto del cibo",
-    "storia": "Pollan chiama nutrizionismo l'idea che il cibo sia solo la somma dei suoi nutrienti: grassi, carboidrati, vitamine. Per decenni si è detto agli americani di evitare i grassi, e l'industria ha riempito gli scaffali di prodotti magri ma pieni di zuccheri.",
-    "testo": "Pensare per singoli nutrienti porta a scelte sbagliate. Un cibo è più della somma delle sostanze che contiene.",
-    "pratica": "Scegli cibi interi invece di prodotti che promettono un nutriente in più o in meno."
-   },
-   {
-    "tema": "margarina",
-    "titolo": "La storia della margarina",
-    "storia": "Per anni la margarina fu presentata come più sana del burro perché aveva meno grassi saturi. Poi si scoprì che i grassi trans contenuti in molte margarine erano dannosi per il cuore. Pollan usa questo esempio per mostrare quanto cambiano i consigli sui nutrienti.",
-    "testo": "Le mode nutrizionali cambiano spesso. I cibi tradizionali hanno alle spalle generazioni di esperienza.",
-    "pratica": "Davanti a un prodotto nuovo che sostituisce un cibo antico, scegli il cibo antico."
-   },
-   {
-    "tema": "regole",
-    "titolo": "La bisnonna",
-    "storia": "Pollan propone un test: non mangiare nulla che la tua bisnonna non riconoscerebbe come cibo. Immagina lei davanti a uno yogurt colorato in un tubetto da spremere: non saprebbe cos'è. Davanti a un uovo, un pomodoro o una mela non avrebbe dubbi.",
-    "testo": "Ciò che le generazioni passate riconoscevano come cibo è in genere più semplice e meno lavorato. È un filtro pratico per fare la spesa.",
-    "pratica": "Al supermercato chiediti, davanti a un prodotto, se tua nonna o bisnonna lo riconoscerebbe."
-   },
-   {
-    "tema": "regole",
-    "titolo": "Gli ingredienti",
-    "storia": "Altra regola di Pollan: evita prodotti con più di cinque ingredienti, con ingredienti che non sai pronunciare o con lo sciroppo di mais. E diffida di quelli che vantano benefici per la salute: le verdure fresche non hanno etichette che lo promettono.",
-    "testo": "Più una lista di ingredienti è lunga e strana, più il prodotto è lontano dal cibo vero. Le promesse sulla salute sono spesso un segnale di lavorazione.",
-    "pratica": "Rimetti sullo scaffale il prossimo prodotto con una lista di ingredienti più lunga di cinque voci."
-   },
-   {
-    "tema": "tradizione",
-    "titolo": "Il ritorno nella foresta",
-    "storia": "Nel 1982 la ricercatrice Kerin O'Dea convinse dieci aborigeni australiani diabetici, che vivevano in città, a tornare per sette settimane alla vita tradizionale di caccia e raccolta. Alla fine i loro valori di zuccheri e grassi nel sangue erano migliorati molto.",
-    "testo": "Le diete tradizionali, anche molto diverse tra loro, proteggono dalle malattie moderne. Il cambiamento verso cibi industriali le fa comparire.",
-    "pratica": "Cucina un piatto della tua tradizione familiare questa settimana, con ingredienti semplici."
-   },
-   {
-    "tema": "abitudini",
-    "titolo": "Come si mangia",
-    "storia": "I francesi mangiano formaggi, burro e vino, ma per anni hanno avuto meno malattie di cuore degli americani. Pollan nota che mangiano porzioni più piccole, a tavola, insieme, senza spizzicare tutto il giorno. Il modo di mangiare conta quanto il cibo.",
-    "testo": "Mangiare a orari regolari, seduti e in compagnia aiuta a mangiare meno e meglio. Le abitudini contano quanto gli ingredienti.",
-    "pratica": "Fai almeno un pasto al giorno seduto a tavola, senza schermi."
-   }
-  ]
- },
- {
-  "idLibreria": 128,
-  "categoria": "Salute",
-  "libro": "L'intestino felice",
-  "autore": "Giulia Enders",
-  "schede": [
-   {
-    "tema": "intestino",
-    "titolo": "Sedersi o accovacciarsi",
-    "storia": "Giulia Enders apre il libro con una domanda insolita: come ci sediamo sul water? Seduti, l'ultimo tratto dell'intestino resta piegato e bisogna spingere. Accovacciati, come si faceva per millenni, il tratto si raddrizza e tutto è più facile.",
-    "testo": "La postura influenza il funzionamento dell'intestino. Un piccolo cambiamento può risolvere fastidi comuni.",
-    "pratica": "Prova a mettere uno sgabello basso sotto i piedi quando vai in bagno."
-   },
-   {
-    "tema": "intestino",
-    "titolo": "Due guardiani",
-    "storia": "All'uscita dell'intestino ci sono due muscoli. Quello interno lavora da solo e avvisa quando c'è qualcosa da far uscire. Quello esterno lo controlliamo noi e decide se è il momento giusto. Enders spiega che ignorare troppo spesso i segnali del primo lo rende meno sensibile.",
-    "testo": "L'intestino manda segnali che conviene ascoltare. Rimandarli di continuo può creare problemi nel tempo.",
-    "pratica": "Quando il corpo ti avvisa, non rimandare troppo: prenditi il tempo per andare."
-   },
-   {
-    "tema": "cervello",
-    "titolo": "L'intestino e il cervello",
-    "storia": "L'intestino ha una rete di neuroni così grande che qualcuno lo chiama secondo cervello. È collegato al cervello soprattutto dal nervo vago. Enders racconta esperimenti in cui alcuni batteri intestinali cambiavano il comportamento dei topi, e l'effetto spariva se il nervo vago veniva tagliato.",
-    "testo": "Intestino e cervello si parlano di continuo. Lo stato dell'intestino può influenzare umore e stress.",
-    "pratica": "Nelle giornate di stress fai attenzione a cosa mangi e a come reagisce la tua pancia."
-   },
-   {
-    "tema": "batteri",
-    "titolo": "I batteri amici",
-    "storia": "Nel nostro intestino vivono migliaia di miliardi di batteri. Aiutano a digerire, producono vitamine e allenano il sistema immunitario. Enders spiega che molti di loro si nutrono di fibre che noi non riusciamo a digerire.",
-    "testo": "Un intestino sano ha bisogno di batteri diversi e ben nutriti. Le fibre di verdura, frutta e legumi sono il loro cibo.",
-    "pratica": "Aggiungi un piatto di legumi o una porzione di verdura in più ogni giorno."
-   },
-   {
-    "tema": "parassiti",
-    "titolo": "Il topo senza paura",
-    "storia": "Il toxoplasma è un parassita che si riproduce nei gatti. Quando infetta un topo, il topo perde la paura dell'odore del gatto e diventa una preda facile. Enders usa questo esempio per mostrare quanto piccoli organismi possano influenzare il comportamento.",
-    "testo": "Ciò che vive dentro di noi può cambiare il nostro comportamento. Il confine tra corpo e microbi è meno netto di quanto sembra.",
-    "pratica": "Lava sempre le mani dopo aver pulito la lettiera di un gatto o aver lavorato la terra."
-   },
-   {
-    "tema": "igiene",
-    "titolo": "Troppa pulizia",
-    "storia": "Enders spiega che il sistema immunitario si allena entrando in contatto con microbi fin da piccoli. Nei paesi dove si vive in ambienti molto puliti, allergie e malattie autoimmuni sono aumentate. Alcuni bambini cresciuti in fattoria ne soffrono meno.",
-    "testo": "Un po' di contatto con i microbi aiuta il sistema immunitario a crescere. Disinfettare tutto non sempre protegge.",
-    "pratica": "Usa il sapone normale per le mani e lascia i disinfettanti per quando servono davvero."
-   },
-   {
-    "tema": "farmaci",
-    "titolo": "Gli antibiotici",
-    "storia": "Gli antibiotici salvano vite, ma uccidono anche molti batteri utili dell'intestino. Enders racconta che dopo una cura la flora intestinale può impiegare settimane o mesi per riprendersi. Per questo vanno presi solo quando servono e come indicato.",
-    "testo": "Gli antibiotici sono preziosi e hanno un prezzo per l'intestino. Usarli bene protegge sia la salute sia la loro efficacia futura.",
-    "pratica": "Se ti prescrivono un antibiotico, segui la cura fino alla fine e non usarlo mai senza medico."
-   }
-  ]
- },
- {
-  "idLibreria": 129,
-  "categoria": "Salute",
-  "libro": "Endure",
-  "autore": "Alex Hutchinson",
-  "schede": [
-   {
-    "tema": "mente",
-    "titolo": "Il governatore centrale",
-    "storia": "Il fisiologo sudafricano Tim Noakes sostenne che durante uno sforzo è il cervello a imporre la fatica, prima che i muscoli siano davvero esauriti. Come un governatore, rallenta il corpo per proteggerlo. Hutchinson racconta il dibattito che questa idea ha acceso tra gli scienziati.",
-    "testo": "La fatica è in parte una decisione del cervello. Il corpo ha di solito più riserve di quanto sentiamo.",
-    "pratica": "La prossima volta che vuoi fermarti durante un allenamento, prova a continuare un minuto in più."
-   },
-   {
-    "tema": "record",
-    "titolo": "Sotto le due ore",
-    "storia": "Nel 2017 Nike organizzò a Monza il tentativo Breaking2: tre atleti dovevano correre la maratona in meno di due ore, con lepri, auto guida e scarpe nuove. Eliud Kipchoge chiuse in 2 ore e 25 secondi. Due anni dopo, a Vienna, scese sotto le due ore.",
-    "testo": "I limiti umani si spostano quando cambiano le condizioni e le convinzioni. Credere che un limite si possa superare aiuta a superarlo.",
-    "pratica": "Pensa a un limite che dai per scontato e cerca qualcuno che lo abbia già superato."
-   },
-   {
-    "tema": "mente",
-    "titolo": "La fatica mentale",
-    "storia": "Il ricercatore Samuele Marcora fece svolgere a un gruppo di persone un compito impegnativo al computer prima di pedalare fino all'esaurimento. Un altro gruppo guardava un documentario. Chi aveva fatto il compito mentale si fermava prima, anche se i muscoli erano gli stessi.",
-    "testo": "La stanchezza mentale riduce la resistenza fisica. La percezione dello sforzo pesa quanto lo stato dei muscoli.",
-    "pratica": "Programma l'allenamento più duro in un giorno in cui la mente non è già stanca."
-   },
-   {
-    "tema": "parole",
-    "titolo": "Le parole che dici a te stesso",
-    "storia": "In un altro studio di Marcora, alcuni ciclisti impararono a ripetersi frasi di incoraggiamento durante lo sforzo, come «Ce la fai» o «Continua così». Dopo poche settimane resistevano più a lungo di prima, mentre il gruppo di controllo non migliorava.",
-    "testo": "Il dialogo interiore cambia la fatica che percepiamo. Frasi semplici e positive aiutano a durare di più.",
-    "pratica": "Scegli una frase breve di incoraggiamento e ripetila quando la fatica si fa sentire."
-   },
-   {
-    "tema": "corpo",
-    "titolo": "Lo zucchero in bocca",
-    "storia": "Alcuni ricercatori fecero sciacquare la bocca ai ciclisti con una bevanda zuccherata, senza farla ingoiare. Andarono più veloci di chi sciacquava con acqua. Il cervello aveva ricevuto il segnale che arrivava energia, anche se nei muscoli non arrivava nulla.",
-    "testo": "Il cervello decide quanto spingere in base ai segnali che riceve. Anche un piccolo segnale di energia può cambiare la prestazione.",
-    "pratica": "Durante uno sforzo lungo, porta con te qualcosa di dolce da prendere a metà strada."
-   },
-   {
-    "tema": "acqua",
-    "titolo": "Bere secondo la sete",
-    "storia": "Per anni si è consigliato agli atleti di bere il più possibile per non disidratarsi. Hutchinson racconta che alcuni maratoneti, bevendo troppo, finirono in ospedale per i bassi livelli di sodio nel sangue. Oggi molti esperti consigliano di bere quando si ha sete.",
-    "testo": "Più acqua non è sempre meglio. Il corpo sa segnalare quando ha bisogno di bere.",
-    "pratica": "Durante l'allenamento bevi quando hai sete, senza forzarti."
-   },
-   {
-    "tema": "mente",
-    "titolo": "Allenare la testa",
-    "storia": "Hutchinson, ex mezzofondista della nazionale canadese, ricorda di aver corso a volte molto meglio di quanto pensava di poter fare. Conclude che la resistenza si allena anche nella testa: abituarsi a stare nello sforzo, conoscerlo, non temerlo.",
-    "testo": "Ogni allenamento duro insegna al cervello che quello sforzo è sopportabile. Così il limite si sposta un po' più in là.",
-    "pratica": "Inserisci nel prossimo allenamento un tratto breve in cui stai fuori dalla tua zona comoda."
-   }
-  ]
- },
- {
-  "idLibreria": 130,
-  "categoria": "Salute",
-  "libro": "Built to Move",
-  "autore": "Kelly Starrett, Juliet Starrett",
-  "schede": [
-   {
-    "tema": "movimento",
-    "titolo": "Alzarsi da terra",
-    "storia": "Kelly e Juliet Starrett propongono un test: sedersi a terra a gambe incrociate e rialzarsi usando meno appoggi possibile, senza mani o ginocchia. Uno studio brasiliano ha collegato i punteggi bassi in questo test a un rischio di morte più alto negli anni seguenti.",
-    "testo": "Saper scendere a terra e rialzarsi è un segno di forza, equilibrio e mobilità. È anche un'abilità che si allena.",
-    "pratica": "Fai il test oggi: siediti a terra e rialzati, contando quanti appoggi usi."
-   },
-   {
-    "tema": "movimento",
-    "titolo": "Seduti a terra",
-    "storia": "I bambini passano ore seduti a terra, poi da adulti passiamo quasi tutto il tempo su sedie e divani. Gli Starrett consigliano di sedersi sul pavimento mentre si guarda la televisione: il corpo cambia posizione di continuo e mantiene la mobilità di anche e schiena.",
-    "testo": "Le sedie riducono i movimenti naturali del corpo. Stare a terra un po' ogni giorno mantiene le articolazioni mobili.",
-    "pratica": "Stasera guarda la televisione seduto a terra per almeno dieci minuti."
-   },
-   {
-    "tema": "camminare",
-    "titolo": "Camminare ogni giorno",
-    "storia": "Gli Starrett indicano come obiettivo tra 8.000 e 10.000 passi al giorno. Camminare, scrivono, è il movimento più trascurato: aiuta il cuore, le articolazioni, la digestione e il sonno. Si può distribuire nella giornata, anche facendo telefonate a piedi.",
-    "testo": "Camminare molto è una delle abitudini più semplici e utili per la salute. Non serve una palestra.",
-    "pratica": "Fai la prossima telefonata camminando invece che seduto."
-   },
-   {
-    "tema": "cibo",
-    "titolo": "Gli 800 grammi",
-    "storia": "Invece di vietare cibi, gli Starrett propongono un obiettivo da raggiungere: mangiare ogni giorno 800 grammi di frutta e verdura, pesati. Spesso, aggiungendo questo, il resto della dieta migliora da solo perché resta meno spazio per il cibo lavorato.",
-    "testo": "Aggiungere cibi sani funziona spesso meglio che togliere quelli meno sani. Un numero concreto aiuta a misurarsi.",
-    "pratica": "Pesa per un giorno la frutta e la verdura che mangi e confronta con 800 grammi."
-   },
-   {
-    "tema": "equilibrio",
-    "titolo": "Stare su un piede",
-    "storia": "Gli Starrett consigliano di provare a stare in equilibrio su un piede solo, a occhi aperti e poi chiusi. Con l'età l'equilibrio peggiora, e le cadute diventano una causa importante di fratture e perdita di autonomia.",
-    "testo": "L'equilibrio si perde se non si usa e si recupera allenandolo. Bastano pochi minuti al giorno.",
-    "pratica": "Mentre ti lavi i denti, stai su un piede solo e poi sull'altro."
-   },
-   {
-    "tema": "accovacciarsi",
-    "titolo": "Accovacciarsi",
-    "storia": "In molte parti del mondo le persone si accovacciano per riposare, cucinare o aspettare l'autobus. In occidente molti adulti non ci riescono più senza dolore. Gli Starrett consigliano di accumulare qualche minuto al giorno in accosciata, anche tenendosi a un appoggio.",
-    "testo": "Lo squat profondo mantiene mobili anche, ginocchia e caviglie. È una posizione naturale che si perde per mancanza d'uso.",
-    "pratica": "Accovacciati per trenta secondi tre volte oggi, tenendoti a un tavolo se serve."
-   },
-   {
-    "tema": "sonno",
-    "titolo": "Il sonno è allenamento",
-    "storia": "Gli Starrett trattano il sonno come uno dei segni vitali del corpo. Senza abbastanza riposo, scrivono, la forza cala, il dolore aumenta e anche l'appetito si sregola. Indicano come obiettivo sette ore o più, ogni notte.",
-    "testo": "Dormire abbastanza fa parte della cura del corpo quanto muoversi e mangiare bene. Il recupero avviene di notte.",
-    "pratica": "Fissa un orario per andare a letto che ti garantisca sette ore e mezza prima della sveglia."
-   }
-  ]
- }
+  {
+    "idLibreria": 121,
+    "categoria": "Salute",
+    "libro": "Outlive",
+    "autore": "Peter Attia, Bill Gifford",
+    "schede": [
+      {
+        "tema": "prevenzione",
+        "titolo": "Il medico che non si sentiva malato",
+        "storia": "Peter Attia aveva nuotato per anni in acque libere su lunghe distanze. Sui 35 anni, con una bambina appena nata, fece le analisi e scoprì di essere insulino-resistente, con il fegato grasso. Si sentiva in forma. Da lì cominciò a studiare come rallentare le malattie prima che si vedano.",
+        "testo": "Le malattie croniche cominciano anni prima dei sintomi. Sentirsi bene non basta per sapere come si sta.",
+        "pratica": "Prenota le analisi del sangue che rimandi da più di un anno.",
+        "immagine": "storie/13-salute/outlive-01.webp"
+      },
+      {
+        "tema": "prevenzione",
+        "titolo": "Medicina 2.0 e 3.0",
+        "storia": "La medicina che conosciamo interviene quando la malattia è già lì: infarto, tumore, diabete conclamato. Attia la chiama medicina 2.0. Propone una medicina 3.0 che parte decenni prima, misura i fattori di rischio presto e li corregge su misura della persona.",
+        "testo": "Agire sui rischi quando si è ancora sani conta più che curare tardi. La prevenzione deve cominciare a 30 o 40 anni.",
+        "pratica": "Chiedi al tuo medico quali fattori di rischio dovresti controllare alla tua età.",
+        "immagine": "storie/13-salute/outlive-02.webp"
+      },
+      {
+        "tema": "malattie",
+        "titolo": "I quattro cavalieri",
+        "storia": "Attia chiama quattro cavalieri le malattie che uccidono la maggior parte delle persone nei paesi ricchi: malattie del cuore, tumori, malattie neurodegenerative come l'Alzheimer e malattie metaboliche come il diabete di tipo 2. Hanno radici comuni, soprattutto nel metabolismo.",
+        "testo": "Le grandi malattie della vecchiaia condividono le stesse cause. Le abitudini che proteggono da una spesso proteggono anche dalle altre.",
+        "pratica": "Scegli un'abitudine che protegge da tutte, come muoverti ogni giorno, e comincia da quella.",
+        "immagine": "storie/13-salute/outlive-03.webp"
+      },
+      {
+        "tema": "esercizio",
+        "titolo": "Il decathlon del centenario",
+        "storia": "Attia chiede ai pazienti di elencare cosa vogliono saper fare a 90 anni: sollevare un nipote, portare la spesa su per le scale, alzarsi da terra senza aiuto. Poi lavora all'indietro: per riuscirci da vecchi, oggi bisogna avere molta più forza e fiato di così.",
+        "testo": "La forza e la resistenza calano con gli anni. Per restare autonomi da anziani serve allenarsi per obiettivi concreti adesso.",
+        "pratica": "Scrivi tre cose che vuoi saper fare a 90 anni e chiediti che allenamento servono oggi.",
+        "immagine": "storie/13-salute/outlive-04.webp"
+      },
+      {
+        "tema": "esercizio",
+        "titolo": "La zona 2",
+        "storia": "Attia dedica diverse ore alla settimana a un allenamento lento: bicicletta o camminata veloce a un ritmo che permette ancora di parlare, anche se con fatica. Questo lavoro, chiamato zona 2, migliora il modo in cui i mitocondri bruciano grassi e zuccheri.",
+        "testo": "L'allenamento aerobico moderato e regolare è la base della salute metabolica. Non serve sfinirsi per ottenere benefici.",
+        "pratica": "Fai tre uscite di quaranta minuti questa settimana a un ritmo in cui riesci ancora a parlare.",
+        "immagine": "storie/13-salute/outlive-05.webp"
+      },
+      {
+        "tema": "esercizio",
+        "titolo": "Il fiato e la forza",
+        "storia": "Nei grandi studi citati da Attia, chi ha un VO2max alto, cioè una grande capacità di usare ossigeno sotto sforzo, vive in media molto più a lungo di chi lo ha basso. Anche la forza della presa e la massa muscolare sono legate a una vita più lunga.",
+        "testo": "Fiato e muscoli sono tra i segnali più affidabili di longevità. Allenarli conviene a qualsiasi età.",
+        "pratica": "Aggiungi una seduta di forza alla settimana, anche con il solo peso del corpo.",
+        "immagine": "storie/13-salute/outlive-06.webp"
+      },
+      {
+        "tema": "emozioni",
+        "titolo": "La salute emotiva",
+        "storia": "Nell'ultima parte del libro Attia racconta la sua rabbia, le crisi in famiglia e la decisione di entrare in un programma di cura residenziale. Si era occupato per anni di come vivere a lungo senza chiedersi se stava vivendo bene.",
+        "testo": "Una vita lunga ha poco valore se è piena di ansia o di rabbia. La salute emotiva va curata con la stessa serietà del cuore.",
+        "pratica": "Pensa a una tensione che porti con te da tempo e scegli una persona con cui parlarne.",
+        "immagine": "storie/13-salute/outlive-07.webp"
+      }
+    ]
+  },
+  {
+    "idLibreria": 122,
+    "categoria": "Salute",
+    "libro": "L'arte di respirare",
+    "autore": "James Nestor",
+    "schede": [
+      {
+        "tema": "respiro",
+        "titolo": "Dieci giorni con il naso tappato",
+        "storia": "Nel 2019 James Nestor partecipò a un esperimento a Stanford: per dieci giorni respirò solo con la bocca, con il naso chiuso da tappi. La pressione salì, cominciò a russare forte e ad avere apnee notturne. Nei dieci giorni successivi, respirando dal naso, i valori tornarono normali.",
+        "testo": "Respirare con la bocca per lungo tempo peggiora sonno e salute. Il naso filtra, scalda e umidifica l'aria.",
+        "pratica": "Durante la giornata controlla ogni tanto se respiri con la bocca e chiudila."
+      },
+      {
+        "tema": "respiro",
+        "titolo": "Il naso lavora",
+        "storia": "Il naso non è un tubo: al suo interno strutture ossee fanno girare l'aria, la riscaldano e la filtrano. Nei seni paranasali si produce anche ossido nitrico, che aiuta a dilatare i vasi. Nestor racconta che molte tradizioni lo sapevano da secoli.",
+        "testo": "Respirare dal naso porta aria più pulita e più facile da usare per i polmoni. È il modo per cui siamo fatti.",
+        "pratica": "Durante una camminata prova a respirare solo dal naso per tutto il tragitto."
+      },
+      {
+        "tema": "respiro",
+        "titolo": "Respirare lento",
+        "storia": "Nestor descrive un ritmo semplice: circa cinque secondi e mezzo per inspirare e altrettanti per espirare, poco più di cinque respiri al minuto. Molte preghiere e mantra, notarono alcuni ricercatori, portano naturalmente a un ritmo simile. Il corpo si calma e il cuore si regola.",
+        "testo": "Rallentare il respiro calma il sistema nervoso. Bastano pochi minuti per sentire la differenza.",
+        "pratica": "Prima di dormire fai cinque minuti di respiro lento, contando fino a cinque dentro e fuori."
+      },
+      {
+        "tema": "respiro",
+        "titolo": "Respirare meno",
+        "storia": "Il medico ucraino Konstantin Buteyko notò che molti malati di asma respiravano troppo, in modo rapido e affannoso. Insegnò loro a respirare meno aria, con pause dopo l'espirazione. Molti di loro, racconta Nestor, trovarono sollievo.",
+        "testo": "Respirare troppo è comune quanto respirare poco. Un respiro più leggero aumenta la tolleranza all'anidride carbonica e calma l'affanno.",
+        "pratica": "Dopo un'espirazione normale, aspetta qualche secondo prima di inspirare di nuovo."
+      },
+      {
+        "tema": "corpo",
+        "titolo": "Le bocche si sono ristrette",
+        "storia": "Nelle catacombe di Parigi Nestor osservò crani di centinaia di anni fa: denti dritti, mascelle larghe, vie aeree ampie. Oggi molte persone hanno denti storti e bocche strette. Una delle cause indicate è il cibo morbido e lavorato, che si mastica poco fin da bambini.",
+        "testo": "La masticazione modella la bocca e le vie respiratorie. Mangiare cibi più duri aiuta lo sviluppo della mascella.",
+        "pratica": "Inserisci nei pasti cibi da masticare a lungo, come verdure crude e frutta secca."
+      },
+      {
+        "tema": "respiro",
+        "titolo": "Espirare fino in fondo",
+        "storia": "Carl Stough lavorava con malati di enfisema che riuscivano a malapena a respirare. Invece di insegnare loro a prendere più aria, li aiutava a svuotare del tutto i polmoni. Molti migliorarono. Lo chiamarono poi ad allenare cantanti e atleti.",
+        "testo": "Un'espirazione completa prepara un'inspirazione migliore. Spesso il problema è l'aria vecchia che resta nei polmoni.",
+        "pratica": "Fai tre respiri lenti in cui butti fuori l'aria fino in fondo, senza forzare."
+      },
+      {
+        "tema": "respiro",
+        "titolo": "Respiri potenti",
+        "storia": "Nestor prova anche tecniche opposte, come il metodo di Wim Hof e il Tummo tibetano: serie di respiri profondi e veloci seguite da una lunga pausa. Sono stress brevi e voluti, che allenano il corpo a reagire. Vanno fatti seduti o sdraiati, mai in acqua.",
+        "testo": "Respirare in modo intenso per poco tempo può aumentare energia e tolleranza allo stress. Sono pratiche potenti, da usare con prudenza.",
+        "pratica": "Se vuoi provare queste tecniche, fallo seduto, a terra, mai alla guida o in acqua."
+      }
+    ]
+  },
+  {
+    "idLibreria": 123,
+    "categoria": "Salute",
+    "libro": "Spark",
+    "autore": "John J. Ratey",
+    "schede": [
+      {
+        "tema": "cervello",
+        "titolo": "La lezione di educazione fisica",
+        "storia": "Nel liceo di Naperville, vicino a Chicago, gli studenti potevano fare un'ora di attività fisica intensa prima delle lezioni, con cardiofrequenzimetro e obiettivi personali. Il programma fu associato a miglioramenti in lettura. Nel 1999 gli studenti del distretto parteciparono al test internazionale TIMSS e furono primi al mondo in scienze.",
+        "testo": "Il movimento prepara il cervello a imparare. Fare attività fisica prima di studiare o lavorare migliora attenzione e memoria.",
+        "pratica": "Fai una camminata veloce o un po' di esercizio prima del lavoro che richiede più concentrazione."
+      },
+      {
+        "tema": "cervello",
+        "titolo": "Il fertilizzante del cervello",
+        "storia": "Ratey descrive il BDNF, una proteina che aiuta i neuroni a crescere e a collegarsi tra loro. Lui lo chiama fertilizzante per il cervello. L'esercizio aerobico ne aumenta la produzione, soprattutto nell'ippocampo, la zona legata alla memoria.",
+        "testo": "Muoversi produce sostanze che aiutano il cervello a formare nuove connessioni. Il corpo allenato aiuta la mente a imparare.",
+        "pratica": "Programma l'allenamento nei giorni in cui devi imparare qualcosa di nuovo."
+      },
+      {
+        "tema": "umore",
+        "titolo": "Esercizio contro la depressione",
+        "storia": "Ratey racconta uno studio della Duke University: persone con depressione furono divise in tre gruppi, uno con un antidepressivo, uno con esercizio aerobico, uno con entrambi. Dopo quattro mesi i miglioramenti erano simili nei tre gruppi. Nei mesi seguenti chi continuava a muoversi ebbe meno ricadute.",
+        "testo": "L'esercizio regolare ha un effetto concreto sull'umore. Non sostituisce le cure decise con un medico, ma le può affiancare.",
+        "pratica": "Nelle giornate pesanti esci per venti minuti di camminata veloce prima di decidere altro."
+      },
+      {
+        "tema": "ansia",
+        "titolo": "Esercizio contro l'ansia",
+        "storia": "Durante uno sforzo il cuore batte forte e il respiro accelera, gli stessi segnali di un attacco d'ansia. Ratey spiega che chi si allena si abitua a queste sensazioni e impara che non sono pericolose. In più l'esercizio riduce la tensione muscolare.",
+        "testo": "Allenarsi insegna al corpo che il batticuore non è un allarme. È un modo pratico per abbassare l'ansia.",
+        "pratica": "Quando senti salire l'ansia prova dieci minuti di movimento, come salire e scendere le scale."
+      },
+      {
+        "tema": "attenzione",
+        "titolo": "Attenzione e movimento",
+        "storia": "Ratey, psichiatra, lavora da anni con persone con disturbo dell'attenzione. Racconta che molti stanno meglio dopo una corsa o un allenamento: per qualche ora riescono a concentrarsi di più. L'esercizio agisce su dopamina e noradrenalina, gli stessi sistemi su cui lavorano alcuni farmaci.",
+        "testo": "Il movimento aumenta i segnali chimici che servono per l'attenzione. Una pausa attiva può aiutare chi fatica a concentrarsi.",
+        "pratica": "Quando non riesci a concentrarti alzati e muoviti per cinque minuti prima di riprovare."
+      },
+      {
+        "tema": "età",
+        "titolo": "Il cervello che invecchia",
+        "storia": "Ratey riporta studi su persone anziane che hanno cominciato a camminare con regolarità. Dopo alcuni mesi le loro capacità di pianificare e ricordare erano migliorate. In alcune ricerche è stato misurato anche un aumento del volume di alcune aree del cervello.",
+        "testo": "Muoversi protegge il cervello anche in età avanzata. Non è mai troppo tardi per cominciare.",
+        "pratica": "Proponi a un genitore o a un nonno una camminata insieme ogni settimana."
+      },
+      {
+        "tema": "esercizio",
+        "titolo": "Movimento e abilità",
+        "storia": "Ratey consiglia di unire l'esercizio aerobico ad attività che richiedono coordinazione e apprendimento: danza, tennis, arti marziali, arrampicata. Il cervello lavora due volte, per sostenere lo sforzo e per imparare movimenti nuovi.",
+        "testo": "Le attività che combinano fatica e tecnica stimolano di più il cervello. Imparare un movimento nuovo è anche allenamento mentale.",
+        "pratica": "Prova uno sport o un ballo che non conosci, anche solo per una lezione."
+      }
+    ]
+  },
+  {
+    "idLibreria": 124,
+    "categoria": "Salute",
+    "libro": "Perché alle zebre non viene l'ulcera?",
+    "autore": "Robert M. Sapolsky",
+    "schede": [
+      {
+        "tema": "stress",
+        "titolo": "La zebra e il leone",
+        "storia": "Una zebra inseguita da un leone attiva in pochi secondi tutta la risposta allo stress: cuore veloce, zuccheri nel sangue, digestione ferma. Se sopravvive, dopo pochi minuti torna a brucare tranquilla. Sapolsky nota che noi accendiamo la stessa risposta per il mutuo, il traffico o una riunione.",
+        "testo": "La risposta allo stress è fatta per emergenze brevi. Tenerla accesa per settimane o anni, per problemi che non finiscono, fa ammalare.",
+        "pratica": "Fai una lista delle preoccupazioni che ti tengono in allarme da più di un mese.",
+        "immagine": "storie/13-salute/perche-alle-zebre-non-viene-l-ulcera-01.webp"
+      },
+      {
+        "tema": "stress",
+        "titolo": "Stress cronico e corpo",
+        "storia": "Sapolsky spiega che gli ormoni dello stress, utili per scappare, a lungo andare alzano la pressione, ostacolano la digestione, indeboliscono il sistema immunitario e disturbano il sonno. Il corpo non distingue un leone da un capo che urla.",
+        "testo": "Molte malattie moderne sono aggravate da uno stress che non si spegne. La risposta utile per un momento diventa dannosa se dura troppo.",
+        "pratica": "Scegli un momento fisso della giornata per staccare del tutto, senza telefono né lavoro.",
+        "immagine": "storie/13-salute/perche-alle-zebre-non-viene-l-ulcera-02.webp"
+      },
+      {
+        "tema": "controllo",
+        "titolo": "Il segnale prima della scossa",
+        "storia": "In alcuni esperimenti descritti da Sapolsky, due ratti ricevevano le stesse scosse elettriche. Uno sentiva un segnale prima di ogni scossa, l'altro no. Il ratto avvertito sviluppava molte meno ulcere. Sapere cosa sta per succedere riduceva il danno.",
+        "testo": "Prevedibilità e senso di controllo riducono gli effetti dello stress. A parità di problema, conta quanto ci sentiamo in grado di anticiparlo.",
+        "pratica": "Davanti a una situazione incerta, cerca informazioni su cosa succederà e quando.",
+        "immagine": "storie/13-salute/perche-alle-zebre-non-viene-l-ulcera-03.webp"
+      },
+      {
+        "tema": "sfogo",
+        "titolo": "Uno sfogo",
+        "storia": "Negli stessi esperimenti, un ratto che dopo la scossa poteva rosicchiare un pezzo di legno si ammalava meno di uno che non aveva nulla da fare. Uno sfogo fisico riduceva gli effetti dello stress. Sapolsky nota che a volte lo sfogo è prendersela con un altro, cosa meno simpatica.",
+        "testo": "Avere una valvola di sfogo protegge dallo stress. Conviene sceglierne una sana, come il movimento o il gioco.",
+        "pratica": "Dopo una giornata tesa scegli uno sfogo fisico, come una corsa o una partita.",
+        "immagine": "storie/13-salute/perche-alle-zebre-non-viene-l-ulcera-04.webp"
+      },
+      {
+        "tema": "società",
+        "titolo": "I babbuini di rango basso",
+        "storia": "Sapolsky ha studiato per decenni i babbuini in Kenya. I maschi di rango basso, sempre attaccati e senza controllo sulla propria vita, avevano livelli più alti di ormoni dello stress e una salute peggiore. Il rango sociale lasciava segni nel sangue.",
+        "testo": "La posizione sociale influenza la salute anche attraverso lo stress. Sentirsi senza potere pesa sul corpo.",
+        "pratica": "Individua una parte della tua giornata su cui puoi avere più controllo e prenditela.",
+        "immagine": "storie/13-salute/perche-alle-zebre-non-viene-l-ulcera-05.webp"
+      },
+      {
+        "tema": "società",
+        "titolo": "I dipendenti pubblici inglesi",
+        "storia": "Lo studio Whitehall seguì per anni migliaia di dipendenti pubblici britannici. Tutti avevano un lavoro stabile e accesso alle cure. Eppure chi stava ai gradini più bassi della carriera si ammalava di cuore più spesso di chi stava in alto. Sapolsky lo usa per parlare di stress e disuguaglianza.",
+        "testo": "La salute peggiora a ogni gradino più in basso della scala sociale, anche a parità di cure. Lo stress legato al poco controllo ha un ruolo.",
+        "pratica": "Pensa a dove ti senti con meno margine di scelta e a un passo per ampliarlo.",
+        "immagine": "storie/13-salute/perche-alle-zebre-non-viene-l-ulcera-06.webp"
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "L'aiuto degli altri",
+        "storia": "Negli esperimenti sui primati, un animale stressato che ha vicino un compagno con cui ha un legame mostra una risposta allo stress più debole. Sapolsky racconta risultati simili anche negli esseri umani: il sostegno sociale protegge.",
+        "testo": "Avere persone vicine attenua gli effetti dello stress. Le relazioni sono una forma di cura.",
+        "pratica": "Chiama oggi una persona che ti fa stare bene, senza un motivo particolare.",
+        "immagine": "storie/13-salute/perche-alle-zebre-non-viene-l-ulcera-07.webp"
+      }
+    ]
+  },
+  {
+    "idLibreria": 125,
+    "categoria": "Salute",
+    "libro": "Il codice circadiano",
+    "autore": "Satchin Panda",
+    "schede": [
+      {
+        "tema": "orologio",
+        "titolo": "I topi e la finestra dei pasti",
+        "storia": "Nel laboratorio di Satchin Panda due gruppi di topi mangiavano lo stesso cibo grasso, con le stesse calorie. Il primo poteva mangiare in qualsiasi momento, il secondo solo in una finestra di otto ore. Il primo ingrassò e si ammalò, il secondo rimase molto più sano.",
+        "testo": "Conta anche quando si mangia, non solo cosa e quanto. Concentrare i pasti in una finestra di ore aiuta il metabolismo.",
+        "pratica": "Prova per una settimana a fare colazione e cena entro dodici ore."
+      },
+      {
+        "tema": "orologio",
+        "titolo": "Un orologio in ogni organo",
+        "storia": "Ogni organo ha un proprio orologio interno: il fegato, l'intestino, i muscoli lavorano meglio in certe ore. Panda spiega che questi orologi si regolano su luce, pasti e movimento. Se mangiamo a orari sempre diversi, si disallineano.",
+        "testo": "Il corpo segue ritmi di 24 ore. Orari regolari per pasti, sonno e attività li tengono sincronizzati.",
+        "pratica": "Scegli un orario fisso per la colazione e rispettalo anche nel weekend."
+      },
+      {
+        "tema": "luce",
+        "titolo": "La luce del mattino",
+        "storia": "Al mattino la luce del sole, anche in una giornata nuvolosa, è molto più intensa di quella di un ufficio illuminato. Panda spiega che segnala all'orologio centrale del cervello l'inizio del giorno e aiuta a dormire meglio la sera.",
+        "testo": "Prendere luce naturale al mattino regola il ritmo sonno veglia. È uno dei modi più semplici per migliorare il sonno.",
+        "pratica": "Passa almeno dieci minuti all'aperto nella prima ora dopo il risveglio."
+      },
+      {
+        "tema": "luce",
+        "titolo": "La luce della sera",
+        "storia": "La sera schermi e lampade forti dicono al cervello che è ancora giorno. La produzione di melatonina, l'ormone che prepara al sonno, viene rimandata. Panda consiglia di abbassare le luci nelle ultime ore della giornata.",
+        "testo": "La luce intensa di sera ritarda il sonno. Luci basse e calde aiutano il corpo a prepararsi.",
+        "pratica": "Nell'ultima ora prima di dormire abbassa le luci di casa e la luminosità del telefono."
+      },
+      {
+        "tema": "pasti",
+        "titolo": "Mangiamo per troppe ore",
+        "storia": "Il gruppo di Panda chiese a molti adulti di fotografare con un'app tutto ciò che mangiavano e bevevano. Più della metà mangiava in un arco di quindici ore o più al giorno, dal caffè del mattino all'ultimo spuntino della sera.",
+        "testo": "Molti di noi mangiano quasi sempre, senza accorgersene. Accorciare la finestra dei pasti dà al corpo ore di riposo digestivo.",
+        "pratica": "Annota per tre giorni l'ora del primo e dell'ultimo cibo o bevanda non d'acqua."
+      },
+      {
+        "tema": "sonno",
+        "titolo": "L'ultimo pasto",
+        "storia": "Mangiare tardi obbliga il corpo a digerire quando dovrebbe prepararsi al sonno. Panda consiglia di chiudere i pasti almeno due o tre ore prima di andare a letto. Molti suoi volontari dicevano di dormire meglio dopo averlo fatto.",
+        "testo": "Cenare presto aiuta sia la digestione sia il sonno. Lo spuntino di mezzanotte va contro i ritmi del corpo.",
+        "pratica": "Stasera finisci di mangiare almeno due ore prima di andare a dormire."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "I turni di notte",
+        "storia": "Infermieri, operai e autisti che lavorano di notte vivono contro il proprio orologio interno. Panda cita ricerche che associano i turni notturni a più problemi metabolici e di sonno. Anche chi fa tardi al computer, scrive, si comporta in parte come un lavoratore notturno.",
+        "testo": "Vivere a orari opposti alla luce del giorno pesa sulla salute. Chi non può evitarlo può almeno proteggere il sonno e la regolarità dei pasti.",
+        "pratica": "Se fai spesso tardi, scegli due sere a settimana in cui andare a letto un'ora prima."
+      }
+    ]
+  },
+  {
+    "idLibreria": 126,
+    "categoria": "Salute",
+    "libro": "Cibo ultraprocessato",
+    "autore": "Chris van Tulleken",
+    "schede": [
+      {
+        "tema": "cibo",
+        "titolo": "Un mese di cibo ultraprocessato",
+        "storia": "Il medico Chris van Tulleken decise di prendere l'80 per cento delle calorie da cibi ultraprocessati per un mese, quanto mangia un inglese su cinque. Ingrassò di diversi chili, dormiva male, aveva più ansia e fame continua. Diceva che il cibo non lo saziava.",
+        "testo": "I cibi ultraprocessati sono fatti per essere mangiati in fretta e in grandi quantità. Il corpo non riceve i segnali di sazietà come con il cibo vero.",
+        "pratica": "Per una settimana sostituisci uno spuntino confezionato con frutta o frutta secca."
+      },
+      {
+        "tema": "cibo",
+        "titolo": "Cos'è l'ultraprocessato",
+        "storia": "Il ricercatore brasiliano Carlos Monteiro creò la classificazione NOVA, che divide i cibi in base a quanto sono lavorati. Van Tulleken ne dà una regola semplice: se c'è anche un solo ingrediente che non troveresti nella cucina di casa, come emulsionanti o aromi, è ultraprocessato.",
+        "testo": "Il problema dei cibi ultraprocessati non è solo un nutriente. È il modo in cui sono costruiti, con ingredienti e processi industriali.",
+        "pratica": "Leggi l'etichetta di tre prodotti che compri spesso e cerca gli ingredienti che non useresti a casa."
+      },
+      {
+        "tema": "ricerca",
+        "titolo": "L'esperimento di Kevin Hall",
+        "storia": "Nel 2019 il ricercatore Kevin Hall tenne venti adulti in un centro di ricerca dei National Institutes of Health per un mese. Per due settimane mangiarono cibi ultraprocessati, per due settimane cibi non lavorati, liberi di prenderne quanto volevano. Con la dieta ultraprocessata mangiarono circa 500 calorie in più al giorno.",
+        "testo": "A parità di zuccheri e grassi disponibili, i cibi ultraprocessati spingono a mangiare di più. Si mangia più in fretta e si è sazi più tardi.",
+        "pratica": "Mangia lentamente il prossimo pasto e fermati quando non hai più fame."
+      },
+      {
+        "tema": "famiglia",
+        "titolo": "I due gemelli",
+        "storia": "Chris van Tulleken ha un gemello identico, Xand. Stessi geni, stesso cibo da bambini. Xand visse anni negli Stati Uniti, mangiò più cibo veloce e ingrassò molto più del fratello. Il confronto mostra quanto conti l'ambiente in cui si mangia.",
+        "testo": "Il peso dipende molto dall'ambiente alimentare, oltre che dai geni. Cambiare ciò che abbiamo intorno aiuta più della forza di volontà.",
+        "pratica": "Togli dalla tua dispensa i prodotti che mangi senza fame e sostituiscili con cibi semplici."
+      },
+      {
+        "tema": "consistenza",
+        "titolo": "Cibi morbidi e veloci",
+        "storia": "Molti prodotti ultraprocessati sono morbidi e si sciolgono in bocca, come il pane in cassetta o le merendine. Si masticano poco e si finiscono presto. Van Tulleken spiega che il cervello ha bisogno di tempo per accorgersi di quanto abbiamo mangiato.",
+        "testo": "La velocità con cui si mangia influenza la quantità. I cibi da masticare a lungo danno al corpo il tempo di sentirsi sazio.",
+        "pratica": "Scegli per un pasto al giorno cibi da masticare a lungo, come verdure, legumi o pane integrale."
+      },
+      {
+        "tema": "industria",
+        "titolo": "Pubblicità e salute",
+        "storia": "Van Tulleken racconta come le grandi aziende alimentari finanzino ricerche, associazioni e campagne che spostano l'attenzione sull'esercizio fisico o su singoli nutrienti. Le confezioni riportano spesso scritte come fonte di vitamine o senza zuccheri aggiunti.",
+        "testo": "Le scritte salutari sulle confezioni sono spesso marketing. Un cibo che ha bisogno di dire che fa bene merita una lettura attenta.",
+        "pratica": "Quando un prodotto vanta un beneficio per la salute, leggi la lista degli ingredienti prima di comprarlo."
+      },
+      {
+        "tema": "cucina",
+        "titolo": "Cucinare semplice",
+        "storia": "Van Tulleken non propone diete complicate. Il suo consiglio è cucinare più spesso con ingredienti semplici e accettare che il cibo vero costi un po' più di tempo. Riconosce che per molte famiglie povere è difficile, e che servono anche regole pubbliche.",
+        "testo": "Cucinare con ingredienti base riduce naturalmente i cibi ultraprocessati. Anche piatti semplici fanno la differenza.",
+        "pratica": "Prepara questa settimana due pasti da ingredienti crudi, anche molto semplici."
+      }
+    ]
+  },
+  {
+    "idLibreria": 127,
+    "categoria": "Salute",
+    "libro": "In difesa del cibo",
+    "autore": "Michael Pollan",
+    "schede": [
+      {
+        "tema": "cibo",
+        "titolo": "Sette parole",
+        "storia": "Pollan riassume il libro in poche parole: mangia cibo, non troppo, soprattutto piante. Sembra banale, ma la prima regola è la più difficile: buona parte di quello che si trova al supermercato, scrive, sono prodotti alimentari più che cibo.",
+        "testo": "Una dieta sana può essere semplice. Il cibo vero, in quantità moderate e con molti vegetali, copre gran parte di ciò che serve.",
+        "pratica": "Al prossimo pasto riempi metà del piatto di verdure."
+      },
+      {
+        "tema": "nutrizionismo",
+        "titolo": "I nutrienti al posto del cibo",
+        "storia": "Pollan chiama nutrizionismo l'idea che il cibo sia solo la somma dei suoi nutrienti: grassi, carboidrati, vitamine. Per decenni si è detto agli americani di evitare i grassi, e l'industria ha riempito gli scaffali di prodotti magri ma pieni di zuccheri.",
+        "testo": "Pensare per singoli nutrienti porta a scelte sbagliate. Un cibo è più della somma delle sostanze che contiene.",
+        "pratica": "Scegli cibi interi invece di prodotti che promettono un nutriente in più o in meno."
+      },
+      {
+        "tema": "margarina",
+        "titolo": "La storia della margarina",
+        "storia": "Per anni la margarina fu presentata come più sana del burro perché aveva meno grassi saturi. Poi si scoprì che i grassi trans contenuti in molte margarine erano dannosi per il cuore. Pollan usa questo esempio per mostrare quanto cambiano i consigli sui nutrienti.",
+        "testo": "Le mode nutrizionali cambiano spesso. I cibi tradizionali hanno alle spalle generazioni di esperienza.",
+        "pratica": "Davanti a un prodotto nuovo che sostituisce un cibo antico, scegli il cibo antico."
+      },
+      {
+        "tema": "regole",
+        "titolo": "La bisnonna",
+        "storia": "Pollan propone un test: non mangiare nulla che la tua bisnonna non riconoscerebbe come cibo. Immagina lei davanti a uno yogurt colorato in un tubetto da spremere: non saprebbe cos'è. Davanti a un uovo, un pomodoro o una mela non avrebbe dubbi.",
+        "testo": "Ciò che le generazioni passate riconoscevano come cibo è in genere più semplice e meno lavorato. È un filtro pratico per fare la spesa.",
+        "pratica": "Al supermercato chiediti, davanti a un prodotto, se tua nonna o bisnonna lo riconoscerebbe."
+      },
+      {
+        "tema": "regole",
+        "titolo": "Gli ingredienti",
+        "storia": "Altra regola di Pollan: evita prodotti con più di cinque ingredienti, con ingredienti che non sai pronunciare o con lo sciroppo di mais. E diffida di quelli che vantano benefici per la salute: le verdure fresche non hanno etichette che lo promettono.",
+        "testo": "Più una lista di ingredienti è lunga e strana, più il prodotto è lontano dal cibo vero. Le promesse sulla salute sono spesso un segnale di lavorazione.",
+        "pratica": "Rimetti sullo scaffale il prossimo prodotto con una lista di ingredienti più lunga di cinque voci."
+      },
+      {
+        "tema": "tradizione",
+        "titolo": "Il ritorno nella foresta",
+        "storia": "Nel 1982 la ricercatrice Kerin O'Dea convinse dieci aborigeni australiani diabetici, che vivevano in città, a tornare per sette settimane alla vita tradizionale di caccia e raccolta. Alla fine i loro valori di zuccheri e grassi nel sangue erano migliorati molto.",
+        "testo": "Le diete tradizionali, anche molto diverse tra loro, proteggono dalle malattie moderne. Il cambiamento verso cibi industriali le fa comparire.",
+        "pratica": "Cucina un piatto della tua tradizione familiare questa settimana, con ingredienti semplici."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Come si mangia",
+        "storia": "I francesi mangiano formaggi, burro e vino, ma per anni hanno avuto meno malattie di cuore degli americani. Pollan nota che mangiano porzioni più piccole, a tavola, insieme, senza spizzicare tutto il giorno. Il modo di mangiare conta quanto il cibo.",
+        "testo": "Mangiare a orari regolari, seduti e in compagnia aiuta a mangiare meno e meglio. Le abitudini contano quanto gli ingredienti.",
+        "pratica": "Fai almeno un pasto al giorno seduto a tavola, senza schermi."
+      }
+    ]
+  },
+  {
+    "idLibreria": 128,
+    "categoria": "Salute",
+    "libro": "L'intestino felice",
+    "autore": "Giulia Enders",
+    "schede": [
+      {
+        "tema": "intestino",
+        "titolo": "Sedersi o accovacciarsi",
+        "storia": "Giulia Enders apre il libro con una domanda insolita: come ci sediamo sul water? Seduti, l'ultimo tratto dell'intestino resta piegato e bisogna spingere. Accovacciati, come si faceva per millenni, il tratto si raddrizza e tutto è più facile.",
+        "testo": "La postura influenza il funzionamento dell'intestino. Un piccolo cambiamento può risolvere fastidi comuni.",
+        "pratica": "Prova a mettere uno sgabello basso sotto i piedi quando vai in bagno."
+      },
+      {
+        "tema": "intestino",
+        "titolo": "Due guardiani",
+        "storia": "All'uscita dell'intestino ci sono due muscoli. Quello interno lavora da solo e avvisa quando c'è qualcosa da far uscire. Quello esterno lo controlliamo noi e decide se è il momento giusto. Enders spiega che ignorare troppo spesso i segnali del primo lo rende meno sensibile.",
+        "testo": "L'intestino manda segnali che conviene ascoltare. Rimandarli di continuo può creare problemi nel tempo.",
+        "pratica": "Quando il corpo ti avvisa, non rimandare troppo: prenditi il tempo per andare."
+      },
+      {
+        "tema": "cervello",
+        "titolo": "L'intestino e il cervello",
+        "storia": "L'intestino ha una rete di neuroni così grande che qualcuno lo chiama secondo cervello. È collegato al cervello soprattutto dal nervo vago. Enders racconta esperimenti in cui alcuni batteri intestinali cambiavano il comportamento dei topi, e l'effetto spariva se il nervo vago veniva tagliato.",
+        "testo": "Intestino e cervello si parlano di continuo. Lo stato dell'intestino può influenzare umore e stress.",
+        "pratica": "Nelle giornate di stress fai attenzione a cosa mangi e a come reagisce la tua pancia."
+      },
+      {
+        "tema": "batteri",
+        "titolo": "I batteri amici",
+        "storia": "Nel nostro intestino vivono migliaia di miliardi di batteri. Aiutano a digerire, producono vitamine e allenano il sistema immunitario. Enders spiega che molti di loro si nutrono di fibre che noi non riusciamo a digerire.",
+        "testo": "Un intestino sano ha bisogno di batteri diversi e ben nutriti. Le fibre di verdura, frutta e legumi sono il loro cibo.",
+        "pratica": "Aggiungi un piatto di legumi o una porzione di verdura in più ogni giorno."
+      },
+      {
+        "tema": "parassiti",
+        "titolo": "Il topo senza paura",
+        "storia": "Il toxoplasma è un parassita che si riproduce nei gatti. Quando infetta un topo, il topo perde la paura dell'odore del gatto e diventa una preda facile. Enders usa questo esempio per mostrare quanto piccoli organismi possano influenzare il comportamento.",
+        "testo": "Ciò che vive dentro di noi può cambiare il nostro comportamento. Il confine tra corpo e microbi è meno netto di quanto sembra.",
+        "pratica": "Lava sempre le mani dopo aver pulito la lettiera di un gatto o aver lavorato la terra."
+      },
+      {
+        "tema": "igiene",
+        "titolo": "Troppa pulizia",
+        "storia": "Enders spiega che il sistema immunitario si allena entrando in contatto con microbi fin da piccoli. Nei paesi dove si vive in ambienti molto puliti, allergie e malattie autoimmuni sono aumentate. Alcuni bambini cresciuti in fattoria ne soffrono meno.",
+        "testo": "Un po' di contatto con i microbi aiuta il sistema immunitario a crescere. Disinfettare tutto non sempre protegge.",
+        "pratica": "Usa il sapone normale per le mani e lascia i disinfettanti per quando servono davvero."
+      },
+      {
+        "tema": "farmaci",
+        "titolo": "Gli antibiotici",
+        "storia": "Gli antibiotici salvano vite, ma uccidono anche molti batteri utili dell'intestino. Enders racconta che dopo una cura la flora intestinale può impiegare settimane o mesi per riprendersi. Per questo vanno presi solo quando servono e come indicato.",
+        "testo": "Gli antibiotici sono preziosi e hanno un prezzo per l'intestino. Usarli bene protegge sia la salute sia la loro efficacia futura.",
+        "pratica": "Se ti prescrivono un antibiotico, segui la cura fino alla fine e non usarlo mai senza medico."
+      }
+    ]
+  },
+  {
+    "idLibreria": 129,
+    "categoria": "Salute",
+    "libro": "Endure",
+    "autore": "Alex Hutchinson",
+    "schede": [
+      {
+        "tema": "mente",
+        "titolo": "Il governatore centrale",
+        "storia": "Il fisiologo sudafricano Tim Noakes sostenne che durante uno sforzo è il cervello a imporre la fatica, prima che i muscoli siano davvero esauriti. Come un governatore, rallenta il corpo per proteggerlo. Hutchinson racconta il dibattito che questa idea ha acceso tra gli scienziati.",
+        "testo": "La fatica è in parte una decisione del cervello. Il corpo ha di solito più riserve di quanto sentiamo.",
+        "pratica": "La prossima volta che vuoi fermarti durante un allenamento, prova a continuare un minuto in più."
+      },
+      {
+        "tema": "record",
+        "titolo": "Sotto le due ore",
+        "storia": "Nel 2017 Nike organizzò a Monza il tentativo Breaking2: tre atleti dovevano correre la maratona in meno di due ore, con lepri, auto guida e scarpe nuove. Eliud Kipchoge chiuse in 2 ore e 25 secondi. Due anni dopo, a Vienna, scese sotto le due ore.",
+        "testo": "I limiti umani si spostano quando cambiano le condizioni e le convinzioni. Credere che un limite si possa superare aiuta a superarlo.",
+        "pratica": "Pensa a un limite che dai per scontato e cerca qualcuno che lo abbia già superato."
+      },
+      {
+        "tema": "mente",
+        "titolo": "La fatica mentale",
+        "storia": "Il ricercatore Samuele Marcora fece svolgere a un gruppo di persone un compito impegnativo al computer prima di pedalare fino all'esaurimento. Un altro gruppo guardava un documentario. Chi aveva fatto il compito mentale si fermava prima, anche se i muscoli erano gli stessi.",
+        "testo": "La stanchezza mentale riduce la resistenza fisica. La percezione dello sforzo pesa quanto lo stato dei muscoli.",
+        "pratica": "Programma l'allenamento più duro in un giorno in cui la mente non è già stanca."
+      },
+      {
+        "tema": "parole",
+        "titolo": "Le parole che dici a te stesso",
+        "storia": "In un altro studio di Marcora, alcuni ciclisti impararono a ripetersi frasi di incoraggiamento durante lo sforzo, come «Ce la fai» o «Continua così». Dopo poche settimane resistevano più a lungo di prima, mentre il gruppo di controllo non migliorava.",
+        "testo": "Il dialogo interiore cambia la fatica che percepiamo. Frasi semplici e positive aiutano a durare di più.",
+        "pratica": "Scegli una frase breve di incoraggiamento e ripetila quando la fatica si fa sentire."
+      },
+      {
+        "tema": "corpo",
+        "titolo": "Lo zucchero in bocca",
+        "storia": "Alcuni ricercatori fecero sciacquare la bocca ai ciclisti con una bevanda zuccherata, senza farla ingoiare. Andarono più veloci di chi sciacquava con acqua. Il cervello aveva ricevuto il segnale che arrivava energia, anche se nei muscoli non arrivava nulla.",
+        "testo": "Il cervello decide quanto spingere in base ai segnali che riceve. Anche un piccolo segnale di energia può cambiare la prestazione.",
+        "pratica": "Durante uno sforzo lungo, porta con te qualcosa di dolce da prendere a metà strada."
+      },
+      {
+        "tema": "acqua",
+        "titolo": "Bere secondo la sete",
+        "storia": "Per anni si è consigliato agli atleti di bere il più possibile per non disidratarsi. Hutchinson racconta che alcuni maratoneti, bevendo troppo, finirono in ospedale per i bassi livelli di sodio nel sangue. Oggi molti esperti consigliano di bere quando si ha sete.",
+        "testo": "Più acqua non è sempre meglio. Il corpo sa segnalare quando ha bisogno di bere.",
+        "pratica": "Durante l'allenamento bevi quando hai sete, senza forzarti."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Allenare la testa",
+        "storia": "Hutchinson, ex mezzofondista della nazionale canadese, ricorda di aver corso a volte molto meglio di quanto pensava di poter fare. Conclude che la resistenza si allena anche nella testa: abituarsi a stare nello sforzo, conoscerlo, non temerlo.",
+        "testo": "Ogni allenamento duro insegna al cervello che quello sforzo è sopportabile. Così il limite si sposta un po' più in là.",
+        "pratica": "Inserisci nel prossimo allenamento un tratto breve in cui stai fuori dalla tua zona comoda."
+      }
+    ]
+  },
+  {
+    "idLibreria": 130,
+    "categoria": "Salute",
+    "libro": "Built to Move",
+    "autore": "Kelly Starrett, Juliet Starrett",
+    "schede": [
+      {
+        "tema": "movimento",
+        "titolo": "Alzarsi da terra",
+        "storia": "Kelly e Juliet Starrett propongono un test: sedersi a terra a gambe incrociate e rialzarsi usando meno appoggi possibile, senza mani o ginocchia. Uno studio brasiliano ha collegato i punteggi bassi in questo test a un rischio di morte più alto negli anni seguenti.",
+        "testo": "Saper scendere a terra e rialzarsi è un segno di forza, equilibrio e mobilità. È anche un'abilità che si allena.",
+        "pratica": "Fai il test oggi: siediti a terra e rialzati, contando quanti appoggi usi."
+      },
+      {
+        "tema": "movimento",
+        "titolo": "Seduti a terra",
+        "storia": "I bambini passano ore seduti a terra, poi da adulti passiamo quasi tutto il tempo su sedie e divani. Gli Starrett consigliano di sedersi sul pavimento mentre si guarda la televisione: il corpo cambia posizione di continuo e mantiene la mobilità di anche e schiena.",
+        "testo": "Le sedie riducono i movimenti naturali del corpo. Stare a terra un po' ogni giorno mantiene le articolazioni mobili.",
+        "pratica": "Stasera guarda la televisione seduto a terra per almeno dieci minuti."
+      },
+      {
+        "tema": "camminare",
+        "titolo": "Camminare ogni giorno",
+        "storia": "Gli Starrett indicano come obiettivo tra 8.000 e 10.000 passi al giorno. Camminare, scrivono, è il movimento più trascurato: aiuta il cuore, le articolazioni, la digestione e il sonno. Si può distribuire nella giornata, anche facendo telefonate a piedi.",
+        "testo": "Camminare molto è una delle abitudini più semplici e utili per la salute. Non serve una palestra.",
+        "pratica": "Fai la prossima telefonata camminando invece che seduto."
+      },
+      {
+        "tema": "cibo",
+        "titolo": "Gli 800 grammi",
+        "storia": "Invece di vietare cibi, gli Starrett propongono un obiettivo da raggiungere: mangiare ogni giorno 800 grammi di frutta e verdura, pesati. Spesso, aggiungendo questo, il resto della dieta migliora da solo perché resta meno spazio per il cibo lavorato.",
+        "testo": "Aggiungere cibi sani funziona spesso meglio che togliere quelli meno sani. Un numero concreto aiuta a misurarsi.",
+        "pratica": "Pesa per un giorno la frutta e la verdura che mangi e confronta con 800 grammi."
+      },
+      {
+        "tema": "equilibrio",
+        "titolo": "Stare su un piede",
+        "storia": "Gli Starrett consigliano di provare a stare in equilibrio su un piede solo, a occhi aperti e poi chiusi. Con l'età l'equilibrio peggiora, e le cadute diventano una causa importante di fratture e perdita di autonomia.",
+        "testo": "L'equilibrio si perde se non si usa e si recupera allenandolo. Bastano pochi minuti al giorno.",
+        "pratica": "Mentre ti lavi i denti, stai su un piede solo e poi sull'altro."
+      },
+      {
+        "tema": "accovacciarsi",
+        "titolo": "Accovacciarsi",
+        "storia": "In molte parti del mondo le persone si accovacciano per riposare, cucinare o aspettare l'autobus. In occidente molti adulti non ci riescono più senza dolore. Gli Starrett consigliano di accumulare qualche minuto al giorno in accosciata, anche tenendosi a un appoggio.",
+        "testo": "Lo squat profondo mantiene mobili anche, ginocchia e caviglie. È una posizione naturale che si perde per mancanza d'uso.",
+        "pratica": "Accovacciati per trenta secondi tre volte oggi, tenendoti a un tavolo se serve."
+      },
+      {
+        "tema": "sonno",
+        "titolo": "Il sonno è allenamento",
+        "storia": "Gli Starrett trattano il sonno come uno dei segni vitali del corpo. Senza abbastanza riposo, scrivono, la forza cala, il dolore aumenta e anche l'appetito si sregola. Indicano come obiettivo sette ore o più, ogni notte.",
+        "testo": "Dormire abbastanza fa parte della cura del corpo quanto muoversi e mangiare bene. Il recupero avviene di notte.",
+        "pratica": "Fissa un orario per andare a letto che ti garantisca sette ore e mezza prima della sveglia."
+      }
+    ]
+  }
 ]

@@ -9,70 +9,80 @@
         "titolo": "Lavoro profondo e lavoro superficiale",
         "testo": "Il lavoro profondo richiede concentrazione senza distrazioni e produce valore difficile da copiare. Quello superficiale (email, riunioni, chat) è necessario ma facile da sostituire. Il primo è sempre più raro e prezioso.",
         "storia": "Per scrivere le sue opere più complesse, Carl Jung si fece costruire una torre di pietra isolata a Bollingen, senza elettricità né telefoni. Al mattino si chiudeva nello studio privato a riflettere senza interruzioni, tenendo gli impegni clinici separati. È quella frattura netta tra rumore e silenzio che fa nascere idee rare e durature.",
-        "pratica": "Domani mattina blocca novanta minuti senza email né chat per lavorare all'unica attività che richiede tutta la tua attenzione."
+        "pratica": "Domani mattina blocca novanta minuti senza email né chat per lavorare all'unica attività che richiede tutta la tua attenzione.",
+        "immagine": "storie/08-produttivita/deep-work-01.webp"
       },
       {
         "tema": "concentrazione",
         "titolo": "Il residuo di attenzione",
         "testo": "Quando passi da un'attività all'altra, una parte della mente resta sulla precedente. Anche un'occhiata veloce alla posta abbassa la qualità di ciò che fai dopo.",
         "storia": "In un esperimento ormai classico, la docente Sophie Leroy chiese ai partecipanti di passare da un compito lasciato a metà a un secondo lavoro. Chi aveva ancora la prima attività in sospeso rendeva molto peggio nella nuova, perché una scia mentale rimaneva agganciata indietro. Bastano un paio di secondi sull'email per sporcare mezz'ora di concentrazione.",
-        "pratica": "Prima di aprire una nuova scheda o leggere la posta, porta a termine il blocco di lavoro che hai già iniziato."
+        "pratica": "Prima di aprire una nuova scheda o leggere la posta, porta a termine il blocco di lavoro che hai già iniziato.",
+        "immagine": "storie/08-produttivita/deep-work-02.webp"
       },
       {
         "tema": "concentrazione",
         "titolo": "Scegli il tuo modo di concentrarti",
         "testo": "C'è chi si isola per mesi, chi alterna giorni profondi a giorni normali, chi riserva ogni giorno le stesse ore e chi sfrutta i momenti liberi. Conta trovare un ritmo e rispettarlo.",
         "storia": "L'informatico Donald Knuth disattivò la propria email per dedicarsi interamente ai suoi libri, mentre il biografo Walter Isaacson scriveva negli spazi liberi tra un impegno e l'altro. Chi invece difende ogni mattina le stesse due ore o alterna settimane di ritiro a settimane normali ottiene risultati simili. Il metodo migliore è quello che regge nella tua vita reale.",
-        "pratica": "Scegli stasera il ritmo più realistico per questa settimana e scrivi sul calendario quando lavorerai senza interruzioni."
+        "pratica": "Scegli stasera il ritmo più realistico per questa settimana e scrivi sul calendario quando lavorerai senza interruzioni.",
+        "immagine": "storie/08-produttivita/deep-work-03.webp"
       },
       {
         "tema": "concentrazione",
         "titolo": "Allenati alla noia",
         "testo": "Se prendi il telefono a ogni attesa, il cervello disimpara a stare concentrato. Restare qualche minuto annoiati, in fila o in metro, allena l'attenzione.",
         "storia": "Aspetti in fila alle poste da appena venti secondi e la mano scende già in tasca a cercare lo schermo. Se provi a lasciarlo dov'è e a guardare la stanza, all'inizio senti un piccolo prurito nervoso. Dopo qualche minuto la frenesia si calma e la mente recupera la pazienza di restare ferma.",
-        "pratica": "La prossima volta che aspetti in fila o in ascensore, lascia il telefono in tasca e osserva semplicemente ciò che hai intorno."
+        "pratica": "La prossima volta che aspetti in fila o in ascensore, lascia il telefono in tasca e osserva semplicemente ciò che hai intorno.",
+        "immagine": "storie/08-produttivita/deep-work-04.webp"
       },
       {
         "tema": "lavoro",
         "titolo": "Dai un compito a ogni minuto",
         "testo": "Pianificare la giornata in blocchi serve a decidere con intenzione come usare il tempo, senza diventare rigidi. Anche quando il piano cambia per un imprevisto, resti tu al comando delle priorità.",
         "storia": "Sedersi alla scrivania pensando «adesso vedo cosa fare» fa scivolare la mattina in una sequenza di chat, piccoli favori e progetti iniziati a metà. Quando invece disegni i blocchi della giornata su un foglio, anche se una chiamata urgente ti costringe a rifare la tabella, sei comunque tu a decidere dove finisce il tempo.",
-        "pratica": "All'inizio della giornata assegna ogni ora a un blocco preciso su carta e aggiorna il piano se arriva un imprevisto."
+        "pratica": "All'inizio della giornata assegna ogni ora a un blocco preciso su carta e aggiorna il piano se arriva un imprevisto.",
+        "immagine": "storie/08-produttivita/deep-work-05.webp"
       },
       {
         "tema": "lavoro",
         "titolo": "Il rituale di chiusura",
         "testo": "A fine giornata controlla cosa resta da fare, scrivilo e dichiara chiuso il lavoro. Il cervello smette di rimuginare e la sera torna a essere riposo.",
         "storia": "A fine pomeriggio Cal Newport scorre la posta un'ultima volta, sposta le attività rimaste nell'agenda del giorno dopo e chiude tutto ripetendo a voce alta una frase breve che segna la fine. È un gesto quasi teatrale, eppure rassicura la mente che nulla andrà perso. Così la sera si cena davvero, senza scrivere risposte immaginarie.",
-        "pratica": "Alle sei chiudi il computer dopo aver annotato le priorità di domani e non riaprire le email fino al mattino."
+        "pratica": "Alle sei chiudi il computer dopo aver annotato le priorità di domani e non riaprire le email fino al mattino.",
+        "immagine": "storie/08-produttivita/deep-work-06.webp"
       },
       {
         "tema": "concentrazione",
         "titolo": "L'approccio dell'artigiano agli strumenti",
         "storia": "Un falegname non riempie la bottega di ogni attrezzo nuovo solo perché promette un piccolo vantaggio: sceglie soltanto ciò che serve al suo mestiere. Newport applica lo stesso criterio alle app e ai social, invitando a provare una pausa silenziosa di trenta giorni. Spesso scopri che non ti mancava quasi nulla.",
         "testo": "Valuta ogni strumento digitale non per i benefici vaghi che offre, ma per il suo impatto reale sui pochi obiettivi che contano. Eliminare ciò che porta solo distrazioni marginali libera ore di attenzione pulita.",
-        "pratica": "Scegli un social e mettilo in pausa per una settimana senza dirlo a nessuno."
+        "pratica": "Scegli un social e mettilo in pausa per una settimana senza dirlo a nessuno.",
+        "immagine": "storie/08-produttivita/deep-work-07.webp"
       },
       {
         "tema": "lavoro",
         "titolo": "Misura le ore profonde con un tabellone",
         "storia": "Per non perdersi dietro a traguardi lontani come finire un libro intero, Cal Newport tiene accanto al monitor un semplice segnapunti. Ogni blocco concluso di lavoro profondo diventa una tacca visibile sulla carta. Guardare quel piccolo conteggio crescere giorno dopo giorno sposta l'energia da ciò che sogni a ciò che fai.",
         "testo": "I risultati finali arrivano tardi e non li controlli del tutto; le ore concentrate invece sì. Misurare con costanza il lavoro profondo fa diventare un buon proposito un'abitudine concreta.",
-        "pratica": "Segna su un foglio una tacca per ogni ora concentrata conclusa oggi."
+        "pratica": "Segna su un foglio una tacca per ogni ora concentrata conclusa oggi.",
+        "immagine": "storie/08-produttivita/deep-work-08.webp"
       },
       {
         "tema": "tempo",
         "titolo": "Produttività a orario fisso",
         "storia": "Molti rimangono alla scrivania fino a sera sperando di svuotare finalmente la lista, ma finiscono solo per lavorare più lentamente e dire sì a troppo. Fissando invece un orario tassativo di fine giornata e pianificando a ritroso, ogni ora diventa improvvisamente scarsa. Così spuntano la chiarezza e il coraggio di tagliare il superfluo.",
         "testo": "Imporre un tetto fisso alle ore lavorative non riduce il valore che produci: ti costringe a proteggere le priorità. Il limite di tempo agisce come un filtro severo contro le attività marginali.",
-        "pratica": "Fissa stasera un'ora precisa di fine lavoro e rispetta il limite senza eccezioni."
+        "pratica": "Fissa stasera un'ora precisa di fine lavoro e rispetta il limite senza eccezioni.",
+        "immagine": "storie/08-produttivita/deep-work-09.webp"
       },
       {
         "tema": "relazioni",
         "titolo": "Diventa più difficile da raggiungere",
         "storia": "Quando qualcuno ti scrive «ci prendiamo un caffè?», rispondere «certo, quando sei libero?» apre cinque email inutili in pochi giorni. Bastano due righe precise («posso giovedì alle undici al bar sotto l'ufficio, confermi?») per chiudere tutto subito. Allo stesso modo, ignorare richieste vaghe educa gli altri a scriverti con chiarezza.",
         "testo": "Ridurre l'attrito altrui moltiplica il lavoro superficiale che ti cade addosso. Rispondere anticipando il passo successivo e filtrare ciò che arriva in posta difende il tuo tempo senza mancare di rispetto.",
-        "pratica": "Alla prossima email per un incontro, proponi subito due fasce orarie e chiudi il piano."
+        "pratica": "Alla prossima email per un incontro, proponi subito due fasce orarie e chiudi il piano.",
+        "immagine": "storie/08-produttivita/deep-work-10.webp"
       }
     ],
     "idLibreria": 71
@@ -236,63 +246,72 @@
         "titolo": "Circa quattromila settimane",
         "testo": "Una vita di circa 80 anni dura più o meno quattromila settimane. Ricordarlo non è triste: aiuta a scegliere con più cura cosa fare del tempo.",
         "storia": "Se disegni ottanta righe da cinquantadue piccoli quadrati su un foglio, tutta la durata media di una vita entra in un'unica pagina che puoi tenere tra le mani. Guardare quel reticolo semplice non mette malinconia, anzi schiarisce la vista. Una domenica pomeriggio qualunque smette di sembrare scontata e invita a spenderla meglio.",
-        "pratica": "Scegli una cosa piccola ma vera che vuoi fare questa settimana, prima che scivoli via tra gli impegni ordinari."
+        "pratica": "Scegli una cosa piccola ma vera che vuoi fare questa settimana, prima che scivoli via tra gli impegni ordinari.",
+        "immagine": "storie/08-produttivita/quattromila-settimane-01.webp"
       },
       {
         "tema": "tempo",
         "titolo": "Non finirai mai tutto",
         "testo": "Le cose da fare saranno sempre più del tempo disponibile. Più diventi efficiente, più arrivano richieste. Accettarlo toglie molta ansia.",
         "storia": "Burkeman paragona la casella email a una buca che provi a svuotare con una pala sempre più veloce: più sbrighi in fretta i messaggi, più risposte ti tornano indietro nel giro di un'ora. L'illusione che domani arriverà un giorno vuoto e silenzioso ti fa correre inutilmente. Quando accetti il limite, scende subito il ritmo del respiro.",
-        "pratica": "Chiudi la giornata accettando che la lista resti incompleta e scegli solo la prima voce da aprire domani mattina."
+        "pratica": "Chiudi la giornata accettando che la lista resti incompleta e scegli solo la prima voce da aprire domani mattina.",
+        "immagine": "storie/08-produttivita/quattromila-settimane-02.webp"
       },
       {
         "tema": "tempo",
         "titolo": "Scegli cosa trascurare",
         "testo": "Visto che non puoi fare tutto, la domanda giusta è cosa lasciare indietro. Decidere consapevolmente cosa trascurare è meglio che trascurare a caso.",
         "storia": "Una persona guarda la chitarra impolverata in salotto e ogni sera si sente in colpa per non averla toccata, oltre a restare indietro con messaggi e serie. Un'altra decide con serenità che quest'anno non la studierà e non risponderà subito alle chat di gruppo. Decidere cosa lasciare fuori toglie il senso di colpa e lascia più libertà.",
-        "pratica": "Scrivi due cose a cui hai deciso di rinunciare consapevolmente questo mese, così puoi smettere di sentirti in colpa."
+        "pratica": "Scrivi due cose a cui hai deciso di rinunciare consapevolmente questo mese, così puoi smettere di sentirti in colpa.",
+        "immagine": "storie/08-produttivita/quattromila-settimane-03.webp"
       },
       {
         "tema": "tempo",
         "titolo": "Pochi progetti alla volta",
         "testo": "Tenere al massimo tre progetti in corso e aggiungerne uno nuovo solo quando un altro si chiude cambia il ritmo di lavoro. Invece di avanzare ovunque a metà, porti a termine ciò che inizi.",
         "storia": "Immagina un fornello con dieci pentole tutte sul fuoco basso: niente arriva a bollire, qualcosa si attacca sul fondo e passi il tempo a correre con il mestolo in mano. Ridurre il numero di cantieri aperti toglie quella frenesia dispersiva. Con due o tre pentole alla volta puoi finalmente spegnere il fuoco e portare in tavola un piatto finito.",
-        "pratica": "Scegli i tre progetti principali del momento e sposta tutti gli altri in una lista di attesa finché non ne chiudi uno."
+        "pratica": "Scegli i tre progetti principali del momento e sposta tutti gli altri in una lista di attesa finché non ne chiudi uno.",
+        "immagine": "storie/08-produttivita/quattromila-settimane-04.webp"
       },
       {
         "tema": "tempo",
         "titolo": "Il valore della pazienza",
         "testo": "Le cose importanti richiedono tempo e non si possono accelerare. Accettare di avanzare lentamente è spesso il modo più rapido di arrivare.",
         "storia": "La storica dell'arte Jennifer Roberts assegna ai suoi studenti di Harvard un compito spiazzante: andare al museo e osservare un solo dipinto per tre ore di fila senza toccare il telefono. La prima parte sembra interminabile e fastidiosa. Poi, scemata l'impazienza, affiorano dettagli e relazioni che uno sguardo frettoloso non avrebbe mai colto.",
-        "pratica": "Dedica oggi trenta minuti continui a un'attività lenta o impegnativa senza guardare l'orologio per controllarne il progresso."
+        "pratica": "Dedica oggi trenta minuti continui a un'attività lenta o impegnativa senza guardare l'orologio per controllarne il progresso.",
+        "immagine": "storie/08-produttivita/quattromila-settimane-05.webp"
       },
       {
         "tema": "relazioni",
         "titolo": "Il tempo condiviso",
         "testo": "Il tempo vale di più quando è sincronizzato con quello degli altri: una cena, una partita, un rito. Avere più libertà ma da soli può rendere meno felici.",
         "storia": "Chi lavora in autonomia sogna spesso di avere l'agenda completamente vuota per fare ciò che vuole quando vuole. Eppure molti scoprono che un martedì pomeriggio libero ma solitario pesa più di una cena rumorosa il venerdì sera. Il valore del tempo cresce quando si intreccia con quello delle persone a cui vogliamo bene.",
-        "pratica": "Scrivi oggi a un amico o familiare per fissare una cena o una passeggiata insieme già in questa settimana."
+        "pratica": "Scrivi oggi a un amico o familiare per fissare una cena o una passeggiata insieme già in questa settimana.",
+        "immagine": "storie/08-produttivita/quattromila-settimane-06.webp"
       },
       {
         "tema": "tempo",
         "titolo": "Pagati per primo con il tempo",
         "storia": "Se provi a risparmiare denaro soltanto a fine mese con ciò che avanza, di solito sul conto non resta nulla. Con le giornate succede esattamente lo stesso: se rispondi prima alle richieste altrui aspettando un ritaglio libero per ciò che ami, quel ritaglio sparisce. Difendere subito il tuo blocco cambia l'intera settimana.",
         "testo": "Le incombenze banali si espandono fino a occupare ogni vuoto disponibile. Dedicare le prime energie a un'attività che conta per te evita di spendere la vita solo a reagire.",
-        "pratica": "Domani dedica la prima ora utile a ciò che conta prima di aprire messaggi."
+        "pratica": "Domani dedica la prima ora utile a ciò che conta prima di aprire messaggi.",
+        "immagine": "storie/08-produttivita/quattromila-settimane-07.webp"
       },
       {
         "tema": "abitudini",
         "titolo": "Coltiva un hobby senza scopo",
         "storia": "Una persona adora dipingere ad acquerello la domenica finché non inizia a pensare di vendere i quadri online, crescere sui social e studiare corsi serali per ottimizzare la tecnica. Nel giro di un mese quell'oasi di pace diventa l'ennesimo dovere. Tenere una passione al riparo dall'utile la mantiene viva.",
         "testo": "Non ogni ora del giorno deve produrre un risultato, un miglioramento o un guadagno futuro. Le attività che fai soltanto per il gusto di farle restituiscono un riposo che nessun'altra pausa regala.",
-        "pratica": "Fai questa settimana qualcosa che ti piace senza misurarlo né farne un obiettivo."
+        "pratica": "Fai questa settimana qualcosa che ti piace senza misurarlo né farne un obiettivo.",
+        "immagine": "storie/08-produttivita/quattromila-settimane-08.webp"
       },
       {
         "tema": "lavoro",
         "titolo": "La terapia della piccola irrilevanza",
         "storia": "Basta alzare lo sguardo verso una notte piena di stelle, oppure ripensare a quanto raramente gli altri ricordino i nostri piccoli scivoloni, per sentire le spalle abbassarsi. La pressione di dover lasciare un segno perfetto su tutto si sgretola subito. Riconoscersi piccoli non spegne l'entusiasmo: lo libera dalla paura di sbagliare.",
         "testo": "L'universo non trattiene il respiro aspettando la tua prossima decisione perfetta. Accettare una sana irrilevanza abbassa l'ansia da prestazione e ti lascia provare progetti più vivi, generosi e autentici.",
-        "pratica": "Davanti a un piccolo timore di giudizio, chiediti se conterà ancora fra cinque anni."
+        "pratica": "Davanti a un piccolo timore di giudizio, chiediti se conterà ancora fra cinque anni.",
+        "immagine": "storie/08-produttivita/quattromila-settimane-09.webp"
       }
     ],
     "idLibreria": 74

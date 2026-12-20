@@ -1,572 +1,579 @@
 [
- {
-  "idLibreria": 91,
-  "categoria": "Leadership",
-  "libro": "Extreme Ownership",
-  "autore": "Jocko Willink, Leif Babin",
-  "schede": [
-   {
-    "tema": "leadership",
-    "titolo": "Non esistono squadre cattive, solo capi cattivi",
-    "storia": "Durante l'addestramento dei SEAL gli equipaggi gareggiano trasportando gommoni sulla spiaggia. L'equipaggio VI arrivava sempre ultimo, il II quasi sempre primo. Gli istruttori scambiarono i due capi. Con il nuovo capo il VI cominciò a vincere, mentre il II continuò ad arrivare in alto anche senza il suo leader.",
-    "testo": "Lo stesso gruppo di persone rende in modo molto diverso a seconda di chi lo guida. Il capo decide che cosa è accettabile, e la squadra si abitua presto a quello standard.",
-    "pratica": "Pensa al risultato che oggi tolleri nel tuo lavoro e chiediti se è lo standard che vuoi davvero."
-   },
-   {
-    "tema": "responsabilità",
-    "titolo": "Prenditi tutta la colpa",
-    "storia": "Nel 2006 a Ramadi un'operazione finì con un fuoco amico: un soldato iracheno morto e un SEAL ferito. Al rapporto con i superiori Willink ascoltò l'elenco degli errori di tutti, poi disse che la colpa era sua, perché il comandante era lui. Invece di perdere il posto, guadagnò la fiducia di chi lo valutava.",
-    "testo": "Chi guida risponde di tutto ciò che succede nel suo mondo, anche degli sbagli altrui. Ammetterlo subito ferma la ricerca del colpevole e sposta l'attenzione su cosa cambiare.",
-    "pratica": "La prossima volta che qualcosa va storto, prima di spiegare cosa hanno sbagliato gli altri, di' cosa potevi fare tu."
-   },
-   {
-    "tema": "missione",
-    "titolo": "Prima credici tu",
-    "storia": "In Iraq Willink ricevette l'ordine di portare in operazione i soldati iracheni, poco addestrati e poco affidabili. All'inizio lo trovò assurdo. Poi si chiese perché i comandi lo volessero: un giorno l'Iraq avrebbe dovuto difendersi da solo. Capito questo, riuscì a spiegarlo ai suoi uomini, che smisero di opporsi.",
-    "testo": "Non si convince nessuno di un ordine che non si è capito. Se un'indicazione dall'alto ti sembra sbagliata, chiedi il perché finché puoi difenderla davanti al tuo gruppo.",
-    "pratica": "Davanti a una direttiva che non ti convince, scrivi il motivo per cui l'azienda potrebbe averla presa."
-   },
-   {
-    "tema": "squadra",
-    "titolo": "Copri e muoviti",
-    "storia": "Nel combattimento una squadra avanza solo se un'altra la copre col fuoco. Willink racconta di unità che si concentravano sul proprio compito e lasciavano sole le altre. Nelle aziende succede lo stesso: il commerciale accusa il servizio clienti, che accusa il commerciale, mentre il cliente se ne va.",
-    "testo": "Ogni reparto vince solo se vince la missione comune. Aiutare chi lavora accanto a te fa parte del tuo lavoro, anche quando non compare nel tuo mansionario.",
-    "pratica": "Chiedi oggi a un collega di un altro ufficio cosa lo blocca e cosa puoi fare per sbloccarlo."
-   },
-   {
-    "tema": "semplicità",
-    "titolo": "Piani semplici",
-    "storia": "Un piano con dieci passaggi e cinque gruppi coordinati sembra preciso in riunione. Sul campo basta un ritardo per mandarlo in confusione, perché nessuno ricorda chi doveva fare cosa. I SEAL scrivono ordini che ogni membro della squadra sa ripetere a voce, compreso il più giovane.",
-    "testo": "Se chi esegue non capisce il piano, il piano fallisce. Meglio pochi passaggi chiari che una procedura perfetta che nessuno riesce a seguire sotto pressione.",
-    "pratica": "Riassumi il tuo prossimo progetto in tre frasi e fallo ripetere a chi deve eseguirlo."
-   },
-   {
-    "tema": "priorità",
-    "titolo": "Una cosa alla volta",
-    "storia": "Sotto il fuoco, con un ferito da portare via e le comunicazioni saltate, i problemi arrivano tutti insieme. Willink insegna una frase: rilassati, guardati intorno, decidi. Si sceglie il problema più importante, lo si risolve con tutte le forze, poi si passa al successivo.",
-    "testo": "Quando tutto sembra urgente, provare a risolvere tutto insieme produce solo caos. Fermarsi un attimo e scegliere la priorità più alta è il modo più veloce di uscirne.",
-    "pratica": "Quando ti senti sommerso, scrivi la lista dei problemi e cerchia solo il primo da affrontare."
-   },
-   {
-    "tema": "delega",
-    "titolo": "Comando decentrato",
-    "storia": "Una squadra SEAL si divide in gruppi di quattro o cinque uomini, ciascuno con un proprio capo. Nessun comandante può seguire da solo ogni movimento in una città. Funziona se ogni capo di gruppo conosce l'obiettivo e i limiti, e può decidere senza chiedere il permesso.",
-    "testo": "Delegare funziona quando chi decide sa perché si fa una cosa e fin dove può spingersi. Allora non serve controllare ogni passo, e il capo resta libero di guardare il quadro intero.",
-    "pratica": "Prima di delegare un compito, spiega scopo e confini, poi lascia scegliere il come."
-   }
-  ]
- },
- {
-  "idLibreria": 92,
-  "categoria": "Leadership",
-  "libro": "Partire dal perché",
-  "autore": "Simon Sinek",
-  "schede": [
-   {
-    "tema": "scopo",
-    "titolo": "Il cerchio d'oro",
-    "storia": "Sinek disegna tre cerchi uno dentro l'altro: al centro il perché, poi il come, fuori il cosa. Quasi tutte le aziende comunicano dall'esterno verso l'interno: ecco il prodotto, ecco le caratteristiche. Apple parte dal centro: mettiamo in discussione lo status quo, lo facciamo con prodotti belli e semplici, e per caso facciamo computer.",
-    "testo": "Le persone si muovono per ciò in cui credi prima che per ciò che vendi. Partire dal perché dà un senso alle caratteristiche e al prezzo che vengono dopo.",
-    "pratica": "Scrivi in una frase perché fai il tuo lavoro, senza nominare prodotti o servizi."
-   },
-   {
-    "tema": "scopo",
-    "titolo": "I fratelli Wright",
-    "storia": "A inizio Novecento Samuel Langley aveva fondi pubblici, un posto prestigioso e i giornali dalla sua. I fratelli Wright avevano un negozio di biciclette e nessun finanziatore. Il 17 dicembre 1903 furono loro a volare. Chi lavorava con loro era mosso dall'idea di volare, mentre Langley inseguiva la fama.",
-    "testo": "Un gruppo spinto da una causa comune resiste più a lungo e prova più strade di un gruppo spinto solo da soldi o prestigio.",
-    "pratica": "Ricorda il motivo che ti ha fatto iniziare questo lavoro e rileggilo nelle giornate peggiori."
-   },
-   {
-    "tema": "ispirazione",
-    "titolo": "Ho un sogno, non un piano",
-    "storia": "Nell'agosto del 1963 a Washington si radunarono circa 250.000 persone. Nessuno aveva ricevuto un invito e non c'era un sito da consultare. Martin Luther King non presentò un programma in dieci punti: disse «I have a dream». Parlò di ciò in cui credeva, e chi ci credeva come lui venne.",
-    "testo": "Si segue chi esprime convinzioni in cui ci riconosciamo. Un elenco di obiettivi informa, una convinzione condivisa fa muovere le persone.",
-    "pratica": "Alla prossima presentazione apri con la convinzione che ti guida e lascia i numeri a dopo."
-   },
-   {
-    "tema": "fiducia",
-    "titolo": "Il test del sedano",
-    "storia": "Se a una cena dici di credere nella salute e poi compri biscotti, bibite e patatine, nessuno se ne accorge. Se il tuo carrello contiene sedano, latte di riso e frutta, chiunque guardi capisce cosa ti importa. Sinek usa questa scena per spiegare che le scelte devono essere coerenti con il perché.",
-    "testo": "Ogni decisione, dal prodotto all'assunzione, è un segnale. Se le scelte contraddicono il perché dichiarato, la gente smette di fidarsi.",
-    "pratica": "Controlla l'ultima decisione importante che hai preso: era coerente con il motivo che dichiari?"
-   },
-   {
-    "tema": "vendita",
-    "titolo": "Clienti fedeli o clienti comprati",
-    "storia": "Le compagnie aeree a basso costo attirano clienti col prezzo e li perdono appena un concorrente scende di un euro. Southwest, racconta Sinek, partì per dare all'americano medio la libertà di volare. I suoi clienti si sentivano parte di quella causa e restavano anche quando altri offrivano di meno.",
-    "testo": "Promozioni e sconti portano acquisti, ma non fedeltà. Chi compra perché condivide il tuo perché torna e ti difende quando qualcuno ti critica.",
-    "pratica": "Pensa ai tuoi clienti più fedeli e chiedi a uno di loro perché ha scelto te."
-   },
-   {
-    "tema": "crescita",
-    "titolo": "I primi che ti seguono",
-    "storia": "Secondo la teoria della diffusione delle innovazioni, i primi a comprare una novità sono gli innovatori e i primi adottanti, circa il 16 per cento del mercato. Il TiVo era tecnicamente migliore di tutto, ma fu presentato elencando funzioni. Non conquistò quei primi entusiasti e la massa non arrivò mai.",
-    "testo": "Per arrivare al grande pubblico devi convincere prima chi crede nel tuo stesso perché. Sono loro a portare gli altri, che si fidano di chi ha già provato.",
-    "pratica": "Individua i pochi clienti che condividono davvero la tua visione e dedica a loro più tempo."
-   },
-   {
-    "tema": "leadership",
-    "titolo": "Quando il fondatore se ne va",
-    "storia": "Walmart nacque da Sam Walton, che voleva servire le persone comuni. Dopo la sua morte l'azienda continuò a crescere, ma si concentrò sul prezzo più basso a ogni costo. Arrivarono cause dei dipendenti e problemi d'immagine. Sinek chiama questo momento la separazione: il cosa continua, il perché si perde.",
-    "testo": "Un'organizzazione può crescere in fretta e intanto dimenticare perché è nata. Chi guida deve ricordare a voce e con i fatti il motivo iniziale.",
-    "pratica": "Racconta al tuo gruppo, o a te stesso, il motivo per cui il progetto è partito."
-   }
-  ]
- },
- {
-  "idLibreria": 93,
-  "categoria": "Leadership",
-  "libro": "The Culture Code",
-  "autore": "Daniel Coyle",
-  "schede": [
-   {
-    "tema": "sicurezza",
-    "titolo": "La sfida degli spaghetti",
-    "storia": "Si formano squadre di quattro persone con venti spaghetti, un metro di nastro, uno spago e un marshmallow: vince la torre più alta. Gli studenti di economia discutono ruoli e strategia. I bambini dell'asilo provano subito, sbagliano e riprovano, e costruiscono torri più alte.",
-    "testo": "Un gruppo rende di più quando le persone si sentono libere di provare e sbagliare davanti agli altri. Le regole di status e la paura del giudizio rallentano.",
-    "pratica": "Nella prossima riunione proponi di fare subito una prova veloce invece di discutere a lungo."
-   },
-   {
-    "tema": "sicurezza",
-    "titolo": "La mela marcia",
-    "storia": "Il ricercatore Will Felps inserì in vari gruppi di lavoro un attore, Nick, che faceva il prepotente, lo scansafatiche o il pessimista. Quasi ovunque la squadra peggiorò dal 30 al 40 per cento. Un solo gruppo resistette, grazie a un membro che con domande e sorrisi teneva tutti coinvolti.",
-    "testo": "Una persona negativa può abbassare il rendimento di un gruppo intero. Anche una sola persona che crea sicurezza con piccoli segnali può proteggerlo.",
-    "pratica": "Quando qualcuno raffredda il clima, fai una domanda aperta a chi sta in silenzio."
-   },
-   {
-    "tema": "vulnerabilità",
-    "titolo": "Il volo 232",
-    "storia": "Nel 1989 un DC-10 della United perse i comandi idraulici sopra l'Iowa. Il comandante Al Haynes non finse di avere la risposta: chiese idee all'equipaggio e a un istruttore che viaggiava come passeggero. Insieme guidarono l'aereo dosando i motori fino a Sioux City. Su 296 persone a bordo, 184 sopravvissero.",
-    "testo": "Ammettere di non sapere apre la strada all'aiuto degli altri. Nei gruppi forti chi guida mostra per primo i propri limiti, e così gli altri osano parlare.",
-    "pratica": "Quando non sai qualcosa, dillo apertamente e chiedi al gruppo cosa ne pensa."
-   },
-   {
-    "tema": "vulnerabilità",
-    "titolo": "Il ciclo della vulnerabilità",
-    "storia": "Due colleghi lavorano insieme da poco. Uno dice: «Su questa parte sono debole, mi aiuti?». L'altro ricambia ammettendo un suo punto debole. Coyle descrive questo scambio ripetuto come il mattone della cooperazione: ogni volta che un segnale di debolezza viene accolto, la fiducia cresce.",
-    "testo": "La fiducia nasce dopo una prima ammissione, che rende più facile la seconda. Aspettare di fidarsi prima di esporsi blocca tutto.",
-    "pratica": "Chiedi aiuto a un collega su un tuo punto debole e accogli bene il suo quando arriva."
-   },
-   {
-    "tema": "appartenenza",
-    "titolo": "Segnali di appartenenza",
-    "storia": "Gregg Popovich, allenatore dei San Antonio Spurs, porta i giocatori a cena nei ristoranti delle trasferte e parla con loro di politica, storia e famiglia. Quando li corregge, li guarda negli occhi e poi li abbraccia. Coyle racconta che i suoi giocatori sanno di essere apprezzati anche quando vengono criticati.",
-    "testo": "Le persone rendono di più se ricevono segnali continui di essere parte del gruppo: attenzione, contatto, interesse per la loro vita. Una critica pesa meno se arriva insieme a questi segnali.",
-    "pratica": "Prima di un feedback duro, fai capire alla persona che la consideri importante per la squadra."
-   },
-   {
-    "tema": "scopo",
-    "titolo": "Storie che orientano",
-    "storia": "Nei ristoranti di Danny Meyer a New York i capi ripetono di continuo poche frasi semplici su come accogliere gli ospiti. I camerieri le sentono ogni giorno e le vedono applicate da chi li guida. Coyle nota che i gruppi migliori ripetono le loro priorità molto più del necessario.",
-    "testo": "Lo scopo di un gruppo vive nelle frasi e nelle storie ripetute ogni giorno. Dichiararlo una volta in una riunione non basta.",
-    "pratica": "Scegli la priorità del tuo gruppo e ripetila a voce ogni settimana, con un esempio concreto."
-   },
-   {
-    "tema": "franchezza",
-    "titolo": "Il Braintrust",
-    "storia": "A Pixar ogni film in lavorazione passa davanti al Braintrust, un gruppo di registi che dice al regista cosa non funziona. Nessuno dà ordini: le critiche sono dure, ma il film resta di chi lo dirige. Quasi tutti i film Pixar, racconta Coyle, all'inizio erano brutti.",
-    "testo": "Un feedback onesto aiuta solo dove c'è fiducia. Separare la critica all'opera dal giudizio sulla persona permette di dire la verità senza ferire.",
-    "pratica": "Chiedi una critica su un tuo lavoro e chiarisci che la decisione finale resta tua."
-   }
-  ]
- },
- {
-  "idLibreria": 94,
-  "categoria": "Leadership",
-  "libro": "Le 5 disfunzioni di un team",
-  "autore": "Patrick Lencioni",
-  "schede": [
-   {
-    "tema": "fiducia",
-    "titolo": "Mancanza di fiducia",
-    "storia": "Kathryn Petersen diventa amministratrice delegata di DecisionTech, un'azienda con soldi e talento che però non riesce a lavorare insieme. Al primo ritiro chiede ai dirigenti di raccontare dove sono cresciuti e la sfida più difficile della loro infanzia. Dopo un'ora i colleghi si guardano in modo diverso.",
-    "testo": "La base di un team è la fiducia che permette di ammettere errori e limiti. Senza quella, ognuno passa il tempo a difendersi.",
-    "pratica": "Alla prossima riunione chiedi a ciascuno di raccontare una difficoltà personale in un minuto."
-   },
-   {
-    "tema": "conflitto",
-    "titolo": "Paura del conflitto",
-    "storia": "Nelle riunioni di DecisionTech nessuno litiga. Gli incontri sono educati e noiosi, e le critiche vere si fanno dopo, nei corridoi. Kathryn spiega che quell'armonia artificiale è un problema: le idee non vengono mai messe alla prova davanti a tutti.",
-    "testo": "I team sani discutono apertamente sulle idee. Evitare lo scontro in riunione sposta i conflitti alle spalle delle persone, dove fanno più danni.",
-    "pratica": "Se in riunione tutti annuiscono, chiedi esplicitamente chi vede un rischio nella proposta."
-   },
-   {
-    "tema": "impegno",
-    "titolo": "Mancanza di impegno",
-    "storia": "Un gruppo esce da una riunione e ognuno ha capito una decisione diversa. Nessuno ha detto la sua, quindi nessuno si sente vincolato. Lencioni scrive che le persone accettano una scelta che non condividono se prima sono state ascoltate.",
-    "testo": "L'impegno nasce dalla discussione aperta e da una decisione chiara, anche se non tutti la condividono. Il consenso unanime non serve.",
-    "pratica": "Chiudi ogni riunione ripetendo ad alta voce cosa avete deciso e chi fa cosa."
-   },
-   {
-    "tema": "responsabilità",
-    "titolo": "Evitare di chiedere conto",
-    "storia": "Nel romanzo, Kathryn nota che nessuno richiama un collega quando non rispetta un impegno. Tutti aspettano che lo faccia lei. In un team forte sono i pari a chiedersi conto a vicenda, perché sentono di aver preso la decisione insieme.",
-    "testo": "Se solo il capo controlla, gli standard scendono. Dove la fiducia c'è, i colleghi si dicono le cose in faccia per il bene del risultato.",
-    "pratica": "Se un collega non rispetta un accordo preso insieme, diglielo direttamente e con calma."
-   },
-   {
-    "tema": "risultati",
-    "titolo": "Badare ai risultati",
-    "storia": "Ogni dirigente di DecisionTech difende i numeri del proprio reparto, anche quando l'azienda perde clienti. Kathryn mette i risultati comuni in cima alla lista e chiede a tutti di considerare quella la loro prima squadra, prima del reparto che guidano.",
-    "testo": "Quando ognuno pensa al proprio ruolo o alla propria carriera, il risultato collettivo si perde. Un obiettivo comune visibile riporta tutti sulla stessa strada.",
-    "pratica": "Scrivi l'obiettivo comune del tuo gruppo e controlla se le tue priorità di oggi lo aiutano."
-   },
-   {
-    "tema": "leadership",
-    "titolo": "La piramide",
-    "storia": "Lencioni disegna le cinque disfunzioni come una piramide: alla base la mancanza di fiducia, sopra la paura del conflitto, poi la mancanza di impegno, l'abitudine a non chiedere conto e in cima la disattenzione ai risultati. Ogni livello dipende da quello sotto.",
-    "testo": "Le disfunzioni si affrontano dal basso. Spingere su risultati e responsabilità senza aver costruito la fiducia non funziona.",
-    "pratica": "Valuta il tuo gruppo da 1 a 5 su ciascun livello e comincia dal più basso."
-   },
-   {
-    "tema": "leadership",
-    "titolo": "Il capo mostra per primo",
-    "storia": "Durante il ritiro Kathryn ammette davanti a tutti un suo errore di valutazione. Il direttore tecnico Martin, il più chiuso, poco dopo ammette di aver nascosto un problema al gruppo. Il primo passo del capo rende possibile quello degli altri.",
-    "testo": "Chi guida deve esporsi per primo. Se il capo non mostra le sue debolezze, nessun altro correrà quel rischio.",
-    "pratica": "Ammetti un tuo errore recente davanti al gruppo prima di chiedere agli altri di farlo."
-   }
-  ]
- },
- {
-  "idLibreria": 95,
-  "categoria": "Leadership",
-  "libro": "High Output Management",
-  "autore": "Andrew S. Grove",
-  "schede": [
-   {
-    "tema": "produzione",
-    "titolo": "La fabbrica della colazione",
-    "storia": "Grove spiega la produzione con una colazione da servire: uovo alla coque, toast imburrato e caffè, tutto caldo nello stesso momento. L'uovo richiede tre minuti esatti e decide i tempi di tutto il resto. Si parte dal passaggio più lento e si organizza il resto intorno.",
-    "testo": "In ogni processo c'è un passaggio che limita gli altri. Conviene trovarlo e pianificare partendo da lì.",
-    "pratica": "Nel tuo lavoro più ricorrente trova il passaggio che fa aspettare tutti gli altri."
-   },
-   {
-    "tema": "manager",
-    "titolo": "Il risultato del manager",
-    "storia": "Grove scrive che il lavoro di un manager si misura con il risultato del suo gruppo e dei gruppi che influenza. Un capo che passa la giornata a fare il lavoro di un tecnico produce poco. Uno che con una riunione sblocca dieci persone produce molto.",
-    "testo": "Il valore di chi guida sta nell'effetto moltiplicato sugli altri. Le attività che toccano molte persone, come insegnare o decidere, valgono più del lavoro individuale.",
-    "pratica": "Elenca cosa hai fatto ieri e segna le attività che hanno aiutato altre persone a lavorare meglio."
-   },
-   {
-    "tema": "manager",
-    "titolo": "La leva",
-    "storia": "Una mezz'ora spesa a spiegare bene un compito a un nuovo collega gli risparmia giorni di errori. Una decisione rimandata blocca un intero reparto. Grove chiama leva il rapporto tra il tempo del manager e l'effetto che produce, e invita a cercare le attività con la leva più alta.",
-    "testo": "Non tutte le ore di un capo valgono uguale. Formazione, decisioni rapide e informazioni date al momento giusto hanno un effetto grande.",
-    "pratica": "Ogni mattina scegli un'attività ad alta leva e falla prima delle altre."
-   },
-   {
-    "tema": "riunioni",
-    "titolo": "Il colloquio individuale",
-    "storia": "Alla Intel ogni manager incontrava regolarmente da solo ciascun collaboratore. Grove insisteva su un punto: l'incontro è del collaboratore, che porta i problemi e decide di cosa parlare. Il capo ascolta, fa domande e insegna.",
-    "testo": "Il colloquio individuale serve a passare informazioni e a scoprire problemi prima che esplodano. Funziona se l'agenda la prepara chi lavora, non il capo.",
-    "pratica": "Fissa un incontro di mezz'ora con un collaboratore e chiedigli di portare lui gli argomenti."
-   },
-   {
-    "tema": "delega",
-    "titolo": "Maturità sul compito",
-    "storia": "Un collega bravissimo nelle vendite viene spostato a gestire un progetto informatico. Lì è un principiante e ha bisogno di istruzioni dettagliate. Grove chiama questo concetto maturità sul compito: lo stile di guida dipende dall'esperienza della persona su quel lavoro specifico.",
-    "testo": "Con chi è nuovo su un compito servono indicazioni precise; con chi è esperto basta concordare gli obiettivi. Lo stesso stile con tutti sbaglia sempre con qualcuno.",
-    "pratica": "Prima di assegnare un lavoro chiediti quanta esperienza ha la persona proprio su quello."
-   },
-   {
-    "tema": "obiettivi",
-    "titolo": "Obiettivi e risultati chiave",
-    "storia": "Alla Intel Grove introdusse un sistema poi chiamato OKR: un obiettivo e pochi risultati chiave misurabili che dicono se ci si sta arrivando. Uno dei suoi collaboratori, John Doerr, lo portò poi a Google, dove si usa ancora.",
-    "testo": "Un obiettivo senza misure resta un desiderio. Due o tre risultati verificabili per obiettivo dicono a tutti quando lo si è raggiunto.",
-    "pratica": "Prendi un tuo obiettivo del mese e scrivi due numeri che dimostreranno di averlo raggiunto."
-   },
-   {
-    "tema": "misure",
-    "titolo": "Indicatori in coppia",
-    "storia": "Se misuri solo quante pratiche chiude un ufficio, la qualità scende. Se misuri solo gli errori, si lavora piano. Grove consiglia di affiancare a ogni indicatore il suo contrario: quantità e qualità, scorte e mancanze di prodotto.",
-    "testo": "Ogni misura spinge le persone verso un eccesso. Accoppiarla a una misura opposta evita di migliorare un numero peggiorando il resto.",
-    "pratica": "Per ogni numero che controlli nel tuo lavoro, aggiungi quello che rischia di peggiorare."
-   }
-  ]
- },
- {
-  "idLibreria": 96,
-  "categoria": "Leadership",
-  "libro": "Turn the Ship Around!",
-  "autore": "L. David Marquet",
-  "schede": [
-   {
-    "tema": "autonomia",
-    "titolo": "L'ordine impossibile",
-    "storia": "Appena preso il comando del sottomarino Santa Fe, Marquet ordinò di andare avanti ai due terzi. L'ufficiale ripeté l'ordine, anche se su quel motore la velocità non esisteva. Marquet capì che l'equipaggio eseguiva anche ordini sbagliati pur di non contraddire il capo.",
-    "testo": "Un gruppo abituato solo a obbedire segue il capo anche quando sbaglia. La sicurezza viene da persone che pensano, e la sola obbedienza non basta.",
-    "pratica": "Chiedi al tuo gruppo di segnalarti il prossimo tuo ordine che non ha senso."
-   },
-   {
-    "tema": "autonomia",
-    "titolo": "Io intendo fare",
-    "storia": "Sul Santa Fe gli ufficiali smisero di chiedere permesso. Invece di «Posso immergere il sottomarino?» dicevano «Intendo immergere il sottomarino». Il comandante rispondeva solo «Va bene». Col tempo le spiegazioni diventarono complete e il capo doveva intervenire sempre meno.",
-    "testo": "Cambiare le parole cambia chi pensa. Annunciare un'intenzione obbliga a ragionare da responsabili, mentre chiedere un permesso lascia il pensiero al capo.",
-    "pratica": "Chiedi a un collaboratore di dirti cosa intende fare invece di chiederti cosa fare."
-   },
-   {
-    "tema": "autonomia",
-    "titolo": "Porta il potere dove sono le informazioni",
-    "storia": "In un sottomarino chi conosce meglio un impianto è il marinaio che ci lavora ogni giorno, non il comandante. Marquet smise di far risalire le informazioni fino a lui e spostò le decisioni verso chi aveva le informazioni.",
-    "testo": "Le decisioni migliori le prende chi sta più vicino al problema. Spostare l'autorità verso il basso è più veloce che far salire ogni informazione.",
-    "pratica": "Individua una decisione che prendi tu ma che chi esegue conosce meglio, e affidagliela."
-   },
-   {
-    "tema": "competenza",
-    "titolo": "Prima la competenza",
-    "storia": "Dare più potere a chi non sa ancora abbastanza crea errori. Marquet affiancò al nuovo controllo una formazione continua: incontri brevi in cui l'equipaggio spiegava le procedure invece di ascoltarle. Chi decideva doveva conoscere davvero gli impianti.",
-    "testo": "L'autonomia funziona solo insieme alla competenza. Prima di lasciare decidere, assicurati che le persone sappiano abbastanza per farlo bene.",
-    "pratica": "Prima di delegare una scelta, chiedi alla persona di spiegarti come la affronterebbe."
-   },
-   {
-    "tema": "chiarezza",
-    "titolo": "Chiarezza sullo scopo",
-    "storia": "Marquet scrisse con l'equipaggio i principi del Santa Fe e li usò per prendere decisioni ogni giorno. Quando un marinaio doveva scegliere da solo, sapeva cosa contava di più per la nave. Senza uno scopo chiaro, scrive, l'autonomia diventa confusione.",
-    "testo": "Più la gente decide da sola, più deve sapere dove va il gruppo. Lo scopo condiviso è ciò che tiene insieme scelte prese da persone diverse.",
-    "pratica": "Scrivi i tre principi che vuoi guidino le scelte del tuo gruppo quando tu non ci sei."
-   },
-   {
-    "tema": "attenzione",
-    "titolo": "L'azione deliberata",
-    "storia": "Sui sottomarini nucleari un gesto distratto su una valvola può essere grave. L'equipaggio del Santa Fe prese l'abitudine di fermarsi, indicare il comando e dire ad alta voce cosa stava per fare. Chi era intorno poteva fermarlo prima dell'errore.",
-    "testo": "Fermarsi un secondo e dire cosa si sta per fare riduce gli errori automatici. Funziona per una valvola come per un'email importante.",
-    "pratica": "Prima di inviare un messaggio importante, rileggilo ad alta voce e controlla il destinatario."
-   },
-   {
-    "tema": "risultati",
-    "titolo": "Dalla peggiore alla migliore",
-    "storia": "Quando Marquet arrivò, il Santa Fe aveva il morale e le valutazioni più bassi della flotta e pochi marinai rinnovavano la ferma. In un anno ottenne i punteggi migliori mai registrati nelle ispezioni. Negli anni seguenti molti suoi ufficiali diventarono comandanti.",
-    "testo": "Un modello che crea capi a ogni livello dura anche dopo che il capo se n'è andato. Il segno di un buon leader è quanti leader lascia.",
-    "pratica": "Chiediti chi nel tuo gruppo potrebbe prendere il tuo posto, e cosa gli manca per farlo."
-   }
-  ]
- },
- {
-  "idLibreria": 97,
-  "categoria": "Leadership",
-  "libro": "The Making of a Manager",
-  "autore": "Julie Zhuo",
-  "schede": [
-   {
-    "tema": "manager",
-    "titolo": "Cosa fa un manager",
-    "storia": "Julie Zhuo diventò manager a Facebook a 25 anni, quasi per caso. Pensava che il compito fosse fare riunioni e prendere decisioni. Poi capì una cosa più semplice: il manager deve ottenere risultati migliori da un gruppo di persone che lavorano insieme.",
-    "testo": "Il lavoro del manager si giudica dai risultati del gruppo. Scopo, persone e processi sono le tre leve su cui può agire.",
-    "pratica": "Chiediti quale delle tre leve, scopo, persone o processi, oggi frena di più il tuo gruppo."
-   },
-   {
-    "tema": "riunioni",
-    "titolo": "Il colloquio individuale",
-    "storia": "Zhuo apre spesso i colloqui individuali con una domanda: qual è la cosa più importante di cui dovremmo parlare oggi? A volte la risposta è un progetto, a volte un problema personale o la voglia di cambiare ruolo. Un colloquio che parla solo di aggiornamenti spreca il tempo.",
-    "testo": "Il colloquio individuale è il momento per capire cosa preoccupa la persona e come aiutarla. Gli aggiornamenti si possono leggere altrove.",
-    "pratica": "Al prossimo incontro individuale chiedi solo: qual è la cosa più importante di cui parlare?"
-   },
-   {
-    "tema": "feedback",
-    "titolo": "Feedback concreto",
-    "storia": "Dire «Bella presentazione» non insegna nulla. Dire «Hai aperto con il dato del cliente e la sala ha seguito tutto il resto» indica cosa ripetere. Zhuo consiglia di dare feedback specifici, legati ai comportamenti, e di dirlo presto.",
-    "testo": "Un feedback utile descrive un comportamento preciso e il suo effetto. Le lodi generiche fanno piacere ma non aiutano a migliorare.",
-    "pratica": "Oggi fai un complimento a un collega citando esattamente cosa ha fatto bene."
-   },
-   {
-    "tema": "feedback",
-    "titolo": "Le aspettative prima di tutto",
-    "storia": "Un nuovo collaboratore lavora tre mesi convinto di andare bene. Alla valutazione scopre che il capo si aspettava altro. Zhuo scrive che quasi tutte le sorprese negative nascono da aspettative mai dette: cosa vuol dire fare bene il lavoro va chiarito all'inizio.",
-    "testo": "Il feedback più importante è quello che arriva prima: cosa significa successo in quel ruolo. Senza aspettative chiare non si può giudicare nessuno.",
-    "pratica": "Scrivi con un collaboratore come sarà un ottimo lavoro tra tre mesi."
-   },
-   {
-    "tema": "assunzioni",
-    "titolo": "Assumere bene",
-    "storia": "Zhuo racconta di quando assunse una persona di talento per coprire in fretta un posto vuoto, senza chiedersi se fosse adatta al gruppo. I mesi seguenti furono faticosi per tutti. Da allora prepara le domande prima dei colloqui e decide cosa serve davvero.",
-    "testo": "Un'assunzione sbagliata costa più di un posto lasciato vuoto ancora per un po'. Conviene chiarire prima le qualità indispensabili e verificarle.",
-    "pratica": "Prima di un colloquio scrivi le tre qualità senza cui il candidato non va preso."
-   },
-   {
-    "tema": "delega",
-    "titolo": "Delegare il risultato",
-    "storia": "Un manager alle prime armi assegna i compiti e poi ricontrolla ogni dettaglio, rifacendo metà del lavoro. Il collaboratore smette di impegnarsi. Zhuo suggerisce di affidare il problema intero e di chiedere a che punto è, invece di dettare ogni passaggio.",
-    "testo": "Delegare significa affidare un risultato da raggiungere. Chi riceve la responsabilità intera impara di più e si impegna di più.",
-    "pratica": "Affida a qualcuno un problema intero, concorda una scadenza e resisti alla voglia di correggere ogni passo."
-   },
-   {
-    "tema": "crescita",
-    "titolo": "La sindrome dell'impostore",
-    "storia": "Nel primo anno Zhuo usciva dalle riunioni convinta che tutti avrebbero scoperto che non era all'altezza. Col tempo capì che molti manager si sentono così. Le servirono amici fidati, un coach e la decisione di chiedere aiuto senza vergogna.",
-    "testo": "Sentirsi inadeguati all'inizio di un ruolo nuovo è comune. Chiedere aiuto e osservare chi è più esperto accorcia questo periodo.",
-    "pratica": "Scegli una persona più esperta e chiedile mezz'ora per un consiglio su una tua difficoltà."
-   }
-  ]
- },
- {
-  "idLibreria": 98,
-  "categoria": "Leadership",
-  "libro": "Team of Teams",
-  "autore": "Stanley McChrystal",
-  "schede": [
-   {
-    "tema": "complessità",
-    "titolo": "Complicato e complesso",
-    "storia": "Un motore d'auto è complicato: tante parti, ma prevedibili. Il traffico di una città è complesso: piccoli cambiamenti producono effetti imprevedibili. McChrystal scoprì in Iraq che il suo comando era costruito per problemi complicati, mentre il nemico era complesso.",
-    "testo": "I metodi che funzionano per i problemi prevedibili falliscono in quelli complessi. Lì serve adattarsi in fretta, e il piano perfetto conta meno.",
-    "pratica": "Pensa al tuo problema principale: è prevedibile come un motore o cambia come il traffico?"
-   },
-   {
-    "tema": "organizzazione",
-    "titolo": "Efficienti ma lenti",
-    "storia": "Nel 2004 la task force di McChrystal aveva soldati migliori, più soldi e più tecnologia di al-Qaeda in Iraq. Eppure perdeva. Ogni informazione saliva la gerarchia e scendeva, e quando l'ordine arrivava il bersaglio era già sparito. Il nemico, organizzato in rete, era più veloce.",
-    "testo": "Una struttura progettata per l'efficienza può essere troppo lenta in un mondo che cambia rapidamente. La velocità di adattamento conta più della perfezione delle singole parti.",
-    "pratica": "Conta quanti passaggi servono nel tuo lavoro per prendere una decisione urgente."
-   },
-   {
-    "tema": "squadre",
-    "titolo": "Una squadra di squadre",
-    "storia": "Nelle forze speciali ogni piccola squadra si fida ciecamente dei suoi membri. Il problema era tra le squadre: SEAL, intelligence e aviazione non si conoscevano e diffidavano l'una dell'altra. McChrystal provò a dare a tutto il comando la stessa fiducia che c'era dentro ogni squadra.",
-    "testo": "Le squadre piccole funzionano grazie alla fiducia e alla conoscenza reciproca. Il difficile è estendere quella fiducia ai rapporti tra squadre diverse.",
-    "pratica": "Invita a un caffè una persona di un altro reparto con cui lavori spesso ma che conosci poco."
-   },
-   {
-    "tema": "informazioni",
-    "titolo": "La riunione per tutti",
-    "storia": "McChrystal creò una videoconferenza quotidiana di novanta minuti aperta a migliaia di persone in tutto il mondo: soldati, analisti, agenzie alleate. Chiunque poteva ascoltare cosa succedeva altrove. Lui faceva domande in pubblico e ringraziava chi portava problemi.",
-    "testo": "Se tutti vedono il quadro intero, le decisioni migliorano anche in basso. Condividere le informazioni largamente costa meno che lasciarle chiuse in un ufficio.",
-    "pratica": "Condividi con il tuo gruppo un'informazione che di solito tieni per te o per pochi."
-   },
-   {
-    "tema": "scambi",
-    "titolo": "Gli ufficiali di collegamento",
-    "storia": "La task force mandò alcuni dei suoi uomini migliori a lavorare dentro altre agenzie, come la CIA o l'ambasciata. Molti la presero come una punizione. Quelle persone diventarono ponti: conoscevano gli altri, ne capivano i problemi e facevano viaggiare le informazioni.",
-    "testo": "Mettere persone a lavorare per un periodo in un altro gruppo crea conoscenza reciproca e fiducia. Gli scambi valgono di più se si mandano i migliori.",
-    "pratica": "Passa mezza giornata con il reparto con cui hai più attriti, osservando come lavora."
-   },
-   {
-    "tema": "delega",
-    "titolo": "Decidere in basso",
-    "storia": "Ogni notte arrivavano richieste di approvazione per le operazioni. McChrystal si accorse che quasi sempre dava il via libera senza aggiungere nulla. Decise che le persone sul campo, che conoscevano la situazione, potevano decidere da sole. Le operazioni diventarono più veloci e non peggiorarono.",
-    "testo": "Quando chi esegue vede tutto il quadro, si può lasciargli decidere. Il capo passa dal controllare al creare le condizioni per buone decisioni.",
-    "pratica": "Trova un'approvazione che firmi sempre senza cambiare nulla e lascia decidere chi te la chiede."
-   },
-   {
-    "tema": "leadership",
-    "titolo": "Il leader giardiniere",
-    "storia": "McChrystal racconta che il suo ruolo cambiò da quello di uno scacchista che muove i pezzi a quello di un giardiniere. Preparava il terreno, toglieva le erbacce e lasciava che le piante crescessero da sole. Il suo tempo andava in riunioni, visite e messaggi che tenevano unita la rete.",
-    "testo": "In un'organizzazione complessa il capo non può decidere tutto. Il suo lavoro è mantenere fiducia, scopo comune e flusso di informazioni.",
-    "pratica": "Dedica questa settimana un'ora a togliere un ostacolo che blocca il tuo gruppo."
-   }
-  ]
- },
- {
-  "idLibreria": 99,
-  "categoria": "Leadership",
-  "libro": "L'unica regola è che non ci sono regole",
-  "autore": "Reed Hastings, Erin Meyer",
-  "schede": [
-   {
-    "tema": "talento",
-    "titolo": "Densità di talento",
-    "storia": "Nel 2001 Netflix dovette licenziare un terzo dei dipendenti. Hastings temeva il crollo del morale. Successe il contrario: con meno persone, ma tutte molto brave, l'energia salì e il lavoro migliorò. Da lì nacque l'idea centrale della cultura Netflix.",
-    "testo": "Un gruppo di sole persone eccellenti rende più di un gruppo grande con molti nomi mediocri. Le persone brave lavorano meglio quando sono circondate da altre persone brave.",
-    "pratica": "Chiediti con chi nel tuo lavoro impari di più e cerca di passarci più tempo."
-   },
-   {
-    "tema": "feedback",
-    "titolo": "Franchezza",
-    "storia": "A Netflix chiunque può dire a chiunque cosa non va, anche al fondatore. Il feedback segue quattro regole: deve aiutare, deve indicare cosa fare, chi lo riceve lo apprezza e poi decide se seguirlo. Hastings racconta di aver ricevuto critiche dure dai suoi collaboratori.",
-    "testo": "Dire le cose in faccia, con l'intenzione di aiutare, fa crescere le persone più in fretta. Serve però un metodo, se no la franchezza diventa maleducazione.",
-    "pratica": "Prima di dare una critica chiediti se aiuta la persona e se le indica cosa fare."
-   },
-   {
-    "tema": "libertà",
-    "titolo": "Niente limiti alle ferie",
-    "storia": "Netflix ha eliminato il conteggio dei giorni di ferie. I dipendenti prendono il tempo che ritengono giusto, purché il lavoro vada avanti. Hastings scoprì che serviva l'esempio dei capi: se lui non andava in vacanza, nessuno ci andava.",
-    "testo": "Togliere una regola funziona solo se i capi mostrano come usare quella libertà. Le persone imitano quello che vedono fare.",
-    "pratica": "Se vuoi che il tuo gruppo stacchi davvero, prendi tu per primo un giorno libero."
-   },
-   {
-    "tema": "libertà",
-    "titolo": "Agisci nell'interesse di Netflix",
-    "storia": "Al posto del regolamento sulle spese, a Netflix vale una frase: agisci nell'interesse dell'azienda. Qualcuno ne approfittò, e fu licenziato. La grande maggioranza spese con buon senso, e l'azienda risparmiò il tempo delle approvazioni.",
-    "testo": "Fidarsi delle persone ha un costo, ma spesso è minore dei controlli. Pochi abusi si gestiscono caso per caso senza imporre regole a tutti.",
-    "pratica": "Pensa a un controllo che fai su tutti per colpa di pochi e valuta se toglierlo."
-   },
-   {
-    "tema": "contesto",
-    "titolo": "Contesto, non controllo",
-    "storia": "Quando un collaboratore sbaglia, Hastings si chiede prima quale informazione gli mancava. Spesso l'errore nasce da un contesto non spiegato: obiettivi, rischi, priorità. Invece di aggiungere un'approvazione, Netflix aggiunge spiegazioni.",
-    "testo": "Se le persone conoscono il contesto, possono decidere bene da sole. Spiegare il perché rende meno necessario controllare il cosa.",
-    "pratica": "Quando qualcuno sbaglia, chiediti prima cosa non gli hai spiegato."
-   },
-   {
-    "tema": "talento",
-    "titolo": "Il test del collega da trattenere",
-    "storia": "I manager di Netflix si chiedono: se questa persona mi dicesse che se ne va, lotterei per trattenerla? Se la risposta è no, le danno una buonuscita generosa e la lasciano andare. Hastings ammette che è una regola dura e che non va bene per ogni azienda.",
-    "testo": "Il test aiuta a capire se un ruolo è coperto dalla persona giusta. È uno strumento severo, da usare con rispetto e trasparenza.",
-    "pratica": "Pensa a una collaborazione che hai e chiediti se combatteresti per non perderla."
-   },
-   {
-    "tema": "errori",
-    "titolo": "Gli errori del fondatore",
-    "storia": "Nel 2011 Hastings decise di separare lo streaming dai DVD, con un nuovo marchio chiamato Qwikster. I clienti si infuriarono e l'azienda perse molti abbonati. Diversi dirigenti avevano dubbi ma non insistettero. Dopo quell'errore Netflix rese normale chiedere pareri contrari prima delle decisioni grandi.",
-    "testo": "Anche chi guida sbaglia, e ancora di più se nessuno osa contraddirlo. Cercare apertamente il dissenso prima di una scelta grande riduce gli errori.",
-    "pratica": "Prima di una decisione importante, chiedi a qualcuno di elencarti le ragioni per non farla."
-   }
-  ]
- },
- {
-  "idLibreria": 100,
-  "categoria": "Leadership",
-  "libro": "Multipliers",
-  "autore": "Liz Wiseman",
-  "schede": [
-   {
-    "tema": "leadership",
-    "titolo": "Moltiplicatori e riduttori",
-    "storia": "Liz Wiseman lavorava alla Oracle e notò che alcuni manager tiravano fuori il meglio dalle persone, mentre altri, pur intelligentissimi, le spegnevano. Studiando oltre 150 leader, scoprì che con i primi le persone davano circa il doppio di quello che davano con i secondi.",
-    "testo": "Il talento di un gruppo dipende anche da chi lo guida. Un capo può far rendere le stesse persone molto di più o molto di meno.",
-    "pratica": "Ripensa al capo con cui hai reso di più e scrivi cosa faceva di diverso."
-   },
-   {
-    "tema": "talento",
-    "titolo": "Attirare i talenti",
-    "storia": "Alcuni manager diventano famosi come trampolini: chi lavora con loro cresce e poi viene chiamato altrove. Invece di trattenere le persone, li lasciano andare e li promuovono. Per questo i migliori fanno la fila per entrare nei loro gruppi.",
-    "testo": "Far crescere le persone, anche quando poi se ne vanno, attira altri talenti. I capi che si tengono i bravi stretti finiscono per allontanarli.",
-    "pratica": "Pensa a un collaboratore bravo e chiediti quale passo di carriera potresti aiutarlo a fare."
-   },
-   {
-    "tema": "sfida",
-    "titolo": "Lanciare una sfida",
-    "storia": "Un capo può dare la soluzione oppure porre una domanda difficile e lasciare che il gruppo ci arrivi. Wiseman racconta di leader che indicano un obiettivo che sembra impossibile e poi chiedono come arrivarci. Le persone si sentono trattate da adulte e si impegnano di più.",
-    "testo": "Fare domande che spingono a pensare sviluppa le capacità del gruppo. Dare sempre la risposta lo rende dipendente.",
-    "pratica": "Alla prossima richiesta di soluzione, rispondi con una domanda che aiuti a trovarla."
-   },
-   {
-    "tema": "decisioni",
-    "titolo": "Il dibattito",
-    "storia": "Prima di una decisione importante alcuni leader convocano un dibattito vero: chiedono dati, fanno parlare tutti e cercano le obiezioni. Altri decidono da soli e comunicano la scelta. Le persone, nota Wiseman, eseguono meglio le decisioni a cui hanno contribuito.",
-    "testo": "Discutere apertamente prima di decidere migliora la scelta e prepara il gruppo a realizzarla. Le decisioni prese in segreto sono più fragili.",
-    "pratica": "Prima della prossima decisione, chiedi a ciascuno un dato o un'obiezione."
-   },
-   {
-    "tema": "responsabilità",
-    "titolo": "Investire nelle persone",
-    "storia": "Un collaboratore porta un problema al capo. Il riduttore lo prende e lo risolve. Il moltiplicatore lo aiuta a ragionare e poi glielo restituisce: «È tuo, fammi sapere». Wiseman paragona questo atteggiamento a un investitore che mette risorse ma lascia la proprietà all'altro.",
-    "testo": "Restituire i problemi a chi li porta, dopo averlo aiutato, fa crescere la sua responsabilità. Risolverli sempre al suo posto la toglie.",
-    "pratica": "Quando un collega ti porta un problema, aiutalo a pensarci e poi lascialo a lui."
-   },
-   {
-    "tema": "attenzione",
-    "titolo": "Il riduttore involontario",
-    "storia": "Il capo sempre pieno di idee riempie ogni riunione di proposte. Il capo ottimista dice che tutto sarà facile. Il capo che salva tutti interviene appena qualcosa va storto. Wiseman li chiama riduttori involontari: hanno buone intenzioni, ma tolgono spazio agli altri.",
-    "testo": "Si può spegnere un gruppo senza volerlo, con comportamenti che sembrano pregi. Riconoscerli in sé è il primo passo per cambiarli.",
-    "pratica": "Nella prossima riunione parla per ultimo e conta quante idee arrivano dagli altri."
-   },
-   {
-    "tema": "spazio",
-    "titolo": "Fare spazio",
-    "storia": "Wiseman suggerisce un esercizio semplice: entrare in riunione con poche fiches, ognuna vale un intervento. Quando sono finite, si ascolta. Chi è abituato a parlare molto scopre quante idee nascono negli altri quando lascia silenzio.",
-    "testo": "Parlare meno e ascoltare di più lascia emergere il pensiero degli altri. Il silenzio di chi guida è uno strumento.",
-    "pratica": "Decidi prima della riunione quante volte intervenire e rispetta il limite."
-   }
-  ]
- }
+  {
+    "idLibreria": 91,
+    "categoria": "Leadership",
+    "libro": "Extreme Ownership",
+    "autore": "Jocko Willink, Leif Babin",
+    "schede": [
+      {
+        "tema": "leadership",
+        "titolo": "Non esistono squadre cattive, solo capi cattivi",
+        "storia": "Durante l'addestramento dei SEAL gli equipaggi gareggiano trasportando gommoni sulla spiaggia. L'equipaggio VI arrivava sempre ultimo, il II quasi sempre primo. Gli istruttori scambiarono i due capi. Con il nuovo capo il VI cominciò a vincere, mentre il II continuò ad arrivare in alto anche senza il suo leader.",
+        "testo": "Lo stesso gruppo di persone rende in modo molto diverso a seconda di chi lo guida. Il capo decide che cosa è accettabile, e la squadra si abitua presto a quello standard.",
+        "pratica": "Pensa al risultato che oggi tolleri nel tuo lavoro e chiediti se è lo standard che vuoi davvero.",
+        "immagine": "storie/10-leadership/extreme-ownership-01.webp"
+      },
+      {
+        "tema": "responsabilità",
+        "titolo": "Prenditi tutta la colpa",
+        "storia": "Nel 2006 a Ramadi un'operazione finì con un fuoco amico: un soldato iracheno morto e un SEAL ferito. Al rapporto con i superiori Willink ascoltò l'elenco degli errori di tutti, poi disse che la colpa era sua, perché il comandante era lui. Invece di perdere il posto, guadagnò la fiducia di chi lo valutava.",
+        "testo": "Chi guida risponde di tutto ciò che succede nel suo mondo, anche degli sbagli altrui. Ammetterlo subito ferma la ricerca del colpevole e sposta l'attenzione su cosa cambiare.",
+        "pratica": "La prossima volta che qualcosa va storto, prima di spiegare cosa hanno sbagliato gli altri, di' cosa potevi fare tu.",
+        "immagine": "storie/10-leadership/extreme-ownership-02.webp"
+      },
+      {
+        "tema": "missione",
+        "titolo": "Prima credici tu",
+        "storia": "In Iraq Willink ricevette l'ordine di portare in operazione i soldati iracheni, poco addestrati e poco affidabili. All'inizio lo trovò assurdo. Poi si chiese perché i comandi lo volessero: un giorno l'Iraq avrebbe dovuto difendersi da solo. Capito questo, riuscì a spiegarlo ai suoi uomini, che smisero di opporsi.",
+        "testo": "Non si convince nessuno di un ordine che non si è capito. Se un'indicazione dall'alto ti sembra sbagliata, chiedi il perché finché puoi difenderla davanti al tuo gruppo.",
+        "pratica": "Davanti a una direttiva che non ti convince, scrivi il motivo per cui l'azienda potrebbe averla presa.",
+        "immagine": "storie/10-leadership/extreme-ownership-03.webp"
+      },
+      {
+        "tema": "squadra",
+        "titolo": "Copri e muoviti",
+        "storia": "Nel combattimento una squadra avanza solo se un'altra la copre col fuoco. Willink racconta di unità che si concentravano sul proprio compito e lasciavano sole le altre. Nelle aziende succede lo stesso: il commerciale accusa il servizio clienti, che accusa il commerciale, mentre il cliente se ne va.",
+        "testo": "Ogni reparto vince solo se vince la missione comune. Aiutare chi lavora accanto a te fa parte del tuo lavoro, anche quando non compare nel tuo mansionario.",
+        "pratica": "Chiedi oggi a un collega di un altro ufficio cosa lo blocca e cosa puoi fare per sbloccarlo.",
+        "immagine": "storie/10-leadership/extreme-ownership-04.webp"
+      },
+      {
+        "tema": "semplicità",
+        "titolo": "Piani semplici",
+        "storia": "Un piano con dieci passaggi e cinque gruppi coordinati sembra preciso in riunione. Sul campo basta un ritardo per mandarlo in confusione, perché nessuno ricorda chi doveva fare cosa. I SEAL scrivono ordini che ogni membro della squadra sa ripetere a voce, compreso il più giovane.",
+        "testo": "Se chi esegue non capisce il piano, il piano fallisce. Meglio pochi passaggi chiari che una procedura perfetta che nessuno riesce a seguire sotto pressione.",
+        "pratica": "Riassumi il tuo prossimo progetto in tre frasi e fallo ripetere a chi deve eseguirlo.",
+        "immagine": "storie/10-leadership/extreme-ownership-05.webp"
+      },
+      {
+        "tema": "priorità",
+        "titolo": "Una cosa alla volta",
+        "storia": "Sotto il fuoco, con un ferito da portare via e le comunicazioni saltate, i problemi arrivano tutti insieme. Willink insegna una frase: rilassati, guardati intorno, decidi. Si sceglie il problema più importante, lo si risolve con tutte le forze, poi si passa al successivo.",
+        "testo": "Quando tutto sembra urgente, provare a risolvere tutto insieme produce solo caos. Fermarsi un attimo e scegliere la priorità più alta è il modo più veloce di uscirne.",
+        "pratica": "Quando ti senti sommerso, scrivi la lista dei problemi e cerchia solo il primo da affrontare.",
+        "immagine": "storie/10-leadership/extreme-ownership-06.webp"
+      },
+      {
+        "tema": "delega",
+        "titolo": "Comando decentrato",
+        "storia": "Una squadra SEAL si divide in gruppi di quattro o cinque uomini, ciascuno con un proprio capo. Nessun comandante può seguire da solo ogni movimento in una città. Funziona se ogni capo di gruppo conosce l'obiettivo e i limiti, e può decidere senza chiedere il permesso.",
+        "testo": "Delegare funziona quando chi decide sa perché si fa una cosa e fin dove può spingersi. Allora non serve controllare ogni passo, e il capo resta libero di guardare il quadro intero.",
+        "pratica": "Prima di delegare un compito, spiega scopo e confini, poi lascia scegliere il come.",
+        "immagine": "storie/10-leadership/extreme-ownership-07.webp"
+      }
+    ]
+  },
+  {
+    "idLibreria": 92,
+    "categoria": "Leadership",
+    "libro": "Partire dal perché",
+    "autore": "Simon Sinek",
+    "schede": [
+      {
+        "tema": "scopo",
+        "titolo": "Il cerchio d'oro",
+        "storia": "Sinek disegna tre cerchi uno dentro l'altro: al centro il perché, poi il come, fuori il cosa. Quasi tutte le aziende comunicano dall'esterno verso l'interno: ecco il prodotto, ecco le caratteristiche. Apple parte dal centro: mettiamo in discussione lo status quo, lo facciamo con prodotti belli e semplici, e per caso facciamo computer.",
+        "testo": "Le persone si muovono per ciò in cui credi prima che per ciò che vendi. Partire dal perché dà un senso alle caratteristiche e al prezzo che vengono dopo.",
+        "pratica": "Scrivi in una frase perché fai il tuo lavoro, senza nominare prodotti o servizi."
+      },
+      {
+        "tema": "scopo",
+        "titolo": "I fratelli Wright",
+        "storia": "A inizio Novecento Samuel Langley aveva fondi pubblici, un posto prestigioso e i giornali dalla sua. I fratelli Wright avevano un negozio di biciclette e nessun finanziatore. Il 17 dicembre 1903 furono loro a volare. Chi lavorava con loro era mosso dall'idea di volare, mentre Langley inseguiva la fama.",
+        "testo": "Un gruppo spinto da una causa comune resiste più a lungo e prova più strade di un gruppo spinto solo da soldi o prestigio.",
+        "pratica": "Ricorda il motivo che ti ha fatto iniziare questo lavoro e rileggilo nelle giornate peggiori."
+      },
+      {
+        "tema": "ispirazione",
+        "titolo": "Ho un sogno, non un piano",
+        "storia": "Nell'agosto del 1963 a Washington si radunarono circa 250.000 persone. Nessuno aveva ricevuto un invito e non c'era un sito da consultare. Martin Luther King non presentò un programma in dieci punti: disse «I have a dream». Parlò di ciò in cui credeva, e chi ci credeva come lui venne.",
+        "testo": "Si segue chi esprime convinzioni in cui ci riconosciamo. Un elenco di obiettivi informa, una convinzione condivisa fa muovere le persone.",
+        "pratica": "Alla prossima presentazione apri con la convinzione che ti guida e lascia i numeri a dopo."
+      },
+      {
+        "tema": "fiducia",
+        "titolo": "Il test del sedano",
+        "storia": "Se a una cena dici di credere nella salute e poi compri biscotti, bibite e patatine, nessuno se ne accorge. Se il tuo carrello contiene sedano, latte di riso e frutta, chiunque guardi capisce cosa ti importa. Sinek usa questa scena per spiegare che le scelte devono essere coerenti con il perché.",
+        "testo": "Ogni decisione, dal prodotto all'assunzione, è un segnale. Se le scelte contraddicono il perché dichiarato, la gente smette di fidarsi.",
+        "pratica": "Controlla l'ultima decisione importante che hai preso: era coerente con il motivo che dichiari?"
+      },
+      {
+        "tema": "vendita",
+        "titolo": "Clienti fedeli o clienti comprati",
+        "storia": "Le compagnie aeree a basso costo attirano clienti col prezzo e li perdono appena un concorrente scende di un euro. Southwest, racconta Sinek, partì per dare all'americano medio la libertà di volare. I suoi clienti si sentivano parte di quella causa e restavano anche quando altri offrivano di meno.",
+        "testo": "Promozioni e sconti portano acquisti, ma non fedeltà. Chi compra perché condivide il tuo perché torna e ti difende quando qualcuno ti critica.",
+        "pratica": "Pensa ai tuoi clienti più fedeli e chiedi a uno di loro perché ha scelto te."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "I primi che ti seguono",
+        "storia": "Secondo la teoria della diffusione delle innovazioni, i primi a comprare una novità sono gli innovatori e i primi adottanti, circa il 16 per cento del mercato. Il TiVo era tecnicamente migliore di tutto, ma fu presentato elencando funzioni. Non conquistò quei primi entusiasti e la massa non arrivò mai.",
+        "testo": "Per arrivare al grande pubblico devi convincere prima chi crede nel tuo stesso perché. Sono loro a portare gli altri, che si fidano di chi ha già provato.",
+        "pratica": "Individua i pochi clienti che condividono davvero la tua visione e dedica a loro più tempo."
+      },
+      {
+        "tema": "leadership",
+        "titolo": "Quando il fondatore se ne va",
+        "storia": "Walmart nacque da Sam Walton, che voleva servire le persone comuni. Dopo la sua morte l'azienda continuò a crescere, ma si concentrò sul prezzo più basso a ogni costo. Arrivarono cause dei dipendenti e problemi d'immagine. Sinek chiama questo momento la separazione: il cosa continua, il perché si perde.",
+        "testo": "Un'organizzazione può crescere in fretta e intanto dimenticare perché è nata. Chi guida deve ricordare a voce e con i fatti il motivo iniziale.",
+        "pratica": "Racconta al tuo gruppo, o a te stesso, il motivo per cui il progetto è partito."
+      }
+    ]
+  },
+  {
+    "idLibreria": 93,
+    "categoria": "Leadership",
+    "libro": "The Culture Code",
+    "autore": "Daniel Coyle",
+    "schede": [
+      {
+        "tema": "sicurezza",
+        "titolo": "La sfida degli spaghetti",
+        "storia": "Si formano squadre di quattro persone con venti spaghetti, un metro di nastro, uno spago e un marshmallow: vince la torre più alta. Gli studenti di economia discutono ruoli e strategia. I bambini dell'asilo provano subito, sbagliano e riprovano, e costruiscono torri più alte.",
+        "testo": "Un gruppo rende di più quando le persone si sentono libere di provare e sbagliare davanti agli altri. Le regole di status e la paura del giudizio rallentano.",
+        "pratica": "Nella prossima riunione proponi di fare subito una prova veloce invece di discutere a lungo."
+      },
+      {
+        "tema": "sicurezza",
+        "titolo": "La mela marcia",
+        "storia": "Il ricercatore Will Felps inserì in vari gruppi di lavoro un attore, Nick, che faceva il prepotente, lo scansafatiche o il pessimista. Quasi ovunque la squadra peggiorò dal 30 al 40 per cento. Un solo gruppo resistette, grazie a un membro che con domande e sorrisi teneva tutti coinvolti.",
+        "testo": "Una persona negativa può abbassare il rendimento di un gruppo intero. Anche una sola persona che crea sicurezza con piccoli segnali può proteggerlo.",
+        "pratica": "Quando qualcuno raffredda il clima, fai una domanda aperta a chi sta in silenzio."
+      },
+      {
+        "tema": "vulnerabilità",
+        "titolo": "Il volo 232",
+        "storia": "Nel 1989 un DC-10 della United perse i comandi idraulici sopra l'Iowa. Il comandante Al Haynes non finse di avere la risposta: chiese idee all'equipaggio e a un istruttore che viaggiava come passeggero. Insieme guidarono l'aereo dosando i motori fino a Sioux City. Su 296 persone a bordo, 184 sopravvissero.",
+        "testo": "Ammettere di non sapere apre la strada all'aiuto degli altri. Nei gruppi forti chi guida mostra per primo i propri limiti, e così gli altri osano parlare.",
+        "pratica": "Quando non sai qualcosa, dillo apertamente e chiedi al gruppo cosa ne pensa."
+      },
+      {
+        "tema": "vulnerabilità",
+        "titolo": "Il ciclo della vulnerabilità",
+        "storia": "Due colleghi lavorano insieme da poco. Uno dice: «Su questa parte sono debole, mi aiuti?». L'altro ricambia ammettendo un suo punto debole. Coyle descrive questo scambio ripetuto come il mattone della cooperazione: ogni volta che un segnale di debolezza viene accolto, la fiducia cresce.",
+        "testo": "La fiducia nasce dopo una prima ammissione, che rende più facile la seconda. Aspettare di fidarsi prima di esporsi blocca tutto.",
+        "pratica": "Chiedi aiuto a un collega su un tuo punto debole e accogli bene il suo quando arriva."
+      },
+      {
+        "tema": "appartenenza",
+        "titolo": "Segnali di appartenenza",
+        "storia": "Gregg Popovich, allenatore dei San Antonio Spurs, porta i giocatori a cena nei ristoranti delle trasferte e parla con loro di politica, storia e famiglia. Quando li corregge, li guarda negli occhi e poi li abbraccia. Coyle racconta che i suoi giocatori sanno di essere apprezzati anche quando vengono criticati.",
+        "testo": "Le persone rendono di più se ricevono segnali continui di essere parte del gruppo: attenzione, contatto, interesse per la loro vita. Una critica pesa meno se arriva insieme a questi segnali.",
+        "pratica": "Prima di un feedback duro, fai capire alla persona che la consideri importante per la squadra."
+      },
+      {
+        "tema": "scopo",
+        "titolo": "Storie che orientano",
+        "storia": "Nei ristoranti di Danny Meyer a New York i capi ripetono di continuo poche frasi semplici su come accogliere gli ospiti. I camerieri le sentono ogni giorno e le vedono applicate da chi li guida. Coyle nota che i gruppi migliori ripetono le loro priorità molto più del necessario.",
+        "testo": "Lo scopo di un gruppo vive nelle frasi e nelle storie ripetute ogni giorno. Dichiararlo una volta in una riunione non basta.",
+        "pratica": "Scegli la priorità del tuo gruppo e ripetila a voce ogni settimana, con un esempio concreto."
+      },
+      {
+        "tema": "franchezza",
+        "titolo": "Il Braintrust",
+        "storia": "A Pixar ogni film in lavorazione passa davanti al Braintrust, un gruppo di registi che dice al regista cosa non funziona. Nessuno dà ordini: le critiche sono dure, ma il film resta di chi lo dirige. Quasi tutti i film Pixar, racconta Coyle, all'inizio erano brutti.",
+        "testo": "Un feedback onesto aiuta solo dove c'è fiducia. Separare la critica all'opera dal giudizio sulla persona permette di dire la verità senza ferire.",
+        "pratica": "Chiedi una critica su un tuo lavoro e chiarisci che la decisione finale resta tua."
+      }
+    ]
+  },
+  {
+    "idLibreria": 94,
+    "categoria": "Leadership",
+    "libro": "Le 5 disfunzioni di un team",
+    "autore": "Patrick Lencioni",
+    "schede": [
+      {
+        "tema": "fiducia",
+        "titolo": "Mancanza di fiducia",
+        "storia": "Kathryn Petersen diventa amministratrice delegata di DecisionTech, un'azienda con soldi e talento che però non riesce a lavorare insieme. Al primo ritiro chiede ai dirigenti di raccontare dove sono cresciuti e la sfida più difficile della loro infanzia. Dopo un'ora i colleghi si guardano in modo diverso.",
+        "testo": "La base di un team è la fiducia che permette di ammettere errori e limiti. Senza quella, ognuno passa il tempo a difendersi.",
+        "pratica": "Alla prossima riunione chiedi a ciascuno di raccontare una difficoltà personale in un minuto."
+      },
+      {
+        "tema": "conflitto",
+        "titolo": "Paura del conflitto",
+        "storia": "Nelle riunioni di DecisionTech nessuno litiga. Gli incontri sono educati e noiosi, e le critiche vere si fanno dopo, nei corridoi. Kathryn spiega che quell'armonia artificiale è un problema: le idee non vengono mai messe alla prova davanti a tutti.",
+        "testo": "I team sani discutono apertamente sulle idee. Evitare lo scontro in riunione sposta i conflitti alle spalle delle persone, dove fanno più danni.",
+        "pratica": "Se in riunione tutti annuiscono, chiedi esplicitamente chi vede un rischio nella proposta."
+      },
+      {
+        "tema": "impegno",
+        "titolo": "Mancanza di impegno",
+        "storia": "Un gruppo esce da una riunione e ognuno ha capito una decisione diversa. Nessuno ha detto la sua, quindi nessuno si sente vincolato. Lencioni scrive che le persone accettano una scelta che non condividono se prima sono state ascoltate.",
+        "testo": "L'impegno nasce dalla discussione aperta e da una decisione chiara, anche se non tutti la condividono. Il consenso unanime non serve.",
+        "pratica": "Chiudi ogni riunione ripetendo ad alta voce cosa avete deciso e chi fa cosa."
+      },
+      {
+        "tema": "responsabilità",
+        "titolo": "Evitare di chiedere conto",
+        "storia": "Nel romanzo, Kathryn nota che nessuno richiama un collega quando non rispetta un impegno. Tutti aspettano che lo faccia lei. In un team forte sono i pari a chiedersi conto a vicenda, perché sentono di aver preso la decisione insieme.",
+        "testo": "Se solo il capo controlla, gli standard scendono. Dove la fiducia c'è, i colleghi si dicono le cose in faccia per il bene del risultato.",
+        "pratica": "Se un collega non rispetta un accordo preso insieme, diglielo direttamente e con calma."
+      },
+      {
+        "tema": "risultati",
+        "titolo": "Badare ai risultati",
+        "storia": "Ogni dirigente di DecisionTech difende i numeri del proprio reparto, anche quando l'azienda perde clienti. Kathryn mette i risultati comuni in cima alla lista e chiede a tutti di considerare quella la loro prima squadra, prima del reparto che guidano.",
+        "testo": "Quando ognuno pensa al proprio ruolo o alla propria carriera, il risultato collettivo si perde. Un obiettivo comune visibile riporta tutti sulla stessa strada.",
+        "pratica": "Scrivi l'obiettivo comune del tuo gruppo e controlla se le tue priorità di oggi lo aiutano."
+      },
+      {
+        "tema": "leadership",
+        "titolo": "La piramide",
+        "storia": "Lencioni disegna le cinque disfunzioni come una piramide: alla base la mancanza di fiducia, sopra la paura del conflitto, poi la mancanza di impegno, l'abitudine a non chiedere conto e in cima la disattenzione ai risultati. Ogni livello dipende da quello sotto.",
+        "testo": "Le disfunzioni si affrontano dal basso. Spingere su risultati e responsabilità senza aver costruito la fiducia non funziona.",
+        "pratica": "Valuta il tuo gruppo da 1 a 5 su ciascun livello e comincia dal più basso."
+      },
+      {
+        "tema": "leadership",
+        "titolo": "Il capo mostra per primo",
+        "storia": "Durante il ritiro Kathryn ammette davanti a tutti un suo errore di valutazione. Il direttore tecnico Martin, il più chiuso, poco dopo ammette di aver nascosto un problema al gruppo. Il primo passo del capo rende possibile quello degli altri.",
+        "testo": "Chi guida deve esporsi per primo. Se il capo non mostra le sue debolezze, nessun altro correrà quel rischio.",
+        "pratica": "Ammetti un tuo errore recente davanti al gruppo prima di chiedere agli altri di farlo."
+      }
+    ]
+  },
+  {
+    "idLibreria": 95,
+    "categoria": "Leadership",
+    "libro": "High Output Management",
+    "autore": "Andrew S. Grove",
+    "schede": [
+      {
+        "tema": "produzione",
+        "titolo": "La fabbrica della colazione",
+        "storia": "Grove spiega la produzione con una colazione da servire: uovo alla coque, toast imburrato e caffè, tutto caldo nello stesso momento. L'uovo richiede tre minuti esatti e decide i tempi di tutto il resto. Si parte dal passaggio più lento e si organizza il resto intorno.",
+        "testo": "In ogni processo c'è un passaggio che limita gli altri. Conviene trovarlo e pianificare partendo da lì.",
+        "pratica": "Nel tuo lavoro più ricorrente trova il passaggio che fa aspettare tutti gli altri."
+      },
+      {
+        "tema": "manager",
+        "titolo": "Il risultato del manager",
+        "storia": "Grove scrive che il lavoro di un manager si misura con il risultato del suo gruppo e dei gruppi che influenza. Un capo che passa la giornata a fare il lavoro di un tecnico produce poco. Uno che con una riunione sblocca dieci persone produce molto.",
+        "testo": "Il valore di chi guida sta nell'effetto moltiplicato sugli altri. Le attività che toccano molte persone, come insegnare o decidere, valgono più del lavoro individuale.",
+        "pratica": "Elenca cosa hai fatto ieri e segna le attività che hanno aiutato altre persone a lavorare meglio."
+      },
+      {
+        "tema": "manager",
+        "titolo": "La leva",
+        "storia": "Una mezz'ora spesa a spiegare bene un compito a un nuovo collega gli risparmia giorni di errori. Una decisione rimandata blocca un intero reparto. Grove chiama leva il rapporto tra il tempo del manager e l'effetto che produce, e invita a cercare le attività con la leva più alta.",
+        "testo": "Non tutte le ore di un capo valgono uguale. Formazione, decisioni rapide e informazioni date al momento giusto hanno un effetto grande.",
+        "pratica": "Ogni mattina scegli un'attività ad alta leva e falla prima delle altre."
+      },
+      {
+        "tema": "riunioni",
+        "titolo": "Il colloquio individuale",
+        "storia": "Alla Intel ogni manager incontrava regolarmente da solo ciascun collaboratore. Grove insisteva su un punto: l'incontro è del collaboratore, che porta i problemi e decide di cosa parlare. Il capo ascolta, fa domande e insegna.",
+        "testo": "Il colloquio individuale serve a passare informazioni e a scoprire problemi prima che esplodano. Funziona se l'agenda la prepara chi lavora, non il capo.",
+        "pratica": "Fissa un incontro di mezz'ora con un collaboratore e chiedigli di portare lui gli argomenti."
+      },
+      {
+        "tema": "delega",
+        "titolo": "Maturità sul compito",
+        "storia": "Un collega bravissimo nelle vendite viene spostato a gestire un progetto informatico. Lì è un principiante e ha bisogno di istruzioni dettagliate. Grove chiama questo concetto maturità sul compito: lo stile di guida dipende dall'esperienza della persona su quel lavoro specifico.",
+        "testo": "Con chi è nuovo su un compito servono indicazioni precise; con chi è esperto basta concordare gli obiettivi. Lo stesso stile con tutti sbaglia sempre con qualcuno.",
+        "pratica": "Prima di assegnare un lavoro chiediti quanta esperienza ha la persona proprio su quello."
+      },
+      {
+        "tema": "obiettivi",
+        "titolo": "Obiettivi e risultati chiave",
+        "storia": "Alla Intel Grove introdusse un sistema poi chiamato OKR: un obiettivo e pochi risultati chiave misurabili che dicono se ci si sta arrivando. Uno dei suoi collaboratori, John Doerr, lo portò poi a Google, dove si usa ancora.",
+        "testo": "Un obiettivo senza misure resta un desiderio. Due o tre risultati verificabili per obiettivo dicono a tutti quando lo si è raggiunto.",
+        "pratica": "Prendi un tuo obiettivo del mese e scrivi due numeri che dimostreranno di averlo raggiunto."
+      },
+      {
+        "tema": "misure",
+        "titolo": "Indicatori in coppia",
+        "storia": "Se misuri solo quante pratiche chiude un ufficio, la qualità scende. Se misuri solo gli errori, si lavora piano. Grove consiglia di affiancare a ogni indicatore il suo contrario: quantità e qualità, scorte e mancanze di prodotto.",
+        "testo": "Ogni misura spinge le persone verso un eccesso. Accoppiarla a una misura opposta evita di migliorare un numero peggiorando il resto.",
+        "pratica": "Per ogni numero che controlli nel tuo lavoro, aggiungi quello che rischia di peggiorare."
+      }
+    ]
+  },
+  {
+    "idLibreria": 96,
+    "categoria": "Leadership",
+    "libro": "Turn the Ship Around!",
+    "autore": "L. David Marquet",
+    "schede": [
+      {
+        "tema": "autonomia",
+        "titolo": "L'ordine impossibile",
+        "storia": "Appena preso il comando del sottomarino Santa Fe, Marquet ordinò di andare avanti ai due terzi. L'ufficiale ripeté l'ordine, anche se su quel motore la velocità non esisteva. Marquet capì che l'equipaggio eseguiva anche ordini sbagliati pur di non contraddire il capo.",
+        "testo": "Un gruppo abituato solo a obbedire segue il capo anche quando sbaglia. La sicurezza viene da persone che pensano, e la sola obbedienza non basta.",
+        "pratica": "Chiedi al tuo gruppo di segnalarti il prossimo tuo ordine che non ha senso."
+      },
+      {
+        "tema": "autonomia",
+        "titolo": "Io intendo fare",
+        "storia": "Sul Santa Fe gli ufficiali smisero di chiedere permesso. Invece di «Posso immergere il sottomarino?» dicevano «Intendo immergere il sottomarino». Il comandante rispondeva solo «Va bene». Col tempo le spiegazioni diventarono complete e il capo doveva intervenire sempre meno.",
+        "testo": "Cambiare le parole cambia chi pensa. Annunciare un'intenzione obbliga a ragionare da responsabili, mentre chiedere un permesso lascia il pensiero al capo.",
+        "pratica": "Chiedi a un collaboratore di dirti cosa intende fare invece di chiederti cosa fare."
+      },
+      {
+        "tema": "autonomia",
+        "titolo": "Porta il potere dove sono le informazioni",
+        "storia": "In un sottomarino chi conosce meglio un impianto è il marinaio che ci lavora ogni giorno, non il comandante. Marquet smise di far risalire le informazioni fino a lui e spostò le decisioni verso chi aveva le informazioni.",
+        "testo": "Le decisioni migliori le prende chi sta più vicino al problema. Spostare l'autorità verso il basso è più veloce che far salire ogni informazione.",
+        "pratica": "Individua una decisione che prendi tu ma che chi esegue conosce meglio, e affidagliela."
+      },
+      {
+        "tema": "competenza",
+        "titolo": "Prima la competenza",
+        "storia": "Dare più potere a chi non sa ancora abbastanza crea errori. Marquet affiancò al nuovo controllo una formazione continua: incontri brevi in cui l'equipaggio spiegava le procedure invece di ascoltarle. Chi decideva doveva conoscere davvero gli impianti.",
+        "testo": "L'autonomia funziona solo insieme alla competenza. Prima di lasciare decidere, assicurati che le persone sappiano abbastanza per farlo bene.",
+        "pratica": "Prima di delegare una scelta, chiedi alla persona di spiegarti come la affronterebbe."
+      },
+      {
+        "tema": "chiarezza",
+        "titolo": "Chiarezza sullo scopo",
+        "storia": "Marquet scrisse con l'equipaggio i principi del Santa Fe e li usò per prendere decisioni ogni giorno. Quando un marinaio doveva scegliere da solo, sapeva cosa contava di più per la nave. Senza uno scopo chiaro, scrive, l'autonomia diventa confusione.",
+        "testo": "Più la gente decide da sola, più deve sapere dove va il gruppo. Lo scopo condiviso è ciò che tiene insieme scelte prese da persone diverse.",
+        "pratica": "Scrivi i tre principi che vuoi guidino le scelte del tuo gruppo quando tu non ci sei."
+      },
+      {
+        "tema": "attenzione",
+        "titolo": "L'azione deliberata",
+        "storia": "Sui sottomarini nucleari un gesto distratto su una valvola può essere grave. L'equipaggio del Santa Fe prese l'abitudine di fermarsi, indicare il comando e dire ad alta voce cosa stava per fare. Chi era intorno poteva fermarlo prima dell'errore.",
+        "testo": "Fermarsi un secondo e dire cosa si sta per fare riduce gli errori automatici. Funziona per una valvola come per un'email importante.",
+        "pratica": "Prima di inviare un messaggio importante, rileggilo ad alta voce e controlla il destinatario."
+      },
+      {
+        "tema": "risultati",
+        "titolo": "Dalla peggiore alla migliore",
+        "storia": "Quando Marquet arrivò, il Santa Fe aveva il morale e le valutazioni più bassi della flotta e pochi marinai rinnovavano la ferma. In un anno ottenne i punteggi migliori mai registrati nelle ispezioni. Negli anni seguenti molti suoi ufficiali diventarono comandanti.",
+        "testo": "Un modello che crea capi a ogni livello dura anche dopo che il capo se n'è andato. Il segno di un buon leader è quanti leader lascia.",
+        "pratica": "Chiediti chi nel tuo gruppo potrebbe prendere il tuo posto, e cosa gli manca per farlo."
+      }
+    ]
+  },
+  {
+    "idLibreria": 97,
+    "categoria": "Leadership",
+    "libro": "The Making of a Manager",
+    "autore": "Julie Zhuo",
+    "schede": [
+      {
+        "tema": "manager",
+        "titolo": "Cosa fa un manager",
+        "storia": "Julie Zhuo diventò manager a Facebook a 25 anni, quasi per caso. Pensava che il compito fosse fare riunioni e prendere decisioni. Poi capì una cosa più semplice: il manager deve ottenere risultati migliori da un gruppo di persone che lavorano insieme.",
+        "testo": "Il lavoro del manager si giudica dai risultati del gruppo. Scopo, persone e processi sono le tre leve su cui può agire.",
+        "pratica": "Chiediti quale delle tre leve, scopo, persone o processi, oggi frena di più il tuo gruppo."
+      },
+      {
+        "tema": "riunioni",
+        "titolo": "Il colloquio individuale",
+        "storia": "Zhuo apre spesso i colloqui individuali con una domanda: qual è la cosa più importante di cui dovremmo parlare oggi? A volte la risposta è un progetto, a volte un problema personale o la voglia di cambiare ruolo. Un colloquio che parla solo di aggiornamenti spreca il tempo.",
+        "testo": "Il colloquio individuale è il momento per capire cosa preoccupa la persona e come aiutarla. Gli aggiornamenti si possono leggere altrove.",
+        "pratica": "Al prossimo incontro individuale chiedi solo: qual è la cosa più importante di cui parlare?"
+      },
+      {
+        "tema": "feedback",
+        "titolo": "Feedback concreto",
+        "storia": "Dire «Bella presentazione» non insegna nulla. Dire «Hai aperto con il dato del cliente e la sala ha seguito tutto il resto» indica cosa ripetere. Zhuo consiglia di dare feedback specifici, legati ai comportamenti, e di dirlo presto.",
+        "testo": "Un feedback utile descrive un comportamento preciso e il suo effetto. Le lodi generiche fanno piacere ma non aiutano a migliorare.",
+        "pratica": "Oggi fai un complimento a un collega citando esattamente cosa ha fatto bene."
+      },
+      {
+        "tema": "feedback",
+        "titolo": "Le aspettative prima di tutto",
+        "storia": "Un nuovo collaboratore lavora tre mesi convinto di andare bene. Alla valutazione scopre che il capo si aspettava altro. Zhuo scrive che quasi tutte le sorprese negative nascono da aspettative mai dette: cosa vuol dire fare bene il lavoro va chiarito all'inizio.",
+        "testo": "Il feedback più importante è quello che arriva prima: cosa significa successo in quel ruolo. Senza aspettative chiare non si può giudicare nessuno.",
+        "pratica": "Scrivi con un collaboratore come sarà un ottimo lavoro tra tre mesi."
+      },
+      {
+        "tema": "assunzioni",
+        "titolo": "Assumere bene",
+        "storia": "Zhuo racconta di quando assunse una persona di talento per coprire in fretta un posto vuoto, senza chiedersi se fosse adatta al gruppo. I mesi seguenti furono faticosi per tutti. Da allora prepara le domande prima dei colloqui e decide cosa serve davvero.",
+        "testo": "Un'assunzione sbagliata costa più di un posto lasciato vuoto ancora per un po'. Conviene chiarire prima le qualità indispensabili e verificarle.",
+        "pratica": "Prima di un colloquio scrivi le tre qualità senza cui il candidato non va preso."
+      },
+      {
+        "tema": "delega",
+        "titolo": "Delegare il risultato",
+        "storia": "Un manager alle prime armi assegna i compiti e poi ricontrolla ogni dettaglio, rifacendo metà del lavoro. Il collaboratore smette di impegnarsi. Zhuo suggerisce di affidare il problema intero e di chiedere a che punto è, invece di dettare ogni passaggio.",
+        "testo": "Delegare significa affidare un risultato da raggiungere. Chi riceve la responsabilità intera impara di più e si impegna di più.",
+        "pratica": "Affida a qualcuno un problema intero, concorda una scadenza e resisti alla voglia di correggere ogni passo."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "La sindrome dell'impostore",
+        "storia": "Nel primo anno Zhuo usciva dalle riunioni convinta che tutti avrebbero scoperto che non era all'altezza. Col tempo capì che molti manager si sentono così. Le servirono amici fidati, un coach e la decisione di chiedere aiuto senza vergogna.",
+        "testo": "Sentirsi inadeguati all'inizio di un ruolo nuovo è comune. Chiedere aiuto e osservare chi è più esperto accorcia questo periodo.",
+        "pratica": "Scegli una persona più esperta e chiedile mezz'ora per un consiglio su una tua difficoltà."
+      }
+    ]
+  },
+  {
+    "idLibreria": 98,
+    "categoria": "Leadership",
+    "libro": "Team of Teams",
+    "autore": "Stanley McChrystal",
+    "schede": [
+      {
+        "tema": "complessità",
+        "titolo": "Complicato e complesso",
+        "storia": "Un motore d'auto è complicato: tante parti, ma prevedibili. Il traffico di una città è complesso: piccoli cambiamenti producono effetti imprevedibili. McChrystal scoprì in Iraq che il suo comando era costruito per problemi complicati, mentre il nemico era complesso.",
+        "testo": "I metodi che funzionano per i problemi prevedibili falliscono in quelli complessi. Lì serve adattarsi in fretta, e il piano perfetto conta meno.",
+        "pratica": "Pensa al tuo problema principale: è prevedibile come un motore o cambia come il traffico?"
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Efficienti ma lenti",
+        "storia": "Nel 2004 la task force di McChrystal aveva soldati migliori, più soldi e più tecnologia di al-Qaeda in Iraq. Eppure perdeva. Ogni informazione saliva la gerarchia e scendeva, e quando l'ordine arrivava il bersaglio era già sparito. Il nemico, organizzato in rete, era più veloce.",
+        "testo": "Una struttura progettata per l'efficienza può essere troppo lenta in un mondo che cambia rapidamente. La velocità di adattamento conta più della perfezione delle singole parti.",
+        "pratica": "Conta quanti passaggi servono nel tuo lavoro per prendere una decisione urgente."
+      },
+      {
+        "tema": "squadre",
+        "titolo": "Una squadra di squadre",
+        "storia": "Nelle forze speciali ogni piccola squadra si fida ciecamente dei suoi membri. Il problema era tra le squadre: SEAL, intelligence e aviazione non si conoscevano e diffidavano l'una dell'altra. McChrystal provò a dare a tutto il comando la stessa fiducia che c'era dentro ogni squadra.",
+        "testo": "Le squadre piccole funzionano grazie alla fiducia e alla conoscenza reciproca. Il difficile è estendere quella fiducia ai rapporti tra squadre diverse.",
+        "pratica": "Invita a un caffè una persona di un altro reparto con cui lavori spesso ma che conosci poco."
+      },
+      {
+        "tema": "informazioni",
+        "titolo": "La riunione per tutti",
+        "storia": "McChrystal creò una videoconferenza quotidiana di novanta minuti aperta a migliaia di persone in tutto il mondo: soldati, analisti, agenzie alleate. Chiunque poteva ascoltare cosa succedeva altrove. Lui faceva domande in pubblico e ringraziava chi portava problemi.",
+        "testo": "Se tutti vedono il quadro intero, le decisioni migliorano anche in basso. Condividere le informazioni largamente costa meno che lasciarle chiuse in un ufficio.",
+        "pratica": "Condividi con il tuo gruppo un'informazione che di solito tieni per te o per pochi."
+      },
+      {
+        "tema": "scambi",
+        "titolo": "Gli ufficiali di collegamento",
+        "storia": "La task force mandò alcuni dei suoi uomini migliori a lavorare dentro altre agenzie, come la CIA o l'ambasciata. Molti la presero come una punizione. Quelle persone diventarono ponti: conoscevano gli altri, ne capivano i problemi e facevano viaggiare le informazioni.",
+        "testo": "Mettere persone a lavorare per un periodo in un altro gruppo crea conoscenza reciproca e fiducia. Gli scambi valgono di più se si mandano i migliori.",
+        "pratica": "Passa mezza giornata con il reparto con cui hai più attriti, osservando come lavora."
+      },
+      {
+        "tema": "delega",
+        "titolo": "Decidere in basso",
+        "storia": "Ogni notte arrivavano richieste di approvazione per le operazioni. McChrystal si accorse che quasi sempre dava il via libera senza aggiungere nulla. Decise che le persone sul campo, che conoscevano la situazione, potevano decidere da sole. Le operazioni diventarono più veloci e non peggiorarono.",
+        "testo": "Quando chi esegue vede tutto il quadro, si può lasciargli decidere. Il capo passa dal controllare al creare le condizioni per buone decisioni.",
+        "pratica": "Trova un'approvazione che firmi sempre senza cambiare nulla e lascia decidere chi te la chiede."
+      },
+      {
+        "tema": "leadership",
+        "titolo": "Il leader giardiniere",
+        "storia": "McChrystal racconta che il suo ruolo cambiò da quello di uno scacchista che muove i pezzi a quello di un giardiniere. Preparava il terreno, toglieva le erbacce e lasciava che le piante crescessero da sole. Il suo tempo andava in riunioni, visite e messaggi che tenevano unita la rete.",
+        "testo": "In un'organizzazione complessa il capo non può decidere tutto. Il suo lavoro è mantenere fiducia, scopo comune e flusso di informazioni.",
+        "pratica": "Dedica questa settimana un'ora a togliere un ostacolo che blocca il tuo gruppo."
+      }
+    ]
+  },
+  {
+    "idLibreria": 99,
+    "categoria": "Leadership",
+    "libro": "L'unica regola è che non ci sono regole",
+    "autore": "Reed Hastings, Erin Meyer",
+    "schede": [
+      {
+        "tema": "talento",
+        "titolo": "Densità di talento",
+        "storia": "Nel 2001 Netflix dovette licenziare un terzo dei dipendenti. Hastings temeva il crollo del morale. Successe il contrario: con meno persone, ma tutte molto brave, l'energia salì e il lavoro migliorò. Da lì nacque l'idea centrale della cultura Netflix.",
+        "testo": "Un gruppo di sole persone eccellenti rende più di un gruppo grande con molti nomi mediocri. Le persone brave lavorano meglio quando sono circondate da altre persone brave.",
+        "pratica": "Chiediti con chi nel tuo lavoro impari di più e cerca di passarci più tempo."
+      },
+      {
+        "tema": "feedback",
+        "titolo": "Franchezza",
+        "storia": "A Netflix chiunque può dire a chiunque cosa non va, anche al fondatore. Il feedback segue quattro regole: deve aiutare, deve indicare cosa fare, chi lo riceve lo apprezza e poi decide se seguirlo. Hastings racconta di aver ricevuto critiche dure dai suoi collaboratori.",
+        "testo": "Dire le cose in faccia, con l'intenzione di aiutare, fa crescere le persone più in fretta. Serve però un metodo, se no la franchezza diventa maleducazione.",
+        "pratica": "Prima di dare una critica chiediti se aiuta la persona e se le indica cosa fare."
+      },
+      {
+        "tema": "libertà",
+        "titolo": "Niente limiti alle ferie",
+        "storia": "Netflix ha eliminato il conteggio dei giorni di ferie. I dipendenti prendono il tempo che ritengono giusto, purché il lavoro vada avanti. Hastings scoprì che serviva l'esempio dei capi: se lui non andava in vacanza, nessuno ci andava.",
+        "testo": "Togliere una regola funziona solo se i capi mostrano come usare quella libertà. Le persone imitano quello che vedono fare.",
+        "pratica": "Se vuoi che il tuo gruppo stacchi davvero, prendi tu per primo un giorno libero."
+      },
+      {
+        "tema": "libertà",
+        "titolo": "Agisci nell'interesse di Netflix",
+        "storia": "Al posto del regolamento sulle spese, a Netflix vale una frase: agisci nell'interesse dell'azienda. Qualcuno ne approfittò, e fu licenziato. La grande maggioranza spese con buon senso, e l'azienda risparmiò il tempo delle approvazioni.",
+        "testo": "Fidarsi delle persone ha un costo, ma spesso è minore dei controlli. Pochi abusi si gestiscono caso per caso senza imporre regole a tutti.",
+        "pratica": "Pensa a un controllo che fai su tutti per colpa di pochi e valuta se toglierlo."
+      },
+      {
+        "tema": "contesto",
+        "titolo": "Contesto, non controllo",
+        "storia": "Quando un collaboratore sbaglia, Hastings si chiede prima quale informazione gli mancava. Spesso l'errore nasce da un contesto non spiegato: obiettivi, rischi, priorità. Invece di aggiungere un'approvazione, Netflix aggiunge spiegazioni.",
+        "testo": "Se le persone conoscono il contesto, possono decidere bene da sole. Spiegare il perché rende meno necessario controllare il cosa.",
+        "pratica": "Quando qualcuno sbaglia, chiediti prima cosa non gli hai spiegato."
+      },
+      {
+        "tema": "talento",
+        "titolo": "Il test del collega da trattenere",
+        "storia": "I manager di Netflix si chiedono: se questa persona mi dicesse che se ne va, lotterei per trattenerla? Se la risposta è no, le danno una buonuscita generosa e la lasciano andare. Hastings ammette che è una regola dura e che non va bene per ogni azienda.",
+        "testo": "Il test aiuta a capire se un ruolo è coperto dalla persona giusta. È uno strumento severo, da usare con rispetto e trasparenza.",
+        "pratica": "Pensa a una collaborazione che hai e chiediti se combatteresti per non perderla."
+      },
+      {
+        "tema": "errori",
+        "titolo": "Gli errori del fondatore",
+        "storia": "Nel 2011 Hastings decise di separare lo streaming dai DVD, con un nuovo marchio chiamato Qwikster. I clienti si infuriarono e l'azienda perse molti abbonati. Diversi dirigenti avevano dubbi ma non insistettero. Dopo quell'errore Netflix rese normale chiedere pareri contrari prima delle decisioni grandi.",
+        "testo": "Anche chi guida sbaglia, e ancora di più se nessuno osa contraddirlo. Cercare apertamente il dissenso prima di una scelta grande riduce gli errori.",
+        "pratica": "Prima di una decisione importante, chiedi a qualcuno di elencarti le ragioni per non farla."
+      }
+    ]
+  },
+  {
+    "idLibreria": 100,
+    "categoria": "Leadership",
+    "libro": "Multipliers",
+    "autore": "Liz Wiseman",
+    "schede": [
+      {
+        "tema": "leadership",
+        "titolo": "Moltiplicatori e riduttori",
+        "storia": "Liz Wiseman lavorava alla Oracle e notò che alcuni manager tiravano fuori il meglio dalle persone, mentre altri, pur intelligentissimi, le spegnevano. Studiando oltre 150 leader, scoprì che con i primi le persone davano circa il doppio di quello che davano con i secondi.",
+        "testo": "Il talento di un gruppo dipende anche da chi lo guida. Un capo può far rendere le stesse persone molto di più o molto di meno.",
+        "pratica": "Ripensa al capo con cui hai reso di più e scrivi cosa faceva di diverso."
+      },
+      {
+        "tema": "talento",
+        "titolo": "Attirare i talenti",
+        "storia": "Alcuni manager diventano famosi come trampolini: chi lavora con loro cresce e poi viene chiamato altrove. Invece di trattenere le persone, li lasciano andare e li promuovono. Per questo i migliori fanno la fila per entrare nei loro gruppi.",
+        "testo": "Far crescere le persone, anche quando poi se ne vanno, attira altri talenti. I capi che si tengono i bravi stretti finiscono per allontanarli.",
+        "pratica": "Pensa a un collaboratore bravo e chiediti quale passo di carriera potresti aiutarlo a fare."
+      },
+      {
+        "tema": "sfida",
+        "titolo": "Lanciare una sfida",
+        "storia": "Un capo può dare la soluzione oppure porre una domanda difficile e lasciare che il gruppo ci arrivi. Wiseman racconta di leader che indicano un obiettivo che sembra impossibile e poi chiedono come arrivarci. Le persone si sentono trattate da adulte e si impegnano di più.",
+        "testo": "Fare domande che spingono a pensare sviluppa le capacità del gruppo. Dare sempre la risposta lo rende dipendente.",
+        "pratica": "Alla prossima richiesta di soluzione, rispondi con una domanda che aiuti a trovarla."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Il dibattito",
+        "storia": "Prima di una decisione importante alcuni leader convocano un dibattito vero: chiedono dati, fanno parlare tutti e cercano le obiezioni. Altri decidono da soli e comunicano la scelta. Le persone, nota Wiseman, eseguono meglio le decisioni a cui hanno contribuito.",
+        "testo": "Discutere apertamente prima di decidere migliora la scelta e prepara il gruppo a realizzarla. Le decisioni prese in segreto sono più fragili.",
+        "pratica": "Prima della prossima decisione, chiedi a ciascuno un dato o un'obiezione."
+      },
+      {
+        "tema": "responsabilità",
+        "titolo": "Investire nelle persone",
+        "storia": "Un collaboratore porta un problema al capo. Il riduttore lo prende e lo risolve. Il moltiplicatore lo aiuta a ragionare e poi glielo restituisce: «È tuo, fammi sapere». Wiseman paragona questo atteggiamento a un investitore che mette risorse ma lascia la proprietà all'altro.",
+        "testo": "Restituire i problemi a chi li porta, dopo averlo aiutato, fa crescere la sua responsabilità. Risolverli sempre al suo posto la toglie.",
+        "pratica": "Quando un collega ti porta un problema, aiutalo a pensarci e poi lascialo a lui."
+      },
+      {
+        "tema": "attenzione",
+        "titolo": "Il riduttore involontario",
+        "storia": "Il capo sempre pieno di idee riempie ogni riunione di proposte. Il capo ottimista dice che tutto sarà facile. Il capo che salva tutti interviene appena qualcosa va storto. Wiseman li chiama riduttori involontari: hanno buone intenzioni, ma tolgono spazio agli altri.",
+        "testo": "Si può spegnere un gruppo senza volerlo, con comportamenti che sembrano pregi. Riconoscerli in sé è il primo passo per cambiarli.",
+        "pratica": "Nella prossima riunione parla per ultimo e conta quante idee arrivano dagli altri."
+      },
+      {
+        "tema": "spazio",
+        "titolo": "Fare spazio",
+        "storia": "Wiseman suggerisce un esercizio semplice: entrare in riunione con poche fiches, ognuna vale un intervento. Quando sono finite, si ascolta. Chi è abituato a parlare molto scopre quante idee nascono negli altri quando lascia silenzio.",
+        "testo": "Parlare meno e ascoltare di più lascia emergere il pensiero degli altri. Il silenzio di chi guida è uno strumento.",
+        "pratica": "Decidi prima della riunione quante volte intervenire e rispetta il limite."
+      }
+    ]
+  }
 ]

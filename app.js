@@ -55,6 +55,7 @@ function normalizza(libri, origine, linguaDefault) {
         id: hash(lingua + '|' + l.libro + '|' + s.titolo),
         lingua, categoria: l.categoria || '', libro: l.libro, autore: l.autore || '',
         titolo: s.titolo, testo: s.testo, storia: s.storia || '', pratica: s.pratica || '',
+        immagine: s.immagine || '',
         indice: idx + 1, totaleLibro: valide.length,
         tema: s.tema || '', origine,
       });
@@ -247,6 +248,7 @@ function carta(c, inRipasso = false) {
   w.style.setProperty('--bg', m.colori.bg);
   w.style.setProperty('--ac', m.colori.accent);
   const pos = c.totaleLibro > 1 && c.indice ? `<span class="scheda-pos">${c.indice}/${c.totaleLibro}</span>` : '';
+  const illHtml = c.immagine ? `<div class="storia-ill"><img src="${esc(c.immagine)}" alt="${esc(c.titolo)}" loading="lazy" decoding="async" onerror="this.parentElement.remove()"></div>` : '';
   const storiaHtml = c.storia ? `<div class="storia"><div class="storia-lab">${ICONE.storia}${esc(T('storiaLabel'))}</div><p>${esc(c.storia)}</p></div>` : '';
   const ideaHtml = `<div class="idea"><div class="idea-lab">${ICONE.idea}${esc(T('ideaLabel'))}</div><p class="concetto">${esc(c.testo)}</p></div>`;
   const praticaHtml = c.pratica ? `<div class="pratica"><span class="pratica-ico">${ICONE.freccia}</span><div><b>${esc(T('praticaLabel'))}:</b> ${esc(c.pratica)}</div></div>` : '';
@@ -255,6 +257,7 @@ function carta(c, inRipasso = false) {
   const dueLati = !inRipasso && !!c.storia;
   const corpoHtml = dueLati ? `
       <div class="lato lato-storia">
+        ${illHtml}
         <h2>${esc(c.titolo)}</h2>
         ${storiaHtml}
         <button type="button" class="gira-btn">${esc(T('giraScheda'))}${ICONE.gira}</button>

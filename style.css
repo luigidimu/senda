@@ -263,6 +263,20 @@ main {
 .a-due-lati .storia { background: none; border: 0; padding: 0; }
 .a-due-lati .storia-lab { font-size: 10px; margin-bottom: 7px; }
 .a-due-lati .storia p { font-size: 16px; line-height: 1.56; }
+.storia-ill {
+  width: 100%; aspect-ratio: 16 / 9; max-height: 29vh; flex: none;
+  border-radius: 13px; overflow: hidden;
+  background: color-mix(in srgb, var(--bg, var(--navy)) 55%, var(--cupo));
+  border: 1px solid color-mix(in srgb, var(--ac, var(--oro)) 28%, rgba(255, 255, 255, .08));
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .24);
+}
+.storia-ill img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.a-due-lati .lato-storia:has(.storia-ill) { gap: 9px; flex: 1 1 0; min-height: 0; }
+/* l'immagine cede spazio al testo: a 360x720 scende fino a 64 px invece di far uscire la storia */
+.a-due-lati .lato-storia .storia-ill { flex: 0 1 auto; min-height: 64px; }
+.a-due-lati .lato-storia:has(.storia-ill) h2 { font-size: 19.5px; margin-top: 2px; }
+.a-due-lati .lato-storia:has(.storia-ill) .storia-lab { margin-bottom: 5px; }
+.a-due-lati .lato-storia:has(.storia-ill) .storia p { font-size: 14.8px; line-height: 1.5; }
 .a-due-lati .idea { padding: 14px 15px; }
 .a-due-lati .idea-lab { font-size: 10px; margin-bottom: 7px; }
 .a-due-lati .idea p.concetto { font-size: 16.5px; line-height: 1.5; }

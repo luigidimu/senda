@@ -1,572 +1,586 @@
 [
- {
-  "idLibreria": 131,
-  "categoria": "Filosofia",
-  "libro": "Manuale",
-  "autore": "Epitteto",
-  "schede": [
-   {
-    "tema": "controllo",
-    "titolo": "Cosa dipende da noi",
-    "storia": "Epitteto era nato schiavo in Asia Minore e camminava zoppo. Una tradizione racconta che il padrone gli torceva la gamba per divertimento. Epitteto lo avvertì che si sarebbe rotta, e quando si ruppe disse soltanto: te l'avevo detto. Da libero insegnò che alcune cose dipendono da noi, altre no.",
-    "testo": "Opinioni, desideri e azioni dipendono da noi. Corpo, reputazione e beni no. La serenità nasce dal concentrarsi sulla prima lista.",
-    "pratica": "Davanti a una preoccupazione chiediti se dipende da te, e se no smetti di rimuginarci."
-   },
-   {
-    "tema": "giudizi",
-    "titolo": "I giudizi sulle cose",
-    "storia": "Un amico non risponde a un messaggio da due giorni. Pensi che sia arrabbiato con te, ti agiti e ripassi l'ultima conversazione. Epitteto scriveva che non sono le cose a turbarci, ma i giudizi che diamo sulle cose. Il silenzio è un fatto, la rabbia dell'amico è una tua interpretazione.",
-    "testo": "Tra un evento e la nostra reazione c'è un giudizio. Cambiando il giudizio cambia anche il turbamento.",
-    "pratica": "Quando qualcosa ti agita, separa il fatto dal significato che gli stai dando."
-   },
-   {
-    "tema": "perdite",
-    "titolo": "La brocca",
-    "storia": "Epitteto consigliava di dire, se ami una brocca: amo una brocca. Così, se si rompe, non ti sconvolgerai. Poi applicava lo stesso pensiero alle persone care, ricordandosi che sono mortali. Non era freddezza: era un modo di prepararsi alla perdita.",
-    "testo": "Ricordare che ciò che amiamo può finire aiuta ad accettarne la fine. Rende anche più prezioso il tempo che abbiamo.",
-    "pratica": "Stasera pensa per un minuto a una persona cara e a quanto sei fortunato ad averla."
-   },
-   {
-    "tema": "ruoli",
-    "titolo": "La parte nella commedia",
-    "storia": "Epitteto paragonava la vita a una rappresentazione teatrale. Non scegliamo il ruolo: re, mendicante, malato o politico. Possiamo solo decidere di recitarlo bene. Il copione lo scrive qualcun altro.",
-    "testo": "Non scegliamo la situazione in cui siamo, ma possiamo scegliere come starci. Fare bene la propria parte è ciò che conta.",
-    "pratica": "Pensa al ruolo che hai oggi nella tua vita e a come potresti interpretarlo meglio."
-   },
-   {
-    "tema": "desiderio",
-    "titolo": "Il banchetto",
-    "storia": "Epitteto consigliava di comportarsi nella vita come a un banchetto. Quando un piatto arriva davanti a te, prendine una porzione moderata. Se passa oltre, non trattenerlo. Se non è ancora arrivato, non allungarti a prenderlo, aspetta che arrivi.",
-    "testo": "Accogliere ciò che arriva con misura, senza rincorrere ciò che non c'è, rende la vita più tranquilla.",
-    "pratica": "Quando desideri qualcosa che non hai, chiediti se puoi aspettare che arrivi da sé."
-   },
-   {
-    "tema": "critiche",
-    "titolo": "Gli altri difetti",
-    "storia": "Se qualcuno ti dice che un altro parla male di te, Epitteto suggerisce di non giustificarti. Rispondi soltanto: evidentemente non conosceva i miei altri difetti, altrimenti non avrebbe citato solo questi.",
-    "testo": "Rispondere alle critiche con calma e ironia toglie loro forza. Difendersi con rabbia le rende più grandi.",
-    "pratica": "La prossima volta che ricevi una critica ingiusta, rispondi con una battuta invece di difenderti."
-   },
-   {
-    "tema": "progresso",
-    "titolo": "Sembrare sciocchi",
-    "storia": "Epitteto avvertiva i suoi studenti: se vuoi progredire, accetta di sembrare sciocco agli occhi degli altri. Chi cambia abitudini, rinuncia a qualcosa che tutti fanno o pensa con la propria testa viene spesso preso in giro.",
-    "testo": "Crescere richiede di sopportare il giudizio altrui. Chi vuole l'approvazione di tutti resta fermo.",
-    "pratica": "Scegli un'abitudine buona che hai abbandonato per paura del giudizio e riprendila."
-   }
-  ]
- },
- {
-  "idLibreria": 132,
-  "categoria": "Filosofia",
-  "libro": "Etica Nicomachea",
-  "autore": "Aristotele",
-  "schede": [
-   {
-    "tema": "felicità",
-    "titolo": "Il bene più alto",
-    "storia": "Aristotele osserva che ogni attività umana punta a un fine: la medicina alla salute, la strategia alla vittoria. Ma esiste un fine che vogliamo per sé stesso e non per altro. Tutti lo chiamano felicità, ma non sono d'accordo su cosa sia: piacere, onore, ricchezza.",
-    "testo": "La felicità, per Aristotele, è vivere bene esercitando le proprie capacità migliori. È un'attività, più che una sensazione.",
-    "pratica": "Scrivi le attività in cui ti senti al meglio e chiediti quanto tempo gli dedichi ogni settimana."
-   },
-   {
-    "tema": "virtù",
-    "titolo": "Il giusto mezzo",
-    "storia": "Il coraggio, scrive Aristotele, sta tra due estremi: la viltà di chi scappa da tutto e la temerarietà di chi non teme nulla. La generosità sta tra l'avarizia e lo spreco. Il mezzo giusto non è sempre al centro esatto: dipende dalla situazione e dalla persona.",
-    "testo": "Ogni virtù è un equilibrio tra un eccesso e un difetto. Trovarlo richiede giudizio, non una regola fissa.",
-    "pratica": "Pensa a un tuo difetto e chiediti quale sarebbe l'estremo opposto, per trovare il punto giusto."
-   },
-   {
-    "tema": "abitudini",
-    "titolo": "Si diventa giusti facendo cose giuste",
-    "storia": "Si diventa suonatori di cetra suonando la cetra, scrive Aristotele, e costruttori costruendo. Allo stesso modo si diventa giusti compiendo azioni giuste e coraggiosi compiendo azioni coraggiose. Il carattere nasce dalla ripetizione.",
-    "testo": "Le virtù si formano con l'abitudine. Ciò che facciamo ogni giorno costruisce chi siamo.",
-    "pratica": "Scegli una qualità che vorresti avere e fai oggi un piccolo gesto che la esprima."
-   },
-   {
-    "tema": "tempo",
-    "titolo": "Una rondine",
-    "storia": "Una rondine non fa primavera, scrive Aristotele, e nemmeno un giorno solo. Allo stesso modo un giorno o un breve periodo non rendono felice una persona. La felicità si giudica sull'arco di una vita intera.",
-    "testo": "Una vita buona si costruisce nel tempo. Un momento di gioia o di dolore non basta a giudicarla.",
-    "pratica": "Quando una giornata va male, ricordati che conta la direzione delle settimane e dei mesi."
-   },
-   {
-    "tema": "amicizia",
-    "titolo": "Tre tipi di amicizia",
-    "storia": "Aristotele distingue tre amicizie. Quella per utilità, come tra colleghi che si servono a vicenda. Quella per piacere, come tra compagni di divertimento. Quella per il bene, tra persone che si vogliono bene per ciò che sono. Le prime due finiscono quando finisce il vantaggio.",
-    "testo": "Le amicizie più solide si fondano sul carattere dell'altro. Sono rare e richiedono tempo.",
-    "pratica": "Pensa a un amico che stimi per ciò che è e dedicagli tempo questa settimana."
-   },
-   {
-    "tema": "saggezza",
-    "titolo": "La saggezza pratica",
-    "storia": "Un medico conosce le regole generali, ma deve decidere per un paziente preciso, con quel corpo e quella storia. Aristotele chiama saggezza pratica la capacità di capire cosa fare in una situazione concreta, al momento giusto e nel modo giusto.",
-    "testo": "Conoscere le regole non basta: serve saperle applicare ai casi reali. Questa capacità cresce con l'esperienza.",
-    "pratica": "Davanti a una decisione chiediti cosa farebbe una persona saggia che conosci."
-   },
-   {
-    "tema": "volontà",
-    "titolo": "Sapere e non fare",
-    "storia": "Aristotele si chiede come sia possibile sapere cosa è meglio e fare il contrario. Lo chiama debolezza della volontà: chi sa che non dovrebbe mangiare il dolce lo mangia lo stesso, spinto dal desiderio del momento. Il sapere c'è, ma si spegne quando serve.",
-    "testo": "Conoscere il bene non garantisce di farlo. Servono abitudini che rendano facile la scelta giusta.",
-    "pratica": "Organizza l'ambiente in modo che la scelta giusta sia la più comoda, come togliere i dolci dalla vista."
-   }
-  ]
- },
- {
-  "idLibreria": 133,
-  "categoria": "Filosofia",
-  "libro": "Saggi",
-  "autore": "Michel de Montaigne",
-  "schede": [
-   {
-    "tema": "sé",
-    "titolo": "La torre",
-    "storia": "Nel 1571, a 38 anni, Michel de Montaigne lasciò il suo incarico al parlamento di Bordeaux e si ritirò nella torre del suo castello. Nella biblioteca fece incidere frasi di autori antichi sulle travi del soffitto. Lì cominciò a scrivere su sé stesso, come nessuno aveva mai fatto.",
-    "testo": "Prendersi del tempo per osservarsi permette di capire meglio come si pensa e si vive. Montaigne fece di sé l'argomento di un libro.",
-    "pratica": "Ritagliati mezz'ora questa settimana per scrivere cosa pensi di un tema che ti sta a cuore."
-   },
-   {
-    "tema": "dubbio",
-    "titolo": "Che cosa so?",
-    "storia": "Montaigne fece coniare una medaglia con la domanda «Que sais-je?», che cosa so? Nei Saggi cambia idea, si contraddice, ammette di non sapere. Per lui il dubbio era un modo onesto di pensare, non una debolezza.",
-    "testo": "Ammettere i limiti di ciò che sappiamo rende più aperti e meno fanatici. Il dubbio aiuta a capire meglio.",
-    "pratica": "Scegli un'opinione che dai per certa e cerca un buon argomento contrario."
-   },
-   {
-    "tema": "morte",
-    "titolo": "La caduta da cavallo",
-    "storia": "Montaigne racconta che una volta fu travolto da un altro cavaliere e cadde a terra privo di sensi. I suoi uomini lo credettero morto. Mentre riprendeva conoscenza si sentiva leggero, quasi in pace. Da allora ebbe meno paura della morte.",
-    "testo": "Spesso temiamo la morte più di quanto ci farebbe soffrire. Pensarci con calma toglie un po' della paura.",
-    "pratica": "Scrivi cosa ti spaventa davvero della fine e chiediti cosa vorresti fare prima."
-   },
-   {
-    "tema": "amicizia",
-    "titolo": "Perché era lui",
-    "storia": "Montaigne ebbe un'amicizia profondissima con Étienne de La Boétie, morto giovane. Quando cercava di spiegare perché lo amasse tanto, scriveva soltanto: perché era lui, perché ero io. Non trovava altre ragioni.",
-    "testo": "Le amicizie più profonde non si spiegano con un elenco di qualità. Nascono da un incontro tra due persone.",
-    "pratica": "Scrivi a un amico importante una riga per dirgli cosa significa per te."
-   },
-   {
-    "tema": "punti di vista",
-    "titolo": "La gatta",
-    "storia": "Quando gioco con la mia gatta, scrive Montaigne, chi sa se non è lei a divertirsi con me più di quanto io mi diverta con lei? Con una domanda semplice ribalta il punto di vista e ci ricorda che non siamo al centro di tutto.",
-    "testo": "Mettersi nei panni degli altri, anche di un animale, aiuta a vedere i propri limiti. Il nostro punto di vista non è l'unico.",
-    "pratica": "Nella prossima discussione prova a spiegare la posizione dell'altro meglio di come la spiega lui."
-   },
-   {
-    "tema": "cultura",
-    "titolo": "I cannibali",
-    "storia": "A Rouen Montaigne incontrò alcuni indigeni del Brasile portati in Francia. Gli chiesero cosa pensassero della città, e notarono che alcuni avevano tutto e altri mendicavano alle loro porte, senza ribellarsi. Montaigne concluse che chiamiamo barbaro ciò che non fa parte delle nostre abitudini.",
-    "testo": "Giudichiamo spesso gli altri con le regole della nostra cultura. Guardarci con occhi esterni mostra stranezze che non vediamo.",
-    "pratica": "Pensa a un'abitudine del tuo ambiente che a uno straniero sembrerebbe strana."
-   },
-   {
-    "tema": "umiltà",
-    "titolo": "Sul trono più alto",
-    "storia": "Nell'ultimo dei Saggi Montaigne scrive che anche sul trono più alto del mondo stiamo seduti sul nostro sedere. Re e mendicanti hanno lo stesso corpo, la stessa stanchezza, gli stessi bisogni. Lo diceva con un sorriso.",
-    "testo": "Ricordare che siamo tutti umani riduce l'orgoglio e la paura degli altri. Nessuno è al di sopra della condizione comune.",
-    "pratica": "Prima di un incontro che ti intimidisce, ricorda che anche l'altro ha le tue stesse debolezze."
-   }
-  ]
- },
- {
-  "idLibreria": 134,
-  "categoria": "Filosofia",
-  "libro": "Guida alla buona vita",
-  "autore": "William B. Irvine",
-  "schede": [
-   {
-    "tema": "stoicismo",
-    "titolo": "Una filosofia di vita",
-    "storia": "William Irvine, professore di filosofia in Ohio, cercava una filosofia da vivere ogni giorno, non solo da studiare. Dopo aver esplorato il buddismo zen, si avvicinò agli stoici romani: Seneca, Musonio Rufo, Epitteto, Marco Aurelio. Provò a seguirne le pratiche nella propria vita.",
-    "testo": "Una filosofia di vita aiuta a sapere cosa vale la pena volere. Senza, si rischia di passare la vita a inseguire cose che non contano.",
-    "pratica": "Scrivi in una frase cosa consideri il bene più importante nella tua vita."
-   },
-   {
-    "tema": "gratitudine",
-    "titolo": "Immaginare la perdita",
-    "storia": "Gli stoici consigliavano di immaginare ogni tanto di perdere ciò che si ha: la casa, il lavoro, una persona cara. Irvine lo chiama visualizzazione negativa. Non serve a deprimersi, ma a smettere di dare tutto per scontato.",
-    "testo": "Pensare per un momento alla perdita rende più grati per ciò che si ha. Riduce anche l'abitudine che rende noiose le cose belle.",
-    "pratica": "Prima di uscire di casa, immagina per un istante di non averla più e guarda cosa provi."
-   },
-   {
-    "tema": "controllo",
-    "titolo": "Obiettivi interni",
-    "storia": "Irvine divide le cose in tre gruppi: quelle che controlliamo del tutto, quelle che non controlliamo e quelle che controlliamo in parte. Per il terzo gruppo propone obiettivi interni: in una partita di tennis non punti a vincere, punti a giocare al meglio delle tue possibilità.",
-    "testo": "Scegliere obiettivi che dipendono da noi protegge dalla frustrazione. Il risultato finale resta fuori dal nostro controllo.",
-    "pratica": "Riscrivi un tuo obiettivo in modo che dipenda solo da quello che fai tu."
-   },
-   {
-    "tema": "disagio",
-    "titolo": "Il disagio volontario",
-    "storia": "Seneca consigliava di vivere ogni tanto qualche giorno con poco: cibo semplice, vestiti grezzi. Catone usciva con abiti insoliti per abituarsi agli sguardi degli altri. Irvine prova a fare docce fredde e a rinunciare a piccoli comfort.",
-    "testo": "Scegliere ogni tanto un piccolo disagio rende più forti e più grati. Ciò che temiamo spesso si rivela sopportabile.",
-    "pratica": "Rinuncia per un giorno a un comfort piccolo, come il caffè o l'ascensore."
-   },
-   {
-    "tema": "offese",
-    "titolo": "Non ricordo il colpo",
-    "storia": "Un uomo colpì Catone ai bagni pubblici. Quando poi venne a scusarsi, Catone rispose che non ricordava di essere stato colpito. Irvine racconta questo episodio come esempio di come gli stoici rispondevano agli insulti: senza dargli peso.",
-    "testo": "Un'offesa ci fa male solo se le diamo importanza. Ignorarla o riderci sopra spesso è la risposta più forte.",
-    "pratica": "La prossima volta che qualcuno ti manca di rispetto, prova a non rispondere affatto."
-   },
-   {
-    "tema": "relazioni",
-    "titolo": "Gli altri al mattino",
-    "storia": "Marco Aurelio scriveva di prepararsi al mattino: oggi incontrerò persone ingrate, arroganti, invadenti. Non per lamentarsi, ma per non stupirsi. Erano persone che non sapevano distinguere il bene dal male, e lui doveva comunque lavorare con loro.",
-    "testo": "Prepararsi alle difficoltà con le persone riduce la rabbia quando arrivano. Aspettarsi perfezione dagli altri porta delusione.",
-    "pratica": "Al mattino pensa a una persona difficile che vedrai e decidi in anticipo come reagire."
-   },
-   {
-    "tema": "desideri",
-    "titolo": "Volere ciò che si ha",
-    "storia": "Quando otteniamo qualcosa che desideravamo, dopo poco ci abituiamo e ne vogliamo un'altra. Irvine spiega che gli stoici conoscevano bene questa abitudine. La loro soluzione era imparare a volere ciò che si ha già.",
-    "testo": "La corsa a desiderare sempre di più non finisce mai. Apprezzare ciò che si possiede è più facile che ottenere sempre di più.",
-    "pratica": "Prima di comprare qualcosa di nuovo, usa per una settimana una cosa che hai già e trascuri."
-   }
-  ]
- },
- {
-  "idLibreria": 135,
-  "categoria": "Filosofia",
-  "libro": "Il potere di adesso",
-  "autore": "Eckhart Tolle",
-  "schede": [
-   {
-    "tema": "presenza",
-    "titolo": "La notte del risveglio",
-    "storia": "A 29 anni Eckhart Tolle soffriva da anni di ansia e depressione. Una notte pensò: non posso più vivere con me stesso. Poi si chiese chi fosse quell'io e chi fosse quel me stesso. Il mattino dopo si svegliò in pace, e per due anni passò molte giornate su una panchina del parco.",
-    "testo": "La mente racconta storie su di noi che non coincidono con chi siamo. Accorgersene può portare sollievo.",
-    "pratica": "Quando un pensiero ti tormenta, chiediti chi è che lo sta osservando."
-   },
-   {
-    "tema": "pensieri",
-    "titolo": "Osservare chi pensa",
-    "storia": "Tolle invita a fare un esperimento: chiudere gli occhi e chiedersi quale sarà il prossimo pensiero, come un gatto davanti a una tana. Spesso, per qualche secondo, non arriva nulla. In quello spazio si sente una calma diversa dal rumore della mente.",
-    "testo": "Osservare i pensieri invece di seguirli crea distanza da loro. Non sono comandi da eseguire.",
-    "pratica": "Per due minuti osserva i tuoi pensieri come se li vedessi passare su uno schermo."
-   },
-   {
-    "tema": "tempo",
-    "titolo": "Il tempo psicologico",
-    "storia": "Tolle distingue il tempo dell'orologio, utile per fissare un appuntamento, dal tempo psicologico, quello in cui la mente vive tra rimpianti e preoccupazioni. Spesso passiamo la giornata a ripensare a ieri e a temere domani.",
-    "testo": "Il tempo serve per organizzare la vita pratica. Vivere sempre nel passato o nel futuro, però, toglie la vita che c'è adesso.",
-    "pratica": "Usa il calendario per pianificare, poi torna a ciò che stai facendo in questo momento."
-   },
-   {
-    "tema": "dolore",
-    "titolo": "Il corpo di dolore",
-    "storia": "Tolle chiama corpo di dolore l'insieme delle vecchie emozioni negative che si portano dentro. A volte si risveglia per una piccola cosa: una frase, un tono, un ricordo. Allora reagiamo in modo sproporzionato, come se l'offesa fosse enorme.",
-    "testo": "Molte reazioni esagerate vengono da ferite passate. Riconoscerle mentre arrivano le rende meno forti.",
-    "pratica": "Quando reagisci in modo esagerato, chiediti a quale vecchio dolore somiglia ciò che senti."
-   },
-   {
-    "tema": "attesa",
-    "titolo": "Aspettare",
-    "storia": "Siamo in coda alla posta, bloccati nel traffico, in attesa che qualcuno risponda. Tolle nota che in quei momenti ci agitiamo come se la vita vera fosse altrove. Propone di usare l'attesa per sentire il respiro e ciò che ci circonda.",
-    "testo": "I momenti di attesa sono parte della vita, non uno spreco. Possono diventare occasioni per tornare al presente.",
-    "pratica": "Alla prossima coda lascia il telefono in tasca e osserva il tuo respiro."
-   },
-   {
-    "tema": "accettazione",
-    "titolo": "Accettare il momento",
-    "storia": "Piove il giorno della gita. Puoi arrabbiarti con la pioggia, che continuerà a cadere, o accettare che sta piovendo e decidere cosa fare. Tolle chiama questa scelta resa al presente. Non significa rassegnarsi, ma smettere di lottare contro ciò che già è.",
-    "testo": "Opporsi a ciò che è già successo crea sofferenza in più. Accettarlo libera energia per agire.",
-    "pratica": "Davanti a un imprevisto, di' ad alta voce cosa è successo e poi scegli la prossima azione."
-   },
-   {
-    "tema": "corpo",
-    "titolo": "Sentire le mani",
-    "storia": "Tolle suggerisce un esercizio: chiudere gli occhi e sentire le mani dall'interno, il loro calore e il loro formicolio, senza guardarle. Poi i piedi, le braccia, tutto il corpo. Concentrarsi sul corpo porta la mente nel presente.",
-    "testo": "Il corpo vive sempre nel presente. Ascoltarlo è un modo semplice per uscire dal rumore dei pensieri.",
-    "pratica": "Prima di una riunione tesa, senti per trenta secondi il peso del corpo sulla sedia."
-   }
-  ]
- },
- {
-  "idLibreria": 136,
-  "categoria": "Filosofia",
-  "libro": "Tao Te Ching",
-  "autore": "Lao Tzu",
-  "schede": [
-   {
-    "tema": "origini",
-    "titolo": "Il vecchio sul bufalo",
-    "storia": "Secondo una leggenda Laozi, archivista alla corte dei Zhou, stanco della corruzione, partì verso ovest in groppa a un bufalo d'acqua. Al passo di frontiera il guardiano lo pregò di lasciare per iscritto la sua saggezza. Laozi scrisse circa cinquemila caratteri e scomparve.",
-    "testo": "Il Tao Te Ching è un testo breve e misterioso. Parla di un ordine naturale delle cose che non si può definire fino in fondo.",
-    "pratica": "Leggi un capitolo del Tao Te Ching e lascia che le immagini ti restino in testa durante la giornata."
-   },
-   {
-    "tema": "acqua",
-    "titolo": "L'acqua",
-    "storia": "Niente al mondo è più morbido e debole dell'acqua, dice il testo, eppure niente la batte nel consumare ciò che è duro e forte. L'acqua scorre in basso, dove nessuno vuole stare, e nutre tutto senza contendere.",
-    "testo": "La forza vera spesso è flessibile. Chi si adatta, come l'acqua, supera ostacoli che la rigidità non vince.",
-    "pratica": "Davanti a un conflitto prova a cedere su un punto secondario per ottenere quello che conta."
-   },
-   {
-    "tema": "azione",
-    "titolo": "Agire senza forzare",
-    "storia": "Il testo parla di wu wei, che si può tradurre come agire senza forzare. Un buon artigiano segue la venatura del legno invece di combatterla. Un nuotatore esperto si lascia portare dalla corrente invece di lottare contro di essa.",
-    "testo": "Le azioni più efficaci seguono la natura delle cose. Forzare troppo crea resistenza e fatica.",
-    "pratica": "Nel tuo lavoro cerca il punto in cui stai forzando e prova a fare con più leggerezza."
-   },
-   {
-    "tema": "vuoto",
-    "titolo": "La ruota e il vaso",
-    "storia": "Trenta raggi convergono nel mozzo, ma è il vuoto al centro che fa girare la ruota. Si modella l'argilla per fare un vaso, ma è il vuoto dentro che lo rende utile. Si aprono porte e finestre in una casa, ed è lo spazio vuoto che la rende abitabile.",
-    "testo": "Ciò che sembra assente spesso è ciò che rende utili le cose. Spazio, silenzio e pause hanno un valore.",
-    "pratica": "Lascia uno spazio vuoto nella tua agenda di domani, senza riempirlo."
-   },
-   {
-    "tema": "leadership",
-    "titolo": "Il capo che non si vede",
-    "storia": "Il miglior capo, dice il testo, è quello di cui la gente sa appena che esiste. Quando ha finito il suo lavoro, le persone dicono: l'abbiamo fatto da soli. Sotto di lui c'è chi lo ama, poi chi lo teme e infine chi lo disprezza.",
-    "testo": "Guidare bene significa permettere agli altri di fare, senza mettersi al centro. Il merito lasciato agli altri rafforza il gruppo.",
-    "pratica": "Quando il tuo gruppo raggiunge un risultato, lascia che il merito vada a chi ha lavorato."
-   },
-   {
-    "tema": "conoscenza",
-    "titolo": "Conoscere sé stessi",
-    "storia": "Chi conosce gli altri è intelligente, dice il testo, chi conosce sé stesso è illuminato. Chi vince gli altri è forte, chi vince sé stesso è potente. Chi sa di avere abbastanza è ricco.",
-    "testo": "La conoscenza di sé e la padronanza di sé valgono più del successo sugli altri. Sapersi accontentare è una forma di ricchezza.",
-    "pratica": "Annota stasera un momento della giornata in cui hai reagito d'istinto e cosa ti ha mosso."
-   },
-   {
-    "tema": "inizi",
-    "titolo": "Il primo passo",
-    "storia": "Un albero che si abbraccia a stento nasce da un germoglio sottile. Una torre di nove piani nasce da un mucchio di terra. Un viaggio di mille miglia comincia da un passo sotto i piedi.",
-    "testo": "Le cose grandi cominciano piccole. Conviene occuparsi dei problemi quando sono ancora facili da risolvere.",
-    "pratica": "Scegli un progetto grande che rimandi e fai oggi il primo passo, anche minimo."
-   }
-  ]
- },
- {
-  "idLibreria": 137,
-  "categoria": "Filosofia",
-  "libro": "Lettera sulla felicità",
-  "autore": "Epicuro",
-  "schede": [
-   {
-    "tema": "filosofia",
-    "titolo": "Mai troppo presto",
-    "storia": "Epicuro scrive a Meneceo che nessuno è troppo giovane o troppo vecchio per occuparsi della felicità. Chi dice che non è ancora il momento di filosofare, o che è passato, è come chi dice che non è il momento di essere felice.",
-    "testo": "Pensare a come vivere bene serve a ogni età. Rimandare la riflessione significa rimandare la felicità.",
-    "pratica": "Dedica dieci minuti stasera a chiederti cosa ti rende davvero sereno."
-   },
-   {
-    "tema": "morte",
-    "titolo": "La morte non è niente per noi",
-    "storia": "Epicuro offre un ragionamento semplice: quando ci siamo noi la morte non c'è, e quando c'è la morte non ci siamo più noi. Il male e il bene stanno nelle sensazioni, e la morte è l'assenza di sensazioni. Temerla in anticipo è un dolore inutile.",
-    "testo": "La paura della morte rovina la vita più della morte stessa. Accettare la fine rende più lieve il presente.",
-    "pratica": "Quando ti assale la paura della fine, ripeti il ragionamento di Epicuro e torna a ciò che stai facendo."
-   },
-   {
-    "tema": "desideri",
-    "titolo": "Tre tipi di desideri",
-    "storia": "Epicuro divide i desideri in tre gruppi. Ci sono quelli naturali e necessari, come mangiare e dormire. Quelli naturali ma non necessari, come un cibo raffinato. E quelli vani, come la fama o la ricchezza senza limite, che non si saziano mai.",
-    "testo": "La felicità si raggiunge soddisfacendo i desideri necessari e lasciando andare quelli vani. Questi ultimi portano solo inquietudine.",
-    "pratica": "Elenca tre cose che desideri e chiediti in quale dei tre gruppi stanno."
-   },
-   {
-    "tema": "piacere",
-    "titolo": "Pane e acqua",
-    "storia": "Epicuro, il filosofo del piacere, mangiava soprattutto pane e beveva acqua. In una lettera chiede a un amico di mandargli un vasetto di formaggio, così da potersi concedere un banchetto quando vuole. Per lui pane e acqua davano il piacere più alto a chi ha fame.",
-    "testo": "Il piacere per Epicuro è assenza di dolore e di turbamento, non lusso. Le cose semplici bastano, e il superfluo diventa una festa.",
-    "pratica": "Concediti oggi un piacere semplice e gustalo con calma."
-   },
-   {
-    "tema": "amicizia",
-    "titolo": "Il Giardino",
-    "storia": "Intorno al 306 avanti Cristo Epicuro comprò un orto ad Atene e ci fondò la sua scuola, il Giardino. Accoglieva amici, donne e anche schiavi, cosa rara per l'epoca. Si viveva insieme, con poco, parlando di filosofia.",
-    "testo": "Per Epicuro l'amicizia è tra i beni più grandi per la felicità. Vivere tra amici conta più di possedere molto.",
-    "pratica": "Organizza una cena semplice con gli amici che ti fanno stare bene."
-   },
-   {
-    "tema": "prudenza",
-    "titolo": "Scegliere i piaceri",
-    "storia": "Un bicchiere in più stasera porta mal di testa domani. Una fatica oggi porta una salute migliore tra un mese. Epicuro scrive che non ogni piacere va scelto e non ogni dolore va evitato: bisogna valutarne le conseguenze.",
-    "testo": "La saggezza sta nel calcolare piaceri e dolori nel tempo. A volte un piccolo dolore porta un piacere più grande.",
-    "pratica": "Davanti a una tentazione chiediti come ti sentirai domattina."
-   },
-   {
-    "tema": "serenità",
-    "titolo": "Il quadrifarmaco",
-    "storia": "I seguaci di Epicuro riassumevano il suo insegnamento in quattro rimedi: non temere gli dèi, non temere la morte, il bene è facile da procurarsi, il male è facile da sopportare. Lo chiamavano quadrifarmaco.",
-    "testo": "Gran parte dell'infelicità nasce da paure inutili. Pochi principi chiari bastano per ritrovare la calma.",
-    "pratica": "Scrivi le quattro frasi su un foglio e tienile dove le vedi ogni giorno."
-   }
-  ]
- },
- {
-  "idLibreria": 138,
-  "categoria": "Filosofia",
-  "libro": "Walden, ovvero Vita nei boschi",
-  "autore": "Henry David Thoreau",
-  "schede": [
-   {
-    "tema": "semplicità",
-    "titolo": "La capanna sul lago",
-    "storia": "Il 4 luglio 1845 Henry David Thoreau andò a vivere in una capanna costruita da lui sulle rive del lago Walden, in Massachusetts, su un terreno del suo amico Emerson. Aveva speso circa 28 dollari di materiali. Ci rimase due anni, due mesi e due giorni.",
-    "testo": "Si può vivere bene con molto meno di quanto si pensa. Thoreau volle provarlo con un esperimento su di sé.",
-    "pratica": "Fai l'elenco delle spese di un mese e segna quelle che potresti togliere senza rimpianti."
-   },
-   {
-    "tema": "scopo",
-    "titolo": "Vivere con intenzione",
-    "storia": "Thoreau spiega perché andò nei boschi: voleva vivere con intenzione, affrontare solo i fatti essenziali della vita e vedere se poteva imparare ciò che avevano da insegnare. Non voleva scoprire, in punto di morte, di non aver vissuto.",
-    "testo": "Vivere con intenzione significa scegliere ciò che conta invece di seguire le abitudini. Ogni tanto serve fermarsi a chiederselo.",
-    "pratica": "Chiediti cosa faresti diversamente se sapessi di avere solo un anno davanti."
-   },
-   {
-    "tema": "denaro",
-    "titolo": "Il costo di una cosa",
-    "storia": "Thoreau scrive che il costo di una cosa è la quantità di vita che bisogna scambiare per averla, subito o col tempo. Una casa grande costa anni di lavoro. Un oggetto in più costa ore della nostra vita.",
-    "testo": "Ogni spesa si paga con il tempo della propria vita. Pensarci così cambia il valore di molte cose.",
-    "pratica": "Prima del prossimo acquisto importante, calcola quante ore di lavoro ti costa."
-   },
-   {
-    "tema": "oggetti",
-    "titolo": "Le tre pietre",
-    "storia": "Sulla scrivania della capanna Thoreau teneva tre pezzi di calcare. Si accorse che doveva spolverarli ogni giorno e li buttò dalla finestra, disgustato. Non voleva oggetti che chiedessero manutenzione senza dare nulla in cambio.",
-    "testo": "Ogni oggetto chiede tempo e attenzione. Avere meno cose libera energia per ciò che conta.",
-    "pratica": "Scegli tre oggetti che ti fanno solo perdere tempo e regalali o buttali."
-   },
-   {
-    "tema": "coscienza",
-    "titolo": "La notte in prigione",
-    "storia": "Nel 1846, mentre viveva a Walden, Thoreau si rifiutò di pagare una tassa per protesta contro la schiavitù e la guerra con il Messico. Passò una notte in prigione, finché qualcuno pagò per lui. Da questa esperienza nacque il saggio sulla disobbedienza civile.",
-    "testo": "Seguire la propria coscienza a volte ha un prezzo. Le idee di Thoreau ispirarono poi Gandhi e Martin Luther King.",
-    "pratica": "Pensa a un principio che per te conta e a una piccola scelta quotidiana che lo rispetti."
-   },
-   {
-    "tema": "notizie",
-    "titolo": "Le notizie",
-    "storia": "Thoreau era scettico sui giornali. Scriveva che se hai letto di un uomo derubato o ucciso, di una nave affondata o di una casa bruciata, non hai bisogno di leggere di un altro. Una volta capito il principio, i casi singoli aggiungono poco.",
-    "testo": "Gran parte delle notizie ripete le stesse storie con nomi diversi. Seguirle tutte toglie tempo a cose più utili.",
-    "pratica": "Per una settimana leggi le notizie una sola volta al giorno, a un orario fisso."
-   },
-   {
-    "tema": "cambiamento",
-    "titolo": "Lasciare il bosco",
-    "storia": "Dopo due anni Thoreau lasciò Walden. Scrisse che se ne andò per una ragione buona quanto quella per cui era arrivato: gli sembrava di avere altre vite da vivere. Non voleva trasformare l'esperimento in una nuova routine.",
-    "testo": "Anche le scelte giuste hanno una fine. Cambiare strada quando un'esperienza ha dato ciò che doveva è segno di libertà.",
-    "pratica": "Pensa a un'abitudine che un tempo ti faceva bene e chiediti se ti serve ancora."
-   }
-  ]
- },
- {
-  "idLibreria": 139,
-  "categoria": "Filosofia",
-  "libro": "La saggezza dell'insicurezza",
-  "autore": "Alan Watts",
-  "schede": [
-   {
-    "tema": "ansia",
-    "titolo": "L'età dell'ansia",
-    "storia": "Nel 1951 Alan Watts, filosofo inglese trasferito negli Stati Uniti, scrisse che il suo tempo era un'età dell'ansia. La gente aveva più comodità che mai, ma cercava ossessivamente sicurezza: nel lavoro, nei soldi, nelle certezze religiose perdute.",
-    "testo": "Più cerchiamo di avere tutto sotto controllo, più ci sentiamo insicuri. La sicurezza assoluta non esiste.",
-    "pratica": "Scrivi una cosa di cui cerchi la certezza assoluta e chiediti se è possibile ottenerla."
-   },
-   {
-    "tema": "paradosso",
-    "titolo": "Restare a galla",
-    "storia": "Chi cade in acqua e si agita per restare a galla va a fondo. Chi si rilassa e si lascia sostenere dall'acqua galleggia. Watts usa questa immagine per descrivere il paradosso della sicurezza: aggrapparsi fa affondare.",
-    "testo": "Lottare contro l'incertezza la rende più pesante. Accettarla permette di muoversi con più calma.",
-    "pratica": "Quando senti l'ansia stringerti, rilassa le spalle e lascia che il respiro rallenti."
-   },
-   {
-    "tema": "presente",
-    "titolo": "Vivere nell'attesa",
-    "storia": "Watts nota che molti vivono sempre in attesa: la promozione, le vacanze, la pensione. Quando arrivano, la mente è già proiettata verso il prossimo traguardo. Così il presente, l'unico momento reale, passa senza essere vissuto.",
-    "testo": "Rimandare la vita a un momento futuro significa non viverla mai. La realtà accade solo adesso.",
-    "pratica": "Oggi, durante un pasto, concentrati solo sul cibo e su chi hai di fronte."
-   },
-   {
-    "tema": "dolore",
-    "titolo": "Smettere di resistere",
-    "storia": "Watts scrive che quando proviamo dolore aggiungiamo un secondo dolore: la lotta per non sentirlo. Come chi ha freddo e si irrigidisce, sentendo più freddo. Smettere di opporsi non toglie il dolore, ma lo rende più leggero.",
-    "testo": "La resistenza a ciò che proviamo aumenta la sofferenza. Accettare le emozioni le fa passare prima.",
-    "pratica": "Quando provi un'emozione spiacevole, nominala ad alta voce e lasciala esserci per un minuto."
-   },
-   {
-    "tema": "io",
-    "titolo": "L'io che osserva",
-    "storia": "Ci sentiamo come qualcuno che sta dentro la testa e osserva le esperienze dall'esterno. Watts sostiene che questa separazione è un'illusione: non c'è un io separato dalle sensazioni che prova. Quando c'è dolore, siamo quel dolore.",
-    "testo": "Molta ansia nasce dall'idea di un io che deve controllare tutto ciò che vive. Lasciarla andare rende l'esperienza più semplice.",
-    "pratica": "Per qualche minuto ascolta i suoni intorno a te senza commentarli."
-   },
-   {
-    "tema": "acqua",
-    "titolo": "L'acqua in mano",
-    "storia": "Se provi a stringere l'acqua nel pugno, scivola via. Se tieni la mano aperta, puoi raccoglierla. Watts usa immagini come questa per dire che la vita, come l'acqua, non si può afferrare. Si può solo accogliere.",
-    "testo": "Cercare di trattenere tutto fa perdere ciò che si ha. Un atteggiamento aperto permette di godere di più.",
-    "pratica": "Pensa a una cosa o una persona che cerchi di controllare troppo e prova a lasciarle più spazio."
-   },
-   {
-    "tema": "consapevolezza",
-    "titolo": "Il pensiero sul pensiero",
-    "storia": "Watts nota che molti pensano di continuo a sé stessi: sono felice? Sto facendo bene? Questo controllo continuo, come chi si guarda allo specchio mentre balla, rovina l'esperienza. Il ballerino che pensa ai piedi inciampa.",
-    "testo": "L'eccesso di attenzione su sé stessi blocca la spontaneità. Immergersi in ciò che si fa porta più serenità.",
-    "pratica": "Durante un'attività che ti piace, smetti di chiederti se la stai facendo bene."
-   }
-  ]
- },
- {
-  "idLibreria": 140,
-  "categoria": "Filosofia",
-  "libro": "Le consolazioni della filosofia",
-  "autore": "Alain de Botton",
-  "schede": [
-   {
-    "tema": "popolarità",
-    "titolo": "Socrate e la maggioranza",
-    "storia": "Nel 399 avanti Cristo una giuria di cinquecento ateniesi condannò Socrate a morte per empietà e corruzione dei giovani. Socrate non cambiò le sue idee per salvarsi. De Botton parte da qui per chiederci quanto valga l'opinione della maggioranza.",
-    "testo": "Il fatto che molti pensino una cosa non la rende vera. Conta la qualità degli argomenti, non il numero di chi li sostiene.",
-    "pratica": "Davanti a una critica, chiediti se è fondata invece di contare quanti la pensano così."
-   },
-   {
-    "tema": "denaro",
-    "titolo": "Epicuro e i soldi",
-    "storia": "De Botton racconta che Epicuro, pur parlando di piacere, viveva in modo frugale. Per essere felici, secondo lui, servono amici, libertà e tempo per pensare. Il denaro aiuta poco se mancano queste tre cose.",
-    "testo": "Ciò che ci manca per essere felici raramente si compra. Amicizia, autonomia e riflessione contano più di un reddito alto.",
-    "pratica": "Chiediti quale delle tre cose di Epicuro manca di più nella tua vita oggi."
-   },
-   {
-    "tema": "frustrazione",
-    "titolo": "Seneca e la rabbia",
-    "storia": "Seneca scriveva che ci arrabbiamo quando la realtà non corrisponde alle nostre aspettative. Il traffico, una chiave persa, un servo lento ci sorprendono perché abbiamo pensato che non sarebbe successo. Quando Nerone gli ordinò di uccidersi, consolò gli amici che piangevano.",
-    "testo": "La rabbia nasce spesso da aspettative troppo ottimistiche. Prevedere gli intoppi rende più calmi quando arrivano.",
-    "pratica": "La mattina pensa a cosa potrebbe andare storto oggi, così da non sorprenderti."
-   },
-   {
-    "tema": "inadeguatezza",
-    "titolo": "Montaigne e il corpo",
-    "storia": "Montaigne scriveva di tutto, anche delle sue digestioni, dei calcoli renali e dei suoi limiti di memoria. De Botton nota che lo faceva per consolarci: le persone importanti hanno gli stessi bisogni e le stesse debolezze di tutti.",
-    "testo": "Sentirsi inadeguati è comune. Accettare i propri limiti come parte dell'essere umani toglie vergogna.",
-    "pratica": "Racconta a un amico un tuo piccolo limite e vedi come reagisce."
-   },
-   {
-    "tema": "amore",
-    "titolo": "Schopenhauer e il cuore spezzato",
-    "storia": "Schopenhauer visse a lungo da solo con i suoi cani barboni. Pensava che l'amore fosse guidato da una forza cieca che vuole la continuazione della specie. De Botton usa le sue idee per consolare chi soffre per amore: il rifiuto non dice molto sul nostro valore.",
-    "testo": "Molti amori finiscono per ragioni che non dipendono da noi. Capirlo rende il rifiuto meno personale.",
-    "pratica": "Se hai una delusione d'amore, scrivi i motivi per cui potrebbe non dipendere da te."
-   },
-   {
-    "tema": "difficoltà",
-    "titolo": "Nietzsche e le montagne",
-    "storia": "Nietzsche passava le estati a Sils Maria, in Svizzera, camminando ore tra le montagne. Pensava che le difficoltà fossero necessarie per crescere, come il giardiniere che usa anche le radici spinose. De Botton lo cita per chi attraversa un periodo duro.",
-    "testo": "Le difficoltà sono spesso il terreno da cui nasce la crescita. Evitarle sempre rende la vita più piccola.",
-    "pratica": "Pensa a una difficoltà passata e scrivi cosa ti ha insegnato."
-   },
-   {
-    "tema": "filosofia",
-    "titolo": "La filosofia come consolazione",
-    "storia": "De Botton scrive per lettori comuni, non per accademici. Mostra come i filosofi possono aiutarci con problemi quotidiani: impopolarità, mancanza di soldi, frustrazione, inadeguatezza, amore e difficoltà. Per lui la filosofia è uno strumento pratico.",
-    "testo": "La filosofia può aiutare a vivere meglio. Le idee dei grandi pensatori servono anche nelle giornate normali.",
-    "pratica": "Scegli un problema che hai e cerca cosa ne pensava un filosofo che conosci."
-   }
-  ]
- }
+  {
+    "idLibreria": 131,
+    "categoria": "Filosofia",
+    "libro": "Manuale",
+    "autore": "Epitteto",
+    "schede": [
+      {
+        "tema": "controllo",
+        "titolo": "Cosa dipende da noi",
+        "storia": "Epitteto era nato schiavo in Asia Minore e camminava zoppo. Una tradizione racconta che il padrone gli torceva la gamba per divertimento. Epitteto lo avvertì che si sarebbe rotta, e quando si ruppe disse soltanto: te l'avevo detto. Da libero insegnò che alcune cose dipendono da noi, altre no.",
+        "testo": "Opinioni, desideri e azioni dipendono da noi. Corpo, reputazione e beni no. La serenità nasce dal concentrarsi sulla prima lista.",
+        "pratica": "Davanti a una preoccupazione chiediti se dipende da te, e se no smetti di rimuginarci.",
+        "immagine": "storie/14-filosofia/manuale-epitteto-01.webp"
+      },
+      {
+        "tema": "giudizi",
+        "titolo": "I giudizi sulle cose",
+        "storia": "Un amico non risponde a un messaggio da due giorni. Pensi che sia arrabbiato con te, ti agiti e ripassi l'ultima conversazione. Epitteto scriveva che non sono le cose a turbarci, ma i giudizi che diamo sulle cose. Il silenzio è un fatto, la rabbia dell'amico è una tua interpretazione.",
+        "testo": "Tra un evento e la nostra reazione c'è un giudizio. Cambiando il giudizio cambia anche il turbamento.",
+        "pratica": "Quando qualcosa ti agita, separa il fatto dal significato che gli stai dando.",
+        "immagine": "storie/14-filosofia/manuale-epitteto-02.webp"
+      },
+      {
+        "tema": "perdite",
+        "titolo": "La brocca",
+        "storia": "Epitteto consigliava di dire, se ami una brocca: amo una brocca. Così, se si rompe, non ti sconvolgerai. Poi applicava lo stesso pensiero alle persone care, ricordandosi che sono mortali. Non era freddezza: era un modo di prepararsi alla perdita.",
+        "testo": "Ricordare che ciò che amiamo può finire aiuta ad accettarne la fine. Rende anche più prezioso il tempo che abbiamo.",
+        "pratica": "Stasera pensa per un minuto a una persona cara e a quanto sei fortunato ad averla.",
+        "immagine": "storie/14-filosofia/manuale-epitteto-03.webp"
+      },
+      {
+        "tema": "ruoli",
+        "titolo": "La parte nella commedia",
+        "storia": "Epitteto paragonava la vita a una rappresentazione teatrale. Non scegliamo il ruolo: re, mendicante, malato o politico. Possiamo solo decidere di recitarlo bene. Il copione lo scrive qualcun altro.",
+        "testo": "Non scegliamo la situazione in cui siamo, ma possiamo scegliere come starci. Fare bene la propria parte è ciò che conta.",
+        "pratica": "Pensa al ruolo che hai oggi nella tua vita e a come potresti interpretarlo meglio.",
+        "immagine": "storie/14-filosofia/manuale-epitteto-04.webp"
+      },
+      {
+        "tema": "desiderio",
+        "titolo": "Il banchetto",
+        "storia": "Epitteto consigliava di comportarsi nella vita come a un banchetto. Quando un piatto arriva davanti a te, prendine una porzione moderata. Se passa oltre, non trattenerlo. Se non è ancora arrivato, non allungarti a prenderlo, aspetta che arrivi.",
+        "testo": "Accogliere ciò che arriva con misura, senza rincorrere ciò che non c'è, rende la vita più tranquilla.",
+        "pratica": "Quando desideri qualcosa che non hai, chiediti se puoi aspettare che arrivi da sé.",
+        "immagine": "storie/14-filosofia/manuale-epitteto-05.webp"
+      },
+      {
+        "tema": "critiche",
+        "titolo": "Gli altri difetti",
+        "storia": "Se qualcuno ti dice che un altro parla male di te, Epitteto suggerisce di non giustificarti. Rispondi soltanto: evidentemente non conosceva i miei altri difetti, altrimenti non avrebbe citato solo questi.",
+        "testo": "Rispondere alle critiche con calma e ironia toglie loro forza. Difendersi con rabbia le rende più grandi.",
+        "pratica": "La prossima volta che ricevi una critica ingiusta, rispondi con una battuta invece di difenderti.",
+        "immagine": "storie/14-filosofia/manuale-epitteto-06.webp"
+      },
+      {
+        "tema": "progresso",
+        "titolo": "Sembrare sciocchi",
+        "storia": "Epitteto avvertiva i suoi studenti: se vuoi progredire, accetta di sembrare sciocco agli occhi degli altri. Chi cambia abitudini, rinuncia a qualcosa che tutti fanno o pensa con la propria testa viene spesso preso in giro.",
+        "testo": "Crescere richiede di sopportare il giudizio altrui. Chi vuole l'approvazione di tutti resta fermo.",
+        "pratica": "Scegli un'abitudine buona che hai abbandonato per paura del giudizio e riprendila.",
+        "immagine": "storie/14-filosofia/manuale-epitteto-07.webp"
+      }
+    ]
+  },
+  {
+    "idLibreria": 132,
+    "categoria": "Filosofia",
+    "libro": "Etica Nicomachea",
+    "autore": "Aristotele",
+    "schede": [
+      {
+        "tema": "felicità",
+        "titolo": "Il bene più alto",
+        "storia": "Aristotele osserva che ogni attività umana punta a un fine: la medicina alla salute, la strategia alla vittoria. Ma esiste un fine che vogliamo per sé stesso e non per altro. Tutti lo chiamano felicità, ma non sono d'accordo su cosa sia: piacere, onore, ricchezza.",
+        "testo": "La felicità, per Aristotele, è vivere bene esercitando le proprie capacità migliori. È un'attività, più che una sensazione.",
+        "pratica": "Scrivi le attività in cui ti senti al meglio e chiediti quanto tempo gli dedichi ogni settimana."
+      },
+      {
+        "tema": "virtù",
+        "titolo": "Il giusto mezzo",
+        "storia": "Il coraggio, scrive Aristotele, sta tra due estremi: la viltà di chi scappa da tutto e la temerarietà di chi non teme nulla. La generosità sta tra l'avarizia e lo spreco. Il mezzo giusto non è sempre al centro esatto: dipende dalla situazione e dalla persona.",
+        "testo": "Ogni virtù è un equilibrio tra un eccesso e un difetto. Trovarlo richiede giudizio, non una regola fissa.",
+        "pratica": "Pensa a un tuo difetto e chiediti quale sarebbe l'estremo opposto, per trovare il punto giusto."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Si diventa giusti facendo cose giuste",
+        "storia": "Si diventa suonatori di cetra suonando la cetra, scrive Aristotele, e costruttori costruendo. Allo stesso modo si diventa giusti compiendo azioni giuste e coraggiosi compiendo azioni coraggiose. Il carattere nasce dalla ripetizione.",
+        "testo": "Le virtù si formano con l'abitudine. Ciò che facciamo ogni giorno costruisce chi siamo.",
+        "pratica": "Scegli una qualità che vorresti avere e fai oggi un piccolo gesto che la esprima."
+      },
+      {
+        "tema": "tempo",
+        "titolo": "Una rondine",
+        "storia": "Una rondine non fa primavera, scrive Aristotele, e nemmeno un giorno solo. Allo stesso modo un giorno o un breve periodo non rendono felice una persona. La felicità si giudica sull'arco di una vita intera.",
+        "testo": "Una vita buona si costruisce nel tempo. Un momento di gioia o di dolore non basta a giudicarla.",
+        "pratica": "Quando una giornata va male, ricordati che conta la direzione delle settimane e dei mesi."
+      },
+      {
+        "tema": "amicizia",
+        "titolo": "Tre tipi di amicizia",
+        "storia": "Aristotele distingue tre amicizie. Quella per utilità, come tra colleghi che si servono a vicenda. Quella per piacere, come tra compagni di divertimento. Quella per il bene, tra persone che si vogliono bene per ciò che sono. Le prime due finiscono quando finisce il vantaggio.",
+        "testo": "Le amicizie più solide si fondano sul carattere dell'altro. Sono rare e richiedono tempo.",
+        "pratica": "Pensa a un amico che stimi per ciò che è e dedicagli tempo questa settimana."
+      },
+      {
+        "tema": "saggezza",
+        "titolo": "La saggezza pratica",
+        "storia": "Un medico conosce le regole generali, ma deve decidere per un paziente preciso, con quel corpo e quella storia. Aristotele chiama saggezza pratica la capacità di capire cosa fare in una situazione concreta, al momento giusto e nel modo giusto.",
+        "testo": "Conoscere le regole non basta: serve saperle applicare ai casi reali. Questa capacità cresce con l'esperienza.",
+        "pratica": "Davanti a una decisione chiediti cosa farebbe una persona saggia che conosci."
+      },
+      {
+        "tema": "volontà",
+        "titolo": "Sapere e non fare",
+        "storia": "Aristotele si chiede come sia possibile sapere cosa è meglio e fare il contrario. Lo chiama debolezza della volontà: chi sa che non dovrebbe mangiare il dolce lo mangia lo stesso, spinto dal desiderio del momento. Il sapere c'è, ma si spegne quando serve.",
+        "testo": "Conoscere il bene non garantisce di farlo. Servono abitudini che rendano facile la scelta giusta.",
+        "pratica": "Organizza l'ambiente in modo che la scelta giusta sia la più comoda, come togliere i dolci dalla vista."
+      }
+    ]
+  },
+  {
+    "idLibreria": 133,
+    "categoria": "Filosofia",
+    "libro": "Saggi",
+    "autore": "Michel de Montaigne",
+    "schede": [
+      {
+        "tema": "sé",
+        "titolo": "La torre",
+        "storia": "Nel 1571, a 38 anni, Michel de Montaigne lasciò il suo incarico al parlamento di Bordeaux e si ritirò nella torre del suo castello. Nella biblioteca fece incidere frasi di autori antichi sulle travi del soffitto. Lì cominciò a scrivere su sé stesso, come nessuno aveva mai fatto.",
+        "testo": "Prendersi del tempo per osservarsi permette di capire meglio come si pensa e si vive. Montaigne fece di sé l'argomento di un libro.",
+        "pratica": "Ritagliati mezz'ora questa settimana per scrivere cosa pensi di un tema che ti sta a cuore."
+      },
+      {
+        "tema": "dubbio",
+        "titolo": "Che cosa so?",
+        "storia": "Montaigne fece coniare una medaglia con la domanda «Que sais-je?», che cosa so? Nei Saggi cambia idea, si contraddice, ammette di non sapere. Per lui il dubbio era un modo onesto di pensare, non una debolezza.",
+        "testo": "Ammettere i limiti di ciò che sappiamo rende più aperti e meno fanatici. Il dubbio aiuta a capire meglio.",
+        "pratica": "Scegli un'opinione che dai per certa e cerca un buon argomento contrario."
+      },
+      {
+        "tema": "morte",
+        "titolo": "La caduta da cavallo",
+        "storia": "Montaigne racconta che una volta fu travolto da un altro cavaliere e cadde a terra privo di sensi. I suoi uomini lo credettero morto. Mentre riprendeva conoscenza si sentiva leggero, quasi in pace. Da allora ebbe meno paura della morte.",
+        "testo": "Spesso temiamo la morte più di quanto ci farebbe soffrire. Pensarci con calma toglie un po' della paura.",
+        "pratica": "Scrivi cosa ti spaventa davvero della fine e chiediti cosa vorresti fare prima."
+      },
+      {
+        "tema": "amicizia",
+        "titolo": "Perché era lui",
+        "storia": "Montaigne ebbe un'amicizia profondissima con Étienne de La Boétie, morto giovane. Quando cercava di spiegare perché lo amasse tanto, scriveva soltanto: perché era lui, perché ero io. Non trovava altre ragioni.",
+        "testo": "Le amicizie più profonde non si spiegano con un elenco di qualità. Nascono da un incontro tra due persone.",
+        "pratica": "Scrivi a un amico importante una riga per dirgli cosa significa per te."
+      },
+      {
+        "tema": "punti di vista",
+        "titolo": "La gatta",
+        "storia": "Quando gioco con la mia gatta, scrive Montaigne, chi sa se non è lei a divertirsi con me più di quanto io mi diverta con lei? Con una domanda semplice ribalta il punto di vista e ci ricorda che non siamo al centro di tutto.",
+        "testo": "Mettersi nei panni degli altri, anche di un animale, aiuta a vedere i propri limiti. Il nostro punto di vista non è l'unico.",
+        "pratica": "Nella prossima discussione prova a spiegare la posizione dell'altro meglio di come la spiega lui."
+      },
+      {
+        "tema": "cultura",
+        "titolo": "I cannibali",
+        "storia": "A Rouen Montaigne incontrò alcuni indigeni del Brasile portati in Francia. Gli chiesero cosa pensassero della città, e notarono che alcuni avevano tutto e altri mendicavano alle loro porte, senza ribellarsi. Montaigne concluse che chiamiamo barbaro ciò che non fa parte delle nostre abitudini.",
+        "testo": "Giudichiamo spesso gli altri con le regole della nostra cultura. Guardarci con occhi esterni mostra stranezze che non vediamo.",
+        "pratica": "Pensa a un'abitudine del tuo ambiente che a uno straniero sembrerebbe strana."
+      },
+      {
+        "tema": "umiltà",
+        "titolo": "Sul trono più alto",
+        "storia": "Nell'ultimo dei Saggi Montaigne scrive che anche sul trono più alto del mondo stiamo seduti sul nostro sedere. Re e mendicanti hanno lo stesso corpo, la stessa stanchezza, gli stessi bisogni. Lo diceva con un sorriso.",
+        "testo": "Ricordare che siamo tutti umani riduce l'orgoglio e la paura degli altri. Nessuno è al di sopra della condizione comune.",
+        "pratica": "Prima di un incontro che ti intimidisce, ricorda che anche l'altro ha le tue stesse debolezze."
+      }
+    ]
+  },
+  {
+    "idLibreria": 134,
+    "categoria": "Filosofia",
+    "libro": "Guida alla buona vita",
+    "autore": "William B. Irvine",
+    "schede": [
+      {
+        "tema": "stoicismo",
+        "titolo": "Una filosofia di vita",
+        "storia": "William Irvine, professore di filosofia in Ohio, cercava una filosofia da vivere ogni giorno, non solo da studiare. Dopo aver esplorato il buddismo zen, si avvicinò agli stoici romani: Seneca, Musonio Rufo, Epitteto, Marco Aurelio. Provò a seguirne le pratiche nella propria vita.",
+        "testo": "Una filosofia di vita aiuta a sapere cosa vale la pena volere. Senza, si rischia di passare la vita a inseguire cose che non contano.",
+        "pratica": "Scrivi in una frase cosa consideri il bene più importante nella tua vita."
+      },
+      {
+        "tema": "gratitudine",
+        "titolo": "Immaginare la perdita",
+        "storia": "Gli stoici consigliavano di immaginare ogni tanto di perdere ciò che si ha: la casa, il lavoro, una persona cara. Irvine lo chiama visualizzazione negativa. Non serve a deprimersi, ma a smettere di dare tutto per scontato.",
+        "testo": "Pensare per un momento alla perdita rende più grati per ciò che si ha. Riduce anche l'abitudine che rende noiose le cose belle.",
+        "pratica": "Prima di uscire di casa, immagina per un istante di non averla più e guarda cosa provi."
+      },
+      {
+        "tema": "controllo",
+        "titolo": "Obiettivi interni",
+        "storia": "Irvine divide le cose in tre gruppi: quelle che controlliamo del tutto, quelle che non controlliamo e quelle che controlliamo in parte. Per il terzo gruppo propone obiettivi interni: in una partita di tennis non punti a vincere, punti a giocare al meglio delle tue possibilità.",
+        "testo": "Scegliere obiettivi che dipendono da noi protegge dalla frustrazione. Il risultato finale resta fuori dal nostro controllo.",
+        "pratica": "Riscrivi un tuo obiettivo in modo che dipenda solo da quello che fai tu."
+      },
+      {
+        "tema": "disagio",
+        "titolo": "Il disagio volontario",
+        "storia": "Seneca consigliava di vivere ogni tanto qualche giorno con poco: cibo semplice, vestiti grezzi. Catone usciva con abiti insoliti per abituarsi agli sguardi degli altri. Irvine prova a fare docce fredde e a rinunciare a piccoli comfort.",
+        "testo": "Scegliere ogni tanto un piccolo disagio rende più forti e più grati. Ciò che temiamo spesso si rivela sopportabile.",
+        "pratica": "Rinuncia per un giorno a un comfort piccolo, come il caffè o l'ascensore."
+      },
+      {
+        "tema": "offese",
+        "titolo": "Non ricordo il colpo",
+        "storia": "Un uomo colpì Catone ai bagni pubblici. Quando poi venne a scusarsi, Catone rispose che non ricordava di essere stato colpito. Irvine racconta questo episodio come esempio di come gli stoici rispondevano agli insulti: senza dargli peso.",
+        "testo": "Un'offesa ci fa male solo se le diamo importanza. Ignorarla o riderci sopra spesso è la risposta più forte.",
+        "pratica": "La prossima volta che qualcuno ti manca di rispetto, prova a non rispondere affatto."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Gli altri al mattino",
+        "storia": "Marco Aurelio scriveva di prepararsi al mattino: oggi incontrerò persone ingrate, arroganti, invadenti. Non per lamentarsi, ma per non stupirsi. Erano persone che non sapevano distinguere il bene dal male, e lui doveva comunque lavorare con loro.",
+        "testo": "Prepararsi alle difficoltà con le persone riduce la rabbia quando arrivano. Aspettarsi perfezione dagli altri porta delusione.",
+        "pratica": "Al mattino pensa a una persona difficile che vedrai e decidi in anticipo come reagire."
+      },
+      {
+        "tema": "desideri",
+        "titolo": "Volere ciò che si ha",
+        "storia": "Quando otteniamo qualcosa che desideravamo, dopo poco ci abituiamo e ne vogliamo un'altra. Irvine spiega che gli stoici conoscevano bene questa abitudine. La loro soluzione era imparare a volere ciò che si ha già.",
+        "testo": "La corsa a desiderare sempre di più non finisce mai. Apprezzare ciò che si possiede è più facile che ottenere sempre di più.",
+        "pratica": "Prima di comprare qualcosa di nuovo, usa per una settimana una cosa che hai già e trascuri."
+      }
+    ]
+  },
+  {
+    "idLibreria": 135,
+    "categoria": "Filosofia",
+    "libro": "Il potere di adesso",
+    "autore": "Eckhart Tolle",
+    "schede": [
+      {
+        "tema": "presenza",
+        "titolo": "La notte del risveglio",
+        "storia": "A 29 anni Eckhart Tolle soffriva da anni di ansia e depressione. Una notte pensò: non posso più vivere con me stesso. Poi si chiese chi fosse quell'io e chi fosse quel me stesso. Il mattino dopo si svegliò in pace, e per due anni passò molte giornate su una panchina del parco.",
+        "testo": "La mente racconta storie su di noi che non coincidono con chi siamo. Accorgersene può portare sollievo.",
+        "pratica": "Quando un pensiero ti tormenta, chiediti chi è che lo sta osservando.",
+        "immagine": "storie/14-filosofia/il-potere-di-adesso-01.webp"
+      },
+      {
+        "tema": "pensieri",
+        "titolo": "Osservare chi pensa",
+        "storia": "Tolle invita a fare un esperimento: chiudere gli occhi e chiedersi quale sarà il prossimo pensiero, come un gatto davanti a una tana. Spesso, per qualche secondo, non arriva nulla. In quello spazio si sente una calma diversa dal rumore della mente.",
+        "testo": "Osservare i pensieri invece di seguirli crea distanza da loro. Non sono comandi da eseguire.",
+        "pratica": "Per due minuti osserva i tuoi pensieri come se li vedessi passare su uno schermo.",
+        "immagine": "storie/14-filosofia/il-potere-di-adesso-02.webp"
+      },
+      {
+        "tema": "tempo",
+        "titolo": "Il tempo psicologico",
+        "storia": "Tolle distingue il tempo dell'orologio, utile per fissare un appuntamento, dal tempo psicologico, quello in cui la mente vive tra rimpianti e preoccupazioni. Spesso passiamo la giornata a ripensare a ieri e a temere domani.",
+        "testo": "Il tempo serve per organizzare la vita pratica. Vivere sempre nel passato o nel futuro, però, toglie la vita che c'è adesso.",
+        "pratica": "Usa il calendario per pianificare, poi torna a ciò che stai facendo in questo momento.",
+        "immagine": "storie/14-filosofia/il-potere-di-adesso-03.webp"
+      },
+      {
+        "tema": "dolore",
+        "titolo": "Il corpo di dolore",
+        "storia": "Tolle chiama corpo di dolore l'insieme delle vecchie emozioni negative che si portano dentro. A volte si risveglia per una piccola cosa: una frase, un tono, un ricordo. Allora reagiamo in modo sproporzionato, come se l'offesa fosse enorme.",
+        "testo": "Molte reazioni esagerate vengono da ferite passate. Riconoscerle mentre arrivano le rende meno forti.",
+        "pratica": "Quando reagisci in modo esagerato, chiediti a quale vecchio dolore somiglia ciò che senti.",
+        "immagine": "storie/14-filosofia/il-potere-di-adesso-04.webp"
+      },
+      {
+        "tema": "attesa",
+        "titolo": "Aspettare",
+        "storia": "Siamo in coda alla posta, bloccati nel traffico, in attesa che qualcuno risponda. Tolle nota che in quei momenti ci agitiamo come se la vita vera fosse altrove. Propone di usare l'attesa per sentire il respiro e ciò che ci circonda.",
+        "testo": "I momenti di attesa sono parte della vita, non uno spreco. Possono diventare occasioni per tornare al presente.",
+        "pratica": "Alla prossima coda lascia il telefono in tasca e osserva il tuo respiro.",
+        "immagine": "storie/14-filosofia/il-potere-di-adesso-05.webp"
+      },
+      {
+        "tema": "accettazione",
+        "titolo": "Accettare il momento",
+        "storia": "Piove il giorno della gita. Puoi arrabbiarti con la pioggia, che continuerà a cadere, o accettare che sta piovendo e decidere cosa fare. Tolle chiama questa scelta resa al presente. Non significa rassegnarsi, ma smettere di lottare contro ciò che già è.",
+        "testo": "Opporsi a ciò che è già successo crea sofferenza in più. Accettarlo libera energia per agire.",
+        "pratica": "Davanti a un imprevisto, di' ad alta voce cosa è successo e poi scegli la prossima azione.",
+        "immagine": "storie/14-filosofia/il-potere-di-adesso-06.webp"
+      },
+      {
+        "tema": "corpo",
+        "titolo": "Sentire le mani",
+        "storia": "Tolle suggerisce un esercizio: chiudere gli occhi e sentire le mani dall'interno, il loro calore e il loro formicolio, senza guardarle. Poi i piedi, le braccia, tutto il corpo. Concentrarsi sul corpo porta la mente nel presente.",
+        "testo": "Il corpo vive sempre nel presente. Ascoltarlo è un modo semplice per uscire dal rumore dei pensieri.",
+        "pratica": "Prima di una riunione tesa, senti per trenta secondi il peso del corpo sulla sedia.",
+        "immagine": "storie/14-filosofia/il-potere-di-adesso-07.webp"
+      }
+    ]
+  },
+  {
+    "idLibreria": 136,
+    "categoria": "Filosofia",
+    "libro": "Tao Te Ching",
+    "autore": "Lao Tzu",
+    "schede": [
+      {
+        "tema": "origini",
+        "titolo": "Il vecchio sul bufalo",
+        "storia": "Secondo una leggenda Laozi, archivista alla corte dei Zhou, stanco della corruzione, partì verso ovest in groppa a un bufalo d'acqua. Al passo di frontiera il guardiano lo pregò di lasciare per iscritto la sua saggezza. Laozi scrisse circa cinquemila caratteri e scomparve.",
+        "testo": "Il Tao Te Ching è un testo breve e misterioso. Parla di un ordine naturale delle cose che non si può definire fino in fondo.",
+        "pratica": "Leggi un capitolo del Tao Te Ching e lascia che le immagini ti restino in testa durante la giornata."
+      },
+      {
+        "tema": "acqua",
+        "titolo": "L'acqua",
+        "storia": "Niente al mondo è più morbido e debole dell'acqua, dice il testo, eppure niente la batte nel consumare ciò che è duro e forte. L'acqua scorre in basso, dove nessuno vuole stare, e nutre tutto senza contendere.",
+        "testo": "La forza vera spesso è flessibile. Chi si adatta, come l'acqua, supera ostacoli che la rigidità non vince.",
+        "pratica": "Davanti a un conflitto prova a cedere su un punto secondario per ottenere quello che conta."
+      },
+      {
+        "tema": "azione",
+        "titolo": "Agire senza forzare",
+        "storia": "Il testo parla di wu wei, che si può tradurre come agire senza forzare. Un buon artigiano segue la venatura del legno invece di combatterla. Un nuotatore esperto si lascia portare dalla corrente invece di lottare contro di essa.",
+        "testo": "Le azioni più efficaci seguono la natura delle cose. Forzare troppo crea resistenza e fatica.",
+        "pratica": "Nel tuo lavoro cerca il punto in cui stai forzando e prova a fare con più leggerezza."
+      },
+      {
+        "tema": "vuoto",
+        "titolo": "La ruota e il vaso",
+        "storia": "Trenta raggi convergono nel mozzo, ma è il vuoto al centro che fa girare la ruota. Si modella l'argilla per fare un vaso, ma è il vuoto dentro che lo rende utile. Si aprono porte e finestre in una casa, ed è lo spazio vuoto che la rende abitabile.",
+        "testo": "Ciò che sembra assente spesso è ciò che rende utili le cose. Spazio, silenzio e pause hanno un valore.",
+        "pratica": "Lascia uno spazio vuoto nella tua agenda di domani, senza riempirlo."
+      },
+      {
+        "tema": "leadership",
+        "titolo": "Il capo che non si vede",
+        "storia": "Il miglior capo, dice il testo, è quello di cui la gente sa appena che esiste. Quando ha finito il suo lavoro, le persone dicono: l'abbiamo fatto da soli. Sotto di lui c'è chi lo ama, poi chi lo teme e infine chi lo disprezza.",
+        "testo": "Guidare bene significa permettere agli altri di fare, senza mettersi al centro. Il merito lasciato agli altri rafforza il gruppo.",
+        "pratica": "Quando il tuo gruppo raggiunge un risultato, lascia che il merito vada a chi ha lavorato."
+      },
+      {
+        "tema": "conoscenza",
+        "titolo": "Conoscere sé stessi",
+        "storia": "Chi conosce gli altri è intelligente, dice il testo, chi conosce sé stesso è illuminato. Chi vince gli altri è forte, chi vince sé stesso è potente. Chi sa di avere abbastanza è ricco.",
+        "testo": "La conoscenza di sé e la padronanza di sé valgono più del successo sugli altri. Sapersi accontentare è una forma di ricchezza.",
+        "pratica": "Annota stasera un momento della giornata in cui hai reagito d'istinto e cosa ti ha mosso."
+      },
+      {
+        "tema": "inizi",
+        "titolo": "Il primo passo",
+        "storia": "Un albero che si abbraccia a stento nasce da un germoglio sottile. Una torre di nove piani nasce da un mucchio di terra. Un viaggio di mille miglia comincia da un passo sotto i piedi.",
+        "testo": "Le cose grandi cominciano piccole. Conviene occuparsi dei problemi quando sono ancora facili da risolvere.",
+        "pratica": "Scegli un progetto grande che rimandi e fai oggi il primo passo, anche minimo."
+      }
+    ]
+  },
+  {
+    "idLibreria": 137,
+    "categoria": "Filosofia",
+    "libro": "Lettera sulla felicità",
+    "autore": "Epicuro",
+    "schede": [
+      {
+        "tema": "filosofia",
+        "titolo": "Mai troppo presto",
+        "storia": "Epicuro scrive a Meneceo che nessuno è troppo giovane o troppo vecchio per occuparsi della felicità. Chi dice che non è ancora il momento di filosofare, o che è passato, è come chi dice che non è il momento di essere felice.",
+        "testo": "Pensare a come vivere bene serve a ogni età. Rimandare la riflessione significa rimandare la felicità.",
+        "pratica": "Dedica dieci minuti stasera a chiederti cosa ti rende davvero sereno."
+      },
+      {
+        "tema": "morte",
+        "titolo": "La morte non è niente per noi",
+        "storia": "Epicuro offre un ragionamento semplice: quando ci siamo noi la morte non c'è, e quando c'è la morte non ci siamo più noi. Il male e il bene stanno nelle sensazioni, e la morte è l'assenza di sensazioni. Temerla in anticipo è un dolore inutile.",
+        "testo": "La paura della morte rovina la vita più della morte stessa. Accettare la fine rende più lieve il presente.",
+        "pratica": "Quando ti assale la paura della fine, ripeti il ragionamento di Epicuro e torna a ciò che stai facendo."
+      },
+      {
+        "tema": "desideri",
+        "titolo": "Tre tipi di desideri",
+        "storia": "Epicuro divide i desideri in tre gruppi. Ci sono quelli naturali e necessari, come mangiare e dormire. Quelli naturali ma non necessari, come un cibo raffinato. E quelli vani, come la fama o la ricchezza senza limite, che non si saziano mai.",
+        "testo": "La felicità si raggiunge soddisfacendo i desideri necessari e lasciando andare quelli vani. Questi ultimi portano solo inquietudine.",
+        "pratica": "Elenca tre cose che desideri e chiediti in quale dei tre gruppi stanno."
+      },
+      {
+        "tema": "piacere",
+        "titolo": "Pane e acqua",
+        "storia": "Epicuro, il filosofo del piacere, mangiava soprattutto pane e beveva acqua. In una lettera chiede a un amico di mandargli un vasetto di formaggio, così da potersi concedere un banchetto quando vuole. Per lui pane e acqua davano il piacere più alto a chi ha fame.",
+        "testo": "Il piacere per Epicuro è assenza di dolore e di turbamento, non lusso. Le cose semplici bastano, e il superfluo diventa una festa.",
+        "pratica": "Concediti oggi un piacere semplice e gustalo con calma."
+      },
+      {
+        "tema": "amicizia",
+        "titolo": "Il Giardino",
+        "storia": "Intorno al 306 avanti Cristo Epicuro comprò un orto ad Atene e ci fondò la sua scuola, il Giardino. Accoglieva amici, donne e anche schiavi, cosa rara per l'epoca. Si viveva insieme, con poco, parlando di filosofia.",
+        "testo": "Per Epicuro l'amicizia è tra i beni più grandi per la felicità. Vivere tra amici conta più di possedere molto.",
+        "pratica": "Organizza una cena semplice con gli amici che ti fanno stare bene."
+      },
+      {
+        "tema": "prudenza",
+        "titolo": "Scegliere i piaceri",
+        "storia": "Un bicchiere in più stasera porta mal di testa domani. Una fatica oggi porta una salute migliore tra un mese. Epicuro scrive che non ogni piacere va scelto e non ogni dolore va evitato: bisogna valutarne le conseguenze.",
+        "testo": "La saggezza sta nel calcolare piaceri e dolori nel tempo. A volte un piccolo dolore porta un piacere più grande.",
+        "pratica": "Davanti a una tentazione chiediti come ti sentirai domattina."
+      },
+      {
+        "tema": "serenità",
+        "titolo": "Il quadrifarmaco",
+        "storia": "I seguaci di Epicuro riassumevano il suo insegnamento in quattro rimedi: non temere gli dèi, non temere la morte, il bene è facile da procurarsi, il male è facile da sopportare. Lo chiamavano quadrifarmaco.",
+        "testo": "Gran parte dell'infelicità nasce da paure inutili. Pochi principi chiari bastano per ritrovare la calma.",
+        "pratica": "Scrivi le quattro frasi su un foglio e tienile dove le vedi ogni giorno."
+      }
+    ]
+  },
+  {
+    "idLibreria": 138,
+    "categoria": "Filosofia",
+    "libro": "Walden, ovvero Vita nei boschi",
+    "autore": "Henry David Thoreau",
+    "schede": [
+      {
+        "tema": "semplicità",
+        "titolo": "La capanna sul lago",
+        "storia": "Il 4 luglio 1845 Henry David Thoreau andò a vivere in una capanna costruita da lui sulle rive del lago Walden, in Massachusetts, su un terreno del suo amico Emerson. Aveva speso circa 28 dollari di materiali. Ci rimase due anni, due mesi e due giorni.",
+        "testo": "Si può vivere bene con molto meno di quanto si pensa. Thoreau volle provarlo con un esperimento su di sé.",
+        "pratica": "Fai l'elenco delle spese di un mese e segna quelle che potresti togliere senza rimpianti."
+      },
+      {
+        "tema": "scopo",
+        "titolo": "Vivere con intenzione",
+        "storia": "Thoreau spiega perché andò nei boschi: voleva vivere con intenzione, affrontare solo i fatti essenziali della vita e vedere se poteva imparare ciò che avevano da insegnare. Non voleva scoprire, in punto di morte, di non aver vissuto.",
+        "testo": "Vivere con intenzione significa scegliere ciò che conta invece di seguire le abitudini. Ogni tanto serve fermarsi a chiederselo.",
+        "pratica": "Chiediti cosa faresti diversamente se sapessi di avere solo un anno davanti."
+      },
+      {
+        "tema": "denaro",
+        "titolo": "Il costo di una cosa",
+        "storia": "Thoreau scrive che il costo di una cosa è la quantità di vita che bisogna scambiare per averla, subito o col tempo. Una casa grande costa anni di lavoro. Un oggetto in più costa ore della nostra vita.",
+        "testo": "Ogni spesa si paga con il tempo della propria vita. Pensarci così cambia il valore di molte cose.",
+        "pratica": "Prima del prossimo acquisto importante, calcola quante ore di lavoro ti costa."
+      },
+      {
+        "tema": "oggetti",
+        "titolo": "Le tre pietre",
+        "storia": "Sulla scrivania della capanna Thoreau teneva tre pezzi di calcare. Si accorse che doveva spolverarli ogni giorno e li buttò dalla finestra, disgustato. Non voleva oggetti che chiedessero manutenzione senza dare nulla in cambio.",
+        "testo": "Ogni oggetto chiede tempo e attenzione. Avere meno cose libera energia per ciò che conta.",
+        "pratica": "Scegli tre oggetti che ti fanno solo perdere tempo e regalali o buttali."
+      },
+      {
+        "tema": "coscienza",
+        "titolo": "La notte in prigione",
+        "storia": "Nel 1846, mentre viveva a Walden, Thoreau si rifiutò di pagare una tassa per protesta contro la schiavitù e la guerra con il Messico. Passò una notte in prigione, finché qualcuno pagò per lui. Da questa esperienza nacque il saggio sulla disobbedienza civile.",
+        "testo": "Seguire la propria coscienza a volte ha un prezzo. Le idee di Thoreau ispirarono poi Gandhi e Martin Luther King.",
+        "pratica": "Pensa a un principio che per te conta e a una piccola scelta quotidiana che lo rispetti."
+      },
+      {
+        "tema": "notizie",
+        "titolo": "Le notizie",
+        "storia": "Thoreau era scettico sui giornali. Scriveva che se hai letto di un uomo derubato o ucciso, di una nave affondata o di una casa bruciata, non hai bisogno di leggere di un altro. Una volta capito il principio, i casi singoli aggiungono poco.",
+        "testo": "Gran parte delle notizie ripete le stesse storie con nomi diversi. Seguirle tutte toglie tempo a cose più utili.",
+        "pratica": "Per una settimana leggi le notizie una sola volta al giorno, a un orario fisso."
+      },
+      {
+        "tema": "cambiamento",
+        "titolo": "Lasciare il bosco",
+        "storia": "Dopo due anni Thoreau lasciò Walden. Scrisse che se ne andò per una ragione buona quanto quella per cui era arrivato: gli sembrava di avere altre vite da vivere. Non voleva trasformare l'esperimento in una nuova routine.",
+        "testo": "Anche le scelte giuste hanno una fine. Cambiare strada quando un'esperienza ha dato ciò che doveva è segno di libertà.",
+        "pratica": "Pensa a un'abitudine che un tempo ti faceva bene e chiediti se ti serve ancora."
+      }
+    ]
+  },
+  {
+    "idLibreria": 139,
+    "categoria": "Filosofia",
+    "libro": "La saggezza dell'insicurezza",
+    "autore": "Alan Watts",
+    "schede": [
+      {
+        "tema": "ansia",
+        "titolo": "L'età dell'ansia",
+        "storia": "Nel 1951 Alan Watts, filosofo inglese trasferito negli Stati Uniti, scrisse che il suo tempo era un'età dell'ansia. La gente aveva più comodità che mai, ma cercava ossessivamente sicurezza: nel lavoro, nei soldi, nelle certezze religiose perdute.",
+        "testo": "Più cerchiamo di avere tutto sotto controllo, più ci sentiamo insicuri. La sicurezza assoluta non esiste.",
+        "pratica": "Scrivi una cosa di cui cerchi la certezza assoluta e chiediti se è possibile ottenerla."
+      },
+      {
+        "tema": "paradosso",
+        "titolo": "Restare a galla",
+        "storia": "Chi cade in acqua e si agita per restare a galla va a fondo. Chi si rilassa e si lascia sostenere dall'acqua galleggia. Watts usa questa immagine per descrivere il paradosso della sicurezza: aggrapparsi fa affondare.",
+        "testo": "Lottare contro l'incertezza la rende più pesante. Accettarla permette di muoversi con più calma.",
+        "pratica": "Quando senti l'ansia stringerti, rilassa le spalle e lascia che il respiro rallenti."
+      },
+      {
+        "tema": "presente",
+        "titolo": "Vivere nell'attesa",
+        "storia": "Watts nota che molti vivono sempre in attesa: la promozione, le vacanze, la pensione. Quando arrivano, la mente è già proiettata verso il prossimo traguardo. Così il presente, l'unico momento reale, passa senza essere vissuto.",
+        "testo": "Rimandare la vita a un momento futuro significa non viverla mai. La realtà accade solo adesso.",
+        "pratica": "Oggi, durante un pasto, concentrati solo sul cibo e su chi hai di fronte."
+      },
+      {
+        "tema": "dolore",
+        "titolo": "Smettere di resistere",
+        "storia": "Watts scrive che quando proviamo dolore aggiungiamo un secondo dolore: la lotta per non sentirlo. Come chi ha freddo e si irrigidisce, sentendo più freddo. Smettere di opporsi non toglie il dolore, ma lo rende più leggero.",
+        "testo": "La resistenza a ciò che proviamo aumenta la sofferenza. Accettare le emozioni le fa passare prima.",
+        "pratica": "Quando provi un'emozione spiacevole, nominala ad alta voce e lasciala esserci per un minuto."
+      },
+      {
+        "tema": "io",
+        "titolo": "L'io che osserva",
+        "storia": "Ci sentiamo come qualcuno che sta dentro la testa e osserva le esperienze dall'esterno. Watts sostiene che questa separazione è un'illusione: non c'è un io separato dalle sensazioni che prova. Quando c'è dolore, siamo quel dolore.",
+        "testo": "Molta ansia nasce dall'idea di un io che deve controllare tutto ciò che vive. Lasciarla andare rende l'esperienza più semplice.",
+        "pratica": "Per qualche minuto ascolta i suoni intorno a te senza commentarli."
+      },
+      {
+        "tema": "acqua",
+        "titolo": "L'acqua in mano",
+        "storia": "Se provi a stringere l'acqua nel pugno, scivola via. Se tieni la mano aperta, puoi raccoglierla. Watts usa immagini come questa per dire che la vita, come l'acqua, non si può afferrare. Si può solo accogliere.",
+        "testo": "Cercare di trattenere tutto fa perdere ciò che si ha. Un atteggiamento aperto permette di godere di più.",
+        "pratica": "Pensa a una cosa o una persona che cerchi di controllare troppo e prova a lasciarle più spazio."
+      },
+      {
+        "tema": "consapevolezza",
+        "titolo": "Il pensiero sul pensiero",
+        "storia": "Watts nota che molti pensano di continuo a sé stessi: sono felice? Sto facendo bene? Questo controllo continuo, come chi si guarda allo specchio mentre balla, rovina l'esperienza. Il ballerino che pensa ai piedi inciampa.",
+        "testo": "L'eccesso di attenzione su sé stessi blocca la spontaneità. Immergersi in ciò che si fa porta più serenità.",
+        "pratica": "Durante un'attività che ti piace, smetti di chiederti se la stai facendo bene."
+      }
+    ]
+  },
+  {
+    "idLibreria": 140,
+    "categoria": "Filosofia",
+    "libro": "Le consolazioni della filosofia",
+    "autore": "Alain de Botton",
+    "schede": [
+      {
+        "tema": "popolarità",
+        "titolo": "Socrate e la maggioranza",
+        "storia": "Nel 399 avanti Cristo una giuria di cinquecento ateniesi condannò Socrate a morte per empietà e corruzione dei giovani. Socrate non cambiò le sue idee per salvarsi. De Botton parte da qui per chiederci quanto valga l'opinione della maggioranza.",
+        "testo": "Il fatto che molti pensino una cosa non la rende vera. Conta la qualità degli argomenti, non il numero di chi li sostiene.",
+        "pratica": "Davanti a una critica, chiediti se è fondata invece di contare quanti la pensano così."
+      },
+      {
+        "tema": "denaro",
+        "titolo": "Epicuro e i soldi",
+        "storia": "De Botton racconta che Epicuro, pur parlando di piacere, viveva in modo frugale. Per essere felici, secondo lui, servono amici, libertà e tempo per pensare. Il denaro aiuta poco se mancano queste tre cose.",
+        "testo": "Ciò che ci manca per essere felici raramente si compra. Amicizia, autonomia e riflessione contano più di un reddito alto.",
+        "pratica": "Chiediti quale delle tre cose di Epicuro manca di più nella tua vita oggi."
+      },
+      {
+        "tema": "frustrazione",
+        "titolo": "Seneca e la rabbia",
+        "storia": "Seneca scriveva che ci arrabbiamo quando la realtà non corrisponde alle nostre aspettative. Il traffico, una chiave persa, un servo lento ci sorprendono perché abbiamo pensato che non sarebbe successo. Quando Nerone gli ordinò di uccidersi, consolò gli amici che piangevano.",
+        "testo": "La rabbia nasce spesso da aspettative troppo ottimistiche. Prevedere gli intoppi rende più calmi quando arrivano.",
+        "pratica": "La mattina pensa a cosa potrebbe andare storto oggi, così da non sorprenderti."
+      },
+      {
+        "tema": "inadeguatezza",
+        "titolo": "Montaigne e il corpo",
+        "storia": "Montaigne scriveva di tutto, anche delle sue digestioni, dei calcoli renali e dei suoi limiti di memoria. De Botton nota che lo faceva per consolarci: le persone importanti hanno gli stessi bisogni e le stesse debolezze di tutti.",
+        "testo": "Sentirsi inadeguati è comune. Accettare i propri limiti come parte dell'essere umani toglie vergogna.",
+        "pratica": "Racconta a un amico un tuo piccolo limite e vedi come reagisce."
+      },
+      {
+        "tema": "amore",
+        "titolo": "Schopenhauer e il cuore spezzato",
+        "storia": "Schopenhauer visse a lungo da solo con i suoi cani barboni. Pensava che l'amore fosse guidato da una forza cieca che vuole la continuazione della specie. De Botton usa le sue idee per consolare chi soffre per amore: il rifiuto non dice molto sul nostro valore.",
+        "testo": "Molti amori finiscono per ragioni che non dipendono da noi. Capirlo rende il rifiuto meno personale.",
+        "pratica": "Se hai una delusione d'amore, scrivi i motivi per cui potrebbe non dipendere da te."
+      },
+      {
+        "tema": "difficoltà",
+        "titolo": "Nietzsche e le montagne",
+        "storia": "Nietzsche passava le estati a Sils Maria, in Svizzera, camminando ore tra le montagne. Pensava che le difficoltà fossero necessarie per crescere, come il giardiniere che usa anche le radici spinose. De Botton lo cita per chi attraversa un periodo duro.",
+        "testo": "Le difficoltà sono spesso il terreno da cui nasce la crescita. Evitarle sempre rende la vita più piccola.",
+        "pratica": "Pensa a una difficoltà passata e scrivi cosa ti ha insegnato."
+      },
+      {
+        "tema": "filosofia",
+        "titolo": "La filosofia come consolazione",
+        "storia": "De Botton scrive per lettori comuni, non per accademici. Mostra come i filosofi possono aiutarci con problemi quotidiani: impopolarità, mancanza di soldi, frustrazione, inadeguatezza, amore e difficoltà. Per lui la filosofia è uno strumento pratico.",
+        "testo": "La filosofia può aiutare a vivere meglio. Le idee dei grandi pensatori servono anche nelle giornate normali.",
+        "pratica": "Scegli un problema che hai e cerca cosa ne pensava un filosofo che conosci."
+      }
+    ]
+  }
 ]

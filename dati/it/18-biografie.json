@@ -1,572 +1,579 @@
 [
- {
-  "idLibreria": 171,
-  "categoria": "Biografie",
-  "libro": "L'arte della vittoria",
-  "autore": "Phil Knight",
-  "schede": [
-   {
-    "tema": "inizi",
-    "titolo": "Un'idea folle",
-    "storia": "Nel 1962, appena finiti gli studi, Phil Knight partì per il Giappone con un'idea: importare scarpe da corsa giapponesi negli Stati Uniti. Alla Onitsuka si presentò come rappresentante della Blue Ribbon Sports, un'azienda che ancora non esisteva. Tornato in Oregon, vendeva le scarpe dal bagagliaio dell'auto alle gare di atletica.",
-    "testo": "Molte imprese cominciano con un'idea che sembra folle e mezzi minimi. Partire subito, anche in piccolo, conta più del piano perfetto.",
-    "pratica": "Fai questa settimana il primo passo concreto verso un'idea che rimandi da tempo."
-   },
-   {
-    "tema": "innovazione",
-    "titolo": "La piastra per i waffle",
-    "storia": "Bill Bowerman, allenatore di atletica e socio di Knight, cercava una suola leggera con buona presa. Una mattina, guardando la piastra per i waffle della moglie, ebbe un'idea. Ci versò dentro della gomma liquida e rovinò la piastra, ma nacque la suola waffle che rese famose le prime Nike.",
-    "testo": "Le idee migliori arrivano spesso da oggetti comuni guardati con occhi nuovi. Bisogna essere disposti a sporcarsi le mani.",
-    "pratica": "Guarda un oggetto di casa e chiediti come potrebbe risolvere un problema del tuo lavoro."
-   },
-   {
-    "tema": "nome",
-    "titolo": "Il nome deciso all'ultimo",
-    "storia": "Nel 1971 la nuova linea di scarpe aveva bisogno di un nome entro poche ore. Knight voleva Dimension Six. Un collaboratore, Jeff Johnson, disse di aver sognato la parola Nike, la dea greca della vittoria. Knight non era convinto, ma scelse quella. Il logo, lo swoosh, lo disegnò una studentessa per 35 dollari.",
-    "testo": "Molte decisioni storiche nascono sotto pressione e con poca certezza. Il valore di una scelta si costruisce dopo, con il lavoro.",
-    "pratica": "Davanti a una scelta piccola che ti blocca da giorni, decidi entro oggi."
-   },
-   {
-    "tema": "soldi",
-    "titolo": "Sempre senza soldi",
-    "storia": "Per anni Blue Ribbon crebbe molto in fretta, ma Knight non aveva mai liquidità: ogni dollaro veniva reinvestito in nuove scarpe. Le banche gli chiusero i crediti più volte. Lo salvò una società commerciale giapponese, la Nissho Iwai, che credette in lui.",
-    "testo": "Crescere in fretta può mettere in crisi un'azienda per mancanza di liquidità. I partner che si fidano nei momenti difficili sono preziosi.",
-    "pratica": "Controlla quanti mesi potresti coprire le tue spese se le entrate si fermassero."
-   },
-   {
-    "tema": "persone",
-    "titolo": "La squadra",
-    "storia": "Knight racconta che i suoi primi collaboratori erano persone strane, appassionate, spesso disordinate. Un ex corridore che scriveva lettere lunghissime, un contabile in sovrappeso, un avvocato in sedia a rotelle. Li chiamava i suoi buttface. Erano uniti dalla voglia di vincere.",
-    "testo": "Le squadre migliori non sono fatte di persone perfette. Contano la passione comune e la fiducia reciproca.",
-    "pratica": "Pensa a un collega con cui lavori bene anche se è molto diverso da te."
-   },
-   {
-    "tema": "ostacoli",
-    "titolo": "La dogana",
-    "storia": "Alla fine degli anni Settanta il governo americano chiese a Nike circa 25 milioni di dollari di dazi arretrati, una cifra che l'avrebbe fatta fallire. Dietro c'erano anche i concorrenti. Knight combatté per anni, con avvocati e politici, fino a un accordo.",
-    "testo": "Anche le aziende di successo affrontano minacce che possono distruggerle. La resistenza nei momenti duri decide la sopravvivenza.",
-    "pratica": "Pensa a un ostacolo esterno che temi nel tuo lavoro e a chi potrebbe aiutarti ad affrontarlo."
-   },
-   {
-    "tema": "perseveranza",
-    "titolo": "Non fermarti",
-    "storia": "Knight apre e chiude il libro con lo stesso pensiero: lascia che gli altri chiamino folle la tua idea, tu continua. Non fermarti, nemmeno quando sembra il momento giusto per farlo. Lui stesso ammette di aver pensato molte volte di mollare.",
-    "testo": "Le idee che cambiano qualcosa vengono spesso derise all'inizio. Andare avanti nonostante i dubbi è ciò che separa chi ci prova da chi ci riesce.",
-    "pratica": "Scrivi su un foglio la tua idea più importante e attaccalo dove lo vedi ogni giorno."
-   }
-  ]
- },
- {
-  "idLibreria": 172,
-  "categoria": "Biografie",
-  "libro": "Autobiografia",
-  "autore": "Benjamin Franklin",
-  "schede": [
-   {
-    "tema": "virtù",
-    "titolo": "Le tredici virtù",
-    "storia": "A vent'anni circa Benjamin Franklin decise di raggiungere la perfezione morale. Scelse tredici virtù, tra cui temperanza, ordine, risolutezza e umiltà. Ogni settimana si concentrava su una, segnando con un puntino nero su un quaderno ogni mancanza. Scoprì di avere molti più difetti di quanto pensasse.",
-    "testo": "Misurare le proprie abitudini mostra quanto si è lontani dall'obiettivo. Concentrarsi su una cosa alla volta rende il miglioramento possibile.",
-    "pratica": "Scegli una qualità da migliorare e segna ogni sera se l'hai praticata."
-   },
-   {
-    "tema": "inizi",
-    "titolo": "Due pagnotte sotto il braccio",
-    "storia": "A diciassette anni Franklin scappò da Boston e arrivò a Filadelfia con pochi soldi in tasca. Comprò tre grandi pagnotte e camminò per la città con una sotto ciascun braccio, mangiando la terza. Una ragazza lo vide da una porta e rise. Anni dopo diventò sua moglie.",
-    "testo": "Anche le vite straordinarie cominciano spesso in modo umile e un po' ridicolo. Il punto di partenza non decide il punto di arrivo.",
-    "pratica": "Ricorda un tuo inizio difficile e scrivi cosa ti ha insegnato."
-   },
-   {
-    "tema": "scrittura",
-    "titolo": "Imparare a scrivere",
-    "storia": "Da ragazzo Franklin voleva scrivere meglio. Prendeva articoli di una rivista inglese, lo Spectator, ne annotava i punti principali e dopo qualche giorno provava a riscriverli da capo. Poi confrontava la sua versione con l'originale e correggeva i suoi errori.",
-    "testo": "Imitare un modello e confrontarsi con esso è un modo efficace di imparare. Il confronto mostra subito dove migliorare.",
-    "pratica": "Prendi un testo scritto bene, riassumilo, e tra due giorni prova a riscriverlo da solo."
-   },
-   {
-    "tema": "amicizia",
-    "titolo": "Il club dei giovani artigiani",
-    "storia": "Nel 1727 Franklin fondò con alcuni amici il Junto, un club di artigiani e commercianti che si riuniva ogni venerdì sera. Discutevano di morale, politica e scienza, e si aiutavano negli affari. Dal Junto nacquero una biblioteca pubblica e molte iniziative per la città.",
-    "testo": "Un gruppo di persone che si incontra con regolarità per migliorare può cambiare una comunità. Le idee crescono nel confronto.",
-    "pratica": "Proponi a due o tre persone un incontro mensile per parlare di ciò che state imparando."
-   },
-   {
-    "tema": "relazioni",
-    "titolo": "Il libro in prestito",
-    "storia": "Un collega dell'assemblea della Pennsylvania era ostile a Franklin. Invece di cercare di piacergli, Franklin gli chiese in prestito un libro raro della sua biblioteca. L'uomo glielo prestò, Franklin lo restituì ringraziando. Da allora il rivale diventò gentile e poi amico.",
-    "testo": "Chi ci ha fatto un favore tende a volerci più bene. Chiedere un piccolo aiuto può trasformare un rapporto difficile.",
-    "pratica": "Chiedi un piccolo favore a una persona con cui hai un rapporto freddo."
-   },
-   {
-    "tema": "umiltà",
-    "titolo": "Parole meno sicure",
-    "storia": "Da giovane Franklin amava vincere le discussioni e usava parole come certamente e senza dubbio. Si accorse che così irritava gli altri. Cominciò a dire mi sembra, penso, se non sbaglio. Le sue idee vennero accettate più facilmente.",
-    "testo": "Esprimere le proprie idee con modestia le rende più facili da accettare. Sembrare troppo sicuri allontana chi ascolta.",
-    "pratica": "Nella prossima discussione presenta la tua idea con «mi sembra che» invece di «è così»."
-   },
-   {
-    "tema": "ragione",
-    "titolo": "Il pesce e la ragione",
-    "storia": "Per anni Franklin fu vegetariano, anche per risparmiare soldi da spendere in libri. Durante un viaggio in nave, vide che nei pesci pescati c'erano pesci più piccoli. Pensò: se si mangiano tra loro, perché non dovrei mangiarli io? E mangiò. Commentò che è comodo essere creature ragionevoli: si trova sempre una ragione per ciò che si vuole fare.",
-    "testo": "Spesso usiamo la ragione per giustificare ciò che desideriamo già. Riconoscerlo aiuta a essere più onesti con noi stessi.",
-    "pratica": "Davanti a una decisione che ti fa comodo, chiediti se stai cercando ragioni o scuse."
-   }
-  ]
- },
- {
-  "idLibreria": 173,
-  "categoria": "Biografie",
-  "libro": "Steve Jobs",
-  "autore": "Walter Isaacson",
-  "schede": [
-   {
-    "tema": "qualità",
-    "titolo": "Il retro della staccionata",
-    "storia": "Il padre adottivo di Steve Jobs, Paul, era un meccanico che costruiva mobili e staccionate. Insegnò al figlio a rifinire bene anche il retro di un armadio, la parte che nessuno vede. Anni dopo Jobs pretese che anche i circuiti interni del Macintosh fossero belli.",
-    "testo": "La qualità vera riguarda anche i dettagli che nessuno vedrà. È un modo di rispettare il proprio lavoro.",
-    "pratica": "Rifinisci oggi una parte del tuo lavoro che nessuno controllerà."
-   },
-   {
-    "tema": "curiosità",
-    "titolo": "Il corso di calligrafia",
-    "storia": "Dopo aver lasciato il Reed College, Jobs restò nel campus a seguire corsi che lo incuriosivano. Uno era di calligrafia: imparò la bellezza dei caratteri e delle spaziature. Dieci anni dopo quel corso influenzò i caratteri del primo Macintosh.",
-    "testo": "Ciò che si impara per curiosità può diventare utile molto più tardi. I collegamenti si vedono solo guardando indietro.",
-    "pratica": "Segui una lezione o un corso breve su un argomento che non ha niente a che fare con il tuo lavoro."
-   },
-   {
-    "tema": "persuasione",
-    "titolo": "Il campo di distorsione della realtà",
-    "storia": "I collaboratori di Jobs parlavano del suo campo di distorsione della realtà. Riusciva a convincere le persone che una cosa impossibile si poteva fare, e spesso ci riuscivano davvero. Altre volte quella pressione produceva scadenze irrealistiche e molta tensione.",
-    "testo": "Una visione forte può spingere le persone oltre i limiti che credevano di avere. Ma ignorare la realtà ha anche costi pesanti.",
-    "pratica": "Pensa a un obiettivo che giudichi impossibile e chiediti cosa servirebbe davvero per raggiungerlo."
-   },
-   {
-    "tema": "fallimento",
-    "titolo": "Licenziato da Apple",
-    "storia": "Nel 1985 Jobs fu allontanato dall'azienda che aveva fondato. Fondò NeXT e comprò la società che sarebbe diventata Pixar. Più tardi disse che essere licenziato era stata la cosa migliore che gli fosse successa: lo aveva liberato e fatto ricominciare.",
-    "testo": "Un grande fallimento può aprire una fase nuova. Spesso si cresce di più nei momenti in cui si riparte da zero.",
-    "pratica": "Ripensa a un tuo fallimento e scrivi cosa è nato grazie a esso."
-   },
-   {
-    "tema": "semplicità",
-    "titolo": "Quattro prodotti",
-    "storia": "Quando tornò in Apple nel 1997, l'azienda vendeva decine di modelli di computer e stava fallendo. Jobs disegnò su una lavagna una griglia con quattro caselle: consumatori e professionisti, fisso e portatile. Un prodotto per casella. Tutto il resto fu eliminato.",
-    "testo": "Concentrarsi su poche cose fatte bene può salvare un'organizzazione. Dire no a molte idee è difficile, ma necessario.",
-    "pratica": "Elenca i tuoi progetti e scegline quattro su cui concentrarti, mettendo in pausa il resto."
-   },
-   {
-    "tema": "ambizione",
-    "titolo": "Il vetro dell'iPhone",
-    "storia": "Poco prima del lancio dell'iPhone, Jobs decise che lo schermo doveva essere di vetro e non di plastica, perché la plastica si graffiava. Chiamò l'amministratore delegato di Corning, Wendell Weeks, e gli chiese un vetro speciale in sei mesi. Weeks disse che era impossibile. Jobs insistette, e il vetro arrivò in tempo.",
-    "testo": "Pretendere molto, anche oltre ciò che sembra possibile, a volte ottiene risultati incredibili. Serve però un partner capace.",
-    "pratica": "Chiedi a un collaboratore di provare a migliorare un risultato che entrambi considerate già buono."
-   },
-   {
-    "tema": "salute",
-    "titolo": "La scelta sbagliata",
-    "storia": "Nel 2003 a Jobs fu diagnosticato un tumore al pancreas di un tipo operabile. Per circa nove mesi rifiutò l'intervento, provando diete e cure alternative. Isaacson racconta che anni dopo Jobs disse di essersene pentito. Morì nel 2011.",
-    "testo": "Anche le persone brillanti possono fare scelte sbagliate su ciò che non conoscono. Fidarsi degli esperti a volte è la scelta più saggia.",
-    "pratica": "Su una questione di salute, chiedi sempre il parere di un medico prima di decidere da solo."
-   }
-  ]
- },
- {
-  "idLibreria": 174,
-  "categoria": "Biografie",
-  "libro": "Open. La mia storia",
-  "autore": "Andre Agassi",
-  "schede": [
-   {
-    "tema": "odio",
-    "titolo": "Odio il tennis",
-    "storia": "Andre Agassi apre il libro con una confessione: odia il tennis, di un odio oscuro e segreto, e lo ha sempre odiato. Lo ha giocato per tutta la vita perché suo padre aveva deciso così quando lui era bambino.",
-    "testo": "Si può diventare bravissimi in qualcosa che non si è scelto. Ma la fatica di vivere una vita decisa da altri pesa.",
-    "pratica": "Chiediti quali scelte della tua vita hai fatto tu e quali hai ereditato da altri."
-   },
-   {
-    "tema": "infanzia",
-    "titolo": "Il drago",
-    "storia": "Il padre di Agassi costruì una macchina lanciapalle modificata, che Andre chiamava il drago. Ogni giorno gli faceva colpire 2.500 palle. Il padre calcolava che così avrebbe colpito quasi un milione di palle all'anno e che un bambino che colpisce un milione di palle all'anno sarebbe diventato imbattibile.",
-    "testo": "La ripetizione estrema costruisce il talento, ma a quel prezzo può lasciare ferite profonde. Il metodo conta quanto il risultato.",
-    "pratica": "Pensa a un'abilità che hai costruito con la ripetizione e a cosa ti è costata."
-   },
-   {
-    "tema": "immagine",
-    "titolo": "La parrucca",
-    "storia": "Nel 1990 Agassi perdeva i capelli e portava una parrucca. Durante la finale del Roland Garros, il giorno prima la parrucca si era rovinata sotto la doccia, ed era tenuta da forcine. Agassi giocò tutta la partita con il terrore che cadesse. Perse.",
-    "testo": "La paura di essere scoperti toglie energie a ciò che conta. Le maschere che portiamo hanno un costo.",
-    "pratica": "Pensa a qualcosa che nascondi per paura del giudizio e chiediti quanto ti costa."
-   },
-   {
-    "tema": "caduta",
-    "titolo": "La caduta",
-    "storia": "Nel 1997 Agassi era sceso al numero 141 della classifica mondiale e stava male. In quel periodo fece uso di metanfetamina e, risultato positivo a un controllo, mentì all'ATP con una lettera. Più tardi decise di raccontare tutto in questo libro.",
-    "testo": "Anche i campioni attraversano momenti in cui toccano il fondo. Ammettere i propri errori, anche dopo anni, libera.",
-    "pratica": "Pensa a un errore passato che non hai mai ammesso e a chi potresti raccontarlo."
-   },
-   {
-    "tema": "risalita",
-    "titolo": "La risalita",
-    "storia": "Dopo la caduta Agassi ricominciò dai tornei minori, allenandosi con Gil Reyes, il preparatore che per lui era come un padre. Nel 1999 vinse il Roland Garros, completando la vittoria in tutti e quattro i tornei del Grande Slam, e tornò numero uno al mondo.",
-    "testo": "Si può tornare da molto in basso. Servono umiltà per ricominciare e persone che credano in noi.",
-    "pratica": "Individua la persona che ti sostiene di più e ringraziala per qualcosa di preciso."
-   },
-   {
-    "tema": "senso",
-    "titolo": "La scuola",
-    "storia": "Agassi trovò un senso nel tennis quando cominciò a giocare anche per altri. Con i soldi guadagnati fondò a Las Vegas una scuola per bambini di famiglie povere. Lui, che aveva lasciato la scuola presto, voleva offrire ad altri ciò che gli era mancato.",
-    "testo": "Dare uno scopo più grande a ciò che si fa può cambiare il rapporto con il proprio lavoro. Anche un'attività odiata può diventare utile.",
-    "pratica": "Pensa a come il tuo lavoro potrebbe aiutare qualcuno oltre a te."
-   },
-   {
-    "tema": "allenatori",
-    "titolo": "L'allenatore che vedeva il gioco",
-    "storia": "Quando Brad Gilbert diventò suo allenatore, disse ad Agassi che giocava cercando sempre il colpo perfetto. Gli insegnò a giocare sulle debolezze dell'avversario, a essere paziente e a lasciare che fosse l'altro a sbagliare. Agassi cominciò a vincere di più.",
-    "testo": "Un buon allenatore vede ciò che noi non vediamo. A volte vincere significa smettere di cercare la perfezione.",
-    "pratica": "Chiedi a una persona esperta di osservarti al lavoro e di dirti cosa cambieresti."
-   }
-  ]
- },
- {
-  "idLibreria": 175,
-  "categoria": "Biografie",
-  "libro": "Can't Hurt Me",
-  "autore": "David Goggins",
-  "schede": [
-   {
-    "tema": "cambiamento",
-    "titolo": "Da 136 chili ai Navy SEAL",
-    "storia": "A 24 anni David Goggins pesava circa 136 chili e lavorava di notte disinfestando ristoranti dagli scarafaggi. Una sera vide in televisione un documentario sui Navy SEAL. Per essere ammesso doveva perdere quasi 50 chili in meno di tre mesi. Ci riuscì.",
-    "testo": "Un cambiamento enorme comincia con una decisione e un piano duro da seguire ogni giorno. Il punto di partenza non decide dove si arriva.",
-    "pratica": "Scegli un obiettivo che ti sembra lontanissimo e scrivi cosa devi fare oggi per avvicinarti."
-   },
-   {
-    "tema": "verità",
-    "titolo": "Lo specchio della responsabilità",
-    "storia": "Goggins attaccava sullo specchio del bagno dei post-it con i suoi obiettivi e le sue debolezze, scritti senza pietà. Ogni mattina li leggeva. Lo chiama lo specchio della responsabilità: guardarsi in faccia senza scuse.",
-    "testo": "Essere onesti con sé stessi sulle proprie debolezze è il primo passo per superarle. Le scuse tengono fermi.",
-    "pratica": "Scrivi su un post-it una tua debolezza e un obiettivo, e attaccalo sullo specchio."
-   },
-   {
-    "tema": "memoria",
-    "titolo": "Il barattolo dei biscotti",
-    "storia": "Quando sente di non farcela, Goggins pensa al suo barattolo dei biscotti: un elenco mentale di tutte le difficoltà superate in passato. L'infanzia con un padre violento, le prove dei SEAL, le gare. Ricordarle gli dà forza per continuare.",
-    "testo": "Ricordare le vittorie passate aiuta nei momenti difficili. Le prove superate sono una riserva di fiducia.",
-    "pratica": "Scrivi una lista di cinque difficoltà che hai superato e tienila a portata di mano."
-   },
-   {
-    "tema": "limiti",
-    "titolo": "La regola del 40 per cento",
-    "storia": "Goggins sostiene che quando la mente ci dice di essere esausti, abbiamo usato solo circa il 40 per cento delle nostre forze. È una sua regola pratica, non una misura scientifica. Gli serve per ricordarsi che il primo segnale di fatica non è il limite vero.",
-    "testo": "La sensazione di non farcela arriva molto prima del limite reale. Spesso si può andare oltre il punto in cui si vorrebbe smettere.",
-    "pratica": "La prossima volta che vuoi mollare un compito difficile, continua per altri dieci minuti."
-   },
-   {
-    "tema": "prova",
-    "titolo": "Cento miglia senza preparazione",
-    "storia": "Nel 2005 Goggins decise di raccogliere fondi per le famiglie di soldati delle forze speciali morti in missione. Si iscrisse a una gara di 100 miglia in 24 ore quasi senza allenamento. Finì con fratture da stress ai piedi e i reni in difficoltà, ma completò la distanza.",
-    "testo": "La motivazione forte spinge oltre limiti fisici e mentali. Ma il corpo ha un prezzo, e Goggins stesso lo ha pagato.",
-    "pratica": "Pensa a una causa che ti motiva più di qualsiasi premio personale."
-   },
-   {
-    "tema": "record",
-    "titolo": "Le trazioni",
-    "storia": "Nel 2013 Goggins stabilì il record delle trazioni in 24 ore: 4.030 in circa 17 ore. Ci riuscì al terzo tentativo, dopo due fallimenti pubblici in cui si era rotto i palmi delle mani. Ogni fallimento gli aveva insegnato qualcosa da correggere.",
-    "testo": "Fallire in pubblico non è la fine. Analizzare cosa non ha funzionato e riprovare porta più lontano.",
-    "pratica": "Riprova una cosa in cui hai fallito, cambiando un solo elemento."
-   },
-   {
-    "tema": "mente",
-    "titolo": "Fare il callo alla mente",
-    "storia": "Goggins scrive che la mente si indurisce come la pelle delle mani: con l'attrito. Ogni volta che fai qualcosa che non vuoi fare, come correre sotto la pioggia o alzarti presto, la mente diventa un po' più forte. Chiama questo processo fare il callo alla mente.",
-    "testo": "Affrontare volontariamente piccole difficoltà rende più resistenti. La comodità continua indebolisce.",
-    "pratica": "Fai oggi una cosa scomoda che di solito eviti, come una doccia fredda o una telefonata rimandata."
-   }
-  ]
- },
- {
-  "idLibreria": 176,
-  "categoria": "Biografie",
-  "libro": "L'educazione",
-  "autore": "Tara Westover",
-  "schede": [
-   {
-    "tema": "infanzia",
-    "titolo": "Le montagne dell'Idaho",
-    "storia": "Tara Westover è cresciuta sulle montagne dell'Idaho in una famiglia di mormoni sopravvivenzialisti. Il padre diffidava dello stato, delle scuole e degli ospedali. Tara non andò mai a scuola e ottenne un certificato di nascita solo a nove anni.",
-    "testo": "L'ambiente in cui si cresce plasma ciò che si crede possibile. Uscirne richiede una forza enorme.",
-    "pratica": "Pensa a una convinzione che hai ereditato dalla tua famiglia e chiediti se la condividi davvero."
-   },
-   {
-    "tema": "rischi",
-    "titolo": "La discarica",
-    "storia": "Fin da bambina Tara lavorava nella discarica di rottami del padre, tra lamiere taglienti e macchine pericolose. Nella famiglia ci furono incidenti gravi: ustioni, ferite alla testa. Le ferite venivano curate in casa, con le erbe della madre.",
-    "testo": "Rischi e dolori normalizzati in famiglia possono sembrare ovvi a chi ci vive dentro. Vederli richiede uno sguardo esterno.",
-    "pratica": "Chiediti se c'è qualcosa nella tua routine che consideri normale ma che altri troverebbero pericoloso."
-   },
-   {
-    "tema": "studio",
-    "titolo": "Studiare da sola",
-    "storia": "Il fratello Tyler, che era riuscito ad andare all'università, la incoraggiò a studiare. Tara preparò da sola il test d'ingresso, con libri comprati di seconda mano, senza aver mai fatto una lezione di matematica. A diciassette anni entrò alla Brigham Young University.",
-    "testo": "Una persona che crede in noi può aprire strade impensabili. Lo studio da autodidatti è faticoso ma possibile.",
-    "pratica": "Se c'è qualcuno di più giovane che ammiri, digli che credi nelle sue capacità."
-   },
-   {
-    "tema": "ignoranza",
-    "titolo": "La parola Olocausto",
-    "storia": "Durante una delle prime lezioni all'università, il professore parlò dell'Olocausto. Tara non conosceva quella parola e alzò la mano per chiedere cosa significasse. In aula calò un silenzio imbarazzato. Quella sera scoprì quanto le avessero nascosto.",
-    "testo": "Scoprire la propria ignoranza fa male ma apre la porta alla conoscenza. Chiedere è il primo passo per imparare.",
-    "pratica": "La prossima volta che non capisci qualcosa in una riunione, chiedi una spiegazione."
-   },
-   {
-    "tema": "trasformazione",
-    "titolo": "Cambridge",
-    "storia": "Pochi anni dopo essere entrata all'università senza aver mai frequentato una scuola, Tara vinse una borsa di studio per Cambridge e lì ottenne il dottorato in storia. Ma ogni passo avanti la allontanava dalla sua famiglia, che non accettava la persona che stava diventando.",
-    "testo": "L'istruzione può trasformare una persona. A volte questa trasformazione crea fratture con chi ci ha cresciuto.",
-    "pratica": "Pensa a come sei cambiato negli ultimi anni e a chi ha accettato questo cambiamento."
-   },
-   {
-    "tema": "memoria",
-    "titolo": "Ricordi diversi",
-    "storia": "Nel libro Tara aggiunge note in cui spiega che alcuni familiari ricordano certi episodi in modo diverso dal suo. Racconta lo stesso incidente in più versioni. Ammette che la memoria è fragile e che la verità può avere più facce.",
-    "testo": "I ricordi sono ricostruzioni, non registrazioni. Riconoscerlo rende più onesti verso sé stessi e verso gli altri.",
-    "pratica": "Chiedi a un familiare come ricorda un episodio del passato e confrontalo con il tuo ricordo."
-   },
-   {
-    "tema": "libertà",
-    "titolo": "Scegliere sé stessi",
-    "storia": "Alla fine Tara si allontana dalla famiglia per proteggersi dalla violenza del fratello Shawn e dalle pressioni del padre. È una scelta dolorosa. Scrive che l'educazione le ha dato la capacità di vedere e giudicare con i propri occhi.",
-    "testo": "Diventare sé stessi a volte richiede di prendere distanza da chi si ama. Lo studio dà strumenti per scegliere la propria strada.",
-    "pratica": "Scrivi una decisione importante che hai preso con la tua testa, anche contro le aspettative degli altri."
-   }
-  ]
- },
- {
-  "idLibreria": 177,
-  "categoria": "Biografie",
-  "libro": "Lungo cammino verso la libertà",
-  "autore": "Nelson Mandela",
-  "schede": [
-   {
-    "tema": "leadership",
-    "titolo": "Il pastore dietro il gregge",
-    "storia": "Da ragazzo Mandela visse alla corte del reggente del popolo thembu. Osservava le riunioni in cui tutti potevano parlare, e il reggente ascoltava fino alla fine prima di esprimersi. Mandela paragonò il buon capo a un pastore che resta dietro il gregge e lascia andare avanti i più svelti.",
-    "testo": "Un buon leader ascolta prima di parlare e guida senza mettersi sempre davanti. Lasciare spazio agli altri rafforza il gruppo.",
-    "pratica": "Nella prossima riunione parla per ultimo, dopo aver ascoltato tutti."
-   },
-   {
-    "tema": "processo",
-    "titolo": "Il processo di Rivonia",
-    "storia": "Nel 1964, al processo di Rivonia, Mandela rischiava la pena di morte. Nella sua dichiarazione davanti alla corte disse di aver lottato contro il dominio dei bianchi e contro quello dei neri, per una società democratica e libera. Concluse che era un ideale per cui era pronto a morire.",
-    "testo": "Avere un ideale chiaro dà forza anche nei momenti più pericolosi. Le parole dette con coraggio restano nella storia.",
-    "pratica": "Scrivi in una frase un principio per cui saresti disposto a fare un sacrificio."
-   },
-   {
-    "tema": "prigione",
-    "titolo": "Robben Island",
-    "storia": "Mandela passò 27 anni in prigione, 18 dei quali a Robben Island, in una cella piccolissima. Lavorava in una cava di calce, dove la luce riflessa gli danneggiò gli occhi. I prigionieri politici organizzavano lezioni tra loro, tanto che l'isola veniva chiamata università.",
-    "testo": "Anche nelle condizioni peggiori si può continuare a imparare e a crescere. La mente resta libera se la si coltiva.",
-    "pratica": "Usa un periodo difficile o noioso per imparare qualcosa di nuovo."
-   },
-   {
-    "tema": "nemici",
-    "titolo": "Imparare l'afrikaans",
-    "storia": "In prigione Mandela studiò l'afrikaans, la lingua dei suoi carcerieri, e la loro storia. Voleva capire come pensavano. Alcuni compagni lo criticavano. Ma quella conoscenza lo aiutò a parlare con le guardie e, anni dopo, a trattare con il governo.",
-    "testo": "Capire chi ci è avversario permette di dialogare con lui. Conoscere la sua lingua e la sua storia apre porte.",
-    "pratica": "Cerca di capire il punto di vista di una persona con cui sei in conflitto, ascoltandola senza interrompere."
-   },
-   {
-    "tema": "coraggio",
-    "titolo": "Vincere la paura",
-    "storia": "Mandela scrive di aver avuto paura molte volte, più di quanto potesse immaginare. Imparò che il coraggioso non è chi non prova paura, ma chi la vince. Spesso fingeva un coraggio che non sentiva, e la finzione gli dava forza.",
-    "testo": "Il coraggio non è assenza di paura ma capacità di agire nonostante essa. Anche fingere coraggio può aiutare.",
-    "pratica": "Davanti a una situazione che ti spaventa, agisci come se fossi coraggioso."
-   },
-   {
-    "tema": "libertà",
-    "titolo": "L'uscita dal carcere",
-    "storia": "L'11 febbraio 1990 Mandela uscì dal carcere dopo 27 anni, a 71 anni. Mentre camminava verso la folla, scrisse in seguito, sapeva che se avesse lasciato dietro di sé rabbia e odio sarebbe rimasto ancora in prigione.",
-    "testo": "Il rancore tiene prigionieri anche quando si è liberi. Lasciarlo andare è necessario per costruire il futuro.",
-    "pratica": "Pensa a un rancore che porti con te e chiediti cosa ti costa tenerlo."
-   },
-   {
-    "tema": "riconciliazione",
-    "titolo": "Il presidente di tutti",
-    "storia": "Nel 1994 Mandela fu eletto presidente nelle prime elezioni libere del Sudafrica. Invece di vendicarsi, cercò la riconciliazione con i bianchi che lo avevano imprigionato. Invitò alla cerimonia anche alcuni suoi ex carcerieri.",
-    "testo": "Il perdono può essere una scelta politica e personale molto forte. Costruire insieme richiede di superare le ferite.",
-    "pratica": "Fai un gesto di riconciliazione verso qualcuno con cui hai avuto un conflitto."
-   }
-  ]
- },
- {
-  "idLibreria": 178,
-  "categoria": "Biografie",
-  "libro": "Sta scherzando, Mr. Feynman!",
-  "autore": "Richard P. Feynman",
-  "schede": [
-   {
-    "tema": "curiosità",
-    "titolo": "Riparare le radio pensando",
-    "storia": "Da ragazzo Richard Feynman riparava le radio dei vicini. Un uomo lo chiamò per una radio che faceva un rumore terribile all'accensione. Feynman camminò avanti e indietro pensando, poi invertì l'ordine di due valvole. Il rumore sparì. L'uomo raccontò a tutti di un bambino che aggiustava le radio pensando.",
-    "testo": "Capire come funziona una cosa prima di agire porta a soluzioni rapide. Il ragionamento vale più dei tentativi a caso.",
-    "pratica": "Davanti a un guasto, prenditi cinque minuti per ragionare prima di toccare qualcosa."
-   },
-   {
-    "tema": "gioco",
-    "titolo": "Il piatto che girava",
-    "storia": "Alla mensa della Cornell un ragazzo lanciò in aria un piatto. Feynman notò che il piatto oscillava e girava a velocità diverse, e si mise a calcolare il rapporto tra i due movimenti, solo per divertimento. Quei calcoli lo riportarono a problemi di fisica che portarono al premio Nobel.",
-    "testo": "Il gioco e la curiosità senza scopo possono portare alle scoperte più importanti. La pressione dei risultati spegne la creatività.",
-    "pratica": "Dedica mezz'ora a un problema che ti incuriosisce senza alcuno scopo pratico."
-   },
-   {
-    "tema": "scherzi",
-    "titolo": "Le casseforti di Los Alamos",
-    "storia": "Durante il progetto Manhattan, a Los Alamos, Feynman si divertiva ad aprire le casseforti dei colleghi, dove erano custoditi documenti segretissimi. Lo faceva per mostrare quanto fosse debole la sicurezza. Scoprì che molti lasciavano le combinazioni predefinite o le annotavano vicino.",
-    "testo": "La sicurezza spesso fallisce per le abitudini umane, non per la tecnologia. Guardare con curiosità rivela i punti deboli.",
-    "pratica": "Controlla se una tua password o un tuo codice è troppo facile da indovinare e cambialo."
-   },
-   {
-    "tema": "studio",
-    "titolo": "Gli studenti del Brasile",
-    "storia": "Feynman insegnò per un periodo in Brasile. Gli studenti conoscevano a memoria le definizioni, ma non sapevano applicarle a un caso reale. Feynman chiese cosa succede alla luce riflessa sull'acqua del mare, e nessuno seppe rispondere, pur sapendo recitare la legge.",
-    "testo": "Imparare a memoria non significa capire. La conoscenza vera si vede quando si applica a un caso concreto.",
-    "pratica": "Prendi una regola che conosci e applicala a una situazione reale della tua giornata."
-   },
-   {
-    "tema": "passioni",
-    "titolo": "Il disegno e i bonghi",
-    "storia": "Feynman, fisico premiato con il Nobel, imparò a disegnare da adulto, al punto da vendere alcuni suoi lavori, suonava i bonghi e in Brasile entrò in una scuola di samba per il carnevale. Non si sentiva meno scienziato per questo. Ogni nuova abilità gli dava gioia.",
-    "testo": "Coltivare passioni diverse dal proprio lavoro arricchisce la vita e la mente. Non bisogna essere esperti per godere di qualcosa.",
-    "pratica": "Prova un'attività creativa che non hai mai fatto, come il disegno o uno strumento."
-   },
-   {
-    "tema": "onestà",
-    "titolo": "Non ingannare sé stessi",
-    "storia": "In un discorso agli studenti del Caltech nel 1974, riportato alla fine del libro, Feynman parlò della scienza del culto del cargo: ricerche che imitano la forma della scienza senza la sua onestà. Il primo principio, disse, è non ingannare sé stessi, e noi siamo le persone più facili da ingannare.",
-    "testo": "L'onestà intellettuale richiede di cercare attivamente i propri errori. È più facile ingannare noi stessi che gli altri.",
-    "pratica": "Prendi una tua convinzione e cerca un dato che potrebbe smentirla."
-   },
-   {
-    "tema": "autorità",
-    "titolo": "Non farsi intimidire",
-    "storia": "A Los Alamos il giovane Feynman discuteva alla pari con fisici famosi come Niels Bohr. Bohr lo cercava proprio perché era l'unico che non aveva paura di dirgli quando sbagliava. Gli altri erano troppo intimiditi dalla sua fama.",
-    "testo": "Chi dice la verità senza farsi intimidire dalla fama ha un grande valore. Anche gli esperti hanno bisogno di chi li contraddice.",
-    "pratica": "Se pensi che un superiore stia sbagliando, diglielo con rispetto e con argomenti."
-   }
-  ]
- },
- {
-  "idLibreria": 179,
-  "categoria": "Biografie",
-  "libro": "Titan",
-  "autore": "Ron Chernow",
-  "schede": [
-   {
-    "tema": "lavoro",
-    "titolo": "Il giorno del lavoro",
-    "storia": "Il 26 settembre 1855, a sedici anni, John D. Rockefeller ottenne il primo impiego come assistente contabile a Cleveland. Per tutta la vita festeggiò quella data come il suo giorno del lavoro, più del compleanno. Teneva un registro di ogni centesimo speso e guadagnato.",
-    "testo": "Il rispetto per il proprio lavoro e la cura dei conti furono le basi della fortuna di Rockefeller. Le abitudini dei primi anni durano.",
-    "pratica": "Tieni per un mese il registro di tutte le tue spese, anche le più piccole."
-   },
-   {
-    "tema": "efficienza",
-    "titolo": "Una goccia in meno",
-    "storia": "Rockefeller osservò che per saldare ogni latta di cherosene si usavano quaranta gocce di saldatura. Chiese di provare con trentotto: alcune latte perdevano. Con trentanove funzionava. Quella goccia in meno, su milioni di latte, faceva risparmiare molto denaro.",
-    "testo": "Piccoli miglioramenti ripetuti su grande scala producono risultati enormi. L'attenzione ai dettagli può valere fortune.",
-    "pratica": "Cerca un'attività che ripeti spesso e prova a risparmiare un passaggio o un minuto."
-   },
-   {
-    "tema": "dominio",
-    "titolo": "La Standard Oil",
-    "storia": "Rockefeller fondò la Standard Oil nel 1870. In pochi anni, comprando concorrenti e ottenendo sconti segreti dalle ferrovie, arrivò a controllare intorno al 90 per cento della raffinazione del petrolio negli Stati Uniti. Molti concorrenti furono costretti a vendere o a fallire.",
-    "testo": "La crescita aggressiva può creare un'azienda enorme, ma anche ingiustizie e risentimento. I metodi contano quanto i risultati.",
-    "pratica": "Chiediti se nel tuo lavoro c'è un vantaggio che ottieni a scapito di qualcun altro."
-   },
-   {
-    "tema": "giornalismo",
-    "titolo": "Ida Tarbell",
-    "storia": "All'inizio del Novecento la giornalista Ida Tarbell, il cui padre era stato danneggiato dalla Standard Oil, pubblicò una lunga inchiesta sui metodi dell'azienda. Fu uno dei primi grandi esempi di giornalismo d'inchiesta. L'opinione pubblica si rivoltò contro Rockefeller.",
-    "testo": "Un giornalismo attento può sfidare anche le persone più potenti. L'informazione libera è un contrappeso al potere.",
-    "pratica": "Leggi un'inchiesta giornalistica recente e chiediti cosa ha cambiato."
-   },
-   {
-    "tema": "giustizia",
-    "titolo": "Lo smembramento",
-    "storia": "Nel 1911 la Corte suprema degli Stati Uniti ordinò lo scioglimento della Standard Oil in 34 aziende. Paradossalmente, Rockefeller, che possedeva azioni di tutte, diventò ancora più ricco: le aziende separate valevano più dell'insieme.",
-    "testo": "Le leggi contro i monopoli servono a proteggere la concorrenza. Ma gli effetti di una decisione possono essere imprevisti.",
-    "pratica": "Pensa a una regola pensata per un obiettivo che ha prodotto effetti opposti."
-   },
-   {
-    "tema": "dono",
-    "titolo": "Il filantropo",
-    "storia": "Rockefeller cominciò a dare in beneficenza fin dal primo stipendio. Da anziano finanziò l'Università di Chicago, la ricerca medica e campagne contro l'anchilostoma, un parassita che colpiva milioni di persone negli Stati Uniti del sud. Diede via buona parte della sua fortuna.",
-    "testo": "La ricchezza può diventare uno strumento per il bene comune. Dare con metodo può avere effetti enormi.",
-    "pratica": "Scegli una causa che ti sta a cuore e decidi una piccola cifra da donare ogni mese."
-   },
-   {
-    "tema": "carattere",
-    "titolo": "Un uomo pieno di contrasti",
-    "storia": "Chernow racconta un Rockefeller pieno di contraddizioni: devoto e spietato negli affari, avaro con sé stesso e generoso con le istituzioni, calmo in pubblico e ossessionato dal controllo. Non era né il santo dei suoi ammiratori né il mostro dei suoi nemici.",
-    "testo": "Le persone sono più complesse delle etichette che diamo loro. Capire le contraddizioni aiuta a giudicare con equilibrio.",
-    "pratica": "Pensa a una persona che giudichi in modo netto e cerca un suo lato che contraddice il tuo giudizio."
-   }
-  ]
- },
- {
-  "idLibreria": 180,
-  "categoria": "Biografie",
-  "libro": "Greenlights",
-  "autore": "Matthew McConaughey",
-  "schede": [
-   {
-    "tema": "diari",
-    "titolo": "Trentacinque anni di diari",
-    "storia": "Per trentacinque anni Matthew McConaughey ha scritto diari: pensieri, poesie, frasi su tovaglioli e biglietti. Prima di scrivere questo libro si ritirò per un periodo in un luogo isolato, nel deserto, a rileggerli tutti. Ne uscì un racconto della sua vita.",
-    "testo": "Scrivere ciò che si vive permette di capirlo meglio anni dopo. I diari sono un archivio di chi siamo stati.",
-    "pratica": "Stasera scrivi tre righe su com'è andata la giornata."
-   },
-   {
-    "tema": "semafori",
-    "titolo": "Le luci verdi",
-    "storia": "McConaughey chiama luci verdi i segnali che ci dicono di andare avanti: una porta che si apre, un incontro, un'occasione. Scrive che anche le luci rosse, i no e le difficoltà, spesso diventano luci verdi dopo, quando si capisce a cosa sono servite.",
-    "testo": "Molti ostacoli si rivelano col tempo come opportunità. Guardare indietro aiuta a vedere le luci verdi nascoste.",
-    "pratica": "Pensa a un rifiuto passato che poi si è rivelato utile."
-   },
-   {
-    "tema": "estero",
-    "titolo": "Un anno in Australia",
-    "storia": "A diciotto anni McConaughey partì per un anno di scambio in un piccolo paese dell'Australia. Si aspettava spiagge e surf, trovò una famiglia severa, solitudine e regole rigide. Fu un anno durissimo, che lui considera fondamentale per la sua crescita.",
-    "testo": "Le esperienze difficili lontano da casa costringono a crescere. La solitudine insegna a contare su sé stessi.",
-    "pratica": "Fai una cosa da solo che di solito fai in compagnia."
-   },
-   {
-    "tema": "occasioni",
-    "titolo": "Alright, alright, alright",
-    "storia": "Una sera, in un bar di Austin, McConaughey conobbe un produttore che gli propose una piccola parte in un film, La vita è un sogno. La sua battuta «alright, alright, alright», improvvisata sul set, diventò famosa. Il regista allargò la sua parte da poche battute a molte scene.",
-    "testo": "Le occasioni arrivano anche nei luoghi più inattesi. Essere pronti e dare il massimo in un ruolo piccolo può aprire strade grandi.",
-    "pratica": "Fai al meglio il prossimo compito piccolo che ti viene affidato."
-   },
-   {
-    "tema": "scelte",
-    "titolo": "Dire no alle commedie romantiche",
-    "storia": "Dopo anni di commedie romantiche di successo, McConaughey voleva ruoli più seri. Decise di rifiutare tutte le commedie romantiche, anche con compensi altissimi, e rimase quasi due anni senza lavorare. Poi arrivarono film diversi, e nel 2014 vinse l'Oscar per Dallas Buyers Club.",
-    "testo": "Cambiare direzione richiede di rinunciare a ciò che funziona già. Il rischio a volte porta a risultati migliori.",
-    "pratica": "Pensa a un'abitudine comoda che ti impedisce di provare qualcosa di più ambizioso."
-   },
-   {
-    "tema": "leggerezza",
-    "titolo": "I bonghi",
-    "storia": "Una notte del 1999 McConaughey suonava i bonghi a casa sua, nudo, a tutto volume. I vicini chiamarono la polizia, che lo arrestò. Lui racconta l'episodio con ironia e lo considera parte del suo modo di vivere senza prendersi troppo sul serio.",
-    "testo": "Saper ridere di sé stessi rende più leggere anche le figuracce. L'ironia aiuta ad andare avanti.",
-    "pratica": "Racconta a un amico una tua figuraccia e ridine insieme."
-   },
-   {
-    "tema": "scopo",
-    "titolo": "Continua a vivere",
-    "storia": "McConaughey ha fondato un'associazione chiamata just keep livin, che aiuta i ragazzi delle scuole superiori a fare sport, mangiare meglio e prendersi cura di sé. Il nome viene da una frase che si ripeteva da giovane nei momenti difficili.",
-    "testo": "Una frase semplice può diventare una guida per tutta la vita. Condividerla con altri le dà ancora più forza.",
-    "pratica": "Scegli una frase che ti aiuta nei momenti difficili e scrivila dove la vedi ogni giorno."
-   }
-  ]
- }
+  {
+    "idLibreria": 171,
+    "categoria": "Biografie",
+    "libro": "L'arte della vittoria",
+    "autore": "Phil Knight",
+    "schede": [
+      {
+        "tema": "inizi",
+        "titolo": "Un'idea folle",
+        "storia": "Nel 1962, appena finiti gli studi, Phil Knight partì per il Giappone con un'idea: importare scarpe da corsa giapponesi negli Stati Uniti. Alla Onitsuka si presentò come rappresentante della Blue Ribbon Sports, un'azienda che ancora non esisteva. Tornato in Oregon, vendeva le scarpe dal bagagliaio dell'auto alle gare di atletica.",
+        "testo": "Molte imprese cominciano con un'idea che sembra folle e mezzi minimi. Partire subito, anche in piccolo, conta più del piano perfetto.",
+        "pratica": "Fai questa settimana il primo passo concreto verso un'idea che rimandi da tempo.",
+        "immagine": "storie/18-biografie/l-arte-della-vittoria-01.webp"
+      },
+      {
+        "tema": "innovazione",
+        "titolo": "La piastra per i waffle",
+        "storia": "Bill Bowerman, allenatore di atletica e socio di Knight, cercava una suola leggera con buona presa. Una mattina, guardando la piastra per i waffle della moglie, ebbe un'idea. Ci versò dentro della gomma liquida e rovinò la piastra, ma nacque la suola waffle che rese famose le prime Nike.",
+        "testo": "Le idee migliori arrivano spesso da oggetti comuni guardati con occhi nuovi. Bisogna essere disposti a sporcarsi le mani.",
+        "pratica": "Guarda un oggetto di casa e chiediti come potrebbe risolvere un problema del tuo lavoro.",
+        "immagine": "storie/18-biografie/l-arte-della-vittoria-02.webp"
+      },
+      {
+        "tema": "nome",
+        "titolo": "Il nome deciso all'ultimo",
+        "storia": "Nel 1971 la nuova linea di scarpe aveva bisogno di un nome entro poche ore. Knight voleva Dimension Six. Un collaboratore, Jeff Johnson, disse di aver sognato la parola Nike, la dea greca della vittoria. Knight non era convinto, ma scelse quella. Il logo, lo swoosh, lo disegnò una studentessa per 35 dollari.",
+        "testo": "Molte decisioni storiche nascono sotto pressione e con poca certezza. Il valore di una scelta si costruisce dopo, con il lavoro.",
+        "pratica": "Davanti a una scelta piccola che ti blocca da giorni, decidi entro oggi.",
+        "immagine": "storie/18-biografie/l-arte-della-vittoria-03.webp"
+      },
+      {
+        "tema": "soldi",
+        "titolo": "Sempre senza soldi",
+        "storia": "Per anni Blue Ribbon crebbe molto in fretta, ma Knight non aveva mai liquidità: ogni dollaro veniva reinvestito in nuove scarpe. Le banche gli chiusero i crediti più volte. Lo salvò una società commerciale giapponese, la Nissho Iwai, che credette in lui.",
+        "testo": "Crescere in fretta può mettere in crisi un'azienda per mancanza di liquidità. I partner che si fidano nei momenti difficili sono preziosi.",
+        "pratica": "Controlla quanti mesi potresti coprire le tue spese se le entrate si fermassero.",
+        "immagine": "storie/18-biografie/l-arte-della-vittoria-04.webp"
+      },
+      {
+        "tema": "persone",
+        "titolo": "La squadra",
+        "storia": "Knight racconta che i suoi primi collaboratori erano persone strane, appassionate, spesso disordinate. Un ex corridore che scriveva lettere lunghissime, un contabile in sovrappeso, un avvocato in sedia a rotelle. Li chiamava i suoi buttface. Erano uniti dalla voglia di vincere.",
+        "testo": "Le squadre migliori non sono fatte di persone perfette. Contano la passione comune e la fiducia reciproca.",
+        "pratica": "Pensa a un collega con cui lavori bene anche se è molto diverso da te.",
+        "immagine": "storie/18-biografie/l-arte-della-vittoria-05.webp"
+      },
+      {
+        "tema": "ostacoli",
+        "titolo": "La dogana",
+        "storia": "Alla fine degli anni Settanta il governo americano chiese a Nike circa 25 milioni di dollari di dazi arretrati, una cifra che l'avrebbe fatta fallire. Dietro c'erano anche i concorrenti. Knight combatté per anni, con avvocati e politici, fino a un accordo.",
+        "testo": "Anche le aziende di successo affrontano minacce che possono distruggerle. La resistenza nei momenti duri decide la sopravvivenza.",
+        "pratica": "Pensa a un ostacolo esterno che temi nel tuo lavoro e a chi potrebbe aiutarti ad affrontarlo.",
+        "immagine": "storie/18-biografie/l-arte-della-vittoria-06.webp"
+      },
+      {
+        "tema": "perseveranza",
+        "titolo": "Non fermarti",
+        "storia": "Knight apre e chiude il libro con lo stesso pensiero: lascia che gli altri chiamino folle la tua idea, tu continua. Non fermarti, nemmeno quando sembra il momento giusto per farlo. Lui stesso ammette di aver pensato molte volte di mollare.",
+        "testo": "Le idee che cambiano qualcosa vengono spesso derise all'inizio. Andare avanti nonostante i dubbi è ciò che separa chi ci prova da chi ci riesce.",
+        "pratica": "Scrivi su un foglio la tua idea più importante e attaccalo dove lo vedi ogni giorno.",
+        "immagine": "storie/18-biografie/l-arte-della-vittoria-07.webp"
+      }
+    ]
+  },
+  {
+    "idLibreria": 172,
+    "categoria": "Biografie",
+    "libro": "Autobiografia",
+    "autore": "Benjamin Franklin",
+    "schede": [
+      {
+        "tema": "virtù",
+        "titolo": "Le tredici virtù",
+        "storia": "A vent'anni circa Benjamin Franklin decise di raggiungere la perfezione morale. Scelse tredici virtù, tra cui temperanza, ordine, risolutezza e umiltà. Ogni settimana si concentrava su una, segnando con un puntino nero su un quaderno ogni mancanza. Scoprì di avere molti più difetti di quanto pensasse.",
+        "testo": "Misurare le proprie abitudini mostra quanto si è lontani dall'obiettivo. Concentrarsi su una cosa alla volta rende il miglioramento possibile.",
+        "pratica": "Scegli una qualità da migliorare e segna ogni sera se l'hai praticata."
+      },
+      {
+        "tema": "inizi",
+        "titolo": "Due pagnotte sotto il braccio",
+        "storia": "A diciassette anni Franklin scappò da Boston e arrivò a Filadelfia con pochi soldi in tasca. Comprò tre grandi pagnotte e camminò per la città con una sotto ciascun braccio, mangiando la terza. Una ragazza lo vide da una porta e rise. Anni dopo diventò sua moglie.",
+        "testo": "Anche le vite straordinarie cominciano spesso in modo umile e un po' ridicolo. Il punto di partenza non decide il punto di arrivo.",
+        "pratica": "Ricorda un tuo inizio difficile e scrivi cosa ti ha insegnato."
+      },
+      {
+        "tema": "scrittura",
+        "titolo": "Imparare a scrivere",
+        "storia": "Da ragazzo Franklin voleva scrivere meglio. Prendeva articoli di una rivista inglese, lo Spectator, ne annotava i punti principali e dopo qualche giorno provava a riscriverli da capo. Poi confrontava la sua versione con l'originale e correggeva i suoi errori.",
+        "testo": "Imitare un modello e confrontarsi con esso è un modo efficace di imparare. Il confronto mostra subito dove migliorare.",
+        "pratica": "Prendi un testo scritto bene, riassumilo, e tra due giorni prova a riscriverlo da solo."
+      },
+      {
+        "tema": "amicizia",
+        "titolo": "Il club dei giovani artigiani",
+        "storia": "Nel 1727 Franklin fondò con alcuni amici il Junto, un club di artigiani e commercianti che si riuniva ogni venerdì sera. Discutevano di morale, politica e scienza, e si aiutavano negli affari. Dal Junto nacquero una biblioteca pubblica e molte iniziative per la città.",
+        "testo": "Un gruppo di persone che si incontra con regolarità per migliorare può cambiare una comunità. Le idee crescono nel confronto.",
+        "pratica": "Proponi a due o tre persone un incontro mensile per parlare di ciò che state imparando."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Il libro in prestito",
+        "storia": "Un collega dell'assemblea della Pennsylvania era ostile a Franklin. Invece di cercare di piacergli, Franklin gli chiese in prestito un libro raro della sua biblioteca. L'uomo glielo prestò, Franklin lo restituì ringraziando. Da allora il rivale diventò gentile e poi amico.",
+        "testo": "Chi ci ha fatto un favore tende a volerci più bene. Chiedere un piccolo aiuto può trasformare un rapporto difficile.",
+        "pratica": "Chiedi un piccolo favore a una persona con cui hai un rapporto freddo."
+      },
+      {
+        "tema": "umiltà",
+        "titolo": "Parole meno sicure",
+        "storia": "Da giovane Franklin amava vincere le discussioni e usava parole come certamente e senza dubbio. Si accorse che così irritava gli altri. Cominciò a dire mi sembra, penso, se non sbaglio. Le sue idee vennero accettate più facilmente.",
+        "testo": "Esprimere le proprie idee con modestia le rende più facili da accettare. Sembrare troppo sicuri allontana chi ascolta.",
+        "pratica": "Nella prossima discussione presenta la tua idea con «mi sembra che» invece di «è così»."
+      },
+      {
+        "tema": "ragione",
+        "titolo": "Il pesce e la ragione",
+        "storia": "Per anni Franklin fu vegetariano, anche per risparmiare soldi da spendere in libri. Durante un viaggio in nave, vide che nei pesci pescati c'erano pesci più piccoli. Pensò: se si mangiano tra loro, perché non dovrei mangiarli io? E mangiò. Commentò che è comodo essere creature ragionevoli: si trova sempre una ragione per ciò che si vuole fare.",
+        "testo": "Spesso usiamo la ragione per giustificare ciò che desideriamo già. Riconoscerlo aiuta a essere più onesti con noi stessi.",
+        "pratica": "Davanti a una decisione che ti fa comodo, chiediti se stai cercando ragioni o scuse."
+      }
+    ]
+  },
+  {
+    "idLibreria": 173,
+    "categoria": "Biografie",
+    "libro": "Steve Jobs",
+    "autore": "Walter Isaacson",
+    "schede": [
+      {
+        "tema": "qualità",
+        "titolo": "Il retro della staccionata",
+        "storia": "Il padre adottivo di Steve Jobs, Paul, era un meccanico che costruiva mobili e staccionate. Insegnò al figlio a rifinire bene anche il retro di un armadio, la parte che nessuno vede. Anni dopo Jobs pretese che anche i circuiti interni del Macintosh fossero belli.",
+        "testo": "La qualità vera riguarda anche i dettagli che nessuno vedrà. È un modo di rispettare il proprio lavoro.",
+        "pratica": "Rifinisci oggi una parte del tuo lavoro che nessuno controllerà."
+      },
+      {
+        "tema": "curiosità",
+        "titolo": "Il corso di calligrafia",
+        "storia": "Dopo aver lasciato il Reed College, Jobs restò nel campus a seguire corsi che lo incuriosivano. Uno era di calligrafia: imparò la bellezza dei caratteri e delle spaziature. Dieci anni dopo quel corso influenzò i caratteri del primo Macintosh.",
+        "testo": "Ciò che si impara per curiosità può diventare utile molto più tardi. I collegamenti si vedono solo guardando indietro.",
+        "pratica": "Segui una lezione o un corso breve su un argomento che non ha niente a che fare con il tuo lavoro."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "Il campo di distorsione della realtà",
+        "storia": "I collaboratori di Jobs parlavano del suo campo di distorsione della realtà. Riusciva a convincere le persone che una cosa impossibile si poteva fare, e spesso ci riuscivano davvero. Altre volte quella pressione produceva scadenze irrealistiche e molta tensione.",
+        "testo": "Una visione forte può spingere le persone oltre i limiti che credevano di avere. Ma ignorare la realtà ha anche costi pesanti.",
+        "pratica": "Pensa a un obiettivo che giudichi impossibile e chiediti cosa servirebbe davvero per raggiungerlo."
+      },
+      {
+        "tema": "fallimento",
+        "titolo": "Licenziato da Apple",
+        "storia": "Nel 1985 Jobs fu allontanato dall'azienda che aveva fondato. Fondò NeXT e comprò la società che sarebbe diventata Pixar. Più tardi disse che essere licenziato era stata la cosa migliore che gli fosse successa: lo aveva liberato e fatto ricominciare.",
+        "testo": "Un grande fallimento può aprire una fase nuova. Spesso si cresce di più nei momenti in cui si riparte da zero.",
+        "pratica": "Ripensa a un tuo fallimento e scrivi cosa è nato grazie a esso."
+      },
+      {
+        "tema": "semplicità",
+        "titolo": "Quattro prodotti",
+        "storia": "Quando tornò in Apple nel 1997, l'azienda vendeva decine di modelli di computer e stava fallendo. Jobs disegnò su una lavagna una griglia con quattro caselle: consumatori e professionisti, fisso e portatile. Un prodotto per casella. Tutto il resto fu eliminato.",
+        "testo": "Concentrarsi su poche cose fatte bene può salvare un'organizzazione. Dire no a molte idee è difficile, ma necessario.",
+        "pratica": "Elenca i tuoi progetti e scegline quattro su cui concentrarti, mettendo in pausa il resto."
+      },
+      {
+        "tema": "ambizione",
+        "titolo": "Il vetro dell'iPhone",
+        "storia": "Poco prima del lancio dell'iPhone, Jobs decise che lo schermo doveva essere di vetro e non di plastica, perché la plastica si graffiava. Chiamò l'amministratore delegato di Corning, Wendell Weeks, e gli chiese un vetro speciale in sei mesi. Weeks disse che era impossibile. Jobs insistette, e il vetro arrivò in tempo.",
+        "testo": "Pretendere molto, anche oltre ciò che sembra possibile, a volte ottiene risultati incredibili. Serve però un partner capace.",
+        "pratica": "Chiedi a un collaboratore di provare a migliorare un risultato che entrambi considerate già buono."
+      },
+      {
+        "tema": "salute",
+        "titolo": "La scelta sbagliata",
+        "storia": "Nel 2003 a Jobs fu diagnosticato un tumore al pancreas di un tipo operabile. Per circa nove mesi rifiutò l'intervento, provando diete e cure alternative. Isaacson racconta che anni dopo Jobs disse di essersene pentito. Morì nel 2011.",
+        "testo": "Anche le persone brillanti possono fare scelte sbagliate su ciò che non conoscono. Fidarsi degli esperti a volte è la scelta più saggia.",
+        "pratica": "Su una questione di salute, chiedi sempre il parere di un medico prima di decidere da solo."
+      }
+    ]
+  },
+  {
+    "idLibreria": 174,
+    "categoria": "Biografie",
+    "libro": "Open. La mia storia",
+    "autore": "Andre Agassi",
+    "schede": [
+      {
+        "tema": "odio",
+        "titolo": "Odio il tennis",
+        "storia": "Andre Agassi apre il libro con una confessione: odia il tennis, di un odio oscuro e segreto, e lo ha sempre odiato. Lo ha giocato per tutta la vita perché suo padre aveva deciso così quando lui era bambino.",
+        "testo": "Si può diventare bravissimi in qualcosa che non si è scelto. Ma la fatica di vivere una vita decisa da altri pesa.",
+        "pratica": "Chiediti quali scelte della tua vita hai fatto tu e quali hai ereditato da altri."
+      },
+      {
+        "tema": "infanzia",
+        "titolo": "Il drago",
+        "storia": "Il padre di Agassi costruì una macchina lanciapalle modificata, che Andre chiamava il drago. Ogni giorno gli faceva colpire 2.500 palle. Il padre calcolava che così avrebbe colpito quasi un milione di palle all'anno e che un bambino che colpisce un milione di palle all'anno sarebbe diventato imbattibile.",
+        "testo": "La ripetizione estrema costruisce il talento, ma a quel prezzo può lasciare ferite profonde. Il metodo conta quanto il risultato.",
+        "pratica": "Pensa a un'abilità che hai costruito con la ripetizione e a cosa ti è costata."
+      },
+      {
+        "tema": "immagine",
+        "titolo": "La parrucca",
+        "storia": "Nel 1990 Agassi perdeva i capelli e portava una parrucca. Durante la finale del Roland Garros, il giorno prima la parrucca si era rovinata sotto la doccia, ed era tenuta da forcine. Agassi giocò tutta la partita con il terrore che cadesse. Perse.",
+        "testo": "La paura di essere scoperti toglie energie a ciò che conta. Le maschere che portiamo hanno un costo.",
+        "pratica": "Pensa a qualcosa che nascondi per paura del giudizio e chiediti quanto ti costa."
+      },
+      {
+        "tema": "caduta",
+        "titolo": "La caduta",
+        "storia": "Nel 1997 Agassi era sceso al numero 141 della classifica mondiale e stava male. In quel periodo fece uso di metanfetamina e, risultato positivo a un controllo, mentì all'ATP con una lettera. Più tardi decise di raccontare tutto in questo libro.",
+        "testo": "Anche i campioni attraversano momenti in cui toccano il fondo. Ammettere i propri errori, anche dopo anni, libera.",
+        "pratica": "Pensa a un errore passato che non hai mai ammesso e a chi potresti raccontarlo."
+      },
+      {
+        "tema": "risalita",
+        "titolo": "La risalita",
+        "storia": "Dopo la caduta Agassi ricominciò dai tornei minori, allenandosi con Gil Reyes, il preparatore che per lui era come un padre. Nel 1999 vinse il Roland Garros, completando la vittoria in tutti e quattro i tornei del Grande Slam, e tornò numero uno al mondo.",
+        "testo": "Si può tornare da molto in basso. Servono umiltà per ricominciare e persone che credano in noi.",
+        "pratica": "Individua la persona che ti sostiene di più e ringraziala per qualcosa di preciso."
+      },
+      {
+        "tema": "senso",
+        "titolo": "La scuola",
+        "storia": "Agassi trovò un senso nel tennis quando cominciò a giocare anche per altri. Con i soldi guadagnati fondò a Las Vegas una scuola per bambini di famiglie povere. Lui, che aveva lasciato la scuola presto, voleva offrire ad altri ciò che gli era mancato.",
+        "testo": "Dare uno scopo più grande a ciò che si fa può cambiare il rapporto con il proprio lavoro. Anche un'attività odiata può diventare utile.",
+        "pratica": "Pensa a come il tuo lavoro potrebbe aiutare qualcuno oltre a te."
+      },
+      {
+        "tema": "allenatori",
+        "titolo": "L'allenatore che vedeva il gioco",
+        "storia": "Quando Brad Gilbert diventò suo allenatore, disse ad Agassi che giocava cercando sempre il colpo perfetto. Gli insegnò a giocare sulle debolezze dell'avversario, a essere paziente e a lasciare che fosse l'altro a sbagliare. Agassi cominciò a vincere di più.",
+        "testo": "Un buon allenatore vede ciò che noi non vediamo. A volte vincere significa smettere di cercare la perfezione.",
+        "pratica": "Chiedi a una persona esperta di osservarti al lavoro e di dirti cosa cambieresti."
+      }
+    ]
+  },
+  {
+    "idLibreria": 175,
+    "categoria": "Biografie",
+    "libro": "Can't Hurt Me",
+    "autore": "David Goggins",
+    "schede": [
+      {
+        "tema": "cambiamento",
+        "titolo": "Da 136 chili ai Navy SEAL",
+        "storia": "A 24 anni David Goggins pesava circa 136 chili e lavorava di notte disinfestando ristoranti dagli scarafaggi. Una sera vide in televisione un documentario sui Navy SEAL. Per essere ammesso doveva perdere quasi 50 chili in meno di tre mesi. Ci riuscì.",
+        "testo": "Un cambiamento enorme comincia con una decisione e un piano duro da seguire ogni giorno. Il punto di partenza non decide dove si arriva.",
+        "pratica": "Scegli un obiettivo che ti sembra lontanissimo e scrivi cosa devi fare oggi per avvicinarti."
+      },
+      {
+        "tema": "verità",
+        "titolo": "Lo specchio della responsabilità",
+        "storia": "Goggins attaccava sullo specchio del bagno dei post-it con i suoi obiettivi e le sue debolezze, scritti senza pietà. Ogni mattina li leggeva. Lo chiama lo specchio della responsabilità: guardarsi in faccia senza scuse.",
+        "testo": "Essere onesti con sé stessi sulle proprie debolezze è il primo passo per superarle. Le scuse tengono fermi.",
+        "pratica": "Scrivi su un post-it una tua debolezza e un obiettivo, e attaccalo sullo specchio."
+      },
+      {
+        "tema": "memoria",
+        "titolo": "Il barattolo dei biscotti",
+        "storia": "Quando sente di non farcela, Goggins pensa al suo barattolo dei biscotti: un elenco mentale di tutte le difficoltà superate in passato. L'infanzia con un padre violento, le prove dei SEAL, le gare. Ricordarle gli dà forza per continuare.",
+        "testo": "Ricordare le vittorie passate aiuta nei momenti difficili. Le prove superate sono una riserva di fiducia.",
+        "pratica": "Scrivi una lista di cinque difficoltà che hai superato e tienila a portata di mano."
+      },
+      {
+        "tema": "limiti",
+        "titolo": "La regola del 40 per cento",
+        "storia": "Goggins sostiene che quando la mente ci dice di essere esausti, abbiamo usato solo circa il 40 per cento delle nostre forze. È una sua regola pratica, non una misura scientifica. Gli serve per ricordarsi che il primo segnale di fatica non è il limite vero.",
+        "testo": "La sensazione di non farcela arriva molto prima del limite reale. Spesso si può andare oltre il punto in cui si vorrebbe smettere.",
+        "pratica": "La prossima volta che vuoi mollare un compito difficile, continua per altri dieci minuti."
+      },
+      {
+        "tema": "prova",
+        "titolo": "Cento miglia senza preparazione",
+        "storia": "Nel 2005 Goggins decise di raccogliere fondi per le famiglie di soldati delle forze speciali morti in missione. Si iscrisse a una gara di 100 miglia in 24 ore quasi senza allenamento. Finì con fratture da stress ai piedi e i reni in difficoltà, ma completò la distanza.",
+        "testo": "La motivazione forte spinge oltre limiti fisici e mentali. Ma il corpo ha un prezzo, e Goggins stesso lo ha pagato.",
+        "pratica": "Pensa a una causa che ti motiva più di qualsiasi premio personale."
+      },
+      {
+        "tema": "record",
+        "titolo": "Le trazioni",
+        "storia": "Nel 2013 Goggins stabilì il record delle trazioni in 24 ore: 4.030 in circa 17 ore. Ci riuscì al terzo tentativo, dopo due fallimenti pubblici in cui si era rotto i palmi delle mani. Ogni fallimento gli aveva insegnato qualcosa da correggere.",
+        "testo": "Fallire in pubblico non è la fine. Analizzare cosa non ha funzionato e riprovare porta più lontano.",
+        "pratica": "Riprova una cosa in cui hai fallito, cambiando un solo elemento."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Fare il callo alla mente",
+        "storia": "Goggins scrive che la mente si indurisce come la pelle delle mani: con l'attrito. Ogni volta che fai qualcosa che non vuoi fare, come correre sotto la pioggia o alzarti presto, la mente diventa un po' più forte. Chiama questo processo fare il callo alla mente.",
+        "testo": "Affrontare volontariamente piccole difficoltà rende più resistenti. La comodità continua indebolisce.",
+        "pratica": "Fai oggi una cosa scomoda che di solito eviti, come una doccia fredda o una telefonata rimandata."
+      }
+    ]
+  },
+  {
+    "idLibreria": 176,
+    "categoria": "Biografie",
+    "libro": "L'educazione",
+    "autore": "Tara Westover",
+    "schede": [
+      {
+        "tema": "infanzia",
+        "titolo": "Le montagne dell'Idaho",
+        "storia": "Tara Westover è cresciuta sulle montagne dell'Idaho in una famiglia di mormoni sopravvivenzialisti. Il padre diffidava dello stato, delle scuole e degli ospedali. Tara non andò mai a scuola e ottenne un certificato di nascita solo a nove anni.",
+        "testo": "L'ambiente in cui si cresce plasma ciò che si crede possibile. Uscirne richiede una forza enorme.",
+        "pratica": "Pensa a una convinzione che hai ereditato dalla tua famiglia e chiediti se la condividi davvero."
+      },
+      {
+        "tema": "rischi",
+        "titolo": "La discarica",
+        "storia": "Fin da bambina Tara lavorava nella discarica di rottami del padre, tra lamiere taglienti e macchine pericolose. Nella famiglia ci furono incidenti gravi: ustioni, ferite alla testa. Le ferite venivano curate in casa, con le erbe della madre.",
+        "testo": "Rischi e dolori normalizzati in famiglia possono sembrare ovvi a chi ci vive dentro. Vederli richiede uno sguardo esterno.",
+        "pratica": "Chiediti se c'è qualcosa nella tua routine che consideri normale ma che altri troverebbero pericoloso."
+      },
+      {
+        "tema": "studio",
+        "titolo": "Studiare da sola",
+        "storia": "Il fratello Tyler, che era riuscito ad andare all'università, la incoraggiò a studiare. Tara preparò da sola il test d'ingresso, con libri comprati di seconda mano, senza aver mai fatto una lezione di matematica. A diciassette anni entrò alla Brigham Young University.",
+        "testo": "Una persona che crede in noi può aprire strade impensabili. Lo studio da autodidatti è faticoso ma possibile.",
+        "pratica": "Se c'è qualcuno di più giovane che ammiri, digli che credi nelle sue capacità."
+      },
+      {
+        "tema": "ignoranza",
+        "titolo": "La parola Olocausto",
+        "storia": "Durante una delle prime lezioni all'università, il professore parlò dell'Olocausto. Tara non conosceva quella parola e alzò la mano per chiedere cosa significasse. In aula calò un silenzio imbarazzato. Quella sera scoprì quanto le avessero nascosto.",
+        "testo": "Scoprire la propria ignoranza fa male ma apre la porta alla conoscenza. Chiedere è il primo passo per imparare.",
+        "pratica": "La prossima volta che non capisci qualcosa in una riunione, chiedi una spiegazione."
+      },
+      {
+        "tema": "trasformazione",
+        "titolo": "Cambridge",
+        "storia": "Pochi anni dopo essere entrata all'università senza aver mai frequentato una scuola, Tara vinse una borsa di studio per Cambridge e lì ottenne il dottorato in storia. Ma ogni passo avanti la allontanava dalla sua famiglia, che non accettava la persona che stava diventando.",
+        "testo": "L'istruzione può trasformare una persona. A volte questa trasformazione crea fratture con chi ci ha cresciuto.",
+        "pratica": "Pensa a come sei cambiato negli ultimi anni e a chi ha accettato questo cambiamento."
+      },
+      {
+        "tema": "memoria",
+        "titolo": "Ricordi diversi",
+        "storia": "Nel libro Tara aggiunge note in cui spiega che alcuni familiari ricordano certi episodi in modo diverso dal suo. Racconta lo stesso incidente in più versioni. Ammette che la memoria è fragile e che la verità può avere più facce.",
+        "testo": "I ricordi sono ricostruzioni, non registrazioni. Riconoscerlo rende più onesti verso sé stessi e verso gli altri.",
+        "pratica": "Chiedi a un familiare come ricorda un episodio del passato e confrontalo con il tuo ricordo."
+      },
+      {
+        "tema": "libertà",
+        "titolo": "Scegliere sé stessi",
+        "storia": "Alla fine Tara si allontana dalla famiglia per proteggersi dalla violenza del fratello Shawn e dalle pressioni del padre. È una scelta dolorosa. Scrive che l'educazione le ha dato la capacità di vedere e giudicare con i propri occhi.",
+        "testo": "Diventare sé stessi a volte richiede di prendere distanza da chi si ama. Lo studio dà strumenti per scegliere la propria strada.",
+        "pratica": "Scrivi una decisione importante che hai preso con la tua testa, anche contro le aspettative degli altri."
+      }
+    ]
+  },
+  {
+    "idLibreria": 177,
+    "categoria": "Biografie",
+    "libro": "Lungo cammino verso la libertà",
+    "autore": "Nelson Mandela",
+    "schede": [
+      {
+        "tema": "leadership",
+        "titolo": "Il pastore dietro il gregge",
+        "storia": "Da ragazzo Mandela visse alla corte del reggente del popolo thembu. Osservava le riunioni in cui tutti potevano parlare, e il reggente ascoltava fino alla fine prima di esprimersi. Mandela paragonò il buon capo a un pastore che resta dietro il gregge e lascia andare avanti i più svelti.",
+        "testo": "Un buon leader ascolta prima di parlare e guida senza mettersi sempre davanti. Lasciare spazio agli altri rafforza il gruppo.",
+        "pratica": "Nella prossima riunione parla per ultimo, dopo aver ascoltato tutti."
+      },
+      {
+        "tema": "processo",
+        "titolo": "Il processo di Rivonia",
+        "storia": "Nel 1964, al processo di Rivonia, Mandela rischiava la pena di morte. Nella sua dichiarazione davanti alla corte disse di aver lottato contro il dominio dei bianchi e contro quello dei neri, per una società democratica e libera. Concluse che era un ideale per cui era pronto a morire.",
+        "testo": "Avere un ideale chiaro dà forza anche nei momenti più pericolosi. Le parole dette con coraggio restano nella storia.",
+        "pratica": "Scrivi in una frase un principio per cui saresti disposto a fare un sacrificio."
+      },
+      {
+        "tema": "prigione",
+        "titolo": "Robben Island",
+        "storia": "Mandela passò 27 anni in prigione, 18 dei quali a Robben Island, in una cella piccolissima. Lavorava in una cava di calce, dove la luce riflessa gli danneggiò gli occhi. I prigionieri politici organizzavano lezioni tra loro, tanto che l'isola veniva chiamata università.",
+        "testo": "Anche nelle condizioni peggiori si può continuare a imparare e a crescere. La mente resta libera se la si coltiva.",
+        "pratica": "Usa un periodo difficile o noioso per imparare qualcosa di nuovo."
+      },
+      {
+        "tema": "nemici",
+        "titolo": "Imparare l'afrikaans",
+        "storia": "In prigione Mandela studiò l'afrikaans, la lingua dei suoi carcerieri, e la loro storia. Voleva capire come pensavano. Alcuni compagni lo criticavano. Ma quella conoscenza lo aiutò a parlare con le guardie e, anni dopo, a trattare con il governo.",
+        "testo": "Capire chi ci è avversario permette di dialogare con lui. Conoscere la sua lingua e la sua storia apre porte.",
+        "pratica": "Cerca di capire il punto di vista di una persona con cui sei in conflitto, ascoltandola senza interrompere."
+      },
+      {
+        "tema": "coraggio",
+        "titolo": "Vincere la paura",
+        "storia": "Mandela scrive di aver avuto paura molte volte, più di quanto potesse immaginare. Imparò che il coraggioso non è chi non prova paura, ma chi la vince. Spesso fingeva un coraggio che non sentiva, e la finzione gli dava forza.",
+        "testo": "Il coraggio non è assenza di paura ma capacità di agire nonostante essa. Anche fingere coraggio può aiutare.",
+        "pratica": "Davanti a una situazione che ti spaventa, agisci come se fossi coraggioso."
+      },
+      {
+        "tema": "libertà",
+        "titolo": "L'uscita dal carcere",
+        "storia": "L'11 febbraio 1990 Mandela uscì dal carcere dopo 27 anni, a 71 anni. Mentre camminava verso la folla, scrisse in seguito, sapeva che se avesse lasciato dietro di sé rabbia e odio sarebbe rimasto ancora in prigione.",
+        "testo": "Il rancore tiene prigionieri anche quando si è liberi. Lasciarlo andare è necessario per costruire il futuro.",
+        "pratica": "Pensa a un rancore che porti con te e chiediti cosa ti costa tenerlo."
+      },
+      {
+        "tema": "riconciliazione",
+        "titolo": "Il presidente di tutti",
+        "storia": "Nel 1994 Mandela fu eletto presidente nelle prime elezioni libere del Sudafrica. Invece di vendicarsi, cercò la riconciliazione con i bianchi che lo avevano imprigionato. Invitò alla cerimonia anche alcuni suoi ex carcerieri.",
+        "testo": "Il perdono può essere una scelta politica e personale molto forte. Costruire insieme richiede di superare le ferite.",
+        "pratica": "Fai un gesto di riconciliazione verso qualcuno con cui hai avuto un conflitto."
+      }
+    ]
+  },
+  {
+    "idLibreria": 178,
+    "categoria": "Biografie",
+    "libro": "Sta scherzando, Mr. Feynman!",
+    "autore": "Richard P. Feynman",
+    "schede": [
+      {
+        "tema": "curiosità",
+        "titolo": "Riparare le radio pensando",
+        "storia": "Da ragazzo Richard Feynman riparava le radio dei vicini. Un uomo lo chiamò per una radio che faceva un rumore terribile all'accensione. Feynman camminò avanti e indietro pensando, poi invertì l'ordine di due valvole. Il rumore sparì. L'uomo raccontò a tutti di un bambino che aggiustava le radio pensando.",
+        "testo": "Capire come funziona una cosa prima di agire porta a soluzioni rapide. Il ragionamento vale più dei tentativi a caso.",
+        "pratica": "Davanti a un guasto, prenditi cinque minuti per ragionare prima di toccare qualcosa."
+      },
+      {
+        "tema": "gioco",
+        "titolo": "Il piatto che girava",
+        "storia": "Alla mensa della Cornell un ragazzo lanciò in aria un piatto. Feynman notò che il piatto oscillava e girava a velocità diverse, e si mise a calcolare il rapporto tra i due movimenti, solo per divertimento. Quei calcoli lo riportarono a problemi di fisica che portarono al premio Nobel.",
+        "testo": "Il gioco e la curiosità senza scopo possono portare alle scoperte più importanti. La pressione dei risultati spegne la creatività.",
+        "pratica": "Dedica mezz'ora a un problema che ti incuriosisce senza alcuno scopo pratico."
+      },
+      {
+        "tema": "scherzi",
+        "titolo": "Le casseforti di Los Alamos",
+        "storia": "Durante il progetto Manhattan, a Los Alamos, Feynman si divertiva ad aprire le casseforti dei colleghi, dove erano custoditi documenti segretissimi. Lo faceva per mostrare quanto fosse debole la sicurezza. Scoprì che molti lasciavano le combinazioni predefinite o le annotavano vicino.",
+        "testo": "La sicurezza spesso fallisce per le abitudini umane, non per la tecnologia. Guardare con curiosità rivela i punti deboli.",
+        "pratica": "Controlla se una tua password o un tuo codice è troppo facile da indovinare e cambialo."
+      },
+      {
+        "tema": "studio",
+        "titolo": "Gli studenti del Brasile",
+        "storia": "Feynman insegnò per un periodo in Brasile. Gli studenti conoscevano a memoria le definizioni, ma non sapevano applicarle a un caso reale. Feynman chiese cosa succede alla luce riflessa sull'acqua del mare, e nessuno seppe rispondere, pur sapendo recitare la legge.",
+        "testo": "Imparare a memoria non significa capire. La conoscenza vera si vede quando si applica a un caso concreto.",
+        "pratica": "Prendi una regola che conosci e applicala a una situazione reale della tua giornata."
+      },
+      {
+        "tema": "passioni",
+        "titolo": "Il disegno e i bonghi",
+        "storia": "Feynman, fisico premiato con il Nobel, imparò a disegnare da adulto, al punto da vendere alcuni suoi lavori, suonava i bonghi e in Brasile entrò in una scuola di samba per il carnevale. Non si sentiva meno scienziato per questo. Ogni nuova abilità gli dava gioia.",
+        "testo": "Coltivare passioni diverse dal proprio lavoro arricchisce la vita e la mente. Non bisogna essere esperti per godere di qualcosa.",
+        "pratica": "Prova un'attività creativa che non hai mai fatto, come il disegno o uno strumento."
+      },
+      {
+        "tema": "onestà",
+        "titolo": "Non ingannare sé stessi",
+        "storia": "In un discorso agli studenti del Caltech nel 1974, riportato alla fine del libro, Feynman parlò della scienza del culto del cargo: ricerche che imitano la forma della scienza senza la sua onestà. Il primo principio, disse, è non ingannare sé stessi, e noi siamo le persone più facili da ingannare.",
+        "testo": "L'onestà intellettuale richiede di cercare attivamente i propri errori. È più facile ingannare noi stessi che gli altri.",
+        "pratica": "Prendi una tua convinzione e cerca un dato che potrebbe smentirla."
+      },
+      {
+        "tema": "autorità",
+        "titolo": "Non farsi intimidire",
+        "storia": "A Los Alamos il giovane Feynman discuteva alla pari con fisici famosi come Niels Bohr. Bohr lo cercava proprio perché era l'unico che non aveva paura di dirgli quando sbagliava. Gli altri erano troppo intimiditi dalla sua fama.",
+        "testo": "Chi dice la verità senza farsi intimidire dalla fama ha un grande valore. Anche gli esperti hanno bisogno di chi li contraddice.",
+        "pratica": "Se pensi che un superiore stia sbagliando, diglielo con rispetto e con argomenti."
+      }
+    ]
+  },
+  {
+    "idLibreria": 179,
+    "categoria": "Biografie",
+    "libro": "Titan",
+    "autore": "Ron Chernow",
+    "schede": [
+      {
+        "tema": "lavoro",
+        "titolo": "Il giorno del lavoro",
+        "storia": "Il 26 settembre 1855, a sedici anni, John D. Rockefeller ottenne il primo impiego come assistente contabile a Cleveland. Per tutta la vita festeggiò quella data come il suo giorno del lavoro, più del compleanno. Teneva un registro di ogni centesimo speso e guadagnato.",
+        "testo": "Il rispetto per il proprio lavoro e la cura dei conti furono le basi della fortuna di Rockefeller. Le abitudini dei primi anni durano.",
+        "pratica": "Tieni per un mese il registro di tutte le tue spese, anche le più piccole."
+      },
+      {
+        "tema": "efficienza",
+        "titolo": "Una goccia in meno",
+        "storia": "Rockefeller osservò che per saldare ogni latta di cherosene si usavano quaranta gocce di saldatura. Chiese di provare con trentotto: alcune latte perdevano. Con trentanove funzionava. Quella goccia in meno, su milioni di latte, faceva risparmiare molto denaro.",
+        "testo": "Piccoli miglioramenti ripetuti su grande scala producono risultati enormi. L'attenzione ai dettagli può valere fortune.",
+        "pratica": "Cerca un'attività che ripeti spesso e prova a risparmiare un passaggio o un minuto."
+      },
+      {
+        "tema": "dominio",
+        "titolo": "La Standard Oil",
+        "storia": "Rockefeller fondò la Standard Oil nel 1870. In pochi anni, comprando concorrenti e ottenendo sconti segreti dalle ferrovie, arrivò a controllare intorno al 90 per cento della raffinazione del petrolio negli Stati Uniti. Molti concorrenti furono costretti a vendere o a fallire.",
+        "testo": "La crescita aggressiva può creare un'azienda enorme, ma anche ingiustizie e risentimento. I metodi contano quanto i risultati.",
+        "pratica": "Chiediti se nel tuo lavoro c'è un vantaggio che ottieni a scapito di qualcun altro."
+      },
+      {
+        "tema": "giornalismo",
+        "titolo": "Ida Tarbell",
+        "storia": "All'inizio del Novecento la giornalista Ida Tarbell, il cui padre era stato danneggiato dalla Standard Oil, pubblicò una lunga inchiesta sui metodi dell'azienda. Fu uno dei primi grandi esempi di giornalismo d'inchiesta. L'opinione pubblica si rivoltò contro Rockefeller.",
+        "testo": "Un giornalismo attento può sfidare anche le persone più potenti. L'informazione libera è un contrappeso al potere.",
+        "pratica": "Leggi un'inchiesta giornalistica recente e chiediti cosa ha cambiato."
+      },
+      {
+        "tema": "giustizia",
+        "titolo": "Lo smembramento",
+        "storia": "Nel 1911 la Corte suprema degli Stati Uniti ordinò lo scioglimento della Standard Oil in 34 aziende. Paradossalmente, Rockefeller, che possedeva azioni di tutte, diventò ancora più ricco: le aziende separate valevano più dell'insieme.",
+        "testo": "Le leggi contro i monopoli servono a proteggere la concorrenza. Ma gli effetti di una decisione possono essere imprevisti.",
+        "pratica": "Pensa a una regola pensata per un obiettivo che ha prodotto effetti opposti."
+      },
+      {
+        "tema": "dono",
+        "titolo": "Il filantropo",
+        "storia": "Rockefeller cominciò a dare in beneficenza fin dal primo stipendio. Da anziano finanziò l'Università di Chicago, la ricerca medica e campagne contro l'anchilostoma, un parassita che colpiva milioni di persone negli Stati Uniti del sud. Diede via buona parte della sua fortuna.",
+        "testo": "La ricchezza può diventare uno strumento per il bene comune. Dare con metodo può avere effetti enormi.",
+        "pratica": "Scegli una causa che ti sta a cuore e decidi una piccola cifra da donare ogni mese."
+      },
+      {
+        "tema": "carattere",
+        "titolo": "Un uomo pieno di contrasti",
+        "storia": "Chernow racconta un Rockefeller pieno di contraddizioni: devoto e spietato negli affari, avaro con sé stesso e generoso con le istituzioni, calmo in pubblico e ossessionato dal controllo. Non era né il santo dei suoi ammiratori né il mostro dei suoi nemici.",
+        "testo": "Le persone sono più complesse delle etichette che diamo loro. Capire le contraddizioni aiuta a giudicare con equilibrio.",
+        "pratica": "Pensa a una persona che giudichi in modo netto e cerca un suo lato che contraddice il tuo giudizio."
+      }
+    ]
+  },
+  {
+    "idLibreria": 180,
+    "categoria": "Biografie",
+    "libro": "Greenlights",
+    "autore": "Matthew McConaughey",
+    "schede": [
+      {
+        "tema": "diari",
+        "titolo": "Trentacinque anni di diari",
+        "storia": "Per trentacinque anni Matthew McConaughey ha scritto diari: pensieri, poesie, frasi su tovaglioli e biglietti. Prima di scrivere questo libro si ritirò per un periodo in un luogo isolato, nel deserto, a rileggerli tutti. Ne uscì un racconto della sua vita.",
+        "testo": "Scrivere ciò che si vive permette di capirlo meglio anni dopo. I diari sono un archivio di chi siamo stati.",
+        "pratica": "Stasera scrivi tre righe su com'è andata la giornata."
+      },
+      {
+        "tema": "semafori",
+        "titolo": "Le luci verdi",
+        "storia": "McConaughey chiama luci verdi i segnali che ci dicono di andare avanti: una porta che si apre, un incontro, un'occasione. Scrive che anche le luci rosse, i no e le difficoltà, spesso diventano luci verdi dopo, quando si capisce a cosa sono servite.",
+        "testo": "Molti ostacoli si rivelano col tempo come opportunità. Guardare indietro aiuta a vedere le luci verdi nascoste.",
+        "pratica": "Pensa a un rifiuto passato che poi si è rivelato utile."
+      },
+      {
+        "tema": "estero",
+        "titolo": "Un anno in Australia",
+        "storia": "A diciotto anni McConaughey partì per un anno di scambio in un piccolo paese dell'Australia. Si aspettava spiagge e surf, trovò una famiglia severa, solitudine e regole rigide. Fu un anno durissimo, che lui considera fondamentale per la sua crescita.",
+        "testo": "Le esperienze difficili lontano da casa costringono a crescere. La solitudine insegna a contare su sé stessi.",
+        "pratica": "Fai una cosa da solo che di solito fai in compagnia."
+      },
+      {
+        "tema": "occasioni",
+        "titolo": "Alright, alright, alright",
+        "storia": "Una sera, in un bar di Austin, McConaughey conobbe un produttore che gli propose una piccola parte in un film, La vita è un sogno. La sua battuta «alright, alright, alright», improvvisata sul set, diventò famosa. Il regista allargò la sua parte da poche battute a molte scene.",
+        "testo": "Le occasioni arrivano anche nei luoghi più inattesi. Essere pronti e dare il massimo in un ruolo piccolo può aprire strade grandi.",
+        "pratica": "Fai al meglio il prossimo compito piccolo che ti viene affidato."
+      },
+      {
+        "tema": "scelte",
+        "titolo": "Dire no alle commedie romantiche",
+        "storia": "Dopo anni di commedie romantiche di successo, McConaughey voleva ruoli più seri. Decise di rifiutare tutte le commedie romantiche, anche con compensi altissimi, e rimase quasi due anni senza lavorare. Poi arrivarono film diversi, e nel 2014 vinse l'Oscar per Dallas Buyers Club.",
+        "testo": "Cambiare direzione richiede di rinunciare a ciò che funziona già. Il rischio a volte porta a risultati migliori.",
+        "pratica": "Pensa a un'abitudine comoda che ti impedisce di provare qualcosa di più ambizioso."
+      },
+      {
+        "tema": "leggerezza",
+        "titolo": "I bonghi",
+        "storia": "Una notte del 1999 McConaughey suonava i bonghi a casa sua, nudo, a tutto volume. I vicini chiamarono la polizia, che lo arrestò. Lui racconta l'episodio con ironia e lo considera parte del suo modo di vivere senza prendersi troppo sul serio.",
+        "testo": "Saper ridere di sé stessi rende più leggere anche le figuracce. L'ironia aiuta ad andare avanti.",
+        "pratica": "Racconta a un amico una tua figuraccia e ridine insieme."
+      },
+      {
+        "tema": "scopo",
+        "titolo": "Continua a vivere",
+        "storia": "McConaughey ha fondato un'associazione chiamata just keep livin, che aiuta i ragazzi delle scuole superiori a fare sport, mangiare meglio e prendersi cura di sé. Il nome viene da una frase che si ripeteva da giovane nei momenti difficili.",
+        "testo": "Una frase semplice può diventare una guida per tutta la vita. Condividerla con altri le dà ancora più forza.",
+        "pratica": "Scegli una frase che ti aiuta nei momenti difficili e scrivila dove la vedi ogni giorno."
+      }
+    ]
+  }
 ]
