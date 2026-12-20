@@ -1,10 +1,11 @@
 // Rete prima, cache come riserva: in metro senza campo l'app funziona lo stesso.
-const CACHE = 'senda-v20';
+const CACHE = 'senda-v21';
 const FILE = [
-  './', 'index.html', 'style.css', 'strumenti.css', 'scene.css', 'riepilogo.css', 'app.js', 'i18n.js', 'livelli.js', 'home.js', 'strumenti.js', 'scene.js', 'riepilogo.js', 'libri-it.json', 'percorsi-it.json', 'manifest.json', 'icon-192.png', 'icon-512.png',
+  './', 'index.html', 'style.css', 'strumenti.css', 'scene.css', 'riepilogo.css', 'effetti.css', 'app.js', 'i18n.js', 'livelli.js', 'home.js', 'strumenti.js', 'scene.js', 'riepilogo.js', 'effetti.js', 'libri-it.json', 'percorsi-it.json', 'manifest.json', 'icon-192.png', 'icon-512.png',
   'assets/fonts/lora-italic-latin-ext.woff2', 'assets/fonts/lora-italic-latin.woff2',
   'assets/fonts/lora-latin-ext.woff2', 'assets/fonts/lora-latin.woff2',
   'assets/fonts/source-sans-3-latin-ext.woff2', 'assets/fonts/source-sans-3-latin.woff2',
+  ...['gira', 'tocco', 'salva', 'sessione', 'festa', 'livello', 'passo', 'brillio'].map((n) => `assets/suoni/${n}.mp3`),
 ];
 
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILE))); self.skipWaiting(); });

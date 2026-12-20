@@ -500,3 +500,13 @@ const TESTI_V20 = {
   },
 };
 for (const k in TESTI_V20) Object.assign(TESTI[k], TESTI_V20[k]);
+
+// ---------- suoni ed effetti (v21) ----------
+const TESTI_V21 = {
+  it: { suoni: 'Suoni', suoniNota: 'Brevi, quando giri una scheda, salvi o sali di livello. Seguono il volume del telefono.', livelloNuovo: 'Livello nuovo' },
+  en: { suoni: 'Sounds', suoniNota: 'Short ones, when you flip a card, save it or level up. They follow your phone volume.', livelloNuovo: 'New level' },
+  es: { suoni: 'Sonidos', suoniNota: 'Breves, al girar una ficha, guardarla o subir de nivel. Siguen el volumen del teléfono.', livelloNuovo: 'Nuevo nivel' },
+  pt: { suoni: 'Sons', suoniNota: 'Curtos, quando você vira um card, salva ou sobe de nível. Seguem o volume do celular.', livelloNuovo: 'Novo nível' },
+  fr: { suoni: 'Sons', suoniNota: 'Courts, quand vous retournez une fiche, l’enregistrez ou montez de niveau. Ils suivent le volume du téléphone.', livelloNuovo: 'Nouveau niveau' },
+};
+for (const k in TESTI_V21) Object.assign(TESTI[k], TESTI_V21[k]);

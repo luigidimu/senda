@@ -21,8 +21,10 @@
     const n = pezzi.length;
     // ogni pezzo va in un gruppo nuovo: così l'animazione non tocca opacità e trasformazioni scritte nel disegno
     pezzi.forEach((e, i) => {
+      // due gruppi: .pz per l'entrata e i movimenti, .pl per la profondità quando inclini il telefono
       const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'pz');
-      e.before(g); g.append(e);
+      const pl = document.createElementNS(NS, 'g'); pl.setAttribute('class', 'pl');
+      e.before(g); g.append(pl); pl.append(e);
       g.style.setProperty('--k', n > 32 ? Math.floor((i / n) * 32) : i);
     });
     box.querySelector('img')?.remove();
@@ -30,7 +32,7 @@
     box.classList.add('viva');
     // dopo l'inserimento si possono misurare lunghezze e ingombri
     svg.querySelectorAll('.pz').forEach((g, i) => {
-      const e = g.firstElementChild; if (!e) return;
+      const e = g.firstElementChild?.firstElementChild; if (!e) return;
       let bb; try { bb = e.getBBox(); } catch { return; }
       const tag = e.tagName.toLowerCase();
       const stile = getComputedStyle(e);
@@ -43,6 +45,7 @@
       const grande = bb.width > 560 || bb.height > 330;
       const op = parseFloat(e.getAttribute('opacity') ?? e.getAttribute('fill-opacity') ?? '1');
       if (grande) return; // fasce di pavimento e sfondi restano fermi
+      g.firstElementChild.style.setProperty('--d', (0.3 + 0.7 * (i / Math.max(1, n - 1))).toFixed(2)); // dietro poco, davanti di più
       if (tag === 'circle' && op < 0.5 && bb.width > 40) g.classList.add('respira');
       else if (n <= 32 && i % 3 === 1 && bb.width < 300) g.classList.add('galleggia');
       g.style.setProperty('--r', ((i * 137.508) % 360).toFixed(0)); // sfasa i movimenti con l'angolo aureo
@@ -71,6 +74,35 @@
     if (riduciMovimento()) return;
     radice.querySelectorAll?.('.storia-ill:not(.viva)').forEach((b) => vicino.observe(b));
   };
+  // profondità: inclinando il telefono i pezzi davanti si spostano più di quelli dietro. Il centro segue piano
+  // l'inclinazione con cui tieni il telefono, così funziona sdraiati come in piedi.
+  let base = null; let meta = { x: 0, y: 0 }; let ora = { x: 0, y: 0 }; let giro = 0;
+  const lim = (v) => Math.max(-1, Math.min(1, v));
+  const anima = () => {
+    ora.x += (meta.x - ora.x) * 0.12; ora.y += (meta.y - ora.y) * 0.12;
+    feed.style.setProperty('--tx', ora.x.toFixed(3)); feed.style.setProperty('--ty', ora.y.toFixed(3));
+    giro = Math.abs(meta.x - ora.x) + Math.abs(meta.y - ora.y) > 0.002 ? requestAnimationFrame(anima) : 0;
+  };
+  const muovi = (x, y) => { meta = { x: lim(x), y: lim(y) }; if (!giro) giro = requestAnimationFrame(anima); };
+  addEventListener('deviceorientation', (e) => {
+    if (e.gamma == null || riduciMovimento() || !$('#v-feed').classList.contains('attiva')) return;
+    if (!base) base = { g: e.gamma, b: e.beta };
+    base.g += (e.gamma - base.g) * 0.015; base.b += (e.beta - base.b) * 0.015;
+    muovi((e.gamma - base.g) / 18, (e.beta - base.b) / 18);
+  });
+  // su iPhone il giroscopio va chiesto con un tocco
+  if (typeof DeviceOrientationEvent !== 'undefined' && typeof DeviceOrientationEvent.requestPermission === 'function') {
+    feed.addEventListener('click', () => DeviceOrientationEvent.requestPermission().catch(() => {}), { once: true });
+  }
+  // al computer: segue il mouse sopra l'illustrazione
+  feed.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse' || riduciMovimento()) return;
+    const b = e.target.closest?.('.storia-ill'); if (!b) return;
+    const r = b.getBoundingClientRect();
+    muovi(((e.clientX - r.left) / r.width - 0.5) * 2, ((e.clientY - r.top) / r.height - 0.5) * 2);
+  });
+  feed.addEventListener('pointerleave', () => muovi(0, 0));
+
   new MutationObserver((m) => m.forEach((x) => x.addedNodes.forEach((nodo) => nodo.nodeType === 1 && guarda(nodo)))).observe(feed, { childList: true });
   guarda(feed);
 })();

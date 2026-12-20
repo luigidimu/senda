@@ -7,8 +7,10 @@
 .storia-ill.viva.gioca .pz.respira { animation: pz-entra .62s var(--ease-out) both, pz-respira 2.8s ease-in-out infinite alternate; animation-delay: calc(var(--k, 0) * 42ms + 60ms), calc(var(--r, 0) * 5ms + 1.2s); }
 /* fuori schermo i movimenti continui si fermano */
 .storia-ill.viva:not(.visibile) .pz, .storia-ill.viva:not(.visibile) .traccia { animation-play-state: paused; }
+/* profondità (scene.js): --tx/--ty da -1 a 1, --d quanto è davanti il pezzo */
+.storia-ill.viva .pl { transform: translate(calc(var(--tx, 0) * var(--d, 0) * -16px), calc(var(--ty, 0) * var(--d, 0) * -10px)); }
 @keyframes pz-entra { from { opacity: 0; transform: translateY(14px) scale(.94); } to { opacity: 1; transform: none; } }
 @keyframes pz-traccia { to { stroke-dashoffset: 0; } }
 @keyframes pz-galleggia { from { transform: translateY(0); } to { transform: translateY(-5px); } }
 @keyframes pz-respira { from { transform: scale(1); opacity: 1; } to { transform: scale(1.07); opacity: .75; } }
-@media (prefers-reduced-motion: reduce) { .storia-ill.viva .pz { opacity: 1; animation: none !important; } .storia-ill.viva .traccia { stroke-dasharray: none; animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .storia-ill.viva .pl { transform: none; } .storia-ill.viva .pz { opacity: 1; animation: none !important; } .storia-ill.viva .traccia { stroke-dasharray: none; animation: none !important; } }

@@ -1,0 +1,57 @@
+/* Effetti (effetti.js) */
+.scintilla {
+  position: fixed; z-index: 45; width: 7px; height: 7px; margin: -3.5px 0 0 -3.5px; pointer-events: none; background: var(--oro);
+  clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+  animation: scintilla .62s cubic-bezier(.2, .7, .3, 1) forwards;
+}
+.scintilla.blu { background: var(--accento); }
+@keyframes scintilla {
+  0% { opacity: 0; transform: translate(0, 0) scale(.2) rotate(0); }
+  20% { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(var(--s)) rotate(120deg); }
+}
+.scintilla-anello {
+  position: fixed; z-index: 44; width: 40px; height: 40px; margin: -20px 0 0 -20px; border-radius: 50%; pointer-events: none;
+  border: 2px solid var(--oro); animation: anello .55s ease-out forwards;
+}
+@keyframes anello { from { opacity: .9; transform: scale(.3); } to { opacity: 0; transform: scale(1.5); } }
+
+/* livello nuovo */
+#festa.livello-nuovo { background: radial-gradient(70% 50% at 50% 45%, color-mix(in srgb, var(--oro) 22%, var(--velo)) 0%, color-mix(in srgb, var(--velo) 92%, transparent) 70%); }
+.lv-sole { position: relative; width: 150px; height: 150px; display: grid; place-items: center; }
+.lv-raggi {
+  position: absolute; inset: -70px; border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, color-mix(in srgb, var(--oro) 34%, transparent) 0 7deg, transparent 7deg 22.5deg);
+  -webkit-mask: radial-gradient(circle, #000 18%, transparent 68%); mask: radial-gradient(circle, #000 18%, transparent 68%);
+  animation: raggi 14s linear infinite, raggi-in .7s var(--ease-out) both;
+}
+@keyframes raggi { to { transform: rotate(360deg); } }
+@keyframes raggi-in { from { opacity: 0; scale: .4; } }
+.lv-alone { position: absolute; inset: 8px; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--oro) 55%, transparent), transparent 70%); animation: alone 1.6s ease-in-out infinite alternate; }
+@keyframes alone { from { opacity: .55; transform: scale(.92); } to { opacity: 1; transform: scale(1.06); } }
+.lv-num {
+  position: relative; width: 112px; height: 112px; border-radius: 50%; overflow: hidden; display: grid; place-items: center;
+  background: var(--oro); color: var(--navy); box-shadow: 0 0 0 6px color-mix(in srgb, var(--oro) 28%, transparent), 0 18px 40px rgba(0, 0, 0, .45);
+  animation: lv-entra .6s cubic-bezier(.3, 1.5, .5, 1) both .1s;
+}
+@keyframes lv-entra { from { transform: scale(0) rotate(-30deg); } }
+.lv-num b { grid-area: 1 / 1; font-family: var(--font-serif); font-size: 64px; line-height: 1; font-variant-numeric: tabular-nums; }
+.lv-num .vecchio { animation: lv-via .45s ease-in forwards .75s; }
+.lv-num .nuovo { transform: translateY(120%); animation: lv-su .55s cubic-bezier(.3, 1.4, .5, 1) forwards .95s; }
+@keyframes lv-via { to { transform: translateY(-120%); opacity: 0; } }
+@keyframes lv-su { to { transform: translateY(0); } }
+.lv-su { font-size: 12px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--oro); margin-top: 18px; animation: rp-pezzo .5s var(--ease-out) both 1.1s; }
+#festa.livello-nuovo .festa-testo { color: var(--crema); font-size: 28px; animation: rp-pezzo .5s var(--ease-out) both 1.25s; }
+
+/* interruttore suoni */
+.riga-suoni { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.riga-suoni h2 { margin-bottom: 4px; }
+.interruttore { flex: none; width: 52px; height: 30px; padding: 0; border-radius: 30px; border: 1px solid var(--navy-3); background: var(--navy-3); position: relative; cursor: pointer; transition: background .2s; }
+.interruttore i { position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: var(--grigio); transition: transform .22s var(--ease-out), background .2s; }
+.interruttore.on { background: var(--oro); border-color: var(--oro); }
+.interruttore.on i { transform: translateX(22px); background: var(--navy); }
+
+@media (prefers-reduced-motion: reduce) {
+  .lv-raggi, .lv-alone, .lv-num, .lv-su, #festa.livello-nuovo .festa-testo { animation: none !important; }
+  .lv-num .vecchio { display: none; } .lv-num .nuovo { transform: none; animation: none; }
+}
