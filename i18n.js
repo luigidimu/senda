@@ -405,3 +405,48 @@ const TESTI_V16 = {
   },
 };
 for (const k in TESTI_V16) Object.assign(TESTI[k], TESTI_V16[k]);
+
+// ---------- ricerca, velocità della voce, promemoria (v17) ----------
+const TESTI_V17 = {
+  it: {
+    cercaPh: 'Cerca un\'idea, un libro, un tema…', cercaVuoto: 'Scrivi almeno due lettere. Cerca anche nei tuoi appunti.',
+    cercaTrovate: (n) => (n >= 60 ? 'Le 60 schede più vicine' : n === 1 ? '1 scheda' : `${n} schede`), cercaNiente: 'Nessuna scheda trovata',
+    inAscolto: 'In ascolto', velocitaVoce: 'Velocità della voce',
+    promTitolo: 'Promemoria', promNota: 'Senda non può suonare da sola: il promemoria lo mette il calendario del telefono, con un evento che si ripete e apre l\'app.',
+    promOra: 'Ora', promFeriali: 'Lun-ven', promTutti: 'Tutti i giorni', promGoogle: 'Aggiungi a Google Calendar', promIcs: 'Altro calendario (.ics)',
+    promFatto: 'Salva l\'evento nel calendario', promTitoloEvento: 'Senda: 15 minuti di lettura', promTestoEvento: 'Apri Senda e fai la sessione da 15 minuti:',
+  },
+  en: {
+    cercaPh: 'Search an idea, a book, a topic…', cercaVuoto: 'Type at least two letters. Your notes are searched too.',
+    cercaTrovate: (n) => (n >= 60 ? 'The 60 closest cards' : n === 1 ? '1 card' : `${n} cards`), cercaNiente: 'No cards found',
+    inAscolto: 'Listening', velocitaVoce: 'Voice speed',
+    promTitolo: 'Reminder', promNota: 'Senda cannot ring on its own: your phone calendar does it, with a repeating event that opens the app.',
+    promOra: 'Time', promFeriali: 'Mon-Fri', promTutti: 'Every day', promGoogle: 'Add to Google Calendar', promIcs: 'Other calendar (.ics)',
+    promFatto: 'Save the event in your calendar', promTitoloEvento: 'Senda: 15 minutes of reading', promTestoEvento: 'Open Senda and do the 15-minute session:',
+  },
+  es: {
+    cercaPh: 'Busca una idea, un libro, un tema…', cercaVuoto: 'Escribe al menos dos letras. También busca en tus notas.',
+    cercaTrovate: (n) => (n >= 60 ? 'Las 60 fichas más cercanas' : n === 1 ? '1 ficha' : `${n} fichas`), cercaNiente: 'No se encontraron fichas',
+    inAscolto: 'Escuchando', velocitaVoce: 'Velocidad de la voz',
+    promTitolo: 'Recordatorio', promNota: 'Senda no puede sonar sola: lo hace el calendario del teléfono, con un evento que se repite y abre la app.',
+    promOra: 'Hora', promFeriali: 'Lun-vie', promTutti: 'Todos los días', promGoogle: 'Añadir a Google Calendar', promIcs: 'Otro calendario (.ics)',
+    promFatto: 'Guarda el evento en el calendario', promTitoloEvento: 'Senda: 15 minutos de lectura', promTestoEvento: 'Abre Senda y haz la sesión de 15 minutos:',
+  },
+  pt: {
+    cercaPh: 'Busque uma ideia, um livro, um tema…', cercaVuoto: 'Digite pelo menos duas letras. Também busca nas suas notas.',
+    cercaTrovate: (n) => (n >= 60 ? 'Os 60 cards mais próximos' : n === 1 ? '1 card' : `${n} cards`), cercaNiente: 'Nenhum card encontrado',
+    inAscolto: 'Ouvindo', velocitaVoce: 'Velocidade da voz',
+    promTitolo: 'Lembrete', promNota: 'O Senda não toca sozinho: o calendário do telefone faz isso, com um evento que se repete e abre o app.',
+    promOra: 'Hora', promFeriali: 'Seg-sex', promTutti: 'Todos os dias', promGoogle: 'Adicionar ao Google Agenda', promIcs: 'Outro calendário (.ics)',
+    promFatto: 'Salve o evento no calendário', promTitoloEvento: 'Senda: 15 minutos de leitura', promTestoEvento: 'Abra o Senda e faça a sessão de 15 minutos:',
+  },
+  fr: {
+    cercaPh: 'Chercher une idée, un livre, un thème…', cercaVuoto: 'Tapez au moins deux lettres. Vos notes sont aussi cherchées.',
+    cercaTrovate: (n) => (n >= 60 ? 'Les 60 fiches les plus proches' : n === 1 ? '1 fiche' : `${n} fiches`), cercaNiente: 'Aucune fiche trouvée',
+    inAscolto: 'Écoute en cours', velocitaVoce: 'Vitesse de la voix',
+    promTitolo: 'Rappel', promNota: 'Senda ne peut pas sonner seule : le calendrier du téléphone s’en charge, avec un événement répété qui ouvre l’app.',
+    promOra: 'Heure', promFeriali: 'Lun-ven', promTutti: 'Tous les jours', promGoogle: 'Ajouter à Google Agenda', promIcs: 'Autre agenda (.ics)',
+    promFatto: 'Enregistrez l’événement dans l’agenda', promTitoloEvento: 'Senda : 15 minutes de lecture', promTestoEvento: 'Ouvrez Senda et faites la session de 15 minutes :',
+  },
+};
+for (const k in TESTI_V17) Object.assign(TESTI[k], TESTI_V17[k]);
