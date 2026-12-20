@@ -1,0 +1,35 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s131-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s131-4-sfondo)"/><g class="opera">
+      <!-- Stage floor -->
+      <rect x="0" y="344" width="800" height="106" fill="#04282f" opacity="0.72"/>
+      <ellipse cx="400" cy="348" rx="224" ry="28" fill="#ed8ec0" opacity="0.22"/>
+      <line x1="0" y1="344" x2="800" y2="344" stroke="#ebf6f8" stroke-width="2" opacity="0.28"/>
+      <!-- Dramatic warm spotlight cone from top -->
+      <polygon points="348,0 452,0 594,352 206,352" fill="#ebf6f8" opacity="0.09"/>
+      <!-- Left & right theater velvet curtains -->
+      <path d="M 0 0 L 182 0 Q 154 118 118 228 Q 92 312 132 450 L 0 450 Z" fill="#04282f"/>
+      <path d="M 182 0 Q 154 118 118 228 Q 92 312 132 450" fill="none" stroke="#ed8ec0" stroke-width="3.5" opacity="0.58"/>
+      <path d="M 800 0 L 618 0 Q 646 118 682 228 Q 708 312 668 450 L 800 450 Z" fill="#04282f"/>
+      <path d="M 618 0 Q 646 118 682 228 Q 708 312 668 450" fill="none" stroke="#ed8ec0" stroke-width="3.5" opacity="0.58"/>
+      <!-- Upper valance drape -->
+      <path d="M 0 0 L 800 0 L 800 48 Q 660 88 530 48 Q 400 88 270 48 Q 140 88 0 48 Z" fill="#033c45" opacity="0.9"/>
+      <!-- Subtle unchosen script/role props drifting quietly in side wings -->
+      <!-- Crown (left wing) -->
+      <g transform="translate(232, 166) rotate(-12)" opacity="0.45">
+        <polygon points="-24,14 -28,-14 -10,0 0,-20 10,0 28,-14 24,14" fill="none" stroke="#ebf6f8" stroke-width="3" stroke-linejoin="round"/>
+      </g>
+      <!-- Cane / walking staff (right wing) -->
+      <g transform="translate(572, 178) rotate(14)" opacity="0.45">
+        <path d="M -8 -20 A 10 10 0 0 1 12 -20 L 12 36" fill="none" stroke="#ebf6f8" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <!-- Scroll of the fixed script floating slightly above -->
+      <g transform="translate(400, 96)">
+        <rect x="-46" y="-12" width="92" height="24" rx="8" fill="#04282f" stroke="#ed8ec0" stroke-width="2.5"/>
+        <circle cx="-46" cy="0" r="8" fill="#ed8ec0"/>
+        <circle cx="46" cy="0" r="8" fill="#ed8ec0"/>
+      </g>
+      <!-- Center actor silhouette performing role with poise -->
+      <circle cx="400" cy="224" r="96" fill="#ed8ec0" opacity="0.14"/><circle cx="400" cy="224" r="69.1" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.4"/>
+      <g opacity="1.0"><circle cx="400" cy="178" r="20.7" fill="#ebf6f8"/><path d="M 371.8 275.8 L 371.8 234.4 A 28.2 28.2 0 0 1 428.2 234.4 L 428.2 275.8 Z" fill="#ebf6f8"/><rect x="379.3" y="273.8" width="16.9" height="63.9" rx="4.7" fill="#ebf6f8"/><rect x="403.8" y="273.8" width="16.9" height="63.9" rx="4.7" fill="#ebf6f8"/></g>
+      <!-- Subtle gleaming mask/star emblem on chest -->
+      <polygon points="400,234 403.36,242.64 412,246 403.36,249.36 400,258 396.64,249.36 388,246 396.64,242.64" fill="#ed8ec0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s51-11-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s51-11-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#0d1820" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: faint complex grid/curves -->
+      <g opacity="0.38">
+        <rect x="92" y="108" width="246" height="202" rx="10" fill="#0d1820" stroke="#828a8f" stroke-width="2.5"/>
+        <path d="M 118 264 Q 178 134 224 224 T 312 144" fill="none" stroke="#F6F3EB" stroke-width="3"/>
+        <line x1="118" y1="286" x2="294" y2="286" stroke="#828a8f" stroke-width="3"/>
+      </g>
+      <!-- Simple arrow -->
+      <line x1="366" y1="208" x2="434" y2="208" stroke="#C59B43" stroke-width="5"/>
+      <polygon points="446,208 424,194 424,222" fill="#C59B43"/>
+      <!-- Right: Serene clean 50/50 circle -->
+      <circle cx="576" cy="208" r="128" fill="#C59B43" opacity="0.14"/><circle cx="576" cy="208" r="92.2" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.4"/>
+      <path d="M 576 106 A 102 102 0 0 0 576 310 Z" fill="#F6F3EB"/>
+      <path d="M 576 106 A 102 102 0 0 1 576 310 Z" fill="#C59B43"/>
+      <line x1="576" y1="90" x2="576" y2="326" stroke="#12212d" stroke-width="6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

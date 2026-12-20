@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s62-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s62-9-sfondo)"/><g class="opera">
+      <circle cx="92" cy="74" r="2.5" fill="#F6F3EC" opacity="0.7"/><circle cx="168" cy="52" r="1.8" fill="#F6F3EC" opacity="0.5"/><circle cx="254" cy="108" r="3" fill="#F6F3EC" opacity="0.8"/><circle cx="348" cy="62" r="2" fill="#F6F3EC" opacity="0.6"/><circle cx="462" cy="54" r="2.4" fill="#F6F3EC" opacity="0.75"/><circle cx="566" cy="98" r="2" fill="#F6F3EC" opacity="0.55"/><circle cx="674" cy="62" r="3" fill="#F6F3EC" opacity="0.82"/><circle cx="728" cy="134" r="1.8" fill="#F6F3EC" opacity="0.5"/><circle cx="114" cy="168" r="2" fill="#F6F3EC" opacity="0.48"/><circle cx="626" cy="152" r="2.2" fill="#F6F3EC" opacity="0.6"/>
+      <polygon points="204,79 206.52,85.48 213,88 206.52,90.52 204,97 201.48,90.52 195,88 201.48,85.48" fill="#D4A03D"/>
+      <polygon points="584,55 587.08,62.92 595,66 587.08,69.08 584,77 580.92,69.08 573,66 580.92,62.92" fill="#F6F3EC"/>
+      <!-- Deep orbital latitude rings -->
+      <ellipse cx="400" cy="496" rx="520" ry="308" fill="none" stroke="#F6F3EC" stroke-width="1.2" stroke-dasharray="6 10" opacity="0.22"/>
+      <ellipse cx="400" cy="496" rx="442" ry="266" fill="none" stroke="#D4A03D" stroke-width="2" opacity="0.34"/>
+      <!-- Atmospheric luminous halo & curved Earth globe -->
+      <circle cx="400" cy="542" r="348" fill="#D4A03D" opacity="0.14"/>
+      <circle cx="400" cy="542" r="316" fill="#1e2a23" stroke="#F6F3EC" stroke-width="3.5"/>
+      <!-- Swirling calm cloud arcs -->
+      <path d="M 164 334 Q 268 292 384 316" fill="none" stroke="#F6F3EC" stroke-width="6" stroke-linecap="round" opacity="0.22"/>
+      <path d="M 418 298 Q 528 282 642 332" fill="none" stroke="#F6F3EC" stroke-width="5" stroke-linecap="round" opacity="0.22"/>
+      <!-- Tiny luminous city network lines connecting human scale -->
+      <polyline points="256,304 318,286 384,268 434,276 508,294 552,318" fill="none" stroke="#907f3f" stroke-width="1.8" opacity="0.62"/>
+      <circle cx="256" cy="304" r="4" fill="#D4A03D" opacity="0.88"/><circle cx="318" cy="286" r="5.5" fill="#D4A03D" opacity="0.88"/><circle cx="384" cy="268" r="4.5" fill="#D4A03D" opacity="0.88"/><circle cx="434" cy="276" r="6" fill="#D4A03D" opacity="0.88"/><circle cx="508" cy="294" r="4.5" fill="#D4A03D" opacity="0.88"/><circle cx="552" cy="318" r="3.5" fill="#D4A03D" opacity="0.88"/><circle cx="218" cy="336" r="3.5" fill="#D4A03D" opacity="0.88"/><circle cx="362" cy="326" r="3" fill="#D4A03D" opacity="0.88"/><circle cx="476" cy="332" r="3.5" fill="#D4A03D" opacity="0.88"/>
+      <!-- Floating orbital eye/perspective symbol above -->
+      <path d="M 352 138 Q 400 104 448 138 Q 400 172 352 138 Z" fill="none" stroke="#F6F3EC" stroke-width="3"/>
+      <circle cx="400" cy="138" r="11" fill="#D4A03D"/>
+      <line x1="400" y1="172" x2="400" y2="232" stroke="#D4A03D" stroke-width="2" stroke-dasharray="4 7" opacity="0.65"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

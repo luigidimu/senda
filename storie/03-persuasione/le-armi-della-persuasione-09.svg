@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s21-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s21-9-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#32131b" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#32131b" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F4EFE6" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Massive slammed door with X -->
+      <g transform="translate(106, 76)">
+        <rect x="0" y="0" width="192" height="290" fill="#32131b" stroke="#ae8386" stroke-width="4"/>
+        <rect x="26" y="28" width="140" height="106" fill="none" stroke="#ae8386" stroke-width="2" opacity="0.4"/>
+        <rect x="26" y="158" width="140" height="106" fill="none" stroke="#ae8386" stroke-width="2" opacity="0.4"/>
+        <circle cx="158" cy="148" r="9" fill="#ae8386"/>
+        <line x1="68" y1="116" x2="124" y2="172" stroke="#C89B3C" stroke-width="7" stroke-linecap="round"/>
+        <line x1="124" y1="116" x2="68" y2="172" stroke="#C89B3C" stroke-width="7" stroke-linecap="round"/>
+      </g>
+      <!-- RIGHT: Small arched sunny zoo gate open -->
+      <g transform="translate(494, 168)">
+        <circle cx="106" cy="86" r="128" fill="#C89B3C" opacity="0.16"/><circle cx="106" cy="86" r="92.2" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.4"/>
+        <path d="M 18 198 L 18 96 A 88 88 0 0 1 194 96 L 194 198" fill="#6E1F2D" stroke="#F4EFE6" stroke-width="6"/>
+        <circle cx="106" cy="96" r="34" fill="#C89B3C"/>
+        <circle cx="106" cy="152" r="22" fill="#F4EFE6"/><polyline points="95.4,152.9 103.4,161.2 117.4,144.1" fill="none" stroke="#4f1924" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

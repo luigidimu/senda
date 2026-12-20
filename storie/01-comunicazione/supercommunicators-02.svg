@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s6-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s6-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#111f30" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle grid backdrop -->
+      <line x1="160" y1="114" x2="640" y2="114" stroke="#8692a2" stroke-width="1" opacity="0.18"/><line x1="160" y1="158" x2="640" y2="158" stroke="#8692a2" stroke-width="1" opacity="0.18"/><line x1="160" y1="202" x2="640" y2="202" stroke="#8692a2" stroke-width="1" opacity="0.18"/><line x1="160" y1="246" x2="640" y2="246" stroke="#8692a2" stroke-width="1" opacity="0.18"/><line x1="160" y1="290" x2="640" y2="290" stroke="#8692a2" stroke-width="1" opacity="0.18"/><line x1="160" y1="334" x2="640" y2="334" stroke="#8692a2" stroke-width="1" opacity="0.18"/>
+      <!-- Left out-of-phase dim chart zone vs right synced golden glow -->
+      <circle cx="526" cy="224" r="134" fill="#D96B43" opacity="0.14"/><circle cx="526" cy="224" r="96.5" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.4"/>
+      <!-- Twin harmonic sinusoidal waves converging into phase lock -->
+      <polyline points="160,224.0 168,234.0 176,243.4 184,251.7 192,258.4 200,263.1 208,265.6 216,265.7 224,263.5 232,258.9 240,252.4 248,244.2 256,234.9 264,224.9 272,214.9 280,205.4 288,197.0 296,190.1 304,185.2 312,182.5 320,182.2 328,184.2 336,188.6 344,195.0 352,203.0 360,212.3 368,222.2 376,232.2 384,241.8 392,250.3 400,257.3 408,262.5 416,265.4 424,265.9 432,264.0 440,259.9 448,253.7 456,245.8 464,236.6 472,226.7 480,216.7 488,207.1 496,198.4 504,191.2 512,185.9 520,182.8 528,182.0 536,183.7 544,187.6 552,193.7 560,201.5 568,210.5 576,220.4 584,230.4 592,240.1 600,248.9 608,256.2 616,261.7 624,265.0 632,266.0 640,264.6" fill="none" stroke="#F6F2EA" stroke-width="6" stroke-linecap="round"/>
+      <polyline points="160,258.0 168,251.1 176,242.7 184,233.2 192,223.2 200,213.3 208,203.9 216,195.7 224,189.2 232,184.6 240,182.3 248,182.3 256,184.8 264,189.5 272,196.2 280,204.5 288,213.9 296,223.9 304,233.9 312,243.3 320,251.6 328,258.3 336,263.1 344,265.6 352,265.8 360,263.5 368,259.0 376,252.5 384,244.3 392,235.0 400,225.0 408,262.5 416,265.4 424,265.9 432,264.0 440,259.9 448,253.7 456,245.8 464,236.6 472,226.7 480,216.7 488,207.1 496,198.4 504,191.2 512,185.9 520,182.8 528,182.0 536,183.7 544,187.6 552,193.7 560,201.5 568,210.5 576,220.4 584,230.4 592,240.1 600,248.9 608,256.2 616,261.7 624,265.0 632,266.0 640,264.6" fill="none" stroke="#D96B43" stroke-width="6" stroke-linecap="round"/>
+      <!-- Left: Doctor icon + stacked data bars -->
+      <g transform="translate(86, 152)">
+        <rect x="0" y="0" width="84" height="148" rx="10" fill="#111f30" stroke="#F6F2EA" stroke-width="2.5"/>
+        <rect x="18" y="96" width="12" height="32" rx="2" fill="#8692a2"/>
+        <rect x="36" y="72" width="12" height="56" rx="2" fill="#F6F2EA"/>
+        <rect x="54" y="48" width="12" height="80" rx="2" fill="#F6F2EA"/>
+        <circle cx="42" cy="24" r="10" fill="#F6F2EA"/>
+      </g>
+      <!-- Right: Warm shield-heart emblem locking both waves -->
+      <g transform="translate(672, 224)">
+        <path d="M -38 -48 H 38 V 8 Q 0 58 -38 8 Z" fill="#111f30" stroke="#D96B43" stroke-width="4"/>
+        <path d="M 0 18 C -20 2 -22 -14 -9 -18 C -3 -19 -1 -14 0 -10 C 1 -14 3 -19 9 -18 C 22 -14 20 2 0 18 Z" fill="#D96B43"/>
+      </g>
+      <!-- Phase lock milestone ring -->
+      <circle cx="412" cy="224" r="18" fill="#D96B43"/>
+      <circle cx="412" cy="224" r="18" fill="#D96B43"/><polyline points="403.4,224.7 409.8,231.6 421.4,217.5" fill="none" stroke="#F6F2EA" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s65-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s65-1-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- West Orange factory building & tall chimneys in silhouette -->
+      <rect x="78" y="218" width="292" height="156" rx="4" fill="#1e2a23" stroke="#96a193" stroke-width="2.5"/>
+      <rect x="116" y="138" width="28" height="80" fill="#1e2a23" stroke="#96a193" stroke-width="2.5"/>
+      <rect x="166" y="158" width="24" height="60" fill="#1e2a23" stroke="#96a193" stroke-width="2.5"/>
+      <rect x="104" y="252" width="38" height="44" rx="4" fill="#D4A03D" opacity="0.48"/><rect x="162" y="252" width="38" height="44" rx="4" fill="#D4A03D" opacity="0.48"/><rect x="220" y="252" width="38" height="44" rx="4" fill="#D4A03D" opacity="0.48"/><rect x="278" y="252" width="38" height="44" rx="4" fill="#D4A03D" opacity="0.48"/>
+      <!-- Towering stylized editorial flames rising calmly -->
+      <circle cx="224" cy="186" r="134" fill="#D4A03D" opacity="0.16"/><circle cx="224" cy="186" r="96.5" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.34"/>
+      <path d="M 118 228 C 102 156 164 148 168 84 C 218 118 242 62 278 134 C 314 114 338 166 328 228 Z" fill="#D4A03D"/>
+      <path d="M 164 228 C 154 176 196 172 212 126 C 244 154 274 142 284 228 Z" fill="#F6F3EC" opacity="0.9"/>
+      <!-- Calm composed figure watching from foreground right -->
+      <g opacity="1.0"><circle cx="456" cy="206" r="19.4" fill="#F6F3EC"/><path d="M 429.6 297.5 L 429.6 258.8 A 26.4 26.4 0 0 1 482.4 258.8 L 482.4 297.5 Z" fill="#F6F3EC"/><rect x="436.6" y="295.5" width="15.8" height="59.8" rx="4.4" fill="#F6F3EC"/><rect x="459.5" y="295.5" width="15.8" height="59.8" rx="4.4" fill="#F6F3EC"/></g>
+      <!-- Three ascending golden step medallions (perception -> action -> will) -->
+      <path d="M 526 296 L 708 114" fill="none" stroke="#D4A03D" stroke-width="4" stroke-dasharray="7 7"/>
+      <circle cx="546" cy="276" r="28" fill="#1e2a23" stroke="#F6F3EC" stroke-width="3.5"/>
+      <path d="M 528 276 Q 546 262 564 276 Q 546 290 528 276 Z" fill="none" stroke="#F6F3EC" stroke-width="2.5"/>
+      <circle cx="546" cy="276" r="5" fill="#D4A03D"/>
+      <circle cx="624" cy="198" r="28" fill="#1e2a23" stroke="#D4A03D" stroke-width="3.5"/>
+      <polygon points="614,186 638,198 614,210" fill="#D4A03D"/>
+      <circle cx="702" cy="120" r="28" fill="#D4A03D"/>
+      <path d="M 702 102 L 718 110 L 718 124 C 718 134 702 140 702 140 C 702 140 686 134 686 124 L 686 110 Z" fill="#F6F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

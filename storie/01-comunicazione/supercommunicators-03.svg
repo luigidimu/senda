@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s6-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s6-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#111f30" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle rising price bar chart behind -->
+      <g opacity="0.28">
+        <rect x="328" y="290" width="28" height="86" rx="4" fill="#8692a2"/>
+        <rect x="374" y="252" width="28" height="124" rx="4" fill="#8692a2"/>
+        <rect x="420" y="212" width="28" height="164" rx="4" fill="#D96B43"/>
+      </g>
+      <!-- Twin partner silhouettes -->
+      <g opacity="1.0"><circle cx="176" cy="172" r="19.8" fill="#F6F2EA"/><path d="M 149.0 265.6 L 149.0 226.0 A 27.0 27.0 0 0 1 203.0 226.0 L 203.0 265.6 Z" fill="#F6F2EA"/><rect x="156.2" y="263.6" width="16.2" height="61.2" rx="4.5" fill="#F6F2EA"/><rect x="179.6" y="263.6" width="16.2" height="61.2" rx="4.5" fill="#F6F2EA"/></g>
+      <g opacity="1.0"><circle cx="624" cy="172" r="19.8" fill="#D96B43"/><path d="M 597.0 265.6 L 597.0 226.0 A 27.0 27.0 0 0 1 651.0 226.0 L 651.0 265.6 Z" fill="#D96B43"/><rect x="604.2" y="263.6" width="16.2" height="61.2" rx="4.5" fill="#D96B43"/><rect x="627.6" y="263.6" width="16.2" height="61.2" rx="4.5" fill="#D96B43"/></g>
+      <!-- Central golden circular echo-loop (ask -> listen -> reflect -> confirm) -->
+      <circle cx="400" cy="184" r="118" fill="#D96B43" opacity="0.12"/><circle cx="400" cy="184" r="85.0" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.36"/>
+      <path d="M 316 144 A 96 96 0 0 1 484 144" fill="none" stroke="#F6F2EA" stroke-width="8" stroke-linecap="round"/>
+      <polygon points="496,154 470,152 486,128" fill="#F6F2EA"/>
+      <path d="M 484 224 A 96 96 0 0 1 316 224" fill="none" stroke="#D96B43" stroke-width="8" stroke-linecap="round"/>
+      <polygon points="304,214 330,216 314,240" fill="#D96B43"/>
+      <!-- Crisp verification checkmark at heart of loop -->
+      <circle cx="400" cy="184" r="36" fill="#111f30" stroke="#F6F2EA" stroke-width="3.5"/>
+      <circle cx="400" cy="184" r="24" fill="#D96B43"/><polyline points="388.5,185.0 397.1,194.1 412.5,175.4" fill="none" stroke="#F6F2EA" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

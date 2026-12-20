@@ -1,0 +1,35 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s168-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s168-4-sfondo)"/><g class="opera">
+      <rect x="0" y="358" width="800" height="92" fill="#172439" opacity="0.5"/><line x1="0" y1="358" x2="800" y2="358" stroke="#eff4fc" stroke-width="1.6" opacity="0.2"/>
+      <!-- Target floor marker line -->
+      <line x1="92" y1="382" x2="668" y2="382" stroke="#eff4fc" stroke-width="2" opacity="0.3"/>
+      <!-- Right: prominent woven target basket inside halo -->
+      <circle cx="632" cy="304" r="92" fill="#f69370" opacity="0.14"/><circle cx="632" cy="304" r="66.2" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.45"/>
+      <g transform="translate(566, 266)">
+        <polygon points="0,0 132,0 112,92 20,92" fill="#172439" stroke="#eff4fc" stroke-width="3.5"/>
+        <ellipse cx="66" cy="0" rx="66" ry="13" fill="#f69370"/>
+        <!-- Woven cross ribs -->
+        <line x1="28" y1="18" x2="104" y2="18" stroke="#eff4fc" stroke-width="2" opacity="0.3"/>
+        <line x1="34" y1="44" x2="98" y2="44" stroke="#eff4fc" stroke-width="2" opacity="0.3"/>
+        <line x1="40" y1="70" x2="92" y2="70" stroke="#eff4fc" stroke-width="2" opacity="0.3"/>
+      </g>
+      <!-- Three varied mixed-distance launch arcs soaring into the basket -->
+      <!-- Close high arc -->
+      <path d="M 412 346 Q 516 116 618 258" fill="none" stroke="#eff4fc" stroke-width="4" stroke-dasharray="7 7" opacity="0.88"/>
+      <!-- Medium optimal arc -->
+      <path d="M 274 346 Q 456 82 634 256" fill="none" stroke="#f69370" stroke-width="5" stroke-dasharray="8 7"/>
+      <!-- Far wide arc -->
+      <path d="M 118 346 Q 384 26 650 258" fill="none" stroke="#5c7095" stroke-width="4" stroke-dasharray="7 7" opacity="0.88"/>
+      <!-- Beanbag stacks at three mixed launch distances -->
+      <rect x="96" y="340" width="44" height="22" rx="8" fill="#5c7095"/>
+      <rect x="252" y="340" width="44" height="22" rx="8" fill="#f69370"/>
+      <rect x="390" y="340" width="44" height="22" rx="8" fill="#eff4fc"/>
+      <!-- Landing beanbags glowing cleanly over target rim -->
+      <rect x="598" y="238" width="28" height="16" rx="6" fill="#eff4fc" transform="rotate(-14 612 246)"/>
+      <rect x="622" y="228" width="30" height="16" rx="6" fill="#f69370" transform="rotate(10 637 236)"/>
+      <rect x="646" y="242" width="26" height="15" rx="6" fill="#5c7095" transform="rotate(24 659 250)"/>
+      <!-- Floor distance tick dots -->
+      <circle cx="118" cy="382" r="5" fill="#5c7095"/>
+      <circle cx="274" cy="382" r="6" fill="#f69370"/>
+      <circle cx="412" cy="382" r="5" fill="#eff4fc"/>
+      <circle cx="632" cy="382" r="7" fill="#f69370"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

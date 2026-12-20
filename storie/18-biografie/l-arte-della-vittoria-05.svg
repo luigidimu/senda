@@ -1,0 +1,57 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s171-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s171-5-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#321d16" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle curved track arc connecting the whole team -->
+      <path d="M 104 352 Q 400 294 696 352" fill="none" stroke="#31ccb0" stroke-width="3" opacity="0.45"/>
+      <!-- Shared victory beacon radiating behind center -->
+      <circle cx="400" cy="128" r="126" fill="#31ccb0" opacity="0.16"/><circle cx="400" cy="128" r="90.7" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.45"/>
+      <line x1="400" y1="128" x2="400" y2="338" stroke="#31ccb0" stroke-width="3" stroke-dasharray="6 8" opacity="0.35"/>
+      <!-- Floating shared victory star/crown -->
+      <circle cx="400" cy="112" r="32" fill="#31ccb0"/>
+      <polygon points="400,90 406.16,105.84 422,112 406.16,118.16 400,134 393.84,118.16 378,112 393.84,105.84" fill="#fbf1ed"/>
+      <!-- Team member 1 (left): long-letter-writing ex-runner with envelope/scroll -->
+      <g transform="translate(168, 0)">
+        <g opacity="1.0"><circle cx="0" cy="166" r="20.2" fill="#fbf1ed"/><path d="M -27.6 261.7 L -27.6 221.2 A 27.6 27.6 0 0 1 27.6 221.2 L 27.6 261.7 Z" fill="#fbf1ed"/><rect x="-20.2" y="259.7" width="16.6" height="62.6" rx="4.6" fill="#fbf1ed"/><rect x="3.7" y="259.7" width="16.6" height="62.6" rx="4.6" fill="#fbf1ed"/></g>
+        <!-- Scroll/long letter tucked cleanly -->
+        <rect x="26" y="210" width="28" height="44" rx="4" fill="#31ccb0" transform="rotate(14 40 232)"/>
+        <line x1="34" y1="222" x2="48" y2="226" stroke="#fbf1ed" stroke-width="2"/>
+        <line x1="32" y1="232" x2="46" y2="236" stroke="#fbf1ed" stroke-width="2"/>
+        <line x1="30" y1="242" x2="44" y2="246" stroke="#fbf1ed" stroke-width="2"/>
+      </g>
+      <!-- Team member 2 (mid-left): broader loyal accountant holding ledger -->
+      <g transform="translate(316, 0)">
+        <circle cx="0" cy="158" r="24" fill="#8f6353"/>
+        <path d="M -40 278 L -40 226 A 40 40 0 0 1 40 226 L 40 278 Z" fill="#8f6353"/>
+        <rect x="-28" y="276" width="22" height="72" rx="6" fill="#8f6353"/>
+        <rect x="6" y="276" width="22" height="72" rx="6" fill="#8f6353"/>
+        <!-- Ledger block -->
+        <rect x="-50" y="220" width="32" height="40" rx="4" fill="#321d16" stroke="#fbf1ed" stroke-width="2"/>
+        <line x1="-42" y1="232" x2="-26" y2="232" stroke="#31ccb0" stroke-width="2.5"/>
+        <line x1="-42" y1="242" x2="-26" y2="242" stroke="#fbf1ed" stroke-width="2"/>
+        <line x1="-42" y1="252" x2="-26" y2="252" stroke="#fbf1ed" stroke-width="2"/>
+      </g>
+      <!-- Team member 3 (mid-right): founder holding team line high -->
+      <g transform="translate(476, 0)">
+        <g opacity="1.0"><circle cx="0" cy="152" r="22.0" fill="#31ccb0"/><path d="M -30.0 256.0 L -30.0 212.0 A 30.0 30.0 0 0 1 30.0 212.0 L 30.0 256.0 Z" fill="#31ccb0"/><rect x="-22.0" y="254.0" width="18.0" height="68.0" rx="5.0" fill="#31ccb0"/><rect x="4.0" y="254.0" width="18.0" height="68.0" rx="5.0" fill="#31ccb0"/></g>
+        <!-- Raised arm reaching toward shared beacon -->
+        <path d="M -18 202 Q -46 168 -66 136" fill="none" stroke="#31ccb0" stroke-width="14" stroke-linecap="round"/>
+      </g>
+      <!-- Team member 4 (right): sharp lawyer in minimalist wheelchair with briefcase -->
+      <g transform="translate(622, 0)">
+        <circle cx="0" cy="182" r="21" fill="#fbf1ed"/>
+        <path d="M -22 212 L 16 212 Q 26 212 26 226 L 26 276 L -24 276 Z" fill="#fbf1ed"/>
+        <!-- Wheelchair backrest & frame -->
+        <path d="M -28 214 L -28 286 L 28 286 L 44 334" fill="none" stroke="#31ccb0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Large crisp wheel -->
+        <circle cx="-10" cy="306" r="42" fill="none" stroke="#fbf1ed" stroke-width="6"/>
+        <circle cx="-10" cy="306" r="30" fill="none" stroke="#31ccb0" stroke-width="2.5" stroke-dasharray="10 8"/>
+        <circle cx="-10" cy="306" r="8" fill="#31ccb0"/>
+        <!-- Front caster -->
+        <circle cx="44" cy="342" r="10" fill="#fbf1ed"/>
+        <!-- Briefcase resting on lap -->
+        <rect x="6" y="246" width="38" height="28" rx="4" fill="#321d16" stroke="#31ccb0" stroke-width="2.5"/>
+        <path d="M 18 246 L 18 238 L 32 238 L 32 246" fill="none" stroke="#31ccb0" stroke-width="2.5"/>
+      </g>
+      <!-- Linking light threads behind shoulders -->
+      <path d="M 168 206 Q 242 184 316 202 Q 396 184 476 200 Q 549 194 622 222"
+            fill="none" stroke="#fbf1ed" stroke-width="2" stroke-dasharray="5 7" opacity="0.45"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

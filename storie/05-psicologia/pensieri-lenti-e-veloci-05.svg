@@ -1,0 +1,13 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s41-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s41-5-sfondo)"/><g class="opera">
+      <rect x="0" y="356" width="800" height="94" fill="#171827" opacity="0.5"/><line x1="0" y1="356" x2="800" y2="356" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Background tall winding mountains -->
+      <polygon points="154,356 336,162 496,356" fill="#171827"/>
+      <polygon points="396,356 592,102 746,356" fill="#171827" stroke="#8d8a99" stroke-width="2"/>
+      <!-- Short straight optimistic dashed line (2 yrs) -->
+      <line x1="88" y1="306" x2="292" y2="264" stroke="#F5F3EE" stroke-width="4" stroke-dasharray="8 8" opacity="0.6"/>
+      <circle cx="292" cy="264" r="9" fill="#F5F3EE" opacity="0.6"/>
+      <!-- Actual long winding journey to summit -->
+      <path d="M 88 306 Q 214 342 308 214 T 478 268 T 592 108" fill="none" stroke="#E07A5F" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="88" cy="306" r="11" fill="#F5F3EE"/>
+      <polygon points="592,70 598.16,85.84 614,92 598.16,98.16 592,114 585.84,98.16 570,92 585.84,85.84" fill="#E07A5F"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

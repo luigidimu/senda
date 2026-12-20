@@ -1,0 +1,37 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s12-10-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s12-10-sfondo)"/><g class="opera">
+      <!-- Calm night lake surface -->
+      <rect x="0" y="294" width="800" height="156" fill="#512820" opacity="0.65"/>
+      <path d="M 0 294 Q 100 284 200 294 T 400 294 T 600 294 T 800 294" fill="none" stroke="#F7F3EC" stroke-width="2.5" opacity="0.55"/>
+      <!-- Subtle tall reeds curtain framing discovery -->
+      <g opacity="0.45">
+        <line x1="88" y1="304" x2="72" y2="128" stroke="#d69e8f" stroke-width="4" stroke-linecap="round"/>
+        <line x1="112" y1="304" x2="128" y2="148" stroke="#d69e8f" stroke-width="4" stroke-linecap="round"/>
+        <line x1="696" y1="304" x2="718" y2="112" stroke="#d69e8f" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <!-- Left: expected bright white swan drifting beside locked price box -->
+      <g transform="translate(198, 224)" opacity="0.72">
+        <path d="M -54 46 C -42 26 24 26 48 46 C 32 76 -42 76 -54 46 Z" fill="#F7F3EC"/>
+        <path d="M 38 42 C 58 26 62 -16 42 -26 C 28 -32 22 -18 28 -10" fill="none" stroke="#F7F3EC" stroke-width="11" stroke-linecap="round"/>
+      </g>
+      <!-- Closed small price box on left bank -->
+      <rect x="136" y="328" width="96" height="58" rx="8" fill="#B8503A" stroke="#d69e8f" stroke-width="3"/>
+      <rect x="174" y="348" width="20" height="20" rx="4" fill="#d69e8f"/>
+      <!-- Right hero: Radiant glowing hidden Black Swan revealing the secret clock constraint -->
+      <g transform="translate(518, 206)">
+        <circle cx="0" cy="-14" r="152" fill="#E8846B" opacity="0.16"/><circle cx="0" cy="-14" r="109.4" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.45"/>
+        <!-- Elegant dark-silhouette Black Swan rimmed in bright accent glow -->
+        <path d="M -92 66 C -68 18 42 18 96 66 C 64 114 -68 114 -92 66 Z"
+              fill="#512820" stroke="#E8846B" stroke-width="6"/>
+        <path d="M -78 54 C -106 24 -108 -54 -68 -74 C -42 -86 -28 -58 -42 -42"
+              fill="none" stroke="#512820" stroke-width="26" stroke-linecap="round"/>
+        <path d="M -78 54 C -106 24 -108 -54 -68 -74 C -42 -86 -28 -58 -42 -42"
+              fill="none" stroke="#E8846B" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="-64" cy="-62" r="4.5" fill="#F7F3EC"/>
+        <!-- Hidden glowing quarter-end clock emblem discovered inside its halo -->
+        <circle cx="18" cy="-42" r="34" fill="#512820" stroke="#F7F3EC" stroke-width="4"/>
+        <line x1="18" y1="-42" x2="18" y2="-62" stroke="#F7F3EC" stroke-width="4" stroke-linecap="round"/>
+        <line x1="18" y1="-42" x2="36" y2="-34" stroke="#E8846B" stroke-width="4.5" stroke-linecap="round"/>
+        <polygon points="-114,-111 -109.8,-100.2 -99,-96 -109.8,-91.8 -114,-81 -118.2,-91.8 -129,-96 -118.2,-100.2" fill="#F7F3EC"/>
+        <polygon points="88,-100 91.36,-91.36 100,-88 91.36,-84.64 88,-76 84.64,-84.64 76,-88 84.64,-91.36" fill="#E8846B"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

@@ -1,0 +1,39 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="p-atomic-habits-02-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#142F2B"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#142F2B"/><rect class="sfondo" width="800" height="450" fill="url(#p-atomic-habits-02-sfondo)"/><g class="opera">
+      <!-- Subtle angled background field lines -->
+      <rect x="0" y="366" width="800" height="84" fill="#0E1D1B" opacity="0.4"/>
+      <line x1="0" y1="366" x2="800" y2="366" stroke="#F5F2EB" stroke-width="1.4" opacity="0.16"/>
+
+      <!-- Tactical Playbook Board (left) -->
+      <g transform="translate(88, 72)">
+        <rect x="0" y="0" width="330" height="260" rx="14" fill="#0E1D1B" stroke="#F5F2EB" stroke-width="3" opacity="0.95"/>
+        <!-- Clipboard clip -->
+        <rect x="115" y="-14" width="100" height="26" rx="6" fill="#E09F3E"/>
+        <!-- Yard lines -->
+        <line x1="28" y1="68" x2="302" y2="68" stroke="#4C8277" stroke-width="1.5" opacity="0.45"/>
+        <line x1="28" y1="130" x2="302" y2="130" stroke="#4C8277" stroke-width="1.5" opacity="0.45"/>
+        <line x1="28" y1="192" x2="302" y2="192" stroke="#4C8277" stroke-width="1.5" opacity="0.45"/>
+        <!-- Play routes (X / O + curved arrows) -->
+        <circle cx="88" cy="192" r="11" fill="none" stroke="#F5F2EB" stroke-width="3"/>
+        <circle cx="152" cy="192" r="11" fill="#E09F3E"/>
+        <circle cx="222" cy="192" r="11" fill="none" stroke="#F5F2EB" stroke-width="3"/>
+        <path d="M 88 180 L 88 104 L 138 66" fill="none" stroke="#F5F2EB" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M 152 180 Q 152 118 228 96" fill="none" stroke="#E09F3E" stroke-width="4" stroke-linecap="round"/>
+        <polygon points="240,92 216,86 224,110" fill="#E09F3E"/>
+        <path d="M 222 180 L 266 138" fill="none" stroke="#F5F2EB" stroke-width="2.5" stroke-dasharray="5 5"/>
+        <!-- X markers -->
+        <g stroke="#4C8277" stroke-width="3.5" stroke-linecap="round">
+          <line x1="78" y1="112" x2="94" y2="128"/><line x1="94" y1="112" x2="78" y2="128"/>
+          <line x1="184" y1="74" x2="200" y2="90"/><line x1="200" y1="74" x2="184" y2="90"/>
+          <line x1="258" y1="112" x2="274" y2="128"/><line x1="274" y1="112" x2="258" y2="128"/>
+        </g>
+      </g>
+
+      <!-- Connecting flow thread from board to gears -->
+      <path d="M 418 202 L 490 202" stroke="#E09F3E" stroke-width="3" stroke-dasharray="6 6" opacity="0.78"/>
+      <circle cx="454" cy="202" r="6" fill="#E09F3E"/>
+
+      <!-- Interlocking System Gears (right) -->
+      <polygon points="640.0,178.0 622.2,195.6 626.2,220.3 601.5,224.1 590.2,246.5 568.0,235.0 545.8,246.5 534.5,224.1 509.8,220.3 513.8,195.6 496.0,178.0 513.8,160.4 509.8,135.7 534.5,131.9 545.8,109.5 568.0,121.0 590.2,109.5 601.5,131.9 626.2,135.7 622.2,160.4" fill="#F5F2EB"/><circle cx="568" cy="178" r="23.9" fill="#142F2B"/><circle cx="568" cy="178" r="9.1" fill="#F5F2EB"/>
+      <polygon points="732.0,258.0 716.7,274.8 715.6,297.6 692.8,298.7 676.0,314.0 659.2,298.7 636.4,297.6 635.3,274.8 620.0,258.0 635.3,241.2 636.4,218.4 659.2,217.3 676.0,202.0 692.8,217.3 715.6,218.4 716.7,241.2" fill="#E09F3E"/><circle cx="676" cy="258" r="18.5" fill="#142F2B"/><circle cx="676" cy="258" r="7.0" fill="#F5F2EB"/>
+      <polygon points="590.0,294.0 576.6,310.5 569.0,330.4 548.0,327.0 527.0,330.4 519.4,310.5 506.0,294.0 519.4,277.5 527.0,257.6 548.0,261.0 569.0,257.6 576.6,277.5" fill="#4C8277"/><circle cx="548" cy="294" r="13.9" fill="#142F2B"/><circle cx="548" cy="294" r="5.3" fill="#F5F2EB"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

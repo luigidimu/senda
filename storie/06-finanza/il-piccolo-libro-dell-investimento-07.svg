@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s53-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s53-7-sfondo)"/><g class="opera">
+      <!-- Sky above waterline -->
+      <!-- Erratic wild surface mood waves (speculation) -->
+      <path d="M 0 184 Q 52 108 106 184 Q 160 226 214 148 Q 268 106 326 196 Q 386 226 444 114 Q 502 108 558 198 Q 618 222 684 134 Q 742 112 800 182 L 800 450 L 0 450 Z"
+            fill="#0d1820" opacity="0.72"/>
+      <path d="M 0 184 Q 52 108 106 184 Q 160 226 214 148 Q 268 106 326 196 Q 386 226 444 114 Q 502 108 558 198 Q 618 222 684 134 Q 742 112 800 182"
+            fill="none" stroke="#F6F3EB" stroke-width="4" opacity="0.82"/>
+      <!-- Tiny fragile paper boat tossing on top waves -->
+      <g transform="translate(442, 118) rotate(-14)">
+        <polygon points="-24,0 24,0 14,14 -14,14" fill="#F6F3EB"/>
+        <polygon points="0,-24 0,0 18,0" fill="#828a8f"/>
+      </g>
+      <!-- Deep ocean calm steady current of real earnings & dividends -->
+      <circle cx="560" cy="298" r="128" fill="#C59B43" opacity="0.12"/><circle cx="560" cy="298" r="92.2" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.25"/>
+      <path d="M 64 388 Q 280 356 468 314 T 736 254" fill="none" stroke="#C59B43" stroke-width="26" stroke-linecap="round" opacity="0.34"/>
+      <path d="M 64 388 Q 280 356 468 314 T 736 254" fill="none" stroke="#C59B43" stroke-width="8" stroke-linecap="round"/>
+      <polygon points="756,248 726,236 734,268" fill="#C59B43"/>
+      <!-- Solid growing enterprise pillars riding the deep steady current -->
+      <rect x="148" y="346" width="38" height="44" rx="4" fill="#F6F3EB" opacity="0.82"/>
+      <rect x="276" y="318" width="44" height="62" rx="4" fill="#F6F3EB" opacity="0.88"/>
+      <rect x="414" y="286" width="48" height="82" rx="4" fill="#F6F3EB"/>
+      <rect x="556" y="246" width="54" height="106" rx="4" fill="#C59B43" stroke="#F6F3EB" stroke-width="3"/>
+      <polygon points="583,206 586.36,214.64 595,218 586.36,221.36 583,230 579.64,221.36 571,218 579.64,214.64" fill="#F6F3EB"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

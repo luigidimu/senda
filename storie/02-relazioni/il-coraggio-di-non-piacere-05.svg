@@ -1,0 +1,33 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s15-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s15-5-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#512820" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#512820" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F7F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Vertical top-down praise/judgment hierarchy -->
+      <!-- High pedestal -->
+      <rect x="86" y="214" width="96" height="156" rx="6" fill="#512820" stroke="#d69e8f" stroke-width="2.5"/>
+      <g opacity="0.85"><circle cx="134" cy="88" r="15.8" fill="#d69e8f"/><path d="M 112.4 162.9 L 112.4 131.2 A 21.6 21.6 0 0 1 155.6 131.2 L 155.6 162.9 Z" fill="#d69e8f"/><rect x="118.2" y="160.9" width="13.0" height="49.0" rx="3.6" fill="#d69e8f"/><rect x="136.9" y="160.9" width="13.0" height="49.0" rx="3.6" fill="#d69e8f"/></g>
+      <!-- Downward judgment arrows -->
+      <line x1="184" y1="142" x2="256" y2="212" stroke="#d69e8f" stroke-width="4" stroke-dasharray="6 6"/>
+      <polygon points="266,222 246,216 260,200" fill="#d69e8f"/>
+      <line x1="184" y1="168" x2="246" y2="230" stroke="#d69e8f" stroke-width="2" opacity="0.5"/>
+      <!-- Small figure below holding plate -->
+      <g opacity="0.88"><circle cx="292" cy="248" r="13.6" fill="#c77765"/><path d="M 273.4 312.5 L 273.4 285.2 A 18.6 18.6 0 0 1 310.6 285.2 L 310.6 312.5 Z" fill="#c77765"/><rect x="278.4" y="310.5" width="11.2" height="42.2" rx="3.1" fill="#c77765"/><rect x="294.5" y="310.5" width="11.2" height="42.2" rx="3.1" fill="#c77765"/></g>
+      <ellipse cx="292" cy="296" rx="34" ry="8" fill="#F7F3EC" opacity="0.55"/>
+      <!-- Subtle downward crown shadow -->
+      <polygon points="104,58 118,40 134,54 150,40 164,58" fill="#d69e8f" opacity="0.45"/>
+      <!-- RIGHT: Equal horizontal relationship on luminous shared beam -->
+      <circle cx="600" cy="198" r="128" fill="#E8846B" opacity="0.14"/><circle cx="600" cy="198" r="92.2" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.4"/>
+      <!-- Level golden base beam -->
+      <rect x="448" y="332" width="304" height="16" rx="8" fill="#E8846B"/>
+      <!-- Two figures of exact equal height -->
+      <g opacity="1.0"><circle cx="516" cy="152" r="19.4" fill="#F7F3EC"/><path d="M 489.6 243.5 L 489.6 204.8 A 26.4 26.4 0 0 1 542.4 204.8 L 542.4 243.5 Z" fill="#F7F3EC"/><rect x="496.6" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#F7F3EC"/><rect x="519.5" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#F7F3EC"/></g>
+      <g opacity="1.0"><circle cx="684" cy="152" r="19.4" fill="#F7F3EC"/><path d="M 657.6 243.5 L 657.6 204.8 A 26.4 26.4 0 0 1 710.4 204.8 L 710.4 243.5 Z" fill="#F7F3EC"/><rect x="664.6" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#F7F3EC"/><rect x="687.5" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#F7F3EC"/></g>
+      <!-- Horizontal equal gratitude bridge & heart spark -->
+      <line x1="556" y1="214" x2="644" y2="214" stroke="#E8846B" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 600 232 C 578 214 576 194 590 190 C 596 188 599 193 600 197 C 601 193 604 188 610 190 C 624 194 622 214 600 232 Z"
+            fill="#E8846B"/>
+      <!-- Equal horizontal alignment guide lines -->
+      <line x1="472" y1="152" x2="728" y2="152" stroke="#F7F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.32"/>
+      <polygon points="600,100 603.92,110.08 614,114 603.92,117.92 600,128 596.08,117.92 586,114 596.08,110.08" fill="#F7F3EC"/>
+      <polygon points="498,101 499.96,106.04 505,108 499.96,109.96 498,115 496.04,109.96 491,108 496.04,106.04" fill="#d26d55"/>
+      <polygon points="702,101 703.96,106.04 709,108 703.96,109.96 702,115 700.04,109.96 695,108 700.04,106.04" fill="#d26d55"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

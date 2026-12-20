@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s11-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s11-9-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#512820" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <g opacity="1.0"><circle cx="176" cy="152" r="20.2" fill="#F7F3EC"/><path d="M 148.4 247.7 L 148.4 207.2 A 27.6 27.6 0 0 1 203.6 207.2 L 203.6 247.7 Z" fill="#F7F3EC"/><rect x="155.8" y="245.7" width="16.6" height="62.6" rx="4.6" fill="#F7F3EC"/><rect x="179.7" y="245.7" width="16.6" height="62.6" rx="4.6" fill="#F7F3EC"/></g>
+      <g opacity="1.0"><circle cx="624" cy="152" r="20.2" fill="#F7F3EC"/><path d="M 596.4 247.7 L 596.4 207.2 A 27.6 27.6 0 0 1 651.6 207.2 L 651.6 247.7 Z" fill="#F7F3EC"/><rect x="603.8" y="245.7" width="16.6" height="62.6" rx="4.6" fill="#F7F3EC"/><rect x="627.7" y="245.7" width="16.6" height="62.6" rx="4.6" fill="#F7F3EC"/></g>
+      <!-- Shared luminous golden arch bridge connecting both -->
+      <path d="M 218 320 A 182 182 0 0 1 582 320" fill="none" stroke="#E8846B" stroke-width="14" stroke-linecap="round"/>
+      <path d="M 252 320 A 148 148 0 0 1 548 320" fill="none" stroke="#F7F3EC" stroke-width="2.5" stroke-dasharray="6 8" opacity="0.55"/>
+      <!-- Shared center target star -->
+      <circle cx="400" cy="138" r="48" fill="#E8846B" opacity="0.18"/><circle cx="400" cy="138" r="34.6" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.5"/>
+      <circle cx="400" cy="138" r="22" fill="#E8846B"/>
+      <circle cx="400" cy="138" r="22" fill="#E8846B"/><polyline points="389.4,138.9 397.4,147.2 411.4,130.1" fill="none" stroke="#F7F3EC" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Subtle faint crossed line low between feet (replaced) -->
+      <line x1="358" y1="322" x2="442" y2="322" stroke="#d69e8f" stroke-width="2" stroke-dasharray="4 6" opacity="0.45"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

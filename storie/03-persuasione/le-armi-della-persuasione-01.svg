@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s21-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s21-1-sfondo)"/><g class="opera">
+      <rect x="0" y="356" width="800" height="94" fill="#32131b" opacity="0.5"/><line x1="0" y1="356" x2="800" y2="356" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Display pedestals -->
+      <rect x="132" y="254" width="128" height="102" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2.5"/>
+      <rect x="336" y="210" width="128" height="146" rx="6" fill="#32131b" stroke="#C89B3C" stroke-width="3"/>
+      <rect x="540" y="254" width="128" height="102" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2.5"/>
+      <!-- Glowing necklace/gem on central pedestal -->
+      <circle cx="400" cy="148" r="72" fill="#C89B3C" opacity="0.16"/><circle cx="400" cy="148" r="51.8" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.5"/>
+      <path d="M 358 120 Q 400 202 442 120" fill="none" stroke="#F4EFE6" stroke-width="4"/>
+      <polygon points="400,152 422,174 400,196 378,174" fill="#C89B3C"/>
+      <!-- Side gems -->
+      <circle cx="196" cy="222" r="20" fill="#F4EFE6" opacity="0.82"/>
+      <circle cx="604" cy="222" r="20" fill="#F4EFE6" opacity="0.82"/>
+      <!-- Floating doubled price tag x2 -->
+      <g transform="translate(524, 96) rotate(10)">
+        <rect x="0" y="0" width="118" height="62" rx="8" fill="#C89B3C"/>
+        <circle cx="20" cy="31" r="7" fill="#4f1924"/>
+        <line x1="44" y1="22" x2="96" y2="22" stroke="#F4EFE6" stroke-width="5" stroke-linecap="round"/>
+        <line x1="44" y1="40" x2="82" y2="40" stroke="#4f1924" stroke-width="5" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

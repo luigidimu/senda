@@ -1,0 +1,51 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s171-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s171-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#321d16" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="212" r="184" fill="#8f6353" opacity="0.09"/>
+      <circle cx="400" cy="212" r="138" fill="none" stroke="#fbf1ed" stroke-width="1" stroke-dasharray="5 9" opacity="0.2"/>
+      <!-- Waffle iron clamshell tilted open top-left -->
+      <g transform="translate(0, 6)">
+        <!-- Upper lid hinged open -->
+        <g transform="translate(154, 168) rotate(-24)">
+          <rect x="0" y="-86" width="164" height="86" rx="18" fill="#321d16" stroke="#fbf1ed" stroke-width="3.5"/>
+          <rect x="16" y="-72" width="132" height="58" rx="8" fill="#b19083" opacity="0.45"/>
+          <line x1="82" y1="-86" x2="82" y2="-112" stroke="#fbf1ed" stroke-width="6" stroke-linecap="round"/>
+          <rect x="52" y="-122" width="60" height="12" rx="6" fill="#fbf1ed"/>
+        </g>
+        <!-- Lower plate flat -->
+        <rect x="176" y="168" width="162" height="26" rx="10" fill="#321d16" stroke="#fbf1ed" stroke-width="3.5"/>
+        <rect x="192" y="175" width="130" height="12" rx="4" fill="#31ccb0" opacity="0.82"/>
+        <!-- Waffle grid hint on side -->
+        <rect x="196" y="98" width="20" height="14" rx="3" fill="#4e291c" opacity="0.72"/><rect x="224" y="98" width="20" height="14" rx="3" fill="#4e291c" opacity="0.72"/><rect x="252" y="98" width="20" height="14" rx="3" fill="#4e291c" opacity="0.72"/><rect x="280" y="98" width="20" height="14" rx="3" fill="#4e291c" opacity="0.72"/><rect x="196" y="118" width="20" height="14" rx="3" fill="#4e291c" opacity="0.72"/><rect x="224" y="118" width="20" height="14" rx="3" fill="#4e291c" opacity="0.72"/><rect x="252" y="118" width="20" height="14" rx="3" fill="#4e291c" opacity="0.72"/><rect x="280" y="118" width="20" height="14" rx="3" fill="#4e291c" opacity="0.72"/><rect x="196" y="138" width="20" height="14" rx="3" fill="#4e291c" opacity="0.72"/><rect x="224" y="138" width="20" height="14" rx="3" fill="#4e291c" opacity="0.72"/><rect x="252" y="138" width="20" height="14" rx="3" fill="#4e291c" opacity="0.72"/><rect x="280" y="138" width="20" height="14" rx="3" fill="#4e291c" opacity="0.72"/>
+        <!-- Hinges -->
+        <circle cx="176" cy="176" r="10" fill="#fbf1ed"/>
+        <!-- Handle -->
+        <rect x="98" y="174" width="70" height="14" rx="7" fill="#b19083" stroke="#fbf1ed" stroke-width="2"/>
+        <!-- Steam curls -->
+        <path d="M 224 152 Q 214 134 226 118" fill="none" stroke="#fbf1ed" stroke-width="2.5" stroke-linecap="round" opacity="0.35"/>
+        <path d="M 278 148 Q 268 128 282 110" fill="none" stroke="#fbf1ed" stroke-width="2.5" stroke-linecap="round" opacity="0.35"/>
+      </g>
+      <!-- Pouring liquid rubber arc from pitcher/spout into glowing sole mold -->
+      <path d="M 332 184 Q 408 188 416 258" fill="none" stroke="#31ccb0" stroke-width="11" stroke-linecap="round"/>
+      <circle cx="386" cy="204" r="7" fill="#31ccb0"/>
+      <circle cx="408" cy="228" r="5" fill="#fbf1ed"/>
+      <circle cx="436" cy="242" r="4" fill="#31ccb0"/>
+      <!-- Right-center hero: magnified running shoe highlighting textured waffle sole -->
+      <circle cx="488" cy="290" r="128" fill="#31ccb0" opacity="0.14"/><circle cx="488" cy="290" r="92.2" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.44"/>
+      <g transform="translate(274, 0)">
+        <!-- Upper silhouette -->
+        <path d="M 52 292 Q 64 218 118 214 L 154 246 Q 218 250 296 226 L 348 252 Q 378 264 382 296 L 44 296 Z"
+              fill="#fbf1ed"/>
+        <!-- Collar trim -->
+        <path d="M 106 216 Q 134 246 164 246" fill="none" stroke="#321d16" stroke-width="6" stroke-linecap="round"/>
+        <!-- Dynamic side stripe -->
+        <path d="M 118 268 Q 198 288 308 242 Q 222 298 110 282 Z" fill="#31ccb0"/>
+        <!-- Thick midsole -->
+        <rect x="38" y="294" width="352" height="24" rx="10" fill="#321d16" stroke="#fbf1ed" stroke-width="2.5"/>
+        <!-- Waffle sole base -->
+        <rect x="40" y="318" width="348" height="8" rx="4" fill="#fbf1ed" opacity="0.88"/>
+      </g>
+      <rect x="318" y="322" width="20" height="14" rx="3" fill="#31ccb0"/><rect x="350" y="322" width="20" height="14" rx="3" fill="#31ccb0"/><rect x="382" y="322" width="20" height="14" rx="3" fill="#31ccb0"/><rect x="414" y="322" width="20" height="14" rx="3" fill="#31ccb0"/><rect x="446" y="322" width="20" height="14" rx="3" fill="#31ccb0"/><rect x="478" y="322" width="20" height="14" rx="3" fill="#31ccb0"/><rect x="510" y="322" width="20" height="14" rx="3" fill="#31ccb0"/><rect x="542" y="322" width="20" height="14" rx="3" fill="#31ccb0"/><rect x="574" y="322" width="20" height="14" rx="3" fill="#31ccb0"/><rect x="606" y="322" width="20" height="14" rx="3" fill="#31ccb0"/>
+      <!-- Magnifying accent sparkles on waffle tread -->
+      <polygon points="668,292 671.36,300.64 680,304 671.36,307.36 668,316 664.64,307.36 656,304 664.64,300.64" fill="#fbf1ed"/>
+      <polygon points="322,335 324.52,341.48 331,344 324.52,346.52 322,353 319.48,346.52 313,344 319.48,341.48" fill="#31ccb0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s28-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s28-7-sfondo)"/><g class="opera">
+      <!-- Twin stage spotlights crossing softly -->
+      <polygon points="96,0 246,0 448,376 226,376" fill="#F4EFE6" opacity="0.06"/>
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Debate podium on left -->
+      <g transform="translate(114, 212)">
+        <rect x="24" y="34" width="84" height="130" rx="6" fill="#32131b" stroke="#F4EFE6" stroke-width="3.5"/>
+        <polygon points="0,12 132,12 118,38 14,38" fill="#F4EFE6"/>
+        <rect x="52" y="64" width="28" height="44" rx="4" fill="#C89B3C"/>
+        <!-- Tiny discarded list scroll off side -->
+        <rect x="-46" y="136" width="52" height="22" rx="4" fill="#ae8386" opacity="0.45"/>
+      </g>
+      <!-- Single giant luminous question arc projecting across the room -->
+      <circle cx="378" cy="134" r="108" fill="#C89B3C" opacity="0.14"/><circle cx="378" cy="134" r="77.8" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.42"/>
+      <path d="M 332 94 A 46 46 0 1 1 398 134 C 382 146 378 162 378 178"
+            fill="none" stroke="#C89B3C" stroke-width="14" stroke-linecap="round"/>
+      <circle cx="378" cy="206" r="9" fill="#C89B3C"/>
+      <!-- Right: audience silhouettes lit up by individual glowing spark bulbs -->
+      <g transform="translate(466, 218)">
+        <g transform="translate(44, 96)"><circle cx="0" cy="-34" r="10" fill="#C89B3C"/><circle cx="0" cy="0" r="16" fill="#F4EFE6"/><path d="M -24 58 V 36 A 24 24 0 0 1 24 36 V 58 Z" fill="#32131b" stroke="#F4EFE6" stroke-width="2.5"/></g><g transform="translate(118, 72)"><circle cx="0" cy="-34" r="10" fill="#F4EFE6"/><circle cx="0" cy="0" r="16" fill="#F4EFE6"/><path d="M -24 58 V 36 A 24 24 0 0 1 24 36 V 58 Z" fill="#32131b" stroke="#F4EFE6" stroke-width="2.5"/></g><g transform="translate(192, 96)"><circle cx="0" cy="-34" r="10" fill="#C89B3C"/><circle cx="0" cy="0" r="16" fill="#F4EFE6"/><path d="M -24 58 V 36 A 24 24 0 0 1 24 36 V 58 Z" fill="#32131b" stroke="#F4EFE6" stroke-width="2.5"/></g><g transform="translate(82, 22)"><circle cx="0" cy="-34" r="10" fill="#F4EFE6"/><circle cx="0" cy="0" r="16" fill="#F4EFE6"/><path d="M -24 58 V 36 A 24 24 0 0 1 24 36 V 58 Z" fill="#32131b" stroke="#F4EFE6" stroke-width="2.5"/></g><g transform="translate(156, 22)"><circle cx="0" cy="-34" r="10" fill="#C89B3C"/><circle cx="0" cy="0" r="16" fill="#F4EFE6"/><path d="M -24 58 V 36 A 24 24 0 0 1 24 36 V 58 Z" fill="#32131b" stroke="#F4EFE6" stroke-width="2.5"/></g>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

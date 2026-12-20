@@ -1,0 +1,35 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s22-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s22-5-sfondo)"/><g class="opera">
+      <!-- Warm arched window pouring sunrise halo -->
+      <path d="M 224 278 V 142 A 176 176 0 0 1 576 142 V 278 Z" fill="#32131b" stroke="#F4EFE6" stroke-width="3" opacity="0.65"/>
+      <circle cx="400" cy="184" r="152" fill="#C89B3C" opacity="0.16"/><circle cx="400" cy="184" r="109.4" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.44"/>
+      <!-- Rising sun disc -->
+      <circle cx="400" cy="212" r="78" fill="#C89B3C"/>
+      <!-- Sunburst rays -->
+      <line x1="309.8" y1="179.2" x2="283.5" y2="169.6" stroke="#F4EFE6" stroke-width="4" stroke-linecap="round" opacity="0.72"/><line x1="335.8" y1="140.7" x2="317.0" y2="119.9" stroke="#F4EFE6" stroke-width="4" stroke-linecap="round" opacity="0.72"/><line x1="376.8" y1="118.9" x2="370.0" y2="91.7" stroke="#F4EFE6" stroke-width="4" stroke-linecap="round" opacity="0.72"/><line x1="423.2" y1="118.9" x2="430.0" y2="91.7" stroke="#F4EFE6" stroke-width="4" stroke-linecap="round" opacity="0.72"/><line x1="464.2" y1="140.7" x2="483.0" y2="119.9" stroke="#F4EFE6" stroke-width="4" stroke-linecap="round" opacity="0.72"/><line x1="490.2" y1="179.2" x2="516.5" y2="169.6" stroke="#F4EFE6" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+      <!-- Wide warm desk foreground -->
+      <rect x="64" y="274" width="672" height="22" rx="8" fill="#F4EFE6"/>
+      <rect x="64" y="296" width="672" height="154" fill="#32131b" opacity="0.7"/>
+      <!-- Left: Steaming Monday coffee cup -->
+      <g transform="translate(132, 186)">
+        <path d="M 14 28 L 82 28 L 72 86 Q 70 92 60 92 L 36 92 Q 26 92 24 86 Z" fill="#F4EFE6"/>
+        <path d="M 80 38 Q 102 38 102 56 Q 102 74 78 74" fill="none" stroke="#F4EFE6" stroke-width="7" stroke-linecap="round"/>
+        <ellipse cx="48" cy="94" rx="44" ry="8" fill="#C89B3C"/>
+        <path d="M 34 12 Q 28 0 36 -12" fill="none" stroke="#F4EFE6" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M 58 12 Q 66 0 58 -12" fill="none" stroke="#C89B3C" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+      <!-- Center: Ready finished Monday report sheet -->
+      <g transform="translate(316, 206)">
+        <rect x="0" y="0" width="168" height="114" rx="10" fill="#F4EFE6"/>
+        <rect x="22" y="24" width="84" height="10" rx="4" fill="#C89B3C"/>
+        <rect x="22" y="48" width="122" height="8" rx="4" fill="#32131b" opacity="0.45"/>
+        <rect x="22" y="68" width="102" height="8" rx="4" fill="#32131b" opacity="0.45"/>
+        <circle cx="132" cy="82" r="20" fill="#C89B3C"/><polyline points="122.4,82.8 129.6,90.4 142.4,74.8" fill="none" stroke="#F4EFE6" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- Right: open calendar with gleaming free morning arc -->
+      <g transform="translate(556, 214)">
+        <rect x="0" y="0" width="114" height="86" rx="10" fill="#32131b" stroke="#C89B3C" stroke-width="3.5"/>
+        <rect x="16" y="18" width="82" height="10" rx="4" fill="#C89B3C"/>
+        <rect x="16" y="40" width="34" height="28" rx="4" fill="#F4EFE6" opacity="0.88"/>
+        <rect x="62" y="40" width="36" height="28" rx="4" fill="#C89B3C" opacity="0.35"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

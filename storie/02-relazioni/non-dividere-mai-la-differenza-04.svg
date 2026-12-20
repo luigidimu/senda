@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s12-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s12-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#512820" opacity="0.45"/><line x1="400" y1="44" x2="400" y2="406" stroke="#F7F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: heavy bolted locked door resisting pushed arrows -->
+      <g transform="translate(106, 88)" opacity="0.64">
+        <rect x="34" y="0" width="144" height="264" rx="8" fill="#512820" stroke="#d69e8f" stroke-width="4"/>
+        <!-- Heavy cross bolts -->
+        <rect x="18" y="92" width="176" height="16" rx="4" fill="#d69e8f"/>
+        <rect x="18" y="156" width="176" height="16" rx="4" fill="#d69e8f"/>
+        <!-- Pushing arrows bouncing away -->
+        <line x1="-22" y1="132" x2="10" y2="132" stroke="#F7F3EC" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- RIGHT: safe unlocked door swinging gently open pouring warm golden light -->
+      <g transform="translate(492, 88)">
+        <circle cx="104" cy="148" r="128" fill="#E8846B" opacity="0.16"/><circle cx="104" cy="148" r="92.2" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.42"/>
+        <!-- Warm glowing doorway opening -->
+        <rect x="28" y="0" width="152" height="264" rx="10" fill="#E8846B"/>
+        <!-- Perspective door swung calmly open -->
+        <polygon points="28,0 112,24 112,286 28,264" fill="#512820" stroke="#F7F3EC" stroke-width="4"/>
+        <circle cx="96" cy="148" r="8" fill="#E8846B"/>
+        <!-- Light rays welcoming conversation outward -->
+        <polygon points="112,24 180,0 238,264 112,286" fill="#F7F3EC" opacity="0.16"/>
+        <polygon points="152,76 156.48,87.52 168,92 156.48,96.48 152,108 147.52,96.48 136,92 147.52,87.52" fill="#F7F3EC"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

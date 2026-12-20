@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s55-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s55-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0d1820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Main routing pipes -->
+      <path d="M 224 224 H 322 V 136 H 504" fill="none" stroke="#C59B43" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M 322 224 H 504" fill="none" stroke="#F6F3EB" stroke-width="10" stroke-linecap="round"/>
+      <path d="M 322 224 V 304 H 504" fill="none" stroke="#828a8f" stroke-width="6" stroke-linejoin="round" opacity="0.65"/>
+      <!-- Interlocking automation gears on hub -->
+      <polygon points="360.0,180.0 348.6,188.7 352.7,202.3 338.5,202.7 333.7,216.1 322.0,208.0 310.3,216.1 305.5,202.7 291.3,202.3 295.4,188.7 284.0,180.0 295.4,171.3 291.3,157.7 305.5,157.3 310.3,143.9 322.0,152.0 333.7,143.9 338.5,157.3 352.7,157.7 348.6,171.3" fill="#C59B43"/><circle cx="322" cy="180" r="12.3" fill="#12212d"/><circle cx="322" cy="180" r="4.8" fill="#F6F3EB"/>
+      <polygon points="406.0,232.0 396.5,239.7 397.8,251.8 385.7,250.5 378.0,260.0 370.3,250.5 358.2,251.8 359.5,239.7 350.0,232.0 359.5,224.3 358.2,212.2 370.3,213.5 378.0,204.0 385.7,213.5 397.8,212.2 396.5,224.3" fill="#F6F3EB"/><circle cx="378" cy="232" r="8.8" fill="#12212d"/><circle cx="378" cy="232" r="3.4" fill="#C59B43"/>
+      <!-- Origin paycheck cylinder on left -->
+      <circle cx="146" cy="224" r="96" fill="#C59B43" opacity="0.14"/><circle cx="146" cy="224" r="69.1" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.34"/>
+      <rect x="78" y="160" width="136" height="128" rx="16" fill="#F6F3EB"/>
+      <ellipse cx="146" cy="160" rx="68" ry="18" fill="#C59B43"/>
+      <rect x="110" y="206" width="72" height="14" rx="5" fill="#12212d"/>
+      <rect x="110" y="232" width="48" height="10" rx="5" fill="#0d1820" opacity="0.5"/>
+      <!-- Flowing coins pulsing along automated top & middle pipes -->
+      <circle cx="436" cy="136" r="11" fill="#C59B43"/>
+      <circle cx="474" cy="136" r="9" fill="#F6F3EB"/>
+      <circle cx="452" cy="224" r="10" fill="#F6F3EB"/>
+      <!-- Right destinations: Investment Jar (top), Savings Jar (mid), Bills Box (low) -->
+      <rect x="508" y="84" width="140" height="108" rx="28" fill="#C59B43" opacity="0.12"/><rect x="539.6" y="76" width="76.8" height="18" rx="6" fill="none" stroke="#C59B43" stroke-width="4"/><rect x="518" y="94" width="120" height="92" rx="20" fill="#0d1820" fill-opacity="0.58" stroke="#C59B43" stroke-width="4"/><line x1="534" y1="118" x2="534" y2="162" stroke="#C59B43" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+      <rect x="536" y="138" width="84" height="34" rx="8" fill="#C59B43"/>
+      <circle cx="676" cy="136" r="19" fill="#C59B43"/><polyline points="666.9,136.8 673.7,144.0 685.9,129.2" fill="none" stroke="#F6F3EB" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="539.6" y="182" width="76.8" height="18" rx="6" fill="none" stroke="#F6F3EB" stroke-width="4"/><rect x="518" y="200" width="120" height="74" rx="20" fill="#0d1820" fill-opacity="0.58" stroke="#F6F3EB" stroke-width="4"/><line x1="534" y1="224" x2="534" y2="250" stroke="#F6F3EB" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+      <rect x="536" y="236" width="84" height="24" rx="6" fill="#F6F3EB" opacity="0.72"/>
+      <rect x="518" y="286" width="120" height="58" rx="12" fill="#12212d" stroke="#828a8f" stroke-width="3"/>
+      <line x1="544" y1="316" x2="612" y2="316" stroke="#828a8f" stroke-width="5" stroke-linecap="round"/>
+      <!-- Tiny resting check mark -->
+      <polygon points="688,213 691.08,220.92 699,224 691.08,227.08 688,235 684.92,227.08 677,224 684.92,220.92" fill="#F6F3EB"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

@@ -1,0 +1,33 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s121-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s121-3-sfondo)"/><g class="opera">
+      <!-- Monumental orbital rings -->
+      <circle cx="400" cy="225" r="186" fill="none" stroke="#f9f2eb" stroke-width="1.2" stroke-dasharray="4 9" opacity="0.2"/>
+      <circle cx="400" cy="225" r="120" fill="#633f01" opacity="0.55"/>
+      <line x1="400" y1="225" x2="192" y2="118" stroke="#0ec7de" stroke-width="3" stroke-dasharray="6 6" opacity="0.62"/><line x1="400" y1="225" x2="608" y2="118" stroke="#0ec7de" stroke-width="3" stroke-dasharray="6 6" opacity="0.62"/><line x1="400" y1="225" x2="192" y2="332" stroke="#0ec7de" stroke-width="3" stroke-dasharray="6 6" opacity="0.62"/><line x1="400" y1="225" x2="608" y2="332" stroke="#0ec7de" stroke-width="3" stroke-dasharray="6 6" opacity="0.62"/>
+      <!-- Center hub: shared metabolic root -->
+      <circle cx="400" cy="225" r="92" fill="#0ec7de" opacity="0.2"/><circle cx="400" cy="225" r="66.2" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.5"/>
+      <polygon points="462.0,225.0 446.4,237.4 453.7,256.0 433.9,258.9 431.0,278.7 412.4,271.4 400.0,287.0 387.6,271.4 369.0,278.7 366.1,258.9 346.3,256.0 353.6,237.4 338.0,225.0 353.6,212.6 346.3,194.0 366.1,191.1 369.0,171.3 387.6,178.6 400.0,163.0 412.4,178.6 431.0,171.3 433.9,191.1 453.7,194.0 446.4,212.6" fill="#0ec7de"/><circle cx="400" cy="225" r="21.1" fill="#2e2109"/><circle cx="400" cy="225" r="8.2" fill="#f9f2eb"/>
+      <circle cx="400" cy="225" r="18" fill="none" stroke="#f9f2eb" stroke-width="2.5" opacity="0.8"/>
+      <circle cx="192" cy="118" r="66" fill="#2e2109" stroke="#f9f2eb" stroke-width="3"/><circle cx="192" cy="118" r="54" fill="none" stroke="#0ec7de" stroke-width="1.5" opacity="0.4"/><circle cx="608" cy="118" r="66" fill="#2e2109" stroke="#f9f2eb" stroke-width="3"/><circle cx="608" cy="118" r="54" fill="none" stroke="#0ec7de" stroke-width="1.5" opacity="0.4"/><circle cx="192" cy="332" r="66" fill="#2e2109" stroke="#f9f2eb" stroke-width="3"/><circle cx="192" cy="332" r="54" fill="none" stroke="#0ec7de" stroke-width="1.5" opacity="0.4"/><circle cx="608" cy="332" r="66" fill="#2e2109" stroke="#f9f2eb" stroke-width="3"/><circle cx="608" cy="332" r="54" fill="none" stroke="#0ec7de" stroke-width="1.5" opacity="0.4"/>
+      <!-- Top-left: Cardiovascular (heart) -->
+      <path d="M 192.0 145.8 C 159.8 123.0 156.6 94.9 177.4 91.8 C 187.8 90.2 191.0 99.0 192.0 105.3 C 193.0 99.0 196.2 90.2 206.6 91.8 C 227.4 94.9 224.2 123.0 192.0 145.8 Z" fill="#f9f2eb"/>
+      <polyline points="164,120 180,120 186,106 196,134 204,116 218,120"
+                fill="none" stroke="#2e2109" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Top-right: Cancer (aberrant dividing cluster) -->
+      <circle cx="592" cy="114" r="18" fill="#f9f2eb"/>
+      <circle cx="622" cy="108" r="14" fill="#0ec7de"/>
+      <circle cx="614" cy="134" r="16" fill="#876a39"/>
+      <circle cx="588" cy="138" r="10" fill="#0ec7de" opacity="0.85"/>
+      <!-- Bottom-left: Neurodegeneration (stylized brain hemispheres) -->
+      <path d="M 192 296 C 170 296 158 312 160 330 C 156 346 168 364 188 362 L 188 296 Z" fill="#f9f2eb"/>
+      <path d="M 196 296 C 218 296 230 312 228 330 C 232 346 220 364 200 362 L 200 296 Z" fill="#f9f2eb" opacity="0.72"/>
+      <path d="M 174 316 Q 182 322 174 330 Q 182 338 172 346" fill="none" stroke="#2e2109" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 212 316 Q 204 322 214 330 Q 204 338 214 346" fill="none" stroke="#0ec7de" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 4"/>
+      <!-- Bottom-right: Metabolic / Type 2 Diabetes (droplet & gauge ring) -->
+      <path d="M 608 292 C 608 292 580 326 580 342 C 580 358 592 368 608 368 C 624 368 636 358 636 342 C 636 326 608 292 608 292 Z"
+            fill="#f9f2eb"/>
+      <circle cx="608" cy="342" r="10" fill="#0ec7de"/>
+      <circle cx="608" cy="342" r="4" fill="#2e2109"/>
+      <!-- Subtle corner accents -->
+      <polygon points="400,64 402.8,71.2 410,74 402.8,76.8 400,84 397.2,76.8 390,74 397.2,71.2" fill="#0ec7de"/>
+      <polygon points="400,366 402.8,373.2 410,376 402.8,378.8 400,386 397.2,378.8 390,376 397.2,373.2" fill="#f9f2eb"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

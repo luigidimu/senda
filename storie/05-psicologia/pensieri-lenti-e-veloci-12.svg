@@ -1,0 +1,12 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s41-12-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s41-12-sfondo)"/><g class="opera">
+      <rect x="0" y="356" width="800" height="94" fill="#171827" opacity="0.5"/><line x1="0" y1="356" x2="800" y2="356" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: single anxious die -->
+      <rect x="120" y="198" width="96" height="96" rx="18" fill="#171827" stroke="#F5F3EE" stroke-width="4"/>
+      <circle cx="148" cy="226" r="7" fill="#F5F3EE"/>
+      <circle cx="188" cy="266" r="7" fill="#E07A5F"/>
+      <line x1="256" y1="108" x2="256" y2="334" stroke="#F5F3EE" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.24"/>
+      <!-- Right: rising repeated compounding certainty -->
+      <rect x="354" y="286" width="24" height="40" rx="4" fill="#F5F3EE" opacity="0.35"/><rect x="392" y="262" width="24" height="64" rx="4" fill="#F5F3EE" opacity="0.41"/><rect x="430" y="238" width="24" height="88" rx="4" fill="#F5F3EE" opacity="0.48"/><rect x="468" y="214" width="24" height="112" rx="4" fill="#F5F3EE" opacity="0.54"/><rect x="506" y="190" width="24" height="136" rx="4" fill="#F5F3EE" opacity="0.61"/><rect x="544" y="166" width="24" height="160" rx="4" fill="#F5F3EE" opacity="0.68"/><rect x="582" y="142" width="24" height="184" rx="4" fill="#E07A5F" opacity="0.74"/><rect x="620" y="118" width="24" height="208" rx="4" fill="#E07A5F" opacity="0.80"/><rect x="658" y="94" width="24" height="232" rx="4" fill="#E07A5F" opacity="0.87"/><rect x="696" y="70" width="24" height="256" rx="4" fill="#E07A5F" opacity="0.93"/>
+      <path d="M 354 294 Q 540 232 710 74" fill="none" stroke="#E07A5F" stroke-width="5"/>
+      <circle cx="710" cy="74" r="10" fill="#F5F3EE"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

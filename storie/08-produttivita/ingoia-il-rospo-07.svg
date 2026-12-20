@@ -1,0 +1,37 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s79-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s79-7-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#14181c" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <line x1="400" y1="40" x2="400" y2="410" stroke="#F4F4F0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- Subtle shared evening crescent sky -->
+      <path d="M 382 72 A 22 22 0 1 0 408 102 A 16 16 0 1 1 382 72 Z" fill="#F4F4F0" opacity="0.4"/>
+      <!-- LEFT (smart procrastination): key proposal launched upward, old folders left peacefully -->
+      <circle cx="204" cy="178" r="112" fill="#D95D39" opacity="0.15"/><circle cx="204" cy="178" r="80.6" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.45"/>
+      <!-- Launched glowing proposal envelope with wings/upward motion -->
+      <g transform="translate(122, 134)">
+        <rect x="0" y="0" width="164" height="104" rx="10" fill="#F4F4F0"/>
+        <polyline points="0,4 82,62 164,4" fill="none" stroke="#D95D39" stroke-width="5"/>
+        <circle cx="136" cy="82" r="22" fill="#D95D39"/><polyline points="125.4,82.9 133.4,91.2 147.4,74.1" fill="none" stroke="#F4F4F0" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- Tiny resting low-priority folders left calmly behind -->
+      <g transform="translate(96, 314)" opacity="0.52">
+        <rect x="0" y="10" width="74" height="42" rx="4" fill="#888b8c"/>
+        <rect x="0" y="0" width="32" height="12" rx="3" fill="#888b8c"/>
+        <rect x="134" y="16" width="66" height="36" rx="4" fill="#14181c" stroke="#888b8c" stroke-width="2"/>
+      </g>
+      <!-- RIGHT (bad procrastination): piles of tiny check chips, giant crucial proposal sinking -->
+      <g transform="translate(600, 0)" opacity="0.72">
+        <!-- Confetti of tiny trivial tasks done -->
+        <circle cx="-86" cy="126" r="14" fill="#575a5e"/>
+        <circle cx="-38" cy="106" r="11" fill="#888b8c"/>
+        <circle cx="18" cy="134" r="13" fill="#575a5e"/>
+        <circle cx="72" cy="116" r="12" fill="#888b8c"/>
+        <circle cx="-62" cy="166" r="10" fill="#888b8c"/>
+        <circle cx="48" cy="168" r="10" fill="#575a5e"/>
+        <!-- Giant heavy untouched dark proposal block sinking into shadow pit -->
+        <rect x="-102" y="242" width="204" height="124" rx="10" fill="#14181c" stroke="#888b8c" stroke-width="3"/>
+        <line x1="-68" y1="286" x2="68" y2="286" stroke="#888b8c" stroke-width="6" stroke-linecap="round"/>
+        <line x1="-68" y1="316" x2="36" y2="316" stroke="#888b8c" stroke-width="6" stroke-linecap="round"/>
+        <!-- Downward arrow pushing it back another day -->
+        <path d="M 0 186 L 0 226" stroke="#D95D39" stroke-width="5" stroke-linecap="round"/>
+        <polygon points="0,234 -12,216 12,216" fill="#D95D39"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

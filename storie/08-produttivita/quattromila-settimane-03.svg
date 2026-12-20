@@ -1,0 +1,56 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s74-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s74-3-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#14181c" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#14181c" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F4F4F0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Guilt clutter pulling attention -->
+      <g opacity="0.86">
+        <!-- Acoustic guitar silhouette with tension arcs -->
+        <g transform="translate(152, 238) rotate(-18)">
+          <rect x="-8" y="-118" width="16" height="84" rx="4" fill="#888b8c"/>
+          <rect x="-13" y="-134" width="26" height="22" rx="4" fill="#575a5e"/>
+          <circle cx="0" cy="-12" r="32" fill="#14181c" stroke="#888b8c" stroke-width="3"/>
+          <circle cx="0" cy="34" r="42" fill="#14181c" stroke="#888b8c" stroke-width="3"/>
+          <circle cx="0" cy="14" r="14" fill="#1c2126"/>
+        </g>
+        <!-- Blinking stacked message cards -->
+        <g transform="translate(238, 108)">
+          <rect x="0" y="0" width="114" height="50" rx="10" fill="#14181c" stroke="#888b8c" stroke-width="2.4"/>
+          <line x1="18" y1="20" x2="78" y2="20" stroke="#888b8c" stroke-width="4" stroke-linecap="round"/>
+          <line x1="18" y1="34" x2="62" y2="34" stroke="#888b8c" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+          <circle cx="106" cy="4" r="10" fill="#D95D39"/>
+        </g>
+        <g transform="translate(254, 182)">
+          <rect x="0" y="0" width="104" height="44" rx="10" fill="#14181c" stroke="#888b8c" stroke-width="2.2"/>
+          <line x1="16" y1="22" x2="74" y2="22" stroke="#888b8c" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="98" cy="4" r="9" fill="#D95D39" opacity="0.85"/>
+        </g>
+        <!-- TV screen box pulling left -->
+        <rect x="242" y="264" width="110" height="72" rx="8" fill="#14181c" stroke="#888b8c" stroke-width="2.6"/>
+        <polygon points="286,288 286,312 310,300" fill="#888b8c"/>
+        <line x1="297" y1="336" x2="297" y2="366" stroke="#888b8c" stroke-width="5"/>
+        <!-- Heavy guilt cloud arc over left side -->
+        <path d="M 96 108 Q 140 62 204 82" fill="none" stroke="#D95D39" stroke-width="2.2" stroke-dasharray="5 6" opacity="0.6"/>
+      </g>
+      <!-- RIGHT: Serene intentional neglect -->
+      <g transform="translate(466, 0)">
+        <circle cx="166" cy="206" r="134" fill="#D95D39" opacity="0.14"/><circle cx="166" cy="206" r="96.5" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.36"/>
+        <!-- Muted guitar calmly resting behind gentle diagonal veil -->
+        <g transform="translate(42, 260) rotate(-12)" opacity="0.28">
+          <rect x="-6" y="-82" width="12" height="58" rx="3" fill="#F4F4F0"/>
+          <circle cx="0" cy="-8" r="22" fill="#F4F4F0"/>
+          <circle cx="0" cy="24" r="28" fill="#F4F4F0"/>
+        </g>
+        <line x1="10" y1="202" x2="86" y2="296" stroke="#888b8c" stroke-width="2.5" stroke-dasharray="6 6" opacity="0.5"/>
+        <!-- Calm open chair & luminous cup in clear space -->
+        <rect x="114" y="232" width="106" height="14" rx="5" fill="#F4F4F0"/>
+        <rect x="116" y="160" width="14" height="82" rx="5" fill="#F4F4F0"/>
+        <rect x="122" y="246" width="10" height="122" fill="#F4F4F0" opacity="0.88"/>
+        <rect x="202" y="246" width="10" height="122" fill="#F4F4F0" opacity="0.88"/>
+        <!-- Warm glowing book / cup hovering serenely -->
+        <rect x="148" y="182" width="44" height="40" rx="6" fill="#D95D39"/>
+        <path d="M 192 192 Q 208 192 208 202 Q 208 212 192 212" fill="none" stroke="#D95D39" stroke-width="4"/>
+        <path d="M 162 170 Q 156 156 164 144" fill="none" stroke="#F4F4F0" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/>
+        <path d="M 178 168 Q 174 152 182 140" fill="none" stroke="#F4F4F0" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/>
+        <circle cx="242" cy="114" r="24" fill="#D95D39"/><polyline points="230.5,115.0 239.1,124.1 254.5,105.4" fill="none" stroke="#F4F4F0" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <polygon points="82,97 85.08,104.92 93,108 85.08,111.08 82,119 78.92,111.08 71,108 78.92,104.92" fill="#F4F4F0"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

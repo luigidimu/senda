@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s12-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s12-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Incoming shadow accusations raining from upper left/center -->
+      <g opacity="0.58">
+        <line x1="176" y1="54" x2="254" y2="128" stroke="#d69e8f" stroke-width="5" stroke-linecap="round"/>
+        <line x1="278" y1="38" x2="312" y2="112" stroke="#d69e8f" stroke-width="5" stroke-linecap="round"/>
+        <line x1="406" y1="42" x2="384" y2="108" stroke="#d69e8f" stroke-width="5" stroke-linecap="round"/>
+        <line x1="498" y1="68" x2="438" y2="128" stroke="#d69e8f" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- Graceful luminous protective dome umbrella deflecting criticism harmlessly -->
+      <circle cx="346" cy="224" r="152" fill="#E8846B" opacity="0.12"/><circle cx="346" cy="224" r="109.4" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.35"/>
+      <path d="M 192 212 A 154 114 0 0 1 500 212 Z" fill="#512820" stroke="#E8846B" stroke-width="6"/>
+      <path d="M 346 212 V 334 A 24 24 0 0 1 298 334" fill="none" stroke="#F7F3EC" stroke-width="8" stroke-linecap="round"/>
+      <!-- Clean glowing Plan-B stepping stones running safely onward right -->
+      <rect x="444" y="336" width="58" height="28" rx="6" fill="#F7F3EC" opacity="0.72"/>
+      <rect x="524" y="302" width="66" height="62" rx="8" fill="#F7F3EC"/>
+      <rect x="614" y="256" width="84" height="108" rx="10" fill="#E8846B"/>
+      <circle cx="656" cy="304" r="22" fill="#F7F3EC"/><polyline points="645.4,304.9 653.4,313.2 667.4,296.1" fill="none" stroke="#E8846B" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

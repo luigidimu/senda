@@ -1,0 +1,47 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s171-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s171-1-sfondo)"/><g class="opera">
+      <!-- Atmospheric track horizon and rising sun disc -->
+      <circle cx="172" cy="148" r="92" fill="#31ccb0" opacity="0.14"/>
+      <circle cx="172" cy="148" r="56" fill="#31ccb0" opacity="0.9"/>
+      <path d="M 48 168 Q 172 152 296 168" fill="none" stroke="#4e291c" stroke-width="4" opacity="0.35"/>
+      <!-- Dotted flight path arcing from Japan to Oregon -->
+      <path d="M 226 124 Q 410 38 564 162" fill="none" stroke="#fbf1ed" stroke-width="3" stroke-dasharray="7 9" opacity="0.55"/>
+      <polygon points="572,168 552,166 560,150" fill="#fbf1ed" opacity="0.8"/>
+      <!-- Track lanes on ground -->
+      <rect x="0" y="356" width="800" height="94" fill="#321d16" opacity="0.5"/><line x1="0" y1="356" x2="800" y2="356" stroke="#fbf1ed" stroke-width="1.6" opacity="0.2"/>
+      <line x1="40" y1="382" x2="760" y2="382" stroke="#31ccb0" stroke-width="2" opacity="0.28"/>
+      <line x1="40" y1="404" x2="760" y2="404" stroke="#fbf1ed" stroke-width="1.4" opacity="0.16"/>
+      <!-- Small mountain silhouette in distance -->
+      <polygon points="74,356 154,264 234,356" fill="#321d16" opacity="0.55"/>
+      <polygon points="168,356 238,284 316,356" fill="#321d16" opacity="0.4"/>
+      <!-- Retro sedan trunk open at right-center -->
+      <g transform="translate(320, 178)">
+        <!-- Open trunk lid angled up-left -->
+        <polygon points="28,74 134,8 148,22 54,84" fill="#fbf1ed" opacity="0.92"/>
+        <!-- Car body rear three-quarter profile -->
+        <path d="M 16 146 L 16 92 Q 16 74 38 74 L 182 74 Q 204 74 218 46 L 246 28 Q 260 22 332 22 Q 368 22 384 62 L 398 92 Q 416 96 416 122 L 416 146 Z"
+              fill="#321d16" stroke="#fbf1ed" stroke-width="3" stroke-linejoin="round"/>
+        <!-- Cabin window -->
+        <path d="M 228 66 L 252 38 Q 262 32 322 32 Q 348 32 362 66 Z" fill="#8f6353" opacity="0.45"/>
+        <!-- Rear bumper & taillight -->
+        <rect x="4" y="132" width="32" height="14" rx="5" fill="#fbf1ed"/>
+        <circle cx="24" cy="108" r="8" fill="#31ccb0"/>
+        <!-- Stacked shoe boxes peeking out of trunk -->
+        <rect x="44" y="54" width="62" height="32" rx="3" fill="#8f6353" stroke="#fbf1ed" stroke-width="2"/>
+        <rect x="110" y="42" width="64" height="38" rx="3" fill="#b19083" stroke="#fbf1ed" stroke-width="2"/>
+        <rect x="76" y="28" width="58" height="28" rx="3" fill="#4c8870" stroke="#fbf1ed" stroke-width="2" transform="rotate(-8 105 42)"/>
+        <!-- Wheels -->
+        <circle cx="116" cy="156" r="30" fill="#4e291c" stroke="#fbf1ed" stroke-width="4"/>
+        <circle cx="116" cy="156" r="12" fill="#b19083"/>
+        <circle cx="332" cy="156" r="30" fill="#4e291c" stroke="#fbf1ed" stroke-width="4"/>
+        <circle cx="332" cy="156" r="12" fill="#b19083"/>
+      </g>
+      <!-- Hero running shoe lifted out above trunk under halo -->
+      <circle cx="422" cy="134" r="62" fill="#31ccb0" opacity="0.16"/><circle cx="422" cy="134" r="44.6" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.48"/>
+      <g transform="translate(364, 112) rotate(-14)">
+        <path d="M 8 36 Q 10 10 26 8 L 42 22 Q 62 24 88 18 L 104 28 Q 116 32 114 42 L 6 44 Z" fill="#fbf1ed"/>
+        <path d="M 4 42 L 116 42 Q 116 50 106 52 L 12 52 Q 4 50 4 42 Z" fill="#31ccb0"/>
+        <path d="M 28 32 Q 52 38 92 22 Q 66 42 24 38 Z" fill="#31ccb0"/>
+      </g>
+      <polygon points="328,82 330.8,89.2 338,92 330.8,94.8 328,102 325.2,94.8 318,92 325.2,89.2" fill="#fbf1ed"/>
+      <polygon points="514,110 516.24,115.76 522,118 516.24,120.24 514,126 511.76,120.24 506,118 511.76,115.76" fill="#31ccb0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

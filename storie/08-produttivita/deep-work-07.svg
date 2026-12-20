@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s71-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s71-7-sfondo)"/><g class="opera">
+      <rect x="0" y="356" width="800" height="94" fill="#14181c" opacity="0.5"/><line x1="0" y1="356" x2="800" y2="356" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#14181c" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F4F4F0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: 3 prized essential tools hanging straight -->
+      <line x1="92" y1="118" x2="316" y2="118" stroke="#F4F4F0" stroke-width="4"/>
+      <rect x="122" y="138" width="24" height="148" rx="6" fill="#F4F4F0"/>
+      <rect x="192" y="138" width="24" height="148" rx="6" fill="#D95D39"/>
+      <rect x="262" y="138" width="24" height="148" rx="6" fill="#F4F4F0"/>
+      <circle cx="134" cy="138" r="14" fill="#D95D39"/>
+      <circle cx="204" cy="138" r="14" fill="#F4F4F0"/>
+      <circle cx="274" cy="138" r="14" fill="#D95D39"/>
+      <!-- RIGHT: Cluttered scattered app heap -->
+      <rect x="506" y="256" width="32" height="32" rx="6" fill="#888b8c" opacity="0.32" transform="rotate(-15 522 272)"/><rect x="550" y="256" width="32" height="32" rx="6" fill="#888b8c" opacity="0.32" transform="rotate(2 566 272)"/><rect x="594" y="256" width="32" height="32" rx="6" fill="#888b8c" opacity="0.32" transform="rotate(-11 610 272)"/><rect x="638" y="256" width="32" height="32" rx="6" fill="#888b8c" opacity="0.32" transform="rotate(6 654 272)"/><rect x="506" y="212" width="32" height="32" rx="6" fill="#888b8c" opacity="0.32" transform="rotate(-7 522 228)"/><rect x="550" y="212" width="32" height="32" rx="6" fill="#888b8c" opacity="0.32" transform="rotate(10 566 228)"/><rect x="594" y="212" width="32" height="32" rx="6" fill="#888b8c" opacity="0.32" transform="rotate(-3 610 228)"/><rect x="638" y="212" width="32" height="32" rx="6" fill="#888b8c" opacity="0.32" transform="rotate(14 654 228)"/><rect x="506" y="168" width="32" height="32" rx="6" fill="#888b8c" opacity="0.32" transform="rotate(1 522 184)"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

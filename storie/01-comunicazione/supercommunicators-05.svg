@@ -1,0 +1,28 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s6-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s6-5-sfondo)"/><g class="opera">
+      <!-- Unfolded city map centerpiece -->
+      <polygon points="104,244 268,204 532,228 696,192 696,368 532,398 268,374 104,404"
+               fill="#111f30" stroke="#F6F2EA" stroke-width="3" stroke-linejoin="round"/>
+      <!-- Curved bike lane flowing peacefully across the map -->
+      <path d="M 136 336 C 276 286 424 334 664 262" fill="none" stroke="#D96B43" stroke-width="14" stroke-linecap="round"/>
+      <path d="M 136 336 C 276 286 424 334 664 262" fill="none" stroke="#F6F2EA" stroke-width="2.5" stroke-dasharray="10 10"/>
+      <!-- Fold crease lines -->
+      <line x1="268" y1="204" x2="268" y2="374" stroke="#F6F2EA" stroke-width="1.5" opacity="0.24"/>
+      <line x1="532" y1="228" x2="532" y2="398" stroke="#F6F2EA" stroke-width="1.5" opacity="0.24"/>
+      <!-- Upper pair of respected identity emblems bridged by shared halo -->
+      <circle cx="400" cy="118" r="126" fill="#D96B43" opacity="0.12"/><circle cx="400" cy="118" r="90.7" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.36"/>
+      <!-- Left: shopfront awning emblem -->
+      <g transform="translate(216, 86)">
+        <rect x="0" y="28" width="96" height="62" rx="6" fill="#111f30" stroke="#F6F2EA" stroke-width="3"/>
+        <polygon points="-8,28 104,28 90,0 6,0" fill="#D96B43"/>
+        <rect x="34" y="48" width="28" height="42" rx="4" fill="#F6F2EA"/>
+      </g>
+      <!-- Right: minimalist bicycle wheel emblem -->
+      <g transform="translate(526, 132)">
+        <circle cx="0" cy="0" r="46" fill="none" stroke="#F6F2EA" stroke-width="6"/>
+        <circle cx="0" cy="0" r="10" fill="#D96B43"/>
+        <line x1="0" y1="0" x2="42.0" y2="0.0" stroke="#8692a2" stroke-width="2"/><line x1="0" y1="0" x2="29.7" y2="29.7" stroke="#8692a2" stroke-width="2"/><line x1="0" y1="0" x2="0.0" y2="42.0" stroke="#8692a2" stroke-width="2"/><line x1="0" y1="0" x2="-29.7" y2="29.7" stroke="#8692a2" stroke-width="2"/><line x1="0" y1="0" x2="-42.0" y2="0.0" stroke="#8692a2" stroke-width="2"/><line x1="0" y1="0" x2="-29.7" y2="-29.7" stroke="#8692a2" stroke-width="2"/><line x1="0" y1="0" x2="-0.0" y2="-42.0" stroke="#8692a2" stroke-width="2"/><line x1="0" y1="0" x2="29.7" y2="-29.7" stroke="#8692a2" stroke-width="2"/>
+      </g>
+      <!-- Shared respect bridge connecting both emblems -->
+      <path d="M 326 128 Q 400 84 470 128" fill="none" stroke="#D96B43" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="400" cy="108" r="18" fill="#D96B43"/><polyline points="391.4,108.7 397.8,115.6 409.4,101.5" fill="none" stroke="#F6F2EA" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

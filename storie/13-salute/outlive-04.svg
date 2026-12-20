@@ -1,0 +1,46 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s121-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s121-4-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#2e2109" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Descending reserve staircase bars (today high -> later steady) -->
+      <rect x="92" y="216" width="110" height="158" rx="6" fill="#0ec7de" opacity="0.22" stroke="#0ec7de" stroke-width="2"/>
+      <rect x="228" y="252" width="110" height="122" rx="6" fill="#876a39" opacity="0.24" stroke="#f9f2eb" stroke-width="1.5"/>
+      <rect x="364" y="286" width="110" height="88" rx="6" fill="#876a39" opacity="0.18" stroke="#f9f2eb" stroke-width="1.5"/>
+      <rect x="500" y="316" width="110" height="58" rx="6" fill="#876a39" opacity="0.14" stroke="#f9f2eb" stroke-width="1.5"/>
+      <!-- Reverse planning sweeping arrow from right goals back to left training base -->
+      <path d="M 654 134 C 540 52 320 52 178 134" fill="none" stroke="#0ec7de" stroke-width="4" stroke-dasharray="9 7" stroke-linecap="round"/>
+      <polygon points="164,144 190,144 176,120" fill="#0ec7de"/>
+      <!-- Left: Strong present-day silhouette with barbell/capacity halo -->
+      <circle cx="148" cy="174" r="72" fill="#0ec7de" opacity="0.16"/><circle cx="148" cy="174" r="51.8" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.45"/>
+      <g opacity="1.0"><circle cx="148" cy="134" r="15.8" fill="#f9f2eb"/><path d="M 126.4 208.9 L 126.4 177.2 A 21.6 21.6 0 0 1 169.6 177.2 L 169.6 208.9 Z" fill="#f9f2eb"/><rect x="132.2" y="206.9" width="13.0" height="49.0" rx="3.6" fill="#f9f2eb"/><rect x="150.9" y="206.9" width="13.0" height="49.0" rx="3.6" fill="#f9f2eb"/></g>
+      <!-- Overhead bar lifted showing high reserve -->
+      <line x1="88" y1="100" x2="208" y2="100" stroke="#0ec7de" stroke-width="5" stroke-linecap="round"/>
+      <rect x="82" y="84" width="14" height="32" rx="3" fill="#f9f2eb"/>
+      <rect x="200" y="84" width="14" height="32" rx="3" fill="#f9f2eb"/>
+      <!-- Right: Three future goal medallions stacked gracefully -->
+      <!-- Goal 1: Grocery bags on stairs -->
+      <g transform="translate(598, 114)">
+        <circle cx="0" cy="0" r="40" fill="#2e2109" stroke="#f9f2eb" stroke-width="2.5"/>
+        <rect x="-20" y="-6" width="18" height="24" rx="2" fill="#0ec7de"/>
+        <path d="M -16 -6 A 5 5 0 0 1 -6 -6" fill="none" stroke="#f9f2eb" stroke-width="2.5"/>
+        <rect x="2" y="-12" width="18" height="30" rx="2" fill="#f9f2eb"/>
+        <path d="M 6 -12 A 5 5 0 0 1 16 -12" fill="none" stroke="#0ec7de" stroke-width="2.5"/>
+      </g>
+      <!-- Goal 2: Lifting a grandchild silhouette -->
+      <g transform="translate(686, 186)">
+        <circle cx="0" cy="0" r="42" fill="#2e2109" stroke="#0ec7de" stroke-width="3"/>
+        <circle cx="-10" cy="-14" r="8" fill="#f9f2eb"/>
+        <rect x="-18" y="-4" width="16" height="26" rx="4" fill="#f9f2eb"/>
+        <circle cx="14" cy="-6" r="6" fill="#0ec7de"/>
+        <rect x="8" y="2" width="12" height="18" rx="3" fill="#0ec7de"/>
+        <line x1="-2" y1="2" x2="10" y2="0" stroke="#f9f2eb" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <!-- Goal 3: Rising from ground arrow -->
+      <g transform="translate(658, 286)">
+        <circle cx="0" cy="0" r="38" fill="#2e2109" stroke="#f9f2eb" stroke-width="2.5"/>
+        <line x1="-18" y1="18" x2="18" y2="18" stroke="#ab9571" stroke-width="3" stroke-linecap="round"/>
+        <line x1="0" y1="12" x2="0" y2="-16" stroke="#0ec7de" stroke-width="5" stroke-linecap="round"/>
+        <polyline points="-12,-4 0,-18 12,-4" fill="none" stroke="#0ec7de" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- Subtle dotted stairs rising on left to connect reserve -->
+      <polyline points="202,216 228,216 228,252 338,252 338,286 474,286 474,316 610,316"
+                fill="none" stroke="#f9f2eb" stroke-width="2" stroke-dasharray="4 6" opacity="0.4"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

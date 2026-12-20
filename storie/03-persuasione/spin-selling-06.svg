@@ -1,0 +1,32 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s22-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s22-6-sfondo)"/><g class="opera">
+      <rect x="0" y="0" width="344" height="450" fill="#32131b" opacity="0.45"/><line x1="344" y1="44" x2="344" y2="404" stroke="#F4EFE6" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: fading email envelope drifting into empty fog -->
+      <g transform="translate(88, 128)" opacity="0.58">
+        <path d="M 16 144 Q 90 112 164 144 Q 204 162 184 202 H 16 Z" fill="#ae8386" opacity="0.25"/>
+        <g transform="translate(22, 46) rotate(-14)">
+          <rect x="0" y="0" width="136" height="88" rx="8" fill="#32131b" stroke="#ae8386" stroke-width="3.5"/>
+          <polyline points="0,4 68,52 136,4" fill="none" stroke="#ae8386" stroke-width="3.5"/>
+        </g>
+        <!-- Fading motion dashes -->
+        <line x1="168" y1="68" x2="210" y2="54" stroke="#ae8386" stroke-width="3" stroke-dasharray="5 7"/>
+        <line x1="176" y1="92" x2="216" y2="82" stroke="#ae8386" stroke-width="3" stroke-dasharray="5 7"/>
+      </g>
+      <!-- RIGHT: decisive stepping stones locking into pinned calendar date -->
+      <g transform="translate(384, 72)">
+        <circle cx="256" cy="134" r="122" fill="#C89B3C" opacity="0.14"/><circle cx="256" cy="134" r="87.8" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.4"/>
+        <!-- Three rising stepping blocks -->
+        <rect x="20" y="246" width="84" height="36" rx="8" fill="#F4EFE6" opacity="0.68"/>
+        <rect x="114" y="210" width="84" height="72" rx="8" fill="#F4EFE6" opacity="0.88"/>
+        <rect x="208" y="168" width="98" height="114" rx="10" fill="#C89B3C"/>
+        <!-- Connecting upward arc -->
+        <path d="M 62 226 Q 120 174 156 190 Q 202 142 256 146" fill="none" stroke="#F4EFE6" stroke-width="4" stroke-dasharray="6 6"/>
+        <!-- Concrete calendar date tile with flag pinned on top -->
+        <rect x="224" y="192" width="66" height="62" rx="8" fill="#F4EFE6"/>
+        <rect x="224" y="192" width="66" height="18" rx="6" fill="#32131b"/>
+        <circle cx="257" cy="232" r="16" fill="#C89B3C"/><polyline points="249.3,232.6 255.1,238.7 265.3,226.2" fill="none" stroke="#F4EFE6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Tall summit flag -->
+        <line x1="257" y1="168" x2="257" y2="68" stroke="#F4EFE6" stroke-width="5" stroke-linecap="round"/>
+        <polygon points="257,68 322,92 257,118" fill="#F4EFE6"/>
+        <polygon points="178,90 181.36,98.64 190,102 181.36,105.36 178,114 174.64,105.36 166,102 174.64,98.64" fill="#C89B3C"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

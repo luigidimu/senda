@@ -1,0 +1,48 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="p-atomic-habits-05-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#142F2B"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#142F2B"/><rect class="sfondo" width="800" height="450" fill="url(#p-atomic-habits-05-sfondo)"/><g class="opera">
+      <!-- Warm morning tabletop -->
+      <rect x="0" y="362" width="800" height="88" fill="#0E1D1B" opacity="0.52"/>
+      <line x1="0" y1="362" x2="800" y2="362" stroke="#F5F2EB" stroke-width="2" opacity="0.22"/>
+
+      <!-- Left: Iconic octagonal Italian Moka pot -->
+      <g transform="translate(148, 86)">
+        <!-- Handle -->
+        <path d="M 42 74 L -18 74 Q -38 74 -38 96 L -22 184 Q -20 198 -4 198 L 40 198"
+              fill="none" stroke="#0E1D1B" stroke-width="18" stroke-linejoin="round"/>
+        <path d="M 42 74 L -18 74 Q -38 74 -38 96 L -22 184 Q -20 198 -4 198 L 40 198"
+              fill="none" stroke="#4C8277" stroke-width="2" stroke-linejoin="round" opacity="0.45"/>
+        <!-- Spout -->
+        <polygon points="154,68 188,68 158,108" fill="#F5F2EB"/>
+        <!-- Upper chamber (flared facets) -->
+        <polygon points="48,66 152,66 138,162 62,162" fill="#F5F2EB"/>
+        <polygon points="78,66 122,66 116,162 84,162" fill="#E3DDD0"/>
+        <!-- Waist gasket band -->
+        <rect x="54" y="160" width="92" height="16" rx="4" fill="#0E1D1B"/>
+        <!-- Lower boiler base -->
+        <polygon points="60,176 140,176 158,274 42,274" fill="#F5F2EB"/>
+        <polygon points="84,176 116,176 124,274 76,274" fill="#E3DDD0"/>
+        <!-- Lid & amber knob -->
+        <polygon points="42,66 158,66 100,26" fill="#F5F2EB"/>
+        <rect x="90" y="6" width="20" height="22" rx="5" fill="#E09F3E"/>
+        <!-- Safety valve dot -->
+        <circle cx="136" cy="216" r="6" fill="#E09F3E"/>
+      </g>
+
+      <!-- Warm steam ribbons flowing rightward from spout into calm breath rings -->
+      <path d="M 338 156 C 402 152 406 206 472 214" fill="none" stroke="#F5F2EB" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+      <path d="M 342 140 C 414 114 434 186 492 198" fill="none" stroke="#E09F3E" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+      <path d="M 332 174 C 388 188 416 242 468 236" fill="none" stroke="#F5F2EB" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
+
+      <!-- Right: Serene concentric breath-wave rings -->
+      <g transform="translate(594, 212)">
+        <circle cx="0" cy="0" r="126" fill="none" stroke="#4C8277" stroke-width="1.8" stroke-dasharray="6 7" opacity="0.55"/>
+        <circle cx="0" cy="0" r="96" fill="none" stroke="#F5F2EB" stroke-width="2.6" opacity="0.52"/>
+        <circle cx="0" cy="0" r="66" fill="#E09F3E" opacity="0.18" stroke="#E09F3E" stroke-width="3.2"/>
+        <circle cx="0" cy="0" r="36" fill="#E09F3E"/>
+        <circle cx="0" cy="0" r="12" fill="#F5F2EB"/>
+        <!-- Delicate cardinal balance marks -->
+        <line x1="-142" y1="0" x2="-130" y2="0" stroke="#E09F3E" stroke-width="2.5"/>
+        <line x1="130" y1="0" x2="142" y2="0" stroke="#E09F3E" stroke-width="2.5"/>
+        <line x1="0" y1="-142" x2="0" y2="-130" stroke="#E09F3E" stroke-width="2.5"/>
+        <line x1="0" y1="130" x2="0" y2="142" stroke="#E09F3E" stroke-width="2.5"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

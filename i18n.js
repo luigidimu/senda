@@ -450,3 +450,53 @@ const TESTI_V17 = {
   },
 };
 for (const k in TESTI_V17) Object.assign(TESTI[k], TESTI_V17[k]);
+
+// ---------- riepilogo della settimana (v20) ----------
+const TESTI_V20 = {
+  it: {
+    rpPronto: 'Il riepilogo della tua settimana', rpProntoSub: (g, s) => `${g} ${g === 1 ? 'giorno' : 'giorni'} di lettura, ${s} schede. Guardalo.`,
+    rpIntro: 'La tua<br>settimana<br>su Senda', rpPausa: 'Settimana<br>di pausa', rpPausaSub: 'Capita. Lunedì si riparte: bastano 15 minuti in metro.',
+    rpGiorniSu: 'Giorni di lettura', rpObiettivo: 'Obiettivo centrato: almeno 5 giorni su 7.', rpMancano: (n) => `Per l'obiettivo di 5 giorni ne ${n === 1 ? 'è mancato 1' : `sono mancati ${n}`}.`,
+    rpNumeriSu: 'In numeri', rpSchede: 'schede lette', rpMinuti: 'minuti nel Feed', rpSessioni: 'sessioni da 15 minuti', rpSalvate: 'schede salvate', rpRipassi: 'ripassi fatti',
+    rpLibroSu: 'Il libro della settimana', rpLibroN: (n, t) => `${n} ${n === 1 ? 'scheda letta' : 'schede lette'} di questo libro${t > 1 ? `, ${t} libri aperti in tutto` : ''}`,
+    rpIdeaSu: "L'idea da portarti dietro", rpPuntiSu: 'Punti della settimana', rpPunti: 'punti', rpSerie: (n) => `${n} ${n === 1 ? 'giorno' : 'giorni'} di fila`,
+    rpProssima: 'La prossima settimana: 15 minuti al giorno, 5 giorni su 7.', rpChiudi: 'Chiudi', rpApri: 'Riepilogo della settimana',
+  },
+  en: {
+    rpPronto: 'Your week in review', rpProntoSub: (g, s) => `${g} reading ${g === 1 ? 'day' : 'days'}, ${s} cards. Take a look.`,
+    rpIntro: 'Your<br>week<br>on Senda', rpPausa: 'A week<br>off', rpPausaSub: 'It happens. Monday you start again: 15 minutes are enough.',
+    rpGiorniSu: 'Reading days', rpObiettivo: 'Goal reached: at least 5 days out of 7.', rpMancano: (n) => `${n} more ${n === 1 ? 'day' : 'days'} would have hit the 5-day goal.`,
+    rpNumeriSu: 'By the numbers', rpSchede: 'cards read', rpMinuti: 'minutes in the Feed', rpSessioni: '15-minute sessions', rpSalvate: 'cards saved', rpRipassi: 'reviews done',
+    rpLibroSu: 'Book of the week', rpLibroN: (n, t) => `${n} ${n === 1 ? 'card' : 'cards'} read from this book${t > 1 ? `, ${t} books opened in all` : ''}`,
+    rpIdeaSu: 'The idea to keep', rpPuntiSu: 'Points this week', rpPunti: 'points', rpSerie: (n) => `${n} ${n === 1 ? 'day' : 'days'} in a row`,
+    rpProssima: 'Next week: 15 minutes a day, 5 days out of 7.', rpChiudi: 'Close', rpApri: 'Week in review',
+  },
+  es: {
+    rpPronto: 'El resumen de tu semana', rpProntoSub: (g, s) => `${g} ${g === 1 ? 'día' : 'días'} de lectura, ${s} fichas. Míralo.`,
+    rpIntro: 'Tu<br>semana<br>en Senda', rpPausa: 'Semana<br>de pausa', rpPausaSub: 'Pasa. El lunes se vuelve a empezar: bastan 15 minutos.',
+    rpGiorniSu: 'Días de lectura', rpObiettivo: 'Objetivo cumplido: al menos 5 días de 7.', rpMancano: (n) => `Para el objetivo de 5 días ${n === 1 ? 'faltó 1' : `faltaron ${n}`}.`,
+    rpNumeriSu: 'En números', rpSchede: 'fichas leídas', rpMinuti: 'minutos en el Feed', rpSessioni: 'sesiones de 15 minutos', rpSalvate: 'fichas guardadas', rpRipassi: 'repasos hechos',
+    rpLibroSu: 'El libro de la semana', rpLibroN: (n, t) => `${n} ${n === 1 ? 'ficha leída' : 'fichas leídas'} de este libro${t > 1 ? `, ${t} libros abiertos en total` : ''}`,
+    rpIdeaSu: 'La idea para llevarte', rpPuntiSu: 'Puntos de la semana', rpPunti: 'puntos', rpSerie: (n) => `${n} ${n === 1 ? 'día' : 'días'} seguidos`,
+    rpProssima: 'La próxima semana: 15 minutos al día, 5 días de 7.', rpChiudi: 'Cerrar', rpApri: 'Resumen de la semana',
+  },
+  pt: {
+    rpPronto: 'O resumo da sua semana', rpProntoSub: (g, s) => `${g} ${g === 1 ? 'dia' : 'dias'} de leitura, ${s} cards. Veja.`,
+    rpIntro: 'A sua<br>semana<br>no Senda', rpPausa: 'Semana<br>de pausa', rpPausaSub: 'Acontece. Segunda-feira recomeça: 15 minutos bastam.',
+    rpGiorniSu: 'Dias de leitura', rpObiettivo: 'Meta cumprida: pelo menos 5 dias de 7.', rpMancano: (n) => `Para a meta de 5 dias ${n === 1 ? 'faltou 1' : `faltaram ${n}`}.`,
+    rpNumeriSu: 'Em números', rpSchede: 'cards lidos', rpMinuti: 'minutos no Feed', rpSessioni: 'sessões de 15 minutos', rpSalvate: 'cards salvos', rpRipassi: 'revisões feitas',
+    rpLibroSu: 'O livro da semana', rpLibroN: (n, t) => `${n} ${n === 1 ? 'card lido' : 'cards lidos'} deste livro${t > 1 ? `, ${t} livros abertos no total` : ''}`,
+    rpIdeaSu: 'A ideia para levar', rpPuntiSu: 'Pontos da semana', rpPunti: 'pontos', rpSerie: (n) => `${n} ${n === 1 ? 'dia' : 'dias'} seguidos`,
+    rpProssima: 'Na próxima semana: 15 minutos por dia, 5 dias de 7.', rpChiudi: 'Fechar', rpApri: 'Resumo da semana',
+  },
+  fr: {
+    rpPronto: 'Le bilan de votre semaine', rpProntoSub: (g, s) => `${g} ${g === 1 ? 'jour' : 'jours'} de lecture, ${s} fiches. Regardez.`,
+    rpIntro: 'Votre<br>semaine<br>sur Senda', rpPausa: 'Semaine<br>de pause', rpPausaSub: 'Ça arrive. Lundi on reprend : 15 minutes suffisent.',
+    rpGiorniSu: 'Jours de lecture', rpObiettivo: 'Objectif atteint : au moins 5 jours sur 7.', rpMancano: (n) => `Il ${n === 1 ? 'a manqué 1 jour' : `a manqué ${n} jours`} pour l’objectif de 5.`,
+    rpNumeriSu: 'En chiffres', rpSchede: 'fiches lues', rpMinuti: 'minutes dans le Feed', rpSessioni: 'sessions de 15 minutes', rpSalvate: 'fiches enregistrées', rpRipassi: 'révisions faites',
+    rpLibroSu: 'Le livre de la semaine', rpLibroN: (n, t) => `${n} ${n === 1 ? 'fiche lue' : 'fiches lues'} de ce livre${t > 1 ? `, ${t} livres ouverts en tout` : ''}`,
+    rpIdeaSu: 'L’idée à garder', rpPuntiSu: 'Points de la semaine', rpPunti: 'points', rpSerie: (n) => `${n} ${n === 1 ? 'jour' : 'jours'} d’affilée`,
+    rpProssima: 'La semaine prochaine : 15 minutes par jour, 5 jours sur 7.', rpChiudi: 'Fermer', rpApri: 'Bilan de la semaine',
+  },
+};
+for (const k in TESTI_V20) Object.assign(TESTI[k], TESTI_V20[k]);

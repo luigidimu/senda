@@ -1,0 +1,33 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s62-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s62-4-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="226" r="132" fill="none" stroke="#F6F3EC" stroke-width="2" opacity="0.45"/><circle cx="400" cy="226" r="186" fill="none" stroke="#D4A03D" stroke-width="2" opacity="0.3"/><circle cx="400" cy="226" r="242" fill="none" stroke="#F6F3EC" stroke-width="2" opacity="0.2"/><circle cx="400" cy="226" r="304" fill="none" stroke="#D4A03D" stroke-width="2" opacity="0.12"/><circle cx="400" cy="226" r="366" fill="none" stroke="#F6F3EC" stroke-width="2" opacity="0.06"/>
+      <!-- Center sculpted hourglass -->
+      <g transform="translate(400, 224)">
+        <circle cx="0" cy="0" r="86" fill="#D4A03D" opacity="0.12"/><circle cx="0" cy="0" r="61.9" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.4"/>
+        <!-- Top & bottom caps -->
+        <rect x="-88" y="-128" width="176" height="16" rx="8" fill="#F6F3EC"/>
+        <rect x="-88" y="112" width="176" height="16" rx="8" fill="#F6F3EC"/>
+        <!-- Glass bulbs -->
+        <path d="M -74 -112 C -74 -44 -20 -18 -8 0 C -20 18 -74 44 -74 112 L 74 112 C 74 44 20 18 8 0 C 20 -18 74 -44 74 -112 Z"
+              fill="#1e2a23" fill-opacity="0.72" stroke="#F6F3EC" stroke-width="4"/>
+        <!-- Diminishing sand upper bulb -->
+        <path d="M -52 -66 Q 0 -78 52 -66 C 34 -34 12 -18 4 -6 L -4 -6 C -12 -18 -34 -34 -52 -66 Z" fill="#D4A03D"/>
+        <!-- Falling thin stream of golden sand -->
+        <line x1="0" y1="-6" x2="0" y2="82" stroke="#D4A03D" stroke-width="4" stroke-dasharray="6 4"/>
+        <!-- Lower settled sand mound -->
+        <path d="M -62 110 Q 0 46 62 110 Z" fill="#D4A03D"/>
+        <ellipse cx="0" cy="110" rx="62" ry="6" fill="#907f3f"/>
+      </g>
+      <!-- Left small fading ghost silhouette of past disappointment -->
+      <g transform="translate(152, 294)" opacity="0.34">
+        <path d="M -24 0 L 24 0 L 18 82 L -18 82 Z" fill="#96a193"/>
+        <circle cx="0" cy="-18" r="14" fill="#96a193"/>
+      </g>
+      <!-- Right warm glowing candle celebrating the fleeting present -->
+      <g transform="translate(646, 266)">
+        <circle cx="0" cy="-18" r="42" fill="#D4A03D" opacity="0.2"/><circle cx="0" cy="-18" r="30.2" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.45"/>
+        <rect x="-14" y="8" width="28" height="104" rx="5" fill="#F6F3EC"/>
+        <path d="M 0 -38 C 16 -14 14 4 0 4 C -14 4 -16 -14 0 -38 Z" fill="#D4A03D"/>
+        <ellipse cx="0" cy="110" rx="34" ry="8" fill="#907f3f" opacity="0.65"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

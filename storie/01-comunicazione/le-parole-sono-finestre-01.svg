@@ -1,0 +1,46 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s1-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s1-1-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#111f30" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle receding arch connecting start to finish -->
+      <path d="M 104 342 Q 400 72 696 342" fill="none" stroke="#F6F2EA" stroke-width="1.5" stroke-dasharray="5 9" opacity="0.22"/>
+      <!-- Left: faint receding defensive wall crack -->
+      <g opacity="0.4">
+        <rect x="44" y="138" width="44" height="234" rx="4" fill="#111f30" stroke="#8692a2" stroke-width="2"/>
+        <polyline points="66,144 58,186 72,226 60,268 68,312" fill="none" stroke="#F6F2EA" stroke-width="2"/>
+      </g>
+      <!-- Right: open luminous window/doorway frame -->
+      <g transform="translate(712, 152)">
+        <rect x="0" y="0" width="44" height="220" rx="4" fill="#D96B43" opacity="0.28" stroke="#D96B43" stroke-width="2.5"/>
+        <line x1="22" y1="0" x2="22" y2="220" stroke="#D96B43" stroke-width="2" opacity="0.5"/>
+      </g>
+      <line x1="206" y1="248" x2="274" y2="198" stroke="#D96B43" stroke-width="4" stroke-dasharray="6 6"/><line x1="358" y1="198" x2="430" y2="198" stroke="#D96B43" stroke-width="4" stroke-dasharray="6 6"/><line x1="514" y1="198" x2="586" y2="248" stroke="#D96B43" stroke-width="4" stroke-dasharray="6 6"/>
+      <!-- Step 1: Observe (minimalist eye) -->
+      <circle cx="164" cy="248" r="56" fill="#526680" opacity="0.12"/><circle cx="164" cy="248" r="40.3" fill="none" stroke="#526680" stroke-width="1.8" opacity="0.35"/>
+      <circle cx="164" cy="248" r="42" fill="#111f30" stroke="#F6F2EA" stroke-width="3"/>
+      <path d="M 136 248 Q 164 222 192 248 Q 164 274 136 248 Z" fill="none" stroke="#F6F2EA" stroke-width="3.5"/>
+      <circle cx="164" cy="248" r="9" fill="#D96B43"/>
+      <!-- Step 2: Feel (warm heart) -->
+      <circle cx="316" cy="198" r="58" fill="#F6F2EA" opacity="0.12"/><circle cx="316" cy="198" r="41.8" fill="none" stroke="#F6F2EA" stroke-width="1.8" opacity="0.35"/>
+      <circle cx="316" cy="198" r="42" fill="#111f30" stroke="#F6F2EA" stroke-width="3"/>
+      <path d="M 316 218 C 292 200 290 178 305 175 C 312 173 315 179 316 184 C 317 179 320 173 327 175 C 342 178 340 200 316 218 Z"
+            fill="#D96B43"/>
+      <!-- Step 3: Need (sprouting seed / core light) -->
+      <circle cx="472" cy="198" r="58" fill="#F6F2EA" opacity="0.12"/><circle cx="472" cy="198" r="41.8" fill="none" stroke="#F6F2EA" stroke-width="1.8" opacity="0.35"/>
+      <circle cx="472" cy="198" r="42" fill="#111f30" stroke="#F6F2EA" stroke-width="3"/>
+      <line x1="472" y1="222" x2="472" y2="184" stroke="#F6F2EA" stroke-width="4" stroke-linecap="round"/>
+      <ellipse cx="458" cy="192" rx="13" ry="7" transform="rotate(-32 458 192)" fill="#D96B43"/>
+      <ellipse cx="486" cy="186" rx="13" ry="7" transform="rotate(32 486 186)" fill="#D96B43"/>
+      <circle cx="472" cy="222" r="5" fill="#F6F2EA"/>
+      <!-- Step 4: Request (open beacon checkmark) -->
+      <circle cx="628" cy="248" r="64" fill="#D96B43" opacity="0.18"/><circle cx="628" cy="248" r="46.1" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.5"/>
+      <circle cx="628" cy="248" r="44" fill="#D96B43"/>
+      <circle cx="628" cy="248" r="28" fill="#D96B43"/><polyline points="614.6,249.1 624.6,259.8 642.6,237.9" fill="none" stroke="#F6F2EA" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Ground reflection dots -->
+      <circle cx="164" cy="340" r="5" fill="#526680"/>
+      <circle cx="316" cy="340" r="5" fill="#F6F2EA"/>
+      <circle cx="472" cy="340" r="5" fill="#F6F2EA"/>
+      <circle cx="628" cy="340" r="6" fill="#D96B43"/>
+      <line x1="164" y1="290" x2="164" y2="334" stroke="#F6F2EA" stroke-width="1.5" opacity="0.25"/>
+      <line x1="316" y1="240" x2="316" y2="334" stroke="#F6F2EA" stroke-width="1.5" opacity="0.25"/>
+      <line x1="472" y1="240" x2="472" y2="334" stroke="#F6F2EA" stroke-width="1.5" opacity="0.25"/>
+      <line x1="628" y1="292" x2="628" y2="334" stroke="#D96B43" stroke-width="2" opacity="0.5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

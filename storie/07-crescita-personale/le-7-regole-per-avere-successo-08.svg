@@ -1,0 +1,13 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s61-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s61-8-sfondo)"/><g class="opera">
+      <rect x="0" y="232" width="800" height="218" fill="#1e2a23" opacity="0.62"/>
+      <line x1="48" y1="232" x2="752" y2="232" stroke="#F6F3EC" stroke-width="2.5"/>
+      <!-- Deep symmetrical golden roots underground -->
+      <path d="M 400 232 Q 368 298 286 356" fill="none" stroke="#D4A03D" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 400 232 Q 432 298 514 356" fill="none" stroke="#D4A03D" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 400 232 Q 396 318 400 382" fill="none" stroke="#D4A03D" stroke-width="6" stroke-linecap="round"/>
+      <!-- Trunk & radiant canopy above -->
+      <rect x="384" y="138" width="32" height="94" fill="#F6F3EC"/>
+      <circle cx="400" cy="118" r="92" fill="#D4A03D" opacity="0.14"/><circle cx="400" cy="118" r="66.2" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.38"/>
+      <circle cx="400" cy="118" r="64" fill="#F6F3EC"/>
+      <circle cx="400" cy="118" r="24" fill="#D4A03D"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

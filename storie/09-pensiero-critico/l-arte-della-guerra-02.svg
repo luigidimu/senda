@@ -1,0 +1,13 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s81-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s81-2-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#0f262f" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="132" y="246" width="536" height="18" rx="6" fill="#F5F3EC"/>
+      <!-- Left: Your CV/scroll -->
+      <rect x="184" y="114" width="128" height="132" rx="10" fill="#F5F3EC"/>
+      <line x1="210" y1="152" x2="286" y2="152" stroke="#143845" stroke-width="5"/>
+      <line x1="210" y1="180" x2="268" y2="180" stroke="#143845" stroke-width="4" opacity="0.5"/>
+      <line x1="210" y1="206" x2="280" y2="206" stroke="#143845" stroke-width="4" opacity="0.5"/>
+      <!-- Right: Other side's real priority (hidden cost-cut gauge) -->
+      <circle cx="552" cy="174" r="86" fill="#D9A441" opacity="0.16"/><circle cx="552" cy="174" r="61.9" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.5"/>
+      <circle cx="552" cy="174" r="54" fill="#D9A441"/>
+      <line x1="522" y1="196" x2="582" y2="152" stroke="#F5F3EC" stroke-width="8" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

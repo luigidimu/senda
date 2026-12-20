@@ -1,0 +1,33 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s74-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s74-5-sfondo)"/><g class="opera">
+      <rect x="0" y="356" width="800" height="94" fill="#14181c" opacity="0.5"/><line x1="0" y1="356" x2="800" y2="356" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Overhead museum spotlight cone -->
+      <rect x="366" y="34" width="68" height="12" rx="4" fill="#F4F4F0"/>
+      <polygon points="376,46 424,46 614,356 186,356" fill="#F4F4F0" opacity="0.08"/>
+      <!-- Sweeping calm time arc overhead -->
+      <path d="M 164 196 A 236 164 0 0 1 636 196" fill="none" stroke="#D95D39" stroke-width="2.2" stroke-dasharray="6 9" opacity="0.38"/>
+      <circle cx="238" cy="96" r="5" fill="#F4F4F0" opacity="0.5"/>
+      <circle cx="400" cy="64" r="7" fill="#D95D39"/>
+      <circle cx="562" cy="96" r="5" fill="#F4F4F0" opacity="0.5"/>
+      <!-- Grand framed painting -->
+      <rect x="244" y="88" width="312" height="186" rx="8" fill="#14181c" stroke="#F4F4F0" stroke-width="8"/>
+      <rect x="256" y="100" width="288" height="162" rx="3" fill="#1c2126"/>
+      <!-- Abstract sunlit painting revealing hidden golden geometry -->
+      <circle cx="422" cy="168" r="72" fill="#D95D39" opacity="0.22"/><circle cx="422" cy="168" r="51.8" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="422" cy="168" r="36" fill="#D95D39"/>
+      <path d="M 256 226 Q 324 170 398 206 T 544 196 L 544 262 L 256 262 Z" fill="#575a5e"/>
+      <path d="M 256 244 Q 340 212 430 238 T 544 228 L 544 262 L 256 262 Z" fill="#F4F4F0" opacity="0.78"/>
+      <!-- Subtle radiating discovery sparks emerging from canvas -->
+      <polygon points="328,124 330.8,131.2 338,134 330.8,136.8 328,144 325.2,136.8 318,134 325.2,131.2" fill="#F4F4F0"/>
+      <polygon points="498,126 501.36,134.64 510,138 501.36,141.36 498,150 494.64,141.36 486,138 494.64,134.64" fill="#D95D39"/>
+      <polygon points="356,191 357.96,196.04 363,198 357.96,199.96 356,205 354.04,199.96 349,198 354.04,196.04" fill="#D95D39"/>
+      <!-- Gallery bench & calm observer silhouette -->
+      <rect x="292" y="324" width="216" height="14" rx="5" fill="#F4F4F0"/>
+      <rect x="316" y="338" width="14" height="24" fill="#14181c"/>
+      <rect x="470" y="338" width="14" height="24" fill="#14181c"/>
+      <!-- Seated viewer silhouette seen from back -->
+      <circle cx="400" cy="244" r="20" fill="#1c2126" stroke="#F4F4F0" stroke-width="2.6"/>
+      <path d="M 366 324 L 366 290 A 34 34 0 0 1 434 290 L 434 324 Z" fill="#1c2126" stroke="#F4F4F0" stroke-width="2.6"/>
+      <!-- Phone placed face-down off to the side of bench -->
+      <rect x="466" y="315" width="28" height="8" rx="3" fill="#888b8c" opacity="0.65"/>
+      <line x1="468" y1="312" x2="492" y2="312" stroke="#D95D39" stroke-width="1.6" stroke-dasharray="3 4" opacity="0.6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

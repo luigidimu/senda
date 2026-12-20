@@ -1,7 +1,7 @@
 // Rete prima, cache come riserva: in metro senza campo l'app funziona lo stesso.
-const CACHE = 'senda-v19';
+const CACHE = 'senda-v20';
 const FILE = [
-  './', 'index.html', 'style.css', 'strumenti.css', 'app.js', 'i18n.js', 'livelli.js', 'home.js', 'strumenti.js', 'libri-it.json', 'percorsi-it.json', 'manifest.json', 'icon-192.png', 'icon-512.png',
+  './', 'index.html', 'style.css', 'strumenti.css', 'scene.css', 'riepilogo.css', 'app.js', 'i18n.js', 'livelli.js', 'home.js', 'strumenti.js', 'scene.js', 'riepilogo.js', 'libri-it.json', 'percorsi-it.json', 'manifest.json', 'icon-192.png', 'icon-512.png',
   'assets/fonts/lora-italic-latin-ext.woff2', 'assets/fonts/lora-italic-latin.woff2',
   'assets/fonts/lora-latin-ext.woff2', 'assets/fonts/lora-latin.woff2',
   'assets/fonts/source-sans-3-latin-ext.woff2', 'assets/fonts/source-sans-3-latin.woff2',

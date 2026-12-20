@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s12-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s12-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: Caller feeling heavy pressure weight pressing shoulders down -->
+      <g transform="translate(216, 108)">
+        <!-- Pressure weight block hovering above -->
+        <path d="M -52 14 L 52 14 L 66 64 L -66 64 Z" fill="#512820" stroke="#d69e8f" stroke-width="4"/>
+        <line x1="-22" y1="74" x2="-22" y2="96" stroke="#d69e8f" stroke-width="4"/>
+        <line x1="0" y1="74" x2="0" y2="104" stroke="#d69e8f" stroke-width="4"/>
+        <line x1="22" y1="74" x2="22" y2="96" stroke="#d69e8f" stroke-width="4"/>
+      </g>
+      <g opacity="1.0"><circle cx="216" cy="232" r="17.2" fill="#F7F3EC"/><path d="M 192.6 313.1 L 192.6 278.8 A 23.4 23.4 0 0 1 239.4 278.8 L 239.4 313.1 Z" fill="#F7F3EC"/><rect x="198.8" y="311.1" width="14.0" height="53.0" rx="3.9" fill="#F7F3EC"/><rect x="219.1" y="311.1" width="14.0" height="53.0" rx="3.9" fill="#F7F3EC"/></g>
+      <!-- Right: Calm listener sending gentle cradling halo arc under the weight -->
+      <circle cx="576" cy="236" r="98" fill="#E8846B" opacity="0.16"/><circle cx="576" cy="236" r="70.6" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.42"/>
+      <g opacity="1.0"><circle cx="576" cy="214" r="19.4" fill="#E8846B"/><path d="M 549.6 305.5 L 549.6 266.8 A 26.4 26.4 0 0 1 602.4 266.8 L 602.4 305.5 Z" fill="#E8846B"/><rect x="556.6" y="303.5" width="15.8" height="59.8" rx="4.4" fill="#E8846B"/><rect x="579.5" y="303.5" width="15.8" height="59.8" rx="4.4" fill="#E8846B"/></g>
+      <!-- Soft supportive acoustic wave cradling both -->
+      <path d="M 520 198 Q 396 84 268 184" fill="none" stroke="#E8846B" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 512 224 Q 396 128 274 212" fill="none" stroke="#F7F3EC" stroke-width="3.5" stroke-dasharray="6 8" opacity="0.72"/>
+      <!-- Tiny discarded legal scroll lying quiet on floor -->
+      <rect x="444" y="346" width="66" height="18" rx="9" fill="#d69e8f" opacity="0.45"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s61-12-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s61-12-sfondo)"/><g class="opera">
+      <rect x="0" y="356" width="800" height="94" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="356" x2="800" y2="356" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: blue-toned lake waves -->
+      <path d="M 76 306 Q 138 282 200 306 T 318 306" fill="none" stroke="#F6F3EC" stroke-width="5"/>
+      <path d="M 76 336 Q 138 316 200 336 T 318 336" fill="none" stroke="#F6F3EC" stroke-width="3" opacity="0.5"/>
+      <!-- Right: cozy house -->
+      <polygon points="552,276 626,204 700,276" fill="#96a193"/>
+      <rect x="572" y="276" width="108" height="80" fill="#1e2a23" stroke="#F6F3EC" stroke-width="3"/>
+      <!-- Center glowing golden tent uniting both desires -->
+      <circle cx="400" cy="264" r="118" fill="#D4A03D" opacity="0.16"/><circle cx="400" cy="264" r="85.0" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.45"/>
+      <polygon points="296,356 400,192 504,356" fill="#D4A03D"/>
+      <polygon points="374,356 400,278 426,356" fill="#2e4032"/>
+      <polygon points="400,104 406.16,119.84 422,126 406.16,132.16 400,148 393.84,132.16 378,126 393.84,119.84" fill="#F6F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

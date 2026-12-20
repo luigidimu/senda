@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s28-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s28-3-sfondo)"/><g class="opera">
+      <rect x="0" y="346" width="800" height="104" fill="#32131b" opacity="0.5"/><line x1="0" y1="346" x2="800" y2="346" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Bell curve area & glowing outline -->
+      <polygon points="96,346 96,343.1 108,341.9 120,340.4 132,338.3 144,335.7 156,332.3 168,328.1 180,322.9 192,316.6 204,309.0 216,300.2 228,290.1 240,278.7 252,266.0 264,252.2 276,237.6 288,222.4 300,207.1 312,191.9 324,177.5 336,164.2 348,152.6 360,143.0 372,135.9 384,131.5 396,130.0 408,131.5 420,135.9 432,143.0 444,152.6 456,164.2 468,177.5 480,191.9 492,207.1 504,222.4 516,237.6 528,252.2 540,266.0 552,278.7 564,290.1 576,300.2 588,309.0 600,316.6 612,322.9 624,328.1 636,332.3 648,335.7 660,338.3 672,340.4 684,341.9 696,343.1 696,346" fill="#C89B3C" opacity="0.16"/>
+      <polyline points="96,343.1 108,341.9 120,340.4 132,338.3 144,335.7 156,332.3 168,328.1 180,322.9 192,316.6 204,309.0 216,300.2 228,290.1 240,278.7 252,266.0 264,252.2 276,237.6 288,222.4 300,207.1 312,191.9 324,177.5 336,164.2 348,152.6 360,143.0 372,135.9 384,131.5 396,130.0 408,131.5 420,135.9 432,143.0 444,152.6 456,164.2 468,177.5 480,191.9 492,207.1 504,222.4 516,237.6 528,252.2 540,266.0 552,278.7 564,290.1 576,300.2 588,309.0 600,316.6 612,322.9 624,328.1 636,332.3 648,335.7 660,338.3 672,340.4 684,341.9 696,343.1" fill="none" stroke="#F4EFE6" stroke-width="5" stroke-linecap="round"/>
+      <!-- Left edge: muted quiet dot -->
+      <g transform="translate(128, 286)" opacity="0.55">
+        <rect x="-12" y="-22" width="24" height="36" rx="12" fill="#ae8386"/>
+        <line x1="-22" y1="10" x2="22" y2="-18" stroke="#F4EFE6" stroke-width="3"/>
+      </g>
+      <!-- Right edge: blaring loud megaphone -->
+      <g transform="translate(668, 282)" opacity="0.58">
+        <polygon points="-24,-6 14,-24 14,16 -24,0" fill="#ae8386"/>
+        <line x1="22" y1="-22" x2="36" y2="-32" stroke="#ae8386" stroke-width="3"/>
+        <line x1="24" y1="-4" x2="42" y2="-4" stroke="#ae8386" stroke-width="3"/>
+        <line x1="22" y1="14" x2="36" y2="24" stroke="#ae8386" stroke-width="3"/>
+      </g>
+      <!-- Center Peak: Balanced Ambivert Halo + headset + speak/listen waves -->
+      <circle cx="396" cy="128" r="86" fill="#C89B3C" opacity="0.2"/><circle cx="396" cy="128" r="61.9" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.48"/>
+      <line x1="396" y1="176" x2="396" y2="346" stroke="#C89B3C" stroke-width="2.5" stroke-dasharray="6 7"/>
+      <circle cx="396" cy="128" r="46" fill="#C89B3C"/>
+      <!-- Minimalist dual headset arc inside peak badge -->
+      <path d="M 370 132 A 26 26 0 0 1 422 132" fill="none" stroke="#F4EFE6" stroke-width="6" stroke-linecap="round"/>
+      <rect x="364" y="128" width="12" height="22" rx="5" fill="#F4EFE6"/>
+      <rect x="416" y="128" width="12" height="22" rx="5" fill="#F4EFE6"/>
+      <!-- Equal speak/listen dots flanking center -->
+      <circle cx="322" cy="128" r="7" fill="#F4EFE6"/>
+      <circle cx="470" cy="128" r="7" fill="#F4EFE6"/>
+      <polygon points="396,42 399.92,52.08 410,56 399.92,59.92 396,70 392.08,59.92 382,56 392.08,52.08" fill="#F4EFE6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

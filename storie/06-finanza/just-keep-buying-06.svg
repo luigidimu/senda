@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s59-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s59-6-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#0d1820" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- LEFT: Filled, secured, checkmark-stamped savings & investment jars -->
+      <g transform="translate(86, 0)">
+        <rect x="-12" y="294" width="232" height="12" rx="4" fill="#F6F3EB" opacity="0.82"/>
+        <rect x="2" y="166" width="106" height="134" rx="28" fill="#C59B43" opacity="0.12"/><rect x="27.5" y="158" width="55.0" height="18" rx="6" fill="none" stroke="#C59B43" stroke-width="4"/><rect x="12" y="176" width="86" height="118" rx="20" fill="#0d1820" fill-opacity="0.58" stroke="#C59B43" stroke-width="4"/><line x1="28" y1="200" x2="28" y2="270" stroke="#C59B43" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+        <rect x="26" y="218" width="58" height="62" rx="6" fill="#C59B43"/>
+        <circle cx="55" cy="146" r="18" fill="#C59B43"/><polyline points="46.4,146.7 52.8,153.6 64.4,139.5" fill="none" stroke="#F6F3EB" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="129.1" y="178" width="53.8" height="18" rx="6" fill="none" stroke="#F6F3EB" stroke-width="4"/><rect x="114" y="196" width="84" height="98" rx="20" fill="#0d1820" fill-opacity="0.58" stroke="#F6F3EB" stroke-width="4"/><line x1="130" y1="220" x2="130" y2="270" stroke="#F6F3EB" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+        <rect x="128" y="232" width="56" height="48" rx="6" fill="#F6F3EB" opacity="0.78"/>
+        <circle cx="156" cy="166" r="18" fill="#F6F3EB"/><polyline points="147.4,166.7 153.8,173.6 165.4,159.5" fill="none" stroke="#12212d" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- RIGHT: Radiant sunset vacation window -->
+      <circle cx="562" cy="192" r="148" fill="#C59B43" opacity="0.14"/><circle cx="562" cy="192" r="106.6" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.34"/>
+      <circle cx="562" cy="186" r="96" fill="#C59B43"/>
+      <!-- Sea horizon inside sun disc -->
+      <path d="M 468 206 H 656 A 96 96 0 0 1 468 206 Z" fill="#12212d" opacity="0.65"/>
+      <line x1="504" y1="226" x2="620" y2="226" stroke="#F6F3EB" stroke-width="3" opacity="0.6"/>
+      <line x1="528" y1="244" x2="596" y2="244" stroke="#F6F3EB" stroke-width="2.4" opacity="0.5"/>
+      <!-- Graceful palm curving in foreground -->
+      <path d="M 462 368 Q 456 264 494 188" fill="none" stroke="#F6F3EB" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 494 188 Q 448 164 426 196" fill="none" stroke="#F6F3EB" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 494 188 Q 486 138 532 142" fill="none" stroke="#F6F3EB" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 494 188 Q 538 166 552 204" fill="none" stroke="#F6F3EB" stroke-width="6" stroke-linecap="round"/>
+      <!-- Minimalist suitcase ready to go -->
+      <rect x="572" y="294" width="104" height="74" rx="12" fill="#F6F3EB"/>
+      <path d="M 604 294 V 278 A 8 8 0 0 1 612 270 H 636 A 8 8 0 0 1 644 278 V 294" fill="none" stroke="#F6F3EB" stroke-width="5"/>
+      <rect x="596" y="294" width="10" height="74" fill="#C59B43"/>
+      <rect x="642" y="294" width="10" height="74" fill="#C59B43"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

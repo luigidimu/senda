@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s2-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s2-3-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#111f30" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <g opacity="1.0"><circle cx="192" cy="168" r="19.8" fill="#F6F2EA"/><path d="M 165.0 261.6 L 165.0 222.0 A 27.0 27.0 0 0 1 219.0 222.0 L 219.0 261.6 Z" fill="#F6F2EA"/><rect x="172.2" y="259.6" width="16.2" height="61.2" rx="4.5" fill="#F6F2EA"/><rect x="195.6" y="259.6" width="16.2" height="61.2" rx="4.5" fill="#F6F2EA"/></g>
+      <!-- Innocent hurried clock thought bubble -->
+      <circle cx="192" cy="82" r="38" fill="#111f30" stroke="#F6F2EA" stroke-width="3"/>
+      <line x1="192" y1="82" x2="192" y2="56" stroke="#F6F2EA" stroke-width="4" stroke-linecap="round"/>
+      <line x1="192" y1="82" x2="212" y2="92" stroke="#D96B43" stroke-width="4" stroke-linecap="round"/>
+      <!-- Sharp impact arrow between them -->
+      <line x1="286" y1="224" x2="508" y2="224" stroke="#D96B43" stroke-width="7"/>
+      <polygon points="528,224 494,202 494,246" fill="#D96B43"/>
+      <!-- Shock ripple on listener -->
+      <g opacity="1.0"><circle cx="608" cy="168" r="19.8" fill="#F6F2EA"/><path d="M 581.0 261.6 L 581.0 222.0 A 27.0 27.0 0 0 1 635.0 222.0 L 635.0 261.6 Z" fill="#F6F2EA"/><rect x="588.2" y="259.6" width="16.2" height="61.2" rx="4.5" fill="#F6F2EA"/><rect x="611.6" y="259.6" width="16.2" height="61.2" rx="4.5" fill="#F6F2EA"/></g>
+      <path d="M 548 184 A 56 56 0 0 0 548 264" fill="none" stroke="#D96B43" stroke-width="4"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

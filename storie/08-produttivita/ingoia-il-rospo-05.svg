@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s79-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s79-5-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#14181c" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Steep descending priority curve guiding the eye -->
+      <path d="M 160 88 Q 360 156 646 332" fill="none" stroke="#D95D39" stroke-width="3" stroke-dasharray="7 9" opacity="0.55"/>
+      <circle cx="161" cy="128" r="92" fill="#D95D39" opacity="0.16"/><circle cx="161" cy="128" r="66.2" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.5"/>
+      <rect x="112" y="108" width="98" height="266" rx="10" fill="#D95D39" opacity="1.0" stroke="#F4F4F0" stroke-width="3"/><rect x="238" y="178" width="86" height="196" rx="10" fill="#F4F4F0" opacity="0.94" stroke="#F4F4F0" stroke-width="1.8"/><rect x="356" y="238" width="76" height="136" rx="10" fill="#575a5e" opacity="0.85" stroke="#F4F4F0" stroke-width="1.8"/><rect x="466" y="294" width="68" height="80" rx="10" fill="#888b8c" opacity="0.7" stroke="#F4F4F0" stroke-width="1.8"/><rect x="566" y="336" width="62" height="38" rx="10" fill="#14181c" opacity="0.75" stroke="#F4F4F0" stroke-width="1.8"/>
+      <!-- Crown star / slide-deck screen perched atop the top priority block -->
+      <rect x="130" y="132" width="62" height="44" rx="5" fill="#F4F4F0"/>
+      <line x1="142" y1="148" x2="180" y2="148" stroke="#D95D39" stroke-width="4" stroke-linecap="round"/>
+      <line x1="142" y1="162" x2="168" y2="162" stroke="#14181c" stroke-width="3" stroke-linecap="round"/>
+      <polygon points="161,58 166.04,70.96 179,76 166.04,81.04 161,94 155.96,81.04 143,76 155.96,70.96" fill="#F4F4F0"/>
+      <!-- Tiny drifting optional dots far right -->
+      <circle cx="678" cy="354" r="10" fill="#888b8c" opacity="0.45"/>
+      <circle cx="712" cy="362" r="7" fill="#888b8c" opacity="0.32"/>
+      <!-- Subtle pedestal dots inside pillars 2 & 3 -->
+      <circle cx="281" cy="212" r="10" fill="#14181c" opacity="0.4"/>
+      <circle cx="394" cy="268" r="8" fill="#14181c" opacity="0.38"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

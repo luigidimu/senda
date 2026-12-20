@@ -1,0 +1,12 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s2-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s2-9-sfondo)"/><g class="opera">
+      <circle cx="192" cy="112" r="4" fill="#F6F2EA" opacity="0.5"/>
+      <circle cx="614" cy="96" r="5" fill="#D96B43" opacity="0.7"/>
+      <circle cx="668" cy="196" r="3" fill="#F6F2EA" opacity="0.4"/>
+      <!-- Gentle wind breeze drifting upward -->
+      <path d="M 118 318 Q 272 286 416 226 T 668 128" fill="none" stroke="#F6F2EA" stroke-width="3" stroke-dasharray="8 9" opacity="0.45"/>
+      <!-- Minimalist golden feather -->
+      <g transform="translate(416, 214) rotate(-32)">
+        <path d="M -92 0 C -36 -48 48 -42 104 0 C 48 42 -36 48 -92 0 Z" fill="#D96B43"/>
+        <line x1="-116" y1="0" x2="104" y2="0" stroke="#F6F2EA" stroke-width="4" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

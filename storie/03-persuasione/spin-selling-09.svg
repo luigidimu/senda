@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s22-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s22-9-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Tall heavy barrier wall (price objection) -->
+      <rect x="406" y="186" width="48" height="190" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="3.5"/>
+      <line x1="406" y1="234" x2="454" y2="234" stroke="#ae8386" stroke-width="2.5"/>
+      <line x1="406" y1="282" x2="454" y2="282" stroke="#ae8386" stroke-width="2.5"/>
+      <line x1="406" y1="330" x2="454" y2="330" stroke="#ae8386" stroke-width="2.5"/>
+      <!-- Dead blunt arrow colliding into wall (dimmed) -->
+      <g opacity="0.45">
+        <line x1="194" y1="276" x2="388" y2="276" stroke="#ae8386" stroke-width="5" stroke-dasharray="6 6"/>
+        <line x1="382" y1="262" x2="398" y2="290" stroke="#ae8386" stroke-width="4"/>
+        <line x1="398" y1="262" x2="382" y2="290" stroke="#ae8386" stroke-width="4"/>
+      </g>
+      <!-- Stepped golden foundation blocks built BEFORE presenting -->
+      <rect x="92" y="330" width="66" height="46" rx="6" fill="#8e5159"/>
+      <rect x="166" y="294" width="66" height="82" rx="6" fill="#F4EFE6" opacity="0.72"/>
+      <rect x="240" y="252" width="66" height="124" rx="6" fill="#F4EFE6"/>
+      <!-- Effortless golden arc vaulting cleanly over the objection wall -->
+      <path d="M 122 318 C 228 62 478 46 618 228" fill="none" stroke="#C89B3C" stroke-width="9" stroke-linecap="round"/>
+      <!-- Target destination behind wall -->
+      <circle cx="632" cy="248" r="72" fill="#C89B3C" opacity="0.16"/><circle cx="632" cy="248" r="51.8" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="632" cy="248" r="36" fill="#C89B3C"/>
+      <circle cx="632" cy="248" r="22" fill="#C89B3C"/><polyline points="621.4,248.9 629.4,257.2 643.4,240.1" fill="none" stroke="#F4EFE6" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <polygon points="388,79 391.64,88.36 401,92 391.64,95.64 388,105 384.36,95.64 375,92 384.36,88.36" fill="#F4EFE6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

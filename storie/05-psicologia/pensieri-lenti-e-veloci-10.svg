@@ -1,0 +1,15 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s41-10-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s41-10-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#171827" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#171827" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F5F3EE" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Halo spilling across all 3 answers -->
+      <circle cx="200" cy="128" r="72" fill="#E07A5F" opacity="0.22"/><circle cx="200" cy="128" r="51.8" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.55"/>
+      <rect x="116" y="102" width="168" height="44" rx="8" fill="#E07A5F"/>
+      <rect x="116" y="162" width="168" height="44" rx="8" fill="#E07A5F" opacity="0.55"/>
+      <rect x="116" y="222" width="168" height="44" rx="8" fill="#E07A5F" opacity="0.32"/>
+      <!-- RIGHT: Independent fair grading rows -->
+      <rect x="516" y="102" width="168" height="44" rx="8" fill="#F5F3EE"/>
+      <circle cx="658" cy="124" r="12" fill="#E07A5F"/><polyline points="652.2,124.5 656.6,129.0 664.2,119.7" fill="none" stroke="#F5F3EE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="516" y="162" width="168" height="44" rx="8" fill="#171827" stroke="#8d8a99" stroke-width="2.5"/>
+      <rect x="516" y="222" width="168" height="44" rx="8" fill="#F5F3EE" opacity="0.88"/>
+      <circle cx="658" cy="244" r="12" fill="#E07A5F"/><polyline points="652.2,244.5 656.6,249.0 664.2,239.7" fill="none" stroke="#F5F3EE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

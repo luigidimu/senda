@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s51-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s51-2-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#0d1820" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Vintage CRT terminal at origin -->
+      <g transform="translate(332, 232)">
+        <rect x="0" y="0" width="136" height="96" rx="10" fill="#0d1820" stroke="#F6F3EB" stroke-width="4"/>
+        <rect x="16" y="16" width="104" height="62" rx="4" fill="#162A3A"/>
+        <line x1="28" y1="40" x2="86" y2="40" stroke="#C59B43" stroke-width="4" stroke-linecap="round"/>
+        <rect x="36" y="96" width="64" height="18" fill="#F6F3EB"/>
+      </g>
+      <!-- Left rising golden path (Bill Gates) -->
+      <path d="M 332 252 Q 214 214 146 98" fill="none" stroke="#C59B43" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="146,72 152.16,87.84 168,94 152.16,100.16 146,116 139.84,100.16 124,94 139.84,87.84" fill="#C59B43"/>
+      <!-- Right mountain + lightning bolt (Kent Evans) -->
+      <polygon points="520,366 646,162 746,366" fill="#0d1820" stroke="#828a8f" stroke-width="3"/>
+      <polyline points="668,78 634,138 666,138 628,198" fill="none" stroke="#F6F3EB" stroke-width="6" stroke-linejoin="miter"/>
+      <path d="M 468 252 Q 558 240 622 214" fill="none" stroke="#828a8f" stroke-width="4" stroke-dasharray="6 6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

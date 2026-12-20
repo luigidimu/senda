@@ -1,0 +1,42 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s171-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6d3622"/><stop offset="1" stop-color="#4e291c"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4e291c"/><rect class="sfondo" width="800" height="450" fill="url(#s171-7-sfondo)"/><g class="opera">
+      <!-- Distant bright sunrise horizon portal -->
+      <circle cx="646" cy="134" r="152" fill="#31ccb0" opacity="0.16"/><circle cx="646" cy="134" r="109.4" fill="none" stroke="#31ccb0" stroke-width="1.8" opacity="0.42"/>
+      <circle cx="646" cy="134" r="66" fill="#31ccb0"/>
+      <circle cx="646" cy="134" r="38" fill="#fbf1ed" opacity="0.9"/>
+      <!-- Soft distant star sparks -->
+      <polygon points="236,88 238.8,95.2 246,98 238.8,100.8 236,108 233.2,100.8 226,98 233.2,95.2" fill="#fbf1ed"/>
+      <polygon points="442,68 444.24,73.76 450,76 444.24,78.24 442,84 439.76,78.24 434,76 439.76,73.76" fill="#31ccb0"/>
+      <polygon points="722,57 724.52,63.48 731,66 724.52,68.52 722,75 719.48,68.52 713,66 719.48,63.48" fill="#fbf1ed"/>
+      <!-- Doubting shadow clouds drifting behind lower-left -->
+      <g opacity="0.45">
+        <path d="M 62 248 Q 52 214 88 208 Q 108 182 142 198 Q 168 198 172 226 Q 178 248 150 250 Z" fill="#321d16"/>
+        <line x1="94" y1="224" x2="142" y2="224" stroke="#b19083" stroke-width="4" stroke-linecap="round"/>
+        <path d="M 118 160 Q 112 138 136 134 Q 150 118 174 130 Q 188 136 184 156 Z" fill="#321d16"/>
+      </g>
+      <!-- Layered sweeping mountain / hillside silhouettes climbing right -->
+      <path d="M 0 388 Q 220 356 460 278 Q 620 226 800 186 L 800 450 L 0 450 Z" fill="#321d16" opacity="0.58"/>
+      <path d="M 0 422 Q 240 374 470 302 Q 640 248 800 206 L 800 450 L 0 450 Z" fill="#4e291c" opacity="0.72"/>
+      <!-- Luminous uphill track ribbon climbing to the horizon -->
+      <path d="M 48 446 Q 280 354 646 154 L 664 166 Q 360 368 208 450 Z" fill="#31ccb0" opacity="0.28"/>
+      <path d="M 106 450 Q 320 358 652 158" fill="none" stroke="#fbf1ed" stroke-width="3" stroke-dasharray="10 12" opacity="0.7"/>
+      <!-- Lone determined runner silhouette mid-stride uphill -->
+      <g transform="translate(362, 246) rotate(-18)">
+        <!-- Long shadow down track -->
+        <ellipse cx="-26" cy="116" rx="52" ry="9" fill="#4e291c" opacity="0.65"/>
+        <!-- Head -->
+        <circle cx="14" cy="0" r="18" fill="#fbf1ed"/>
+        <!-- Leaning torso -->
+        <path d="M -8 28 L 22 24 L 10 78 L -18 76 Z" fill="#fbf1ed"/>
+        <!-- Front arm forward -->
+        <path d="M 18 32 L 42 50 L 58 34" fill="none" stroke="#fbf1ed" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Back arm pumping -->
+        <path d="M -6 34 L -32 52 L -46 38" fill="none" stroke="#fbf1ed" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Back leg driving off -->
+        <path d="M -12 72 L -36 108 L -58 112" fill="none" stroke="#fbf1ed" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Front leg striding up -->
+        <path d="M 8 72 L 38 92 L 32 122" fill="none" stroke="#fbf1ed" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Glowing running shoes -->
+        <ellipse cx="-62" cy="112" rx="14" ry="6" fill="#31ccb0"/>
+        <ellipse cx="36" cy="124" rx="14" ry="6" fill="#31ccb0"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fbf1ed" stroke-opacity=".13"/></svg>

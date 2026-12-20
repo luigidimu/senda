@@ -1,0 +1,28 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s131-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s131-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#04282f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <!-- Pedestal column -->
+      <rect x="312" y="346" width="176" height="30" rx="4" fill="#04282f" stroke="#71a0a7" stroke-width="2"/>
+      <rect x="334" y="328" width="132" height="18" rx="3" fill="#397981" opacity="0.5"/>
+      <!-- Warm halo embracing fragility -->
+      <circle cx="400" cy="212" r="138" fill="#ed8ec0" opacity="0.14"/><circle cx="400" cy="212" r="99.4" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.38"/>
+      <!-- Classical pitcher handles -->
+      <path d="M 358 124 C 304 124 294 186 330 212" fill="none" stroke="#ebf6f8" stroke-width="11" stroke-linecap="round"/>
+      <path d="M 442 124 C 496 124 506 186 470 212" fill="none" stroke="#ebf6f8" stroke-width="11" stroke-linecap="round" stroke-dasharray="10 7" opacity="0.65"/>
+      <!-- Left solid intact body of pitcher -->
+      <path d="M 358 98 L 406 98 L 406 138 L 392 178 L 414 214 L 386 266 L 410 328 L 352 328 C 314 292 310 210 348 168 C 358 156 364 132 358 98 Z"
+            fill="#ebf6f8"/>
+      <!-- Right dashed translucent half hinting impermanence -->
+      <path d="M 406 98 L 442 98 C 436 132 442 156 452 168 C 490 210 486 292 448 328 L 410 328"
+            fill="#ed8ec0" fill-opacity="0.2" stroke="#ebf6f8" stroke-width="3.2" stroke-dasharray="8 6"/>
+      <!-- Delicate floating glowing ceramic shards drifting away peacefully -->
+      <polygon points="434,196 472,186 462,216 426,214" fill="#ed8ec0" opacity="0.92" transform="rotate(14 450 202)"/>
+      <polygon points="468,244 498,256 482,276 456,262" fill="#ebf6f8" opacity="0.82" transform="rotate(24 476 260)"/>
+      <polygon points="444,290 468,286 460,308" fill="#ed8ec0" opacity="0.72" transform="rotate(-12 456 298)"/>
+      <!-- Rim lip -->
+      <rect x="344" y="84" width="112" height="16" rx="8" fill="#ebf6f8"/>
+      <!-- Quiet glowing heart motif on the intact side -->
+      <path d="M 366.0 242.1 C 351.1 231.5 349.7 218.6 359.3 217.1 C 364.1 216.4 365.5 220.5 366.0 223.4 C 366.5 220.5 367.9 216.4 372.7 217.1 C 382.3 218.6 380.9 231.5 366.0 242.1 Z" fill="#ed8ec0"/>
+      <!-- Soft hairline sparkles -->
+      <polygon points="524,142 526.8,149.2 534,152 526.8,154.8 524,162 521.2,154.8 514,152 521.2,149.2" fill="#ed8ec0"/>
+      <polygon points="278,162 280.24,167.76 286,170 280.24,172.24 278,178 275.76,172.24 270,170 275.76,167.76" fill="#ebf6f8"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

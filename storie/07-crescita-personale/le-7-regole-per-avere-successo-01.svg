@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s61-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s61-1-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Incoming stimulus arrow -->
+      <line x1="68" y1="216" x2="262" y2="216" stroke="#96a193" stroke-width="10"/>
+      <polygon points="282,216 248,194 248,238" fill="#96a193"/>
+      <!-- Calm luminous pause gap / choice sanctuary -->
+      <circle cx="400" cy="216" r="104" fill="#D4A03D" opacity="0.16"/><circle cx="400" cy="216" r="74.9" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="400" cy="216" r="64" fill="#3E5641" stroke="#F6F3EC" stroke-width="3"/>
+      <rect x="380" y="188" width="14" height="56" rx="4" fill="#F6F3EC"/>
+      <rect x="406" y="188" width="14" height="56" rx="4" fill="#F6F3EC"/>
+      <!-- Chosen golden upward beam -->
+      <line x1="484" y1="192" x2="684" y2="112" stroke="#D4A03D" stroke-width="10" stroke-linecap="round"/>
+      <polygon points="712,102 670,96 688,136" fill="#D4A03D"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

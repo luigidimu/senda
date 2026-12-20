@@ -1,0 +1,29 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s28-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s28-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#32131b" opacity="0.45"/><line x1="400" y1="44" x2="400" y2="406" stroke="#F4EFE6" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: stiff silhouette boxed inside rigid mirror reflection -->
+      <g transform="translate(106, 96)" opacity="0.62">
+        <rect x="14" y="14" width="172" height="226" rx="14" fill="#32131b" stroke="#ae8386" stroke-width="8"/>
+        <circle cx="100" cy="96" r="24" fill="#ae8386"/>
+        <rect x="74" y="128" width="52" height="84" rx="10" fill="#ae8386"/>
+        <!-- Harsh diagonal reflection bars -->
+        <line x1="28" y1="54" x2="88" y2="20" stroke="#F4EFE6" stroke-width="3" opacity="0.28"/>
+        <line x1="112" y1="224" x2="170" y2="188" stroke="#F4EFE6" stroke-width="3" opacity="0.28"/>
+      </g>
+      <!-- RIGHT: open doorway revealing branching preparation plan & checkmarks -->
+      <g transform="translate(476, 84)">
+        <circle cx="122" cy="134" r="132" fill="#C89B3C" opacity="0.14"/><circle cx="122" cy="134" r="95.0" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.4"/>
+        <!-- Open glowing frame -->
+        <rect x="16" y="16" width="212" height="248" rx="16" fill="#32131b" stroke="#C89B3C" stroke-width="4.5"/>
+        <!-- Stepping gears turning anxiety into motion -->
+        <polygon points="120.0,102.0 108.2,111.2 110.0,126.0 95.2,124.2 86.0,136.0 76.8,124.2 62.0,126.0 63.8,111.2 52.0,102.0 63.8,92.8 62.0,78.0 76.8,79.8 86.0,68.0 95.2,79.8 110.0,78.0 108.2,92.8" fill="#F4EFE6"/><circle cx="86" cy="102" r="10.6" fill="#32131b"/><circle cx="86" cy="102" r="4.1" fill="#C89B3C"/>
+        <polygon points="174.0,132.0 164.2,139.8 164.2,152.3 152.0,149.5 142.2,157.3 136.8,146.1 124.6,143.3 130.0,132.0 124.6,120.7 136.8,117.9 142.2,106.7 152.0,114.5 164.2,111.7 164.2,124.2" fill="#C89B3C"/><circle cx="148" cy="132" r="7.9" fill="#32131b"/><circle cx="148" cy="132" r="3.1" fill="#F4EFE6"/>
+        <!-- Two concrete action checkmark bars -->
+        <rect x="46" y="182" width="152" height="24" rx="10" fill="#6E1F2D"/>
+        <circle cx="62" cy="194" r="11" fill="#C89B3C"/><polyline points="56.7,194.4 60.7,198.6 67.7,190.0" fill="none" stroke="#F4EFE6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="84" y1="194" x2="180" y2="194" stroke="#F4EFE6" stroke-width="5" stroke-linecap="round"/>
+        <rect x="46" y="218" width="152" height="24" rx="10" fill="#6E1F2D"/>
+        <circle cx="62" cy="230" r="11" fill="#C89B3C"/><polyline points="56.7,230.4 60.7,234.6 67.7,226.0" fill="none" stroke="#F4EFE6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="84" y1="230" x2="164" y2="230" stroke="#C89B3C" stroke-width="5" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

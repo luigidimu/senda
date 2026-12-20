@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s65-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s65-4-sfondo)"/><g class="opera">
+      <!-- Dramatic layered curling ocean waves left -->
+      <path d="M 0 388 L 0 184 Q 98 112 184 188 Q 254 248 220 318 L 0 388 Z" fill="#1e2a23" stroke="#F6F3EC" stroke-width="2.5" opacity="0.72"/>
+      <path d="M 0 282 C 94 214 196 154 294 124 C 242 188 268 242 356 274 C 316 332 232 368 0 388 Z" fill="#3E5641" stroke="#F6F3EC" stroke-width="3"/>
+      <path d="M 86 218 Q 186 138 294 124" fill="none" stroke="#F6F3EC" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="308" cy="112" r="8" fill="#F6F3EC"/>
+      <circle cx="332" cy="138" r="5" fill="#F6F3EC" opacity="0.8"/>
+      <circle cx="288" cy="96" r="5.5" fill="#907f3f"/>
+      <!-- Rocky cliff promontory on right -->
+      <path d="M 448 396 L 494 298 L 574 282 L 758 296 L 758 396 Z" fill="#1e2a23" stroke="#F6F3EC" stroke-width="2.5"/>
+      <!-- Demosthenes draped orator silhouette projecting golden voice rings -->
+      <circle cx="574" cy="178" r="92" fill="#D4A03D" opacity="0.14"/><circle cx="574" cy="178" r="66.2" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.38"/>
+      <circle cx="574" cy="146" r="20" fill="#F6F3EC"/>
+      <path d="M 548 286 L 548 202 Q 574 176 604 202 L 620 286 Z" fill="#F6F3EC"/>
+      <path d="M 556 208 L 614 236 L 604 286 L 560 286 Z" fill="#D4A03D" opacity="0.85"/>
+      <!-- Strong expanding smooth golden voice wave arcs cutting right back through storm -->
+      <path d="M 524 126 A 42 42 0 0 0 524 174" fill="none" stroke="#D4A03D" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 490 102 A 76 76 0 0 0 490 198" fill="none" stroke="#D4A03D" stroke-width="4.5" stroke-linecap="round" opacity="0.82"/>
+      <path d="M 452 78 A 112 112 0 0 0 452 222" fill="none" stroke="#F6F3EC" stroke-width="3.5" stroke-linecap="round" opacity="0.65"/>
+      <!-- Smooth small pebbles resting beside orator on rock ledge -->
+      <ellipse cx="516" cy="318" rx="14" ry="8" fill="#F6F3EC"/>
+      <ellipse cx="546" cy="326" rx="11" ry="7" fill="#907f3f"/>
+      <ellipse cx="572" cy="316" rx="9" ry="6" fill="#F6F3EC"/>
+      <rect x="0" y="396" width="800" height="54" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="396" x2="800" y2="396" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

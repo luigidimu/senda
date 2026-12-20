@@ -1,0 +1,33 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s104-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s104-7-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Far background left: crossed-out rigid formal clipboard -->
+      <g transform="translate(114, 108) rotate(-8)" opacity="0.38">
+        <rect x="0" y="10" width="96" height="128" rx="8" fill="#0c2a1e" stroke="#7ba28f" stroke-width="3"/>
+        <rect x="28" y="0" width="40" height="18" rx="4" fill="#7ba28f"/>
+        <line x1="20" y1="48" x2="76" y2="48" stroke="#7ba28f" stroke-width="4"/>
+        <line x1="20" y1="74" x2="76" y2="74" stroke="#7ba28f" stroke-width="4"/>
+        <line x1="20" y1="100" x2="76" y2="100" stroke="#7ba28f" stroke-width="4"/>
+        <line x1="-12" y1="-6" x2="108" y2="144" stroke="#b7a0fb" stroke-width="4"/>
+      </g>
+      <!-- Overhead pendant lamp casting warm inviting cone -->
+      <line x1="468" y1="0" x2="468" y2="72" stroke="#edf6f0" stroke-width="3"/>
+      <polygon points="468,68 232,366 704,366" fill="#b7a0fb" opacity="0.1"/>
+      <path d="M 416 98 A 52 52 0 0 1 520 98 Z" fill="#b7a0fb"/>
+      <circle cx="468" cy="98" r="10" fill="#edf6f0"/>
+      <!-- Two relaxed cafe chairs flanking round bistro table -->
+      <path d="M 272 256 L 272 366 M 272 308 L 328 308 L 328 366" fill="none" stroke="#477c62" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 664 256 L 664 366 M 664 308 L 608 308 L 608 366" fill="none" stroke="#477c62" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Bistro pedestal table -->
+      <rect x="460" y="256" width="16" height="108" fill="#0c2a1e"/>
+      <ellipse cx="468" cy="364" rx="52" ry="8" fill="#0c2a1e"/>
+      <rect x="358" y="242" width="220" height="16" rx="8" fill="#edf6f0"/>
+      <!-- Two steaming coffee cups facing each other -->
+      <path d="M 386 202 L 434 202 L 428 240 L 392 240 Z" fill="#edf6f0"/>
+      <path d="M 432 208 Q 448 208 448 220 Q 448 232 430 232" fill="none" stroke="#edf6f0" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 502 202 L 550 202 L 544 240 L 508 240 Z" fill="#b7a0fb"/>
+      <path d="M 504 208 Q 488 208 488 220 Q 488 232 506 232" fill="none" stroke="#b7a0fb" stroke-width="5" stroke-linecap="round"/>
+      <!-- Organic intertwining warm steam/conversation ribbons -->
+      <path d="M 410 190 Q 436 146 468 158 Q 500 170 526 190" fill="none" stroke="#edf6f0" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M 418 178 Q 468 112 518 178" fill="none" stroke="#b7a0fb" stroke-width="3.5" stroke-linecap="round" opacity="0.82"/>
+      <polygon points="468,122 471.36,130.64 480,134 471.36,137.36 468,146 464.64,137.36 456,134 464.64,130.64" fill="#edf6f0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

@@ -1,0 +1,46 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s124-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s124-1-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#2e2109" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#2e2109" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#f9f2eb" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Savanna acacia tree, zebra sprinting from lion, returning to peace -->
+      <g opacity="0.45">
+        <rect x="206" y="106" width="12" height="92" fill="#f9f2eb"/>
+        <ellipse cx="212" cy="102" rx="84" ry="20" fill="#f9f2eb"/>
+      </g>
+      <!-- Sleek lion silhouette chasing -->
+      <path d="M 68 292 Q 96 254 148 258 L 172 246 L 194 268 L 166 286 L 156 322 L 138 322 L 138 292 L 96 292 L 88 322 L 72 322 Z"
+            fill="#ab9571"/>
+      <!-- Iconic striped leaping zebra silhouette -->
+      <g transform="translate(238, 224)">
+        <path d="M 0 58 Q 42 28 84 42 L 106 10 L 128 24 L 116 42 L 104 68 L 116 116 L 100 116 L 86 78 L 36 78 L 16 118 L 0 114 L 14 78 Z"
+              fill="#f9f2eb"/>
+        <!-- Bold zebra stripes -->
+        <line x1="28" y1="46" x2="22" y2="74" stroke="#2e2109" stroke-width="5"/>
+        <line x1="48" y1="40" x2="42" y2="74" stroke="#2e2109" stroke-width="5"/>
+        <line x1="68" y1="42" x2="62" y2="74" stroke="#2e2109" stroke-width="5"/>
+        <line x1="88" y1="46" x2="96" y2="28" stroke="#2e2109" stroke-width="4.5"/>
+      </g>
+      <!-- Smooth flat recovery pulse line beneath zebra -->
+      <polyline points="68,354 128,354 142,326 154,364 166,354 366,354" fill="none" stroke="#0ec7de" stroke-width="3.5" stroke-linejoin="round"/>
+      <!-- RIGHT: Human office desk flooded by identical constant stress spikes -->
+      <circle cx="600" cy="212" r="132" fill="#0ec7de" opacity="0.14"/><circle cx="600" cy="212" r="95.0" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.34"/>
+      <g opacity="1.0"><circle cx="600" cy="198" r="17.6" fill="#f9f2eb"/><path d="M 576.0 281.2 L 576.0 246.0 A 24.0 24.0 0 0 1 624.0 246.0 L 624.0 281.2 Z" fill="#f9f2eb"/><rect x="582.4" y="279.2" width="14.4" height="54.4" rx="4.0" fill="#f9f2eb"/><rect x="603.2" y="279.2" width="14.4" height="54.4" rx="4.0" fill="#f9f2eb"/></g>
+      <!-- Floating modern stressors orbiting: car/traffic, house/mortgage, ticking clock -->
+      <g transform="translate(466, 98)">
+        <rect x="0" y="18" width="66" height="26" rx="8" fill="#2e2109" stroke="#0ec7de" stroke-width="2.5"/>
+        <path d="M 12 18 L 22 4 L 44 4 L 54 18 Z" fill="#2e2109" stroke="#0ec7de" stroke-width="2.5"/>
+        <circle cx="16" cy="46" r="7" fill="#f9f2eb"/>
+        <circle cx="50" cy="46" r="7" fill="#f9f2eb"/>
+      </g>
+      <g transform="translate(658, 92)">
+        <polygon points="0,24 30,0 60,24" fill="#0ec7de"/>
+        <rect x="8" y="24" width="44" height="34" rx="3" fill="#2e2109" stroke="#f9f2eb" stroke-width="2.5"/>
+      </g>
+      <g transform="translate(698, 224)">
+        <circle cx="0" cy="0" r="26" fill="#2e2109" stroke="#0ec7de" stroke-width="3"/>
+        <line x1="0" y1="0" x2="0" y2="-16" stroke="#f9f2eb" stroke-width="3" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="12" y2="6" stroke="#f9f2eb" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <!-- Continuous jagged unceasing adrenaline pulse line -->
+      <polyline points="434,354 452,324 470,364 488,324 506,364 524,324 542,364 560,324 578,364 596,324 614,364 632,324 650,364 668,324 686,364 704,324 722,364 740,324 758,354"
+                fill="none" stroke="#0ec7de" stroke-width="3.5" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

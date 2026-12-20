@@ -1,0 +1,36 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s15-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s15-8-sfondo)"/><g class="opera">
+      <!-- Upper-left faint train track & station box (crossed/faded metaphor) -->
+      <g opacity="0.34">
+        <line x1="62" y1="88" x2="366" y2="88" stroke="#d69e8f" stroke-width="4"/>
+        <line x1="62" y1="106" x2="366" y2="106" stroke="#d69e8f" stroke-width="4"/>
+        <line x1="84" y1="82" x2="84" y2="112" stroke="#d69e8f" stroke-width="3"/><line x1="118" y1="82" x2="118" y2="112" stroke="#d69e8f" stroke-width="3"/><line x1="152" y1="82" x2="152" y2="112" stroke="#d69e8f" stroke-width="3"/><line x1="186" y1="82" x2="186" y2="112" stroke="#d69e8f" stroke-width="3"/><line x1="220" y1="82" x2="220" y2="112" stroke="#d69e8f" stroke-width="3"/><line x1="254" y1="82" x2="254" y2="112" stroke="#d69e8f" stroke-width="3"/><line x1="288" y1="82" x2="288" y2="112" stroke="#d69e8f" stroke-width="3"/><line x1="322" y1="82" x2="322" y2="112" stroke="#d69e8f" stroke-width="3"/>
+        <rect x="348" y="64" width="54" height="50" rx="6" fill="#512820" stroke="#d69e8f" stroke-width="3"/>
+        <polygon points="342,66 375,44 408,66" fill="#d69e8f"/>
+        <line x1="60" y1="54" x2="416" y2="122" stroke="#F7F3EC" stroke-width="2" stroke-dasharray="6 6"/>
+      </g>
+      <!-- Concentric rhythm rings filling the main dance floor -->
+      <circle cx="420" cy="266" r="174" fill="#E8846B" opacity="0.08"/><circle cx="420" cy="266" r="125.3" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.28"/>
+      <ellipse cx="420" cy="316" rx="304" ry="72" fill="none" stroke="#F7F3EC" stroke-width="1.6" stroke-dasharray="7 9" opacity="0.28"/>
+      <ellipse cx="420" cy="316" rx="218" ry="48" fill="none" stroke="#E8846B" stroke-width="2.5" opacity="0.48"/>
+      <!-- Sweeping luminous dance ribbon -->
+      <path d="M 96 318 C 194 148 338 388 456 226 C 554 92 642 294 728 214"
+            fill="none" stroke="#E8846B" stroke-width="10" stroke-linecap="round"/>
+      <path d="M 96 332 C 194 162 338 402 456 240 C 554 106 642 308 728 228"
+            fill="none" stroke="#F7F3EC" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+      <!-- Rhythmic glowing stepping marks along the ribbon -->
+      <ellipse cx="164" cy="290" rx="14" ry="6" transform="rotate(-28 164 290)" fill="#F7F3EC" opacity="0.78"/><ellipse cx="242" cy="232" rx="14" ry="6" transform="rotate(22 242 232)" fill="#F7F3EC" opacity="0.78"/><ellipse cx="334" cy="304" rx="14" ry="6" transform="rotate(-12 334 304)" fill="#F7F3EC" opacity="0.78"/><ellipse cx="496" cy="188" rx="14" ry="6" transform="rotate(-22 496 188)" fill="#F7F3EC" opacity="0.78"/><ellipse cx="610" cy="226" rx="14" ry="6" transform="rotate(14 610 226)" fill="#F7F3EC" opacity="0.78"/>
+      <!-- Swirling dancer silhouette centered in motion -->
+      <g transform="translate(412, 226)">
+        <circle cx="0" cy="-68" r="18" fill="#F7F3EC"/>
+        <path d="M -8 -44 L 18 -38 L 42 18 L -34 26 Z" fill="#F7F3EC"/>
+        <path d="M -38 -18 Q -6 -48 36 -56" fill="none" stroke="#F7F3EC" stroke-width="9" stroke-linecap="round"/>
+        <path d="M -20 26 L -48 76 M 18 22 L 58 62" stroke="#F7F3EC" stroke-width="10" stroke-linecap="round"/>
+        <path d="M -44 18 Q 2 42 54 10" fill="none" stroke="#E8846B" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <!-- Floating joyful sparkle shapes -->
+      <polygon points="288,166 291.36,174.64 300,178 291.36,181.36 288,190 284.64,181.36 276,178 284.64,174.64" fill="#F7F3EC"/>
+      <polygon points="554,119 558.2,129.8 569,134 558.2,138.2 554,149 549.8,138.2 539,134 549.8,129.8" fill="#E8846B"/>
+      <polygon points="662,159 664.52,165.48 671,168 664.52,170.52 662,177 659.48,170.52 653,168 659.48,165.48" fill="#F7F3EC"/>
+      <circle cx="204" cy="188" r="6" fill="#E8846B"/>
+      <circle cx="520" cy="288" r="7" fill="#F7F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

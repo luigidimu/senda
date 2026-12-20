@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s135-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s135-3-sfondo)"/><g class="opera">
+      <rect x="0" y="384" width="800" height="66" fill="#04282f" opacity="0.5"/><line x1="0" y1="384" x2="800" y2="384" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <!-- LEFT: Ghostly receding past regrets -->
+      <g opacity="0.34">
+        <circle cx="152" cy="224" r="66" fill="none" stroke="#71a0a7" stroke-width="3" stroke-dasharray="6 6"/>
+        <circle cx="204" cy="224" r="52" fill="#04282f" stroke="#71a0a7" stroke-width="2"/>
+        <path d="M 164 224 Q 144 198 124 224 Q 144 250 164 224" fill="none" stroke="#71a0a7" stroke-width="4"/>
+      </g>
+      <!-- RIGHT: Leaning hazy future worry silhouettes -->
+      <g opacity="0.34">
+        <circle cx="648" cy="224" r="66" fill="none" stroke="#71a0a7" stroke-width="3" stroke-dasharray="6 6"/>
+        <circle cx="596" cy="224" r="52" fill="#04282f" stroke="#71a0a7" stroke-width="2"/>
+        <path d="M 632 204 A 18 18 0 1 1 654 222 C 646 228 644 234 644 242" fill="none" stroke="#71a0a7" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="644" cy="256" r="4" fill="#71a0a7"/>
+      </g>
+      <!-- Arrows pulling outward horizontally (psychological time trap) -->
+      <line x1="286" y1="224" x2="232" y2="224" stroke="#71a0a7" stroke-width="3" stroke-dasharray="5 5"/>
+      <polygon points="222,224 238,214 238,234" fill="#71a0a7"/>
+      <line x1="514" y1="224" x2="568" y2="224" stroke="#71a0a7" stroke-width="3" stroke-dasharray="5 5"/>
+      <polygon points="578,224 562,214 562,234" fill="#71a0a7"/>
+      <!-- Vertical luminous anchor beam marking NOW -->
+      <line x1="400" y1="42" x2="400" y2="406" stroke="#ed8ec0" stroke-width="4" opacity="0.65"/>
+      <circle cx="400" cy="224" r="134" fill="#ed8ec0" opacity="0.16"/><circle cx="400" cy="224" r="96.5" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.48"/>
+      <!-- Center crisp analog clock dial (present moment / practical time) -->
+      <circle cx="400" cy="224" r="96" fill="#04282f" stroke="#ebf6f8" stroke-width="6"/>
+      <line x1="476.0" y1="224.0" x2="488.0" y2="224.0" stroke="#ebf6f8" stroke-width="4" stroke-linecap="round"/><line x1="465.8" y1="262.0" x2="476.2" y2="268.0" stroke="#ebf6f8" stroke-width="4" stroke-linecap="round"/><line x1="438.0" y1="289.8" x2="444.0" y2="300.2" stroke="#ebf6f8" stroke-width="4" stroke-linecap="round"/><line x1="400.0" y1="300.0" x2="400.0" y2="312.0" stroke="#ebf6f8" stroke-width="4" stroke-linecap="round"/><line x1="362.0" y1="289.8" x2="356.0" y2="300.2" stroke="#ebf6f8" stroke-width="4" stroke-linecap="round"/><line x1="334.2" y1="262.0" x2="323.8" y2="268.0" stroke="#ebf6f8" stroke-width="4" stroke-linecap="round"/><line x1="324.0" y1="224.0" x2="312.0" y2="224.0" stroke="#ebf6f8" stroke-width="4" stroke-linecap="round"/><line x1="334.2" y1="186.0" x2="323.8" y2="180.0" stroke="#ebf6f8" stroke-width="4" stroke-linecap="round"/><line x1="362.0" y1="158.2" x2="356.0" y2="147.8" stroke="#ebf6f8" stroke-width="4" stroke-linecap="round"/><line x1="400.0" y1="148.0" x2="400.0" y2="136.0" stroke="#ebf6f8" stroke-width="4" stroke-linecap="round"/><line x1="438.0" y1="158.2" x2="444.0" y2="147.8" stroke="#ebf6f8" stroke-width="4" stroke-linecap="round"/><line x1="465.8" y1="186.0" x2="476.2" y2="180.0" stroke="#ebf6f8" stroke-width="4" stroke-linecap="round"/>
+      <line x1="400" y1="224" x2="400" y2="164" stroke="#ebf6f8" stroke-width="7" stroke-linecap="round"/>
+      <line x1="400" y1="224" x2="444" y2="246" stroke="#ed8ec0" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="400" cy="224" r="10" fill="#ed8ec0"/>
+      <polygon points="400,49 403.64,58.36 413,62 403.64,65.64 400,75 396.36,65.64 387,62 396.36,58.36" fill="#ebf6f8"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

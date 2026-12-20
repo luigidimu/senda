@@ -1,0 +1,33 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s22-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s22-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Oversized clipboard interrogating on the left -->
+      <g transform="translate(84, 92)">
+        <rect x="0" y="18" width="196" height="248" rx="14" fill="#32131b" stroke="#F4EFE6" stroke-width="3"/>
+        <rect x="62" y="0" width="72" height="34" rx="8" fill="#ae8386"/>
+        <rect x="28" y="68" width="22" height="22" rx="4" fill="none" stroke="#ae8386" stroke-width="3"/><line x1="64" y1="79" x2="164" y2="79" stroke="#ae8386" stroke-width="6" stroke-linecap="round"/><rect x="28" y="112" width="22" height="22" rx="4" fill="none" stroke="#ae8386" stroke-width="3"/><line x1="64" y1="123" x2="164" y2="123" stroke="#ae8386" stroke-width="6" stroke-linecap="round"/><rect x="28" y="156" width="22" height="22" rx="4" fill="none" stroke="#ae8386" stroke-width="3"/><line x1="64" y1="167" x2="164" y2="167" stroke="#ae8386" stroke-width="6" stroke-linecap="round"/><rect x="28" y="200" width="22" height="22" rx="4" fill="none" stroke="#ae8386" stroke-width="3"/><line x1="64" y1="211" x2="164" y2="211" stroke="#ae8386" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <!-- Dotted dull arrows drifting right -->
+      <line x1="302" y1="168" x2="404" y2="168" stroke="#ae8386" stroke-width="4" stroke-dasharray="6 8"/>
+      <line x1="302" y1="212" x2="394" y2="212" stroke="#ae8386" stroke-width="4" stroke-dasharray="6 8"/>
+      <line x1="302" y1="256" x2="386" y2="256" stroke="#ae8386" stroke-width="4" stroke-dasharray="6 8"/>
+      <!-- Center-top: Large round wall clock ticking away -->
+      <g transform="translate(508, 134)">
+        <circle cx="0" cy="0" r="86" fill="#C89B3C" opacity="0.14"/><circle cx="0" cy="0" r="61.9" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.42"/>
+        <circle cx="0" cy="0" r="62" fill="#32131b" stroke="#F4EFE6" stroke-width="5"/>
+        <line x1="0" y1="0" x2="0" y2="-38" stroke="#F4EFE6" stroke-width="5" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="34" y2="16" stroke="#C89B3C" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="0" cy="0" r="7" fill="#C89B3C"/>
+        <!-- Sweeping patience arc -->
+        <path d="M 0 -76 A 76 76 0 0 1 68 34" fill="none" stroke="#C89B3C" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- Right-bottom: Open laptop already glowing with pre-research warehouse map -->
+      <g transform="translate(468, 250)">
+        <rect x="26" y="0" width="184" height="106" rx="10" fill="#32131b" stroke="#C89B3C" stroke-width="4"/>
+        <!-- Mini warehouse nodes already visible on screen -->
+        <rect x="52" y="28" width="40" height="48" rx="4" fill="#C89B3C" opacity="0.85"/>
+        <rect x="104" y="42" width="38" height="34" rx="4" fill="#F4EFE6" opacity="0.85"/>
+        <rect x="154" y="22" width="32" height="54" rx="4" fill="#a06335"/>
+        <polygon points="0,106 236,106 218,126 18,126" fill="#F4EFE6"/>
+      </g>
+      <polygon points="668,114 671.92,124.08 682,128 671.92,131.92 668,142 664.08,131.92 654,128 664.08,124.08" fill="#F4EFE6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

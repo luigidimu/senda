@@ -1,0 +1,36 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s65-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s65-8-sfondo)"/><g class="opera">
+      <!-- Parchment tactical map border -->
+      <rect x="52" y="42" width="696" height="366" rx="14" fill="#1e2a23" stroke="#F6F3EC" stroke-width="2.5" opacity="0.82"/>
+      <!-- Winding Mississippi river & marsh loops -->
+      <path d="M 118 44 C 244 102 128 214 294 218 C 436 222 362 112 486 148 C 564 172 444 278 584 316 C 656 336 694 374 746 392"
+            fill="none" stroke="#3E5641" stroke-width="48" stroke-linecap="round"/>
+      <path d="M 118 44 C 244 102 128 214 294 218 C 436 222 362 112 486 148 C 564 172 444 278 584 316 C 656 336 694 374 746 392"
+            fill="none" stroke="#F6F3EC" stroke-width="2" opacity="0.28"/>
+      <!-- Failed dead-end canal attempts (faded dashed lines) -->
+      <path d="M 218 112 Q 284 74 348 118" fill="none" stroke="#96a193" stroke-width="4" stroke-dasharray="6 7"/>
+      <path d="M 252 178 Q 308 134 376 168" fill="none" stroke="#96a193" stroke-width="4" stroke-dasharray="6 7"/>
+      <!-- Subtle marsh lines -->
+      <line x1="116" y1="134" x2="150" y2="134" stroke="#96a193" stroke-width="2" opacity="0.38"/><line x1="138" y1="152" x2="172" y2="152" stroke="#96a193" stroke-width="2" opacity="0.38"/><line x1="104" y1="248" x2="138" y2="248" stroke="#96a193" stroke-width="2" opacity="0.38"/><line x1="156" y1="266" x2="190" y2="266" stroke="#96a193" stroke-width="2" opacity="0.38"/><line x1="348" y1="294" x2="382" y2="294" stroke="#96a193" stroke-width="2" opacity="0.38"/><line x1="372" y1="312" x2="406" y2="312" stroke="#96a193" stroke-width="2" opacity="0.38"/>
+      <!-- Star fortress at Vicksburg bluff -->
+      <g transform="translate(514, 186)">
+        <circle cx="0" cy="0" r="62" fill="#D4A03D" opacity="0.16"/><circle cx="0" cy="0" r="44.6" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.42"/>
+        <polygon points="0,-38 14,-14 40,-18 22,2 34,28 8,18 -14,38 -16,12 -42,2 -18,-14 -24,-36 -2,-20"
+                 fill="#F6F3EC" stroke="#1e2a23" stroke-width="3"/>
+        <circle cx="0" cy="0" r="10" fill="#D4A03D"/>
+      </g>
+      <!-- Bold persistent flanking maneuver curving all the way around south & behind -->
+      <path d="M 156 184 C 138 358 348 394 524 352 C 668 318 688 212 586 188"
+            fill="none" stroke="#D4A03D" stroke-width="8" stroke-linecap="round"/>
+      <polygon points="564,184 598,174 592,202" fill="#D4A03D"/>
+      <!-- Severed fortress supply line dashed -->
+      <line x1="564" y1="142" x2="692" y2="96" stroke="#96a193" stroke-width="3.5" stroke-dasharray="7 8"/>
+      <line x1="618" y1="108" x2="640" y2="136" stroke="#D4A03D" stroke-width="4.5" stroke-linecap="round"/>
+      <line x1="640" y1="108" x2="618" y2="136" stroke="#D4A03D" stroke-width="4.5" stroke-linecap="round"/>
+      <polygon points="156,172 159.36,180.64 168,184 159.36,187.36 156,196 152.64,187.36 144,184 152.64,180.64" fill="#F6F3EC"/>
+      <!-- Minimalist compass rose corner -->
+      <g transform="translate(684, 336)" opacity="0.55">
+        <circle cx="0" cy="0" r="24" fill="none" stroke="#F6F3EC" stroke-width="2"/>
+        <polygon points="0,-20 5,0 0,20 -5,0" fill="#D4A03D"/>
+        <polygon points="-20,0 0,-5 20,0 0,5" fill="#F6F3EC"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

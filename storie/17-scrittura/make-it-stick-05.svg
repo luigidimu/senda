@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s168-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s168-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#172439" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#eff4fc" stroke-width="1.6" opacity="0.2"/>
+      <!-- Smooth flat easy path fading into fragile dim ground -->
+      <path d="M 52 356 L 340 356" stroke="#8b9ab6" stroke-width="6" stroke-dasharray="6 8" opacity="0.38"/>
+      <rect x="352" y="330" width="44" height="46" rx="6" fill="none" stroke="#8b9ab6" stroke-width="2" stroke-dasharray="4 5" opacity="0.36"/>
+      <!-- Hero stepped stone incline rising boldly across the canvas -->
+      <polygon points="104,376 238,376 238,314 366,314 366,252 496,252 496,188 646,188 646,376"
+               fill="#172439" stroke="#eff4fc" stroke-width="3"/>
+      <!-- Accent glow crests along each desirable step -->
+      <line x1="238" y1="314" x2="366" y2="314" stroke="#f69370" stroke-width="6" stroke-linecap="round"/>
+      <line x1="366" y1="252" x2="496" y2="252" stroke="#f69370" stroke-width="6" stroke-linecap="round"/>
+      <line x1="496" y1="188" x2="646" y2="188" stroke="#f69370" stroke-width="7" stroke-linecap="round"/>
+      <!-- Subtle milestone symbols etched onto the 3 steps (test / space / mix) -->
+      <circle cx="302" cy="346" r="10" fill="#f69370" opacity="0.72"/>
+      <rect x="421" y="274" width="20" height="20" rx="4" fill="#eff4fc" opacity="0.75"/>
+      <polygon points="571,208 585,232 557,232" fill="#f69370"/>
+      <!-- Agile climbing silhouette reaching up onto upper tier -->
+      <g transform="translate(454, 152) rotate(-14)">
+        <circle cx="10" cy="0" r="15" fill="#eff4fc"/>
+        <path d="M -8 22 L 16 18 L 8 62 L -14 60 Z" fill="#eff4fc"/>
+        <path d="M 14 26 L 38 42 L 50 28" fill="none" stroke="#eff4fc" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M -8 58 L -28 88" fill="none" stroke="#eff4fc" stroke-width="10" stroke-linecap="round"/>
+        <path d="M 6 58 L 28 72 L 22 96" fill="none" stroke="#eff4fc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- Radiant summit beacon diamond -->
+      <circle cx="646" cy="118" r="76" fill="#f69370" opacity="0.18"/><circle cx="646" cy="118" r="54.7" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.5"/>
+      <line x1="646" y1="138" x2="646" y2="188" stroke="#eff4fc" stroke-width="4"/>
+      <polygon points="646,78 676,118 646,154 616,118" fill="#f69370"/>
+      <polygon points="646,98 651.04,110.96 664,116 651.04,121.04 646,134 640.96,121.04 628,116 640.96,110.96" fill="#eff4fc"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

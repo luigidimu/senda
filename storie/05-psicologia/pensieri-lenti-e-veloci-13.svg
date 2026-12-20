@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s41-13-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s41-13-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#171827" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Crystal ball pedestal -->
+      <polygon points="338,366 462,366 436,306 364,306" fill="#F5F3EE"/>
+      <!-- Glowing sphere -->
+      <circle cx="400" cy="198" r="128" fill="#E07A5F" opacity="0.14"/><circle cx="400" cy="198" r="92.2" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="400" cy="198" r="106" fill="#171827" stroke="#F5F3EE" stroke-width="4"/>
+      <!-- Internal fault cracks spotted ahead of time -->
+      <polyline points="354,142 396,192 372,248" fill="none" stroke="#E07A5F" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <polyline points="396,192 446,214 468,262" fill="none" stroke="#E07A5F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <!-- Calm warning shield dots on sides -->
+      <circle cx="210" cy="198" r="12" fill="#F5F3EE" opacity="0.5"/>
+      <circle cx="590" cy="198" r="12" fill="#E07A5F"/>
+      <line x1="230" y1="198" x2="286" y2="198" stroke="#F5F3EE" stroke-width="2" stroke-dasharray="4 5" opacity="0.4"/>
+      <line x1="514" y1="198" x2="570" y2="198" stroke="#E07A5F" stroke-width="2" stroke-dasharray="4 5" opacity="0.65"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

@@ -1,0 +1,10 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s81-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s81-7-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#0f262f" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Outer serene composed shield -->
+      <polygon points="400,72 544,132 522,286 400,362 278,286 256,132" fill="#F5F3EC"/>
+      <polygon points="400,104 514,154 496,270 400,330 304,270 286,154" fill="#143845"/>
+      <!-- Hidden inner urgency clock -->
+      <circle cx="400" cy="212" r="56" fill="#D9A441" opacity="0.22" stroke="#D9A441" stroke-width="4"/>
+      <line x1="400" y1="212" x2="400" y2="174" stroke="#D9A441" stroke-width="6" stroke-linecap="round"/>
+      <line x1="400" y1="212" x2="432" y2="226" stroke="#F5F3EC" stroke-width="5" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

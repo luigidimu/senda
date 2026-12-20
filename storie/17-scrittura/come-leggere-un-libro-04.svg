@@ -1,0 +1,40 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s161-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s161-4-sfondo)"/><g class="opera">
+      <!-- Connecting orbital ring -->
+      <circle cx="400" cy="225" r="186" fill="none" stroke="#eff4fc" stroke-width="1.2" stroke-dasharray="4 9" opacity="0.2"/>
+      <line x1="400" y1="225" x2="216" y2="128" stroke="#f69370" stroke-width="2.5" stroke-dasharray="6 6" opacity="0.55"/><line x1="400" y1="225" x2="584" y2="128" stroke="#f69370" stroke-width="2.5" stroke-dasharray="6 6" opacity="0.55"/><line x1="400" y1="225" x2="216" y2="322" stroke="#f69370" stroke-width="2.5" stroke-dasharray="6 6" opacity="0.55"/><line x1="400" y1="225" x2="584" y2="322" stroke="#f69370" stroke-width="2.5" stroke-dasharray="6 6" opacity="0.55"/>
+      <!-- Central diamond book hub -->
+      <circle cx="400" cy="225" r="86" fill="#f69370" opacity="0.18"/><circle cx="400" cy="225" r="61.9" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.45"/>
+      <polygon points="400,152 472,225 400,298 328,225" fill="#f69370" stroke="#eff4fc" stroke-width="3.5" stroke-linejoin="round"/>
+      <rect x="378" y="198" width="44" height="54" rx="5" fill="#eff4fc"/>
+      <line x1="400" y1="198" x2="400" y2="252" stroke="#f69370" stroke-width="2.5"/>
+      <rect x="134" y="66" width="164" height="124" rx="18" fill="#172439" stroke="#eff4fc" stroke-width="3"/><rect x="502" y="66" width="164" height="124" rx="18" fill="#172439" stroke="#eff4fc" stroke-width="3"/><rect x="134" y="260" width="164" height="124" rx="18" fill="#172439" stroke="#eff4fc" stroke-width="3"/><rect x="502" y="260" width="164" height="124" rx="18" fill="#172439" stroke="#eff4fc" stroke-width="3"/>
+      <!-- Q1 Top-left: The whole (globe / holistic circle) -->
+      <g transform="translate(216, 128)">
+        <circle cx="0" cy="0" r="34" fill="none" stroke="#eff4fc" stroke-width="3.5"/>
+        <ellipse cx="0" cy="0" rx="16" ry="34" fill="none" stroke="#f69370" stroke-width="2.5"/>
+        <line x1="-34" y1="0" x2="34" y2="0" stroke="#f69370" stroke-width="2.5"/>
+      </g>
+      <!-- Q2 Top-right: Detail & structure (connected nodes) -->
+      <g transform="translate(584, 128)">
+        <line x1="-34" y1="18" x2="0" y2="-22" stroke="#eff4fc" stroke-width="3"/>
+        <line x1="0" y1="-22" x2="34" y2="18" stroke="#eff4fc" stroke-width="3"/>
+        <line x1="-34" y1="18" x2="34" y2="18" stroke="#f69370" stroke-width="3"/>
+        <circle cx="0" cy="-22" r="10" fill="#f69370"/>
+        <circle cx="-34" cy="18" r="10" fill="#eff4fc"/>
+        <circle cx="34" cy="18" r="10" fill="#eff4fc"/>
+      </g>
+      <!-- Q3 Bottom-left: Is it true? (balanced scales) -->
+      <g transform="translate(216, 322)">
+        <line x1="0" y1="-26" x2="0" y2="26" stroke="#eff4fc" stroke-width="4" stroke-linecap="round"/>
+        <line x1="-38" y1="-16" x2="38" y2="-16" stroke="#eff4fc" stroke-width="4" stroke-linecap="round"/>
+        <path d="M -38 -16 L -48 12 L -28 12 Z" fill="none" stroke="#f69370" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M 38 -16 L 28 12 L 48 12 Z" fill="none" stroke="#f69370" stroke-width="2.5" stroke-linejoin="round"/>
+        <line x1="-22" y1="26" x2="22" y2="26" stroke="#eff4fc" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <!-- Q4 Bottom-right: What does it matter to me? (heart-compass to figure) -->
+      <g transform="translate(584, 322)">
+        <circle cx="0" cy="0" r="32" fill="none" stroke="#eff4fc" stroke-width="3" stroke-dasharray="6 4"/>
+        <polygon points="0,-24 9,0 0,24 -9,0" fill="#f69370"/>
+        <circle cx="0" cy="0" r="5" fill="#eff4fc"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

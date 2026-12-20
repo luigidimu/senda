@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s135-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s135-7-sfondo)"/><g class="opera">
+      <!-- Deep meditative concentric aura petals radiating symmetrically -->
+      <circle cx="400" cy="224" r="192" fill="none" stroke="#ebf6f8" stroke-width="1.2" stroke-dasharray="6 10" opacity="0.24"/>
+      <circle cx="400" cy="224" r="154" fill="#ed8ec0" opacity="0.1"/>
+      <circle cx="400" cy="224" r="118" fill="none" stroke="#ed8ec0" stroke-width="2.5" opacity="0.52"/>
+      <circle cx="400" cy="212" r="74" fill="#ed8ec0" opacity="0.24"/><circle cx="400" cy="212" r="53.3" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.58"/>
+      <!-- Radiant inner energy orb hovering cleanly between palms -->
+      <circle cx="400" cy="206" r="34" fill="#ebf6f8"/>
+      <circle cx="400" cy="206" r="18" fill="#ed8ec0"/>
+      <!-- Delicate lotus-ray petals opening symmetrically -->
+      <path d="M 400 112 Q 422 152 400 176 Q 378 152 400 112 Z" fill="#ed8ec0" opacity="0.72"/>
+      <path d="M 332 138 Q 368 154 374 186 Q 344 176 332 138 Z" fill="#ebf6f8" opacity="0.55"/>
+      <path d="M 468 138 Q 432 154 426 186 Q 456 176 468 138 Z" fill="#ebf6f8" opacity="0.55"/>
+      <circle cx="349.1" cy="173.1" r="4.5" fill="#ebf6f8" opacity="0.82"/><circle cx="400.0" cy="140.0" r="5.5" fill="#ed8ec0" opacity="0.82"/><circle cx="450.9" cy="173.1" r="4.5" fill="#ebf6f8" opacity="0.82"/><circle cx="294.9" cy="175.0" r="3.8" fill="#ed8ec0" opacity="0.82"/><circle cx="359.6" cy="113.1" r="4.2" fill="#ebf6f8" opacity="0.82"/><circle cx="440.4" cy="113.1" r="4.2" fill="#ed8ec0" opacity="0.82"/><circle cx="505.1" cy="175.0" r="3.8" fill="#ebf6f8" opacity="0.82"/><circle cx="295.6" cy="108.1" r="3.2" fill="#ed8ec0" opacity="0.82"/><circle cx="400.0" cy="68.0" r="4.8" fill="#ebf6f8" opacity="0.82"/><circle cx="504.4" cy="108.1" r="3.2" fill="#ed8ec0" opacity="0.82"/>
+      <!-- Cupped left open hand silhouette -->
+      <path d="M 218 286 Q 282 356 392 316 Q 368 272 320 278 Q 272 256 238 258 Z" fill="#ebf6f8"/>
+      <rect x="172" y="254" width="58" height="44" rx="10" fill="#ebf6f8" opacity="0.82"/>
+      <!-- Cupped right open hand silhouette -->
+      <path d="M 582 286 Q 518 356 408 316 Q 432 272 480 278 Q 528 256 562 258 Z" fill="#ebf6f8"/>
+      <rect x="570" y="254" width="58" height="44" rx="10" fill="#ebf6f8" opacity="0.82"/>
+      <!-- Subtle ground line anchor -->
+      <line x1="254" y1="386" x2="546" y2="386" stroke="#ebf6f8" stroke-width="1.6" opacity="0.22"/>
+      <polygon points="400,60 403.92,70.08 414,74 403.92,77.92 400,88 396.08,77.92 386,74 396.08,70.08" fill="#ebf6f8"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

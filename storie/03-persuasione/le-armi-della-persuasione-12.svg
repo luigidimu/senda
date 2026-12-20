@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s21-12-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s21-12-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#32131b" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Retro TV frame -->
+      <rect x="234" y="96" width="332" height="224" rx="20" fill="#32131b" stroke="#F4EFE6" stroke-width="5"/>
+      <rect x="256" y="118" width="288" height="180" rx="10" fill="#6E1F2D"/>
+      <!-- Raincloud inside TV -->
+      <path d="M 332 214 A 34 34 0 0 1 372 162 A 44 44 0 0 1 446 174 A 28 28 0 0 1 466 214 Z" fill="#F4EFE6"/>
+      <line x1="358" y1="230" x2="348" y2="262" stroke="#C89B3C" stroke-width="4" stroke-linecap="round"/>
+      <line x1="398" y1="230" x2="388" y2="262" stroke="#C89B3C" stroke-width="4" stroke-linecap="round"/>
+      <line x1="438" y1="230" x2="428" y2="262" stroke="#C89B3C" stroke-width="4" stroke-linecap="round"/>
+      <!-- TV stand -->
+      <rect x="364" y="320" width="72" height="28" fill="#F4EFE6"/>
+      <rect x="316" y="346" width="168" height="14" rx="5" fill="#F4EFE6"/>
+      <!-- Blame arrows pointing at screen from left & right -->
+      <line x1="94" y1="164" x2="210" y2="188" stroke="#C89B3C" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="224,192 198,174 194,198" fill="#C89B3C"/>
+      <line x1="706" y1="164" x2="590" y2="188" stroke="#C89B3C" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="576,192 602,174 606,198" fill="#C89B3C"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

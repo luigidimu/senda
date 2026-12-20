@@ -1,0 +1,29 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s1-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s1-8-sfondo)"/><g class="opera">
+      <!-- Deep cross-section split: table surface above, hidden core below -->
+      <rect x="0" y="214" width="800" height="236" fill="#111f30" opacity="0.72"/>
+      <line x1="0" y1="214" x2="800" y2="214" stroke="#F6F2EA" stroke-width="2.5" stroke-dasharray="10 8" opacity="0.62"/>
+      <!-- ABOVE TABLE: overdue bill + fiery spark triangle -->
+      <g transform="translate(400, 146)">
+        <!-- Radiating anger zigzags -->
+        <polyline points="-112,-34 -78,-22 -90,-4 -54,6" fill="none" stroke="#D96B43" stroke-width="3.5" opacity="0.65"/>
+        <polyline points="112,-34 78,-22 90,-4 54,6" fill="none" stroke="#D96B43" stroke-width="3.5" opacity="0.65"/>
+        <!-- Stylized flame spark peak -->
+        <path d="M 0 -92 Q 36 -42 26 12 Q 16 -2 0 -18 Q -16 -2 -26 12 Q -36 -42 0 -92 Z" fill="#D96B43"/>
+        <!-- Overdue bill envelope resting on table -->
+        <rect x="-66" y="18" width="132" height="44" rx="5" fill="#F6F2EA" stroke="#111f30" stroke-width="2.5"/>
+        <polyline points="-66,18 0,46 66,18" fill="none" stroke="#111f30" stroke-width="2.5"/>
+        <circle cx="44" cy="48" r="7" fill="#D96B43"/>
+      </g>
+      <!-- Tip-of-iceberg connecting vertical beam plunging beneath the surface -->
+      <polygon points="348,214 452,214 552,334 248,334" fill="#D96B43" opacity="0.14"/>
+      <polygon points="292,284 508,284 400,418" fill="#1E3A5F" stroke="#F6F2EA" stroke-width="3"/>
+      <!-- BELOW SURFACE: true calm need — sturdy protective shield cradling warm glowing heart -->
+      <circle cx="400" cy="326" r="78" fill="#D96B43" opacity="0.18"/><circle cx="400" cy="326" r="56.2" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.48"/>
+      <path d="M 358 286 L 442 286 L 442 326 Q 442 362 400 382 Q 358 362 358 326 Z"
+            fill="#F6F2EA"/>
+      <path d="M 400 350 C 378 334 378 314 391 312 C 396 311 399 316 400 319 C 401 316 404 311 409 312 C 422 314 422 334 400 350 Z"
+            fill="#D96B43"/>
+      <!-- Calm foundation bars flanking iceberg -->
+      <line x1="120" y1="326" x2="220" y2="326" stroke="#526680" stroke-width="2" opacity="0.45"/>
+      <line x1="580" y1="326" x2="680" y2="326" stroke="#526680" stroke-width="2" opacity="0.45"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

@@ -1,0 +1,11 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s61-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s61-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subway window frame -->
+      <rect x="148" y="88" width="504" height="254" rx="28" fill="#1e2a23" stroke="#F6F3EC" stroke-width="5"/>
+      <!-- Left harsh noise -->
+      <polyline points="184,216 218,164 252,262 288,152 326,246 362,216" fill="none" stroke="#96a193" stroke-width="5"/>
+      <line x1="400" y1="112" x2="400" y2="318" stroke="#F6F3EC" stroke-width="2" stroke-dasharray="5 6" opacity="0.4"/>
+      <!-- Right warm compassionate heart halo -->
+      <circle cx="526" cy="216" r="86" fill="#D4A03D" opacity="0.2"/><circle cx="526" cy="216" r="61.9" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.55"/>
+      <path d="M 526 246 C 492 222 490 192 510 186 C 519 183 524 190 526 196 C 528 190 533 183 542 186 C 562 192 560 222 526 246 Z" fill="#D4A03D"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

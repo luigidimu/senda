@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s21-10-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s21-10-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#32131b" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Car silhouette -->
+      <g transform="translate(216, 140)">
+        <path d="M 48 86 L 94 26 L 264 26 L 314 86 L 368 96 L 368 142 L 10 142 L 10 96 Z" fill="#F4EFE6"/>
+        <path d="M 102 38 L 176 38 L 176 82 L 68 82 Z" fill="#32131b"/>
+        <path d="M 192 38 L 256 38 L 296 82 L 192 82 Z" fill="#32131b"/>
+        <circle cx="94" cy="142" r="32" fill="#32131b" stroke="#F4EFE6" stroke-width="6"/>
+        <circle cx="284" cy="142" r="32" fill="#32131b" stroke="#F4EFE6" stroke-width="6"/>
+      </g>
+      <!-- Remaining contract foundation -->
+      <rect x="220" y="314" width="234" height="52" rx="6" fill="#32131b" stroke="#F4EFE6" stroke-width="3"/>
+      <!-- Discount block being pulled away cleanly to right -->
+      <rect x="524" y="314" width="126" height="52" rx="6" fill="#C89B3C" stroke="#F4EFE6" stroke-width="2" stroke-dasharray="6 5"/>
+      <line x1="476" y1="340" x2="516" y2="340" stroke="#C89B3C" stroke-width="4"/>
+      <polygon points="676,340 656,326 656,354" fill="#C89B3C"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

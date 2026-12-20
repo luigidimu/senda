@@ -1,0 +1,35 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s161-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s161-7-sfondo)"/><g class="opera">
+      <!-- Warm desk glow -->
+      <circle cx="400" cy="225" r="226" fill="#f69370" opacity="0.08"/><circle cx="400" cy="225" r="162.7" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.22"/>
+      <!-- Monumental open book filling frame generously -->
+      <g><path d="M 100.0 89.0 L 100.0 387.0 Q 252.0 379.0 392.0 393.0 Q 532.0 379.0 684.0 387.0 L 684.0 89.0 Z" fill="#172439" stroke="#8b9ab6" stroke-width="2.5"/><path d="M 112.0 81.0 Q 266.0 54.5 392.0 94.2 L 392.0 388.2 Q 266.0 348.5 112.0 375.0 Z" fill="#eff4fc"/><path d="M 672.0 81.0 Q 518.0 54.5 392.0 94.2 L 392.0 388.2 Q 518.0 348.5 672.0 375.0 Z" fill="#eff4fc" opacity="0.93"/><line x1="392.0" y1="94.2" x2="392.0" y2="388.2" stroke="#172439" stroke-width="3" opacity="0.45"/></g>
+      <!-- Left page: paragraphs with rich margin dialogue -->
+      <line x1="168" y1="138" x2="342" y2="138" stroke="#172439" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+      <line x1="168" y1="164" x2="334" y2="164" stroke="#172439" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+      <!-- Bold accent underline sweeping key idea -->
+      <line x1="166" y1="174" x2="336" y2="174" stroke="#f69370" stroke-width="5.5" stroke-linecap="round"/>
+      <!-- Vertical margin bracket beside important block -->
+      <path d="M 152 198 L 144 198 L 144 268 L 152 268" fill="none" stroke="#f69370" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="168" y1="204" x2="346" y2="204" stroke="#172439" stroke-width="5" stroke-linecap="round" opacity="0.42"/>
+      <line x1="168" y1="230" x2="322" y2="230" stroke="#172439" stroke-width="5" stroke-linecap="round" opacity="0.42"/>
+      <line x1="168" y1="256" x2="338" y2="256" stroke="#172439" stroke-width="5" stroke-linecap="round" opacity="0.42"/>
+      <!-- Margin scribbled star & dot -->
+      <polygon points="134,141 137.08,148.92 145,152 137.08,155.08 134,163 130.92,155.08 123,152 130.92,148.92" fill="#f69370"/>
+      <!-- Right page: circled concept, connecting arrow & active annotations -->
+      <line x1="436" y1="138" x2="610" y2="138" stroke="#172439" stroke-width="5" stroke-linecap="round" opacity="0.42"/>
+      <line x1="436" y1="166" x2="594" y2="166" stroke="#172439" stroke-width="5" stroke-linecap="round" opacity="0.42"/>
+      <!-- Circled focal phrase -->
+      <ellipse cx="520" cy="196" rx="88" ry="22" fill="none" stroke="#f69370" stroke-width="4.5"/>
+      <line x1="448" y1="196" x2="592" y2="196" stroke="#172439" stroke-width="5" stroke-linecap="round" opacity="0.62"/>
+      <line x1="436" y1="238" x2="584" y2="238" stroke="#172439" stroke-width="5" stroke-linecap="round" opacity="0.42"/>
+      <!-- Linking dialogue arc drawn across gutter from left bracket to right circled phrase -->
+      <path d="M 348 256 Q 396 296 446 218" fill="none" stroke="#f69370" stroke-width="3.5" stroke-dasharray="6 5" stroke-linecap="round"/>
+      <!-- Marginalia exclamation / emphasis bar -->
+      <rect x="626" y="138" width="12" height="58" rx="6" fill="#f69370" opacity="0.88"/>
+      <circle cx="632" cy="212" r="6" fill="#f69370"/>
+      <!-- Highlighted key takeaway row at bottom right -->
+      <rect x="436" y="280" width="154" height="16" rx="6" fill="#f69370" opacity="0.34"/>
+      <line x1="444" y1="288" x2="578" y2="288" stroke="#172439" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+      <!-- Angled wooden pencil actively drawing annotation line -->
+      <g transform="translate(582.0, 286.0) rotate(-34.0)"><polygon points="0,0 24,-9 24,9" fill="#eff4fc"/><polygon points="0,0 8,-3 8,3" fill="#172439"/><rect x="24" y="-9" width="126.0" height="18" fill="#f69370"/><rect x="24" y="-9" width="126.0" height="5" fill="#eff4fc" opacity="0.22"/><rect x="150.0" y="-9" width="12" height="18" fill="#5c7095"/><rect x="162.0" y="-9" width="16" height="18" rx="4" fill="#eff4fc" opacity="0.88"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

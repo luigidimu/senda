@@ -1,0 +1,40 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s161-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s161-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#172439" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#eff4fc" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle upward ascending arc guide behind tiers -->
+      <path d="M 152 248 Q 380 120 650 66" fill="none" stroke="#f69370" stroke-width="2" stroke-dasharray="6 8" opacity="0.45"/>
+      <rect x="78" y="304" width="148" height="72" rx="8" fill="#172439" stroke="#8b9ab6" stroke-width="3"/><rect x="90" y="316" width="124" height="10" rx="4" fill="#8b9ab6" opacity="0.88"/><rect x="244" y="248" width="148" height="128" rx="8" fill="#172439" stroke="#5c7095" stroke-width="3"/><rect x="256" y="260" width="124" height="10" rx="4" fill="#5c7095" opacity="0.88"/><rect x="410" y="192" width="148" height="184" rx="8" fill="#172439" stroke="#eff4fc" stroke-width="3"/><rect x="422" y="204" width="124" height="10" rx="4" fill="#eff4fc" opacity="0.88"/><rect x="576" y="136" width="148" height="240" rx="8" fill="#172439" stroke="#f69370" stroke-width="3"/><rect x="588" y="148" width="124" height="10" rx="4" fill="#f69370" opacity="0.88"/>
+      <!-- Tier 1 icon: elementary single flat sheet -->
+      <g transform="translate(152, 268)">
+        <rect x="-24" y="-18" width="48" height="36" rx="4" fill="#eff4fc" opacity="0.85"/>
+        <line x1="-14" y1="-6" x2="14" y2="-6" stroke="#172439" stroke-width="3" stroke-linecap="round"/>
+        <line x1="-14" y1="6" x2="8" y2="6" stroke="#172439" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <!-- Tier 2 icon: inspectional magnifying loupe -->
+      <g transform="translate(318, 212)">
+        <circle cx="-4" cy="-4" r="18" fill="none" stroke="#eff4fc" stroke-width="4.5"/>
+        <line x1="9" y1="9" x2="22" y2="22" stroke="#f69370" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- Tier 3 icon: analytical gear inside page -->
+      <g transform="translate(484, 154)">
+        <polygon points="26.0,0.0 18.5,7.7 18.4,18.4 7.7,18.5 0.0,26.0 -7.7,18.5 -18.4,18.4 -18.5,7.7 -26.0,0.0 -18.5,-7.7 -18.4,-18.4 -7.7,-18.5 -0.0,-26.0 7.7,-18.5 18.4,-18.4 18.5,-7.7" fill="#eff4fc"/><circle cx="0" cy="0" r="8.8" fill="#172439"/><circle cx="0" cy="0" r="3.4" fill="#f69370"/>
+      </g>
+      <!-- Tier 4 icon: syntopical convergence of three overlapping books under radiant star -->
+      <g transform="translate(650, 92)">
+        <circle cx="0" cy="-10" r="62" fill="#f69370" opacity="0.2"/><circle cx="0" cy="-10" r="44.6" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.5"/>
+        <rect x="-38" y="-10" width="26" height="34" rx="3" fill="#eff4fc" opacity="0.7" transform="rotate(-18 -25 7)"/>
+        <rect x="12" y="-10" width="26" height="34" rx="3" fill="#eff4fc" opacity="0.7" transform="rotate(18 25 7)"/>
+        <rect x="-14" y="-14" width="28" height="38" rx="3" fill="#eff4fc"/>
+        <polygon points="0,-48 3.9200000000000004,-37.92 14,-34 3.9200000000000004,-30.08 0,-20 -3.9200000000000004,-30.08 -14,-34 -3.9200000000000004,-37.92" fill="#f69370"/>
+      </g>
+      <!-- Ascending subtle node dots inside pillars -->
+      <circle cx="152" cy="348" r="5" fill="#8b9ab6"/>
+      <circle cx="318" cy="306" r="5" fill="#5c7095"/>
+      <circle cx="318" cy="336" r="5" fill="#5c7095"/>
+      <circle cx="484" cy="264" r="5" fill="#eff4fc"/>
+      <circle cx="484" cy="296" r="5" fill="#eff4fc"/>
+      <circle cx="484" cy="328" r="5" fill="#eff4fc"/>
+      <circle cx="650" cy="216" r="6" fill="#f69370"/>
+      <circle cx="650" cy="248" r="6" fill="#f69370"/>
+      <circle cx="650" cy="280" r="6" fill="#f69370"/>
+      <circle cx="650" cy="312" r="6" fill="#f69370"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

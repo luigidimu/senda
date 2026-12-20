@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s161-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s161-5-sfondo)"/><g class="opera">
+      <!-- Background subtle depth band -->
+      <circle cx="400" cy="225" r="200" fill="#172439" opacity="0.28"/>
+      <!-- LEFT: Sprawling open book full of dense lines -->
+      <g transform="translate(-8, 0)">
+        <g><path d="M 53.0 120.0 L 53.0 350.0 Q 114.5 342.0 164.0 356.0 Q 213.5 342.0 275.0 350.0 L 275.0 120.0 Z" fill="#172439" stroke="#8b9ab6" stroke-width="2.5"/><path d="M 65.0 112.0 Q 119.4 91.7 164.0 122.2 L 164.0 348.2 Q 119.4 317.7 65.0 338.0 Z" fill="#eff4fc"/><path d="M 263.0 112.0 Q 208.6 91.7 164.0 122.2 L 164.0 348.2 Q 208.6 317.7 263.0 338.0 Z" fill="#eff4fc" opacity="0.93"/><line x1="164.0" y1="122.2" x2="164.0" y2="348.2" stroke="#172439" stroke-width="3" opacity="0.45"/><line x1="80.8" y1="161.7" x2="148.2" y2="161.7" stroke="#172439" stroke-width="3.2" stroke-linecap="round" opacity="0.45"/><line x1="80.8" y1="192.2" x2="148.2" y2="192.2" stroke="#172439" stroke-width="3.2" stroke-linecap="round" opacity="0.45"/><line x1="80.8" y1="222.7" x2="148.2" y2="222.7" stroke="#172439" stroke-width="3.2" stroke-linecap="round" opacity="0.45"/><line x1="80.8" y1="253.2" x2="148.2" y2="253.2" stroke="#172439" stroke-width="3.2" stroke-linecap="round" opacity="0.45"/><line x1="80.8" y1="283.8" x2="129.3" y2="283.8" stroke="#172439" stroke-width="3.2" stroke-linecap="round" opacity="0.45"/><line x1="179.8" y1="161.7" x2="247.2" y2="161.7" stroke="#172439" stroke-width="3.2" stroke-linecap="round" opacity="0.45"/><line x1="179.8" y1="192.2" x2="247.2" y2="192.2" stroke="#172439" stroke-width="3.2" stroke-linecap="round" opacity="0.45"/><line x1="179.8" y1="222.7" x2="247.2" y2="222.7" stroke="#172439" stroke-width="3.2" stroke-linecap="round" opacity="0.45"/><line x1="179.8" y1="253.2" x2="247.2" y2="253.2" stroke="#172439" stroke-width="3.2" stroke-linecap="round" opacity="0.45"/><line x1="179.8" y1="283.8" x2="228.3" y2="283.8" stroke="#172439" stroke-width="3.2" stroke-linecap="round" opacity="0.45"/></g>
+      </g>
+      <!-- Cascading fan of detail lines pouring into central distillation funnel -->
+      <line x1="256" y1="126" x2="378" y2="206.0" stroke="#eff4fc" stroke-width="2" opacity="0.22"/><line x1="256" y1="148" x2="378" y2="210.0" stroke="#eff4fc" stroke-width="2" opacity="0.36"/><line x1="256" y1="170" x2="378" y2="213.9" stroke="#eff4fc" stroke-width="2" opacity="0.50"/><line x1="256" y1="192" x2="378" y2="217.9" stroke="#eff4fc" stroke-width="2" opacity="0.22"/><line x1="256" y1="214" x2="378" y2="221.8" stroke="#eff4fc" stroke-width="2" opacity="0.36"/><line x1="256" y1="236" x2="378" y2="225.8" stroke="#eff4fc" stroke-width="2" opacity="0.50"/><line x1="256" y1="258" x2="378" y2="229.8" stroke="#eff4fc" stroke-width="2" opacity="0.22"/><line x1="256" y1="280" x2="378" y2="233.7" stroke="#eff4fc" stroke-width="2" opacity="0.36"/><line x1="256" y1="302" x2="378" y2="237.7" stroke="#eff4fc" stroke-width="2" opacity="0.50"/><line x1="256" y1="324" x2="378" y2="241.6" stroke="#eff4fc" stroke-width="2" opacity="0.22"/>
+      <!-- CENTER: Sleek geometric golden distillation prism/funnel -->
+      <circle cx="422" cy="225" r="86" fill="#f69370" opacity="0.16"/><circle cx="422" cy="225" r="61.9" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.42"/>
+      <polygon points="366,138 446,196 446,254 366,312" fill="#172439" stroke="#f69370" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="384,164 434,204 434,246 384,286" fill="#f69370" opacity="0.28"/>
+      <!-- RIGHT: One crystal-clear luminous single sentence bar -->
+      <g transform="translate(596, 225)">
+        <circle cx="0" cy="0" r="96" fill="#eff4fc" opacity="0.08"/><circle cx="0" cy="0" r="69.1" fill="none" stroke="#eff4fc" stroke-width="1.8" opacity="0.28"/>
+        <rect x="-112" y="-32" width="224" height="64" rx="32" fill="#172439" stroke="#eff4fc" stroke-width="3.5"/>
+        <!-- Bold distilled single horizontal stroke -->
+        <line x1="-82" y1="0" x2="72" y2="0" stroke="#f69370" stroke-width="10" stroke-linecap="round"/>
+        <circle cx="88" cy="0" r="8" fill="#eff4fc"/>
+      </g>
+      <!-- Direct connecting beam from funnel tip to sentence bar -->
+      <line x1="446" y1="225" x2="484" y2="225" stroke="#f69370" stroke-width="8" stroke-linecap="round"/>
+      <polygon points="596,122 599.36,130.64 608,134 599.36,137.36 596,146 592.64,137.36 584,134 592.64,130.64" fill="#f69370"/>
+      <polygon points="686,160 688.24,165.76 694,168 688.24,170.24 686,176 683.76,170.24 678,168 683.76,165.76" fill="#eff4fc"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

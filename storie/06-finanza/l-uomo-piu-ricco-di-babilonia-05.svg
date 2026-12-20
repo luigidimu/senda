@@ -1,0 +1,34 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s60-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s60-5-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#0d1820" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- LEFT: Sunny abundant harvest feeding stone granary -->
+      <circle cx="158" cy="108" r="56" fill="#C59B43" opacity="0.18"/>
+      <circle cx="158" cy="108" r="34" fill="#C59B43"/>
+      <!-- Wheat stalks bowing richly -->
+      <g transform="translate(132, 372)">
+        <path d="M 0 0 Q -12 -64 -26 -112" fill="none" stroke="#C59B43" stroke-width="3.5" stroke-linecap="round"/>
+        <ellipse cx="-28" cy="-118" rx="7" ry="16" transform="rotate(-18 -28 -118)" fill="#C59B43"/>
+        <path d="M 28 0 Q 24 -72 18 -126" fill="none" stroke="#F6F3EB" stroke-width="3.5" stroke-linecap="round"/>
+        <ellipse cx="18" cy="-132" rx="7" ry="16" fill="#F6F3EB"/>
+        <path d="M 56 0 Q 68 -58 76 -98" fill="none" stroke="#C59B43" stroke-width="3.5" stroke-linecap="round"/>
+        <ellipse cx="78" cy="-104" rx="7" ry="15" transform="rotate(14 78 -104)" fill="#C59B43"/>
+      </g>
+      <!-- Transfer arrow into central stone granary -->
+      <path d="M 224 226 Q 274 202 316 218" fill="none" stroke="#C59B43" stroke-width="3.5" stroke-dasharray="6 6"/>
+      <polygon points="326,222 304,206 302,228" fill="#C59B43"/>
+      <!-- CENTER: Sturdy arched reserve granary tower -->
+      <circle cx="400" cy="268" r="128" fill="#C59B43" opacity="0.12"/><circle cx="400" cy="268" r="92.2" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.3"/>
+      <path d="M 326 372 V 206 A 74 68 0 0 1 474 206 V 372 Z" fill="#F6F3EB" stroke="#C59B43" stroke-width="5"/>
+      <!-- Stacked golden reserve strata inside granary -->
+      <rect x="342" y="324" width="116" height="32" rx="6" fill="#C59B43"/>
+      <rect x="342" y="284" width="116" height="32" rx="6" fill="#76683f"/>
+      <rect x="342" y="244" width="116" height="32" rx="6" fill="#C59B43"/>
+      <!-- Tiny glowing protected home door inside lower crest -->
+      <path d="M 382 372 V 342 A 18 18 0 0 1 418 342 V 372 Z" fill="#12212d"/>
+      <!-- RIGHT: Storm cloud, slanting rain, and unshielded drooping reed -->
+      <path d="M 484 116 Q 484 82 522 82 Q 548 52 598 62 Q 642 48 676 80 Q 716 86 704 122 H 494 Z"
+            fill="#0d1820" stroke="#828a8f" stroke-width="2.6"/>
+      <polygon points="596,120 578,164 598,164 584,202 622,150 598,150" fill="#C59B43"/>
+      <line x1="478" y1="128" x2="462" y2="162" stroke="#828a8f" stroke-width="2.2" stroke-linecap="round" opacity="0.52"/><line x1="528" y1="148" x2="512" y2="182" stroke="#828a8f" stroke-width="2.2" stroke-linecap="round" opacity="0.52"/><line x1="584" y1="122" x2="568" y2="156" stroke="#828a8f" stroke-width="2.2" stroke-linecap="round" opacity="0.52"/><line x1="636" y1="152" x2="620" y2="186" stroke="#828a8f" stroke-width="2.2" stroke-linecap="round" opacity="0.52"/><line x1="688" y1="134" x2="672" y2="168" stroke="#828a8f" stroke-width="2.2" stroke-linecap="round" opacity="0.52"/><line x1="508" y1="206" x2="492" y2="240" stroke="#828a8f" stroke-width="2.2" stroke-linecap="round" opacity="0.52"/><line x1="618" y1="212" x2="602" y2="246" stroke="#828a8f" stroke-width="2.2" stroke-linecap="round" opacity="0.52"/><line x1="674" y1="224" x2="658" y2="258" stroke="#828a8f" stroke-width="2.2" stroke-linecap="round" opacity="0.52"/><line x1="558" y1="256" x2="542" y2="290" stroke="#828a8f" stroke-width="2.2" stroke-linecap="round" opacity="0.52"/>
+      <!-- Bent unshielded little tent/pavilion -->
+      <polygon points="576,372 624,296 672,372" fill="#0d1820" stroke="#828a8f" stroke-width="2.4" opacity="0.65" transform="skewX(-12) translate(68,0)"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

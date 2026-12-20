@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s2-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s2-1-sfondo)"/><g class="opera">
+      <rect x="0" y="182" width="800" height="268" fill="#111f30" opacity="0.62"/>
+      <line x1="48" y1="182" x2="752" y2="182" stroke="#D96B43" stroke-width="3.5"/>
+      <!-- Surface tip: calendar fact -->
+      <polygon points="326,182 400,72 474,182" fill="#F6F2EA"/>
+      <!-- Submerged vast layers (feelings + identity) -->
+      <polygon points="298,188 502,188 594,284 400,398 206,284" fill="#1E3A5F" stroke="#F6F2EA" stroke-width="3"/>
+      <line x1="216" y1="284" x2="584" y2="284" stroke="#F6F2EA" stroke-width="2" stroke-dasharray="6 6" opacity="0.5"/>
+      <!-- Layer 2: feelings heart -->
+      <path d="M 400 264 C 378 248 376 226 390 222 C 396 220 399 225 400 229 C 401 225 404 220 410 222 C 424 226 422 248 400 264 Z" fill="#D96B43"/>
+      <!-- Layer 3: identity mirror circle -->
+      <circle cx="400" cy="336" r="24" fill="none" stroke="#F6F2EA" stroke-width="3.5"/>
+      <circle cx="400" cy="336" r="9" fill="#D96B43"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

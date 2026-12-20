@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s124-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s124-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#2e2109" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <line x1="400" y1="40" x2="400" y2="410" stroke="#f9f2eb" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT CHAMBER: Warning bell signal -> protected alert rat -->
+      <rect x="64" y="138" width="286" height="196" rx="18" fill="#2e2109" stroke="#0ec7de" stroke-width="3.5"/>
+      <!-- Glowing warning bell above -->
+      <circle cx="207" cy="94" r="52" fill="#0ec7de" opacity="0.2"/><circle cx="207" cy="94" r="37.4" fill="none" stroke="#0ec7de" stroke-width="1.8" opacity="0.48"/>
+      <path d="M 184 114 L 230 114 L 222 86 A 15 15 0 0 0 192 86 Z" fill="#0ec7de"/>
+      <circle cx="207" cy="118" r="6" fill="#f9f2eb"/>
+      <!-- Gentle predictive sound arcs descending -->
+      <path d="M 164 156 A 48 22 0 0 0 250 156" fill="none" stroke="#0ec7de" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M 142 178 A 70 30 0 0 0 272 178" fill="none" stroke="#f9f2eb" stroke-width="2.5" stroke-dasharray="5 6" opacity="0.6"/>
+      <g transform="translate(214,294)"><ellipse cx="0" cy="0" rx="34" ry="20" fill="#f9f2eb"/><circle cx="32" cy="-6" r="15" fill="#f9f2eb"/><circle cx="24" cy="-22" r="9" fill="#f9f2eb"/><circle cx="36" cy="-9" r="3" fill="#2e2109"/><path d="M -32 0 Q -62 -10 -70 16" fill="none" stroke="#f9f2eb" stroke-width="5" stroke-linecap="round"/></g>
+      <!-- Grid floor with small calm shock bar -->
+      <line x1="92" y1="316" x2="322" y2="316" stroke="#0ec7de" stroke-width="3"/>
+      <circle cx="112" cy="186" r="20" fill="#0ec7de"/><polyline points="102.4,186.8 109.6,194.4 122.4,178.8" fill="none" stroke="#f9f2eb" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- RIGHT CHAMBER: Zero warning -> chaotic lightning shocks hitting crouched rat -->
+      <rect x="450" y="138" width="286" height="196" rx="18" fill="#2e2109" stroke="#ab9571" stroke-width="3.5"/>
+      <!-- Unpredictable jagged lightning bolts striking from dark top -->
+      <polyline points="528,138 512,188 538,188 518,244" fill="none" stroke="#0ec7de" stroke-width="5" stroke-linejoin="round"/>
+      <polyline points="624,138 608,176 634,176 616,232" fill="none" stroke="#f9f2eb" stroke-width="4" stroke-linejoin="round" opacity="0.8"/>
+      <polyline points="684,138 670,192 694,192 678,248" fill="none" stroke="#0ec7de" stroke-width="4" stroke-linejoin="round"/>
+      <g transform="translate(594,300)"><ellipse cx="0" cy="0" rx="34" ry="20" fill="#ab9571"/><circle cx="32" cy="-6" r="15" fill="#ab9571"/><circle cx="24" cy="-22" r="9" fill="#ab9571"/><circle cx="36" cy="-9" r="3" fill="#2e2109"/><path d="M -32 0 Q -62 -10 -70 16" fill="none" stroke="#ab9571" stroke-width="5" stroke-linecap="round"/></g>
+      <line x1="478" y1="316" x2="708" y2="316" stroke="#ab9571" stroke-width="3"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s74-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s74-6-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#14181c" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#14181c" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F4F4F0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Empty solitary calendar & lonely figure -->
+      <rect x="80" y="88" width="206" height="142" rx="12" fill="#14181c" stroke="#888b8c" stroke-width="2.4" opacity="0.72"/>
+      <rect x="94" y="104" width="36" height="26" rx="4" fill="none" stroke="#888b8c" stroke-width="1.8" opacity="0.5"/><rect x="140" y="104" width="36" height="26" rx="4" fill="none" stroke="#888b8c" stroke-width="1.8" opacity="0.5"/><rect x="186" y="104" width="36" height="26" rx="4" fill="none" stroke="#888b8c" stroke-width="1.8" opacity="0.5"/><rect x="232" y="104" width="36" height="26" rx="4" fill="none" stroke="#888b8c" stroke-width="1.8" opacity="0.5"/><rect x="94" y="140" width="36" height="26" rx="4" fill="none" stroke="#888b8c" stroke-width="1.8" opacity="0.5"/><rect x="140" y="140" width="36" height="26" rx="4" fill="none" stroke="#888b8c" stroke-width="1.8" opacity="0.5"/><rect x="186" y="140" width="36" height="26" rx="4" fill="none" stroke="#888b8c" stroke-width="1.8" opacity="0.5"/><rect x="232" y="140" width="36" height="26" rx="4" fill="none" stroke="#888b8c" stroke-width="1.8" opacity="0.5"/><rect x="94" y="176" width="36" height="26" rx="4" fill="none" stroke="#888b8c" stroke-width="1.8" opacity="0.5"/><rect x="140" y="176" width="36" height="26" rx="4" fill="none" stroke="#888b8c" stroke-width="1.8" opacity="0.5"/><rect x="186" y="176" width="36" height="26" rx="4" fill="none" stroke="#888b8c" stroke-width="1.8" opacity="0.5"/><rect x="232" y="176" width="36" height="26" rx="4" fill="none" stroke="#888b8c" stroke-width="1.8" opacity="0.5"/>
+      <g opacity="0.78"><circle cx="184" cy="248" r="15.8" fill="#888b8c"/><path d="M 162.4 322.9 L 162.4 291.2 A 21.6 21.6 0 0 1 205.6 291.2 L 205.6 322.9 Z" fill="#888b8c"/><rect x="168.2" y="320.9" width="13.0" height="49.0" rx="3.6" fill="#888b8c"/><rect x="186.9" y="320.9" width="13.0" height="49.0" rx="3.6" fill="#888b8c"/></g>
+      <!-- RIGHT: Warm shared pendant dinner table -->
+      <line x1="604" y1="26" x2="604" y2="96" stroke="#F4F4F0" stroke-width="2.6"/>
+      <path d="M 558 118 Q 604 78 650 118 Z" fill="#D95D39"/>
+      <polygon points="562,118 646,118 756,368 452,368" fill="#D95D39" opacity="0.11"/>
+      <circle cx="604" cy="224" r="134" fill="#D95D39" opacity="0.14"/><circle cx="604" cy="224" r="96.5" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.34"/>
+      <!-- Interwoven connection arcs uniting friends -->
+      <path d="M 498 186 Q 604 114 710 186" fill="none" stroke="#F4F4F0" stroke-width="2.2" stroke-dasharray="5 6" opacity="0.62"/>
+      <path d="M 548 166 Q 604 134 660 166" fill="none" stroke="#D95D39" stroke-width="2.4" opacity="0.72"/>
+      <!-- Shared figures gathered around table -->
+      <g opacity="1.0"><circle cx="494" cy="196" r="16.7" fill="#F4F4F0"/><path d="M 471.2 275.0 L 471.2 241.6 A 22.8 22.8 0 0 1 516.8 241.6 L 516.8 275.0 Z" fill="#F4F4F0"/><rect x="477.3" y="273.0" width="13.7" height="51.7" rx="3.8" fill="#F4F4F0"/><rect x="497.0" y="273.0" width="13.7" height="51.7" rx="3.8" fill="#F4F4F0"/></g>
+      <g opacity="1.0"><circle cx="604" cy="174" r="17.6" fill="#D95D39"/><path d="M 580.0 257.2 L 580.0 222.0 A 24.0 24.0 0 0 1 628.0 222.0 L 628.0 257.2 Z" fill="#D95D39"/><rect x="586.4" y="255.2" width="14.4" height="54.4" rx="4.0" fill="#D95D39"/><rect x="607.2" y="255.2" width="14.4" height="54.4" rx="4.0" fill="#D95D39"/></g>
+      <g opacity="1.0"><circle cx="714" cy="196" r="16.7" fill="#F4F4F0"/><path d="M 691.2 275.0 L 691.2 241.6 A 22.8 22.8 0 0 1 736.8 241.6 L 736.8 275.0 Z" fill="#F4F4F0"/><rect x="697.3" y="273.0" width="13.7" height="51.7" rx="3.8" fill="#F4F4F0"/><rect x="717.0" y="273.0" width="13.7" height="51.7" rx="3.8" fill="#F4F4F0"/></g>
+      <!-- Dinner table top & warm plates/glow -->
+      <rect x="456" y="276" width="296" height="16" rx="6" fill="#F4F4F0"/>
+      <rect x="494" y="292" width="14" height="76" fill="#14181c"/>
+      <rect x="700" y="292" width="14" height="76" fill="#14181c"/>
+      <!-- Glowing plates & candle centerpiece -->
+      <ellipse cx="526" cy="272" rx="22" ry="5" fill="#884635"/>
+      <ellipse cx="682" cy="272" rx="22" ry="5" fill="#884635"/>
+      <rect x="598" y="254" width="12" height="22" rx="3" fill="#F4F4F0"/>
+      <circle cx="604" cy="244" r="9" fill="#D95D39"/>
+      <polygon points="604,231 607.64,240.36 617,244 607.64,247.64 604,257 600.36,247.64 591,244 600.36,240.36" fill="#F4F4F0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

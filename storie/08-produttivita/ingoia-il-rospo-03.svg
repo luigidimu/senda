@@ -1,0 +1,39 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s79-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s79-3-sfondo)"/><g class="opera">
+      <rect x="0" y="362" width="800" height="88" fill="#14181c" opacity="0.5"/><line x1="0" y1="362" x2="800" y2="362" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#14181c" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F4F4F0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Unplanned chaotic morning chasing pings -->
+      <g transform="translate(200, 0)" opacity="0.72">
+        <!-- Cluttered overlapping bubbles -->
+        <rect x="-132" y="102" width="116" height="58" rx="14" fill="#14181c" stroke="#888b8c" stroke-width="2.5" transform="rotate(-9 -74 131)"/>
+        <rect x="6" y="76" width="124" height="62" rx="14" fill="#14181c" stroke="#D95D39" stroke-width="2.5" transform="rotate(8 68 107)"/>
+        <rect x="-78" y="176" width="142" height="52" rx="14" fill="#14181c" stroke="#888b8c" stroke-width="2.5" transform="rotate(4 -7 202)"/>
+        <!-- Stress clock bouncing -->
+        <circle cx="-86" cy="288" r="36" fill="#1c2126" stroke="#888b8c" stroke-width="3"/>
+        <line x1="-86" y1="288" x2="-86" y2="266" stroke="#D95D39" stroke-width="3" stroke-linecap="round"/>
+        <line x1="-86" y1="288" x2="-68" y2="296" stroke="#F4F4F0" stroke-width="3" stroke-linecap="round"/>
+        <!-- Messy tilted papers -->
+        <rect x="-12" y="294" width="108" height="64" rx="4" fill="#888b8c" transform="rotate(-10 42 326)"/>
+        <rect x="2" y="298" width="108" height="64" rx="4" fill="#14181c" stroke="#F4F4F0" stroke-width="1.5" transform="rotate(6 56 330)"/>
+      </g>
+      <!-- RIGHT: Serene moon-to-dawn planned desk ready to execute -->
+      <circle cx="600" cy="214" r="134" fill="#D95D39" opacity="0.14"/><circle cx="600" cy="214" r="96.5" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.42"/>
+      <!-- Tiny peaceful crescent moon top-right -->
+      <path d="M 692 66 A 22 22 0 1 0 718 96 A 16 16 0 1 1 692 66 Z" fill="#F4F4F0" opacity="0.82"/>
+      <!-- Clean ordered clipboard centered -->
+      <g transform="translate(502, 108)">
+        <rect x="0" y="14" width="196" height="236" rx="12" fill="#F4F4F0"/>
+        <!-- Top brass clip -->
+        <rect x="64" y="0" width="68" height="26" rx="6" fill="#D95D39"/>
+        <!-- Item 1 glowing ready to start -->
+        <rect x="20" y="56" width="156" height="44" rx="8" fill="#D95D39" opacity="0.24"/>
+        <circle cx="44" cy="78" r="10" fill="#D95D39"/>
+        <rect x="66" y="72" width="94" height="12" rx="5" fill="#D95D39"/>
+        <!-- Item 2 calm -->
+        <circle cx="44" cy="136" r="9" fill="none" stroke="#14181c" stroke-width="3"/>
+        <rect x="66" y="130" width="84" height="10" rx="5" fill="#14181c" opacity="0.45"/>
+        <!-- Item 3 calm -->
+        <circle cx="44" cy="186" r="9" fill="none" stroke="#14181c" stroke-width="3"/>
+        <rect x="66" y="180" width="66" height="10" rx="5" fill="#14181c" opacity="0.45"/>
+      </g>
+      <circle cx="690" cy="178" r="22" fill="#D95D39"/><polyline points="679.4,178.9 687.4,187.2 701.4,170.1" fill="none" stroke="#F4F4F0" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

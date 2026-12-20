@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s79-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s79-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#14181c" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Crossroads origin point bottom-center-left -->
+      <!-- Left short dead-end path: tiny distracting chat ping -->
+      <path d="M 326 376 Q 266 286 206 238" fill="none" stroke="#888b8c" stroke-width="18" stroke-linecap="round" opacity="0.42"/>
+      <g transform="translate(178, 174)">
+        <rect x="-56" y="-36" width="112" height="62" rx="18" fill="#14181c" stroke="#888b8c" stroke-width="3"/>
+        <circle cx="-22" cy="-5" r="6" fill="#888b8c"/>
+        <circle cx="0" cy="-5" r="6" fill="#888b8c"/>
+        <circle cx="22" cy="-5" r="6" fill="#888b8c"/>
+        <!-- Tiny puff of smoke dead-end above -->
+        <circle cx="-38" cy="-64" r="14" fill="#14181c" opacity="0.4"/>
+        <circle cx="24" cy="-76" r="10" fill="#14181c" opacity="0.35"/>
+      </g>
+      <!-- Right sweeping luminous long-consequence road climbing toward client trophy/contract -->
+      <path d="M 326 376 Q 416 256 618 158" fill="none" stroke="#D95D39" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+      <path d="M 326 376 Q 416 256 618 158" fill="none" stroke="#F4F4F0" stroke-width="3" stroke-dasharray="10 12" opacity="0.72"/>
+      <!-- Origin decision node -->
+      <circle cx="326" cy="368" r="24" fill="#F4F4F0"/>
+      <circle cx="326" cy="368" r="9" fill="#D95D39"/>
+      <!-- Destination: glowing sealed contract / key client pillar -->
+      <circle cx="618" cy="146" r="98" fill="#D95D39" opacity="0.16"/><circle cx="618" cy="146" r="70.6" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.48"/>
+      <g transform="translate(566, 86)">
+        <rect x="0" y="0" width="104" height="122" rx="10" fill="#F4F4F0"/>
+        <rect x="20" y="24" width="64" height="10" rx="4" fill="#D95D39"/>
+        <rect x="20" y="48" width="54" height="7" rx="3" fill="#14181c" opacity="0.45"/>
+        <rect x="20" y="66" width="62" height="7" rx="3" fill="#14181c" opacity="0.45"/>
+        <circle cx="76" cy="96" r="18" fill="#D95D39"/><polyline points="67.4,96.7 73.8,103.6 85.4,89.5" fill="none" stroke="#F4F4F0" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <polygon points="504,97 507.08,104.92 515,108 507.08,111.08 504,119 500.92,111.08 493,108 500.92,104.92" fill="#F4F4F0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

@@ -1,0 +1,39 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s55-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s55-4-sfondo)"/><g class="opera">
+      <!-- Background outer blueprint card -->
+      <rect x="116" y="48" width="568" height="354" rx="22" fill="#12212d" stroke="#F6F3EB" stroke-width="2" opacity="0.88"/>
+      <!-- Bucket 1 (top-left): Fixed Bills foundation pillar -->
+      <g transform="translate(148, 78)">
+        <rect x="0" y="0" width="236" height="136" rx="16" fill="#0d1820" stroke="#4c5a64" stroke-width="2.6"/>
+        <rect x="34" y="46" width="32" height="58" rx="4" fill="#F6F3EB"/>
+        <rect x="78" y="34" width="32" height="70" rx="4" fill="#4c5a64"/>
+        <rect x="122" y="54" width="32" height="50" rx="4" fill="#F6F3EB"/>
+        <line x1="24" y1="104" x2="168" y2="104" stroke="#F6F3EB" stroke-width="3"/>
+        <circle cx="202" cy="34" r="15" fill="#4c5a64"/><polyline points="194.8,34.6 200.2,40.3 209.8,28.6" fill="none" stroke="#12212d" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- Bucket 2 (top-right): Future Investments rising curve -->
+      <g transform="translate(416, 78)">
+        <rect x="0" y="0" width="236" height="136" rx="16" fill="#0d1820" stroke="#C59B43" stroke-width="3"/>
+        <polyline points="32,102 82,78 124,84 184,38" fill="none" stroke="#C59B43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="184" cy="38" r="10" fill="#C59B43"/>
+        <circle cx="32" cy="102" r="6" fill="#F6F3EB"/>
+        <circle cx="82" cy="78" r="6" fill="#F6F3EB"/>
+        <circle cx="124" cy="84" r="6" fill="#F6F3EB"/>
+      </g>
+      <!-- Bucket 3 (bottom-left): Savings Goals umbrella/shield -->
+      <g transform="translate(148, 238)">
+        <rect x="0" y="0" width="236" height="136" rx="16" fill="#0d1820" stroke="#F6F3EB" stroke-width="2.6"/>
+        <path d="M 118 32 A 54 44 0 0 1 172 76 H 64 A 54 44 0 0 1 118 32 Z" fill="#F6F3EB"/>
+        <line x1="118" y1="76" x2="118" y2="108" stroke="#F6F3EB" stroke-width="5" stroke-linecap="round"/>
+        <path d="M 118 108 A 10 10 0 0 1 98 108" fill="none" stroke="#F6F3EB" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- Bucket 4 (bottom-right): Guilt-free radiant spending -->
+      <g transform="translate(416, 238)">
+        <circle cx="118" cy="68" r="86" fill="#C59B43" opacity="0.14"/><circle cx="118" cy="68" r="61.9" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.34"/>
+        <rect x="0" y="0" width="236" height="136" rx="16" fill="#C59B43"/>
+        <!-- Celebration star + ticket silhouette -->
+        <rect x="52" y="42" width="132" height="52" rx="10" fill="#F6F3EB"/>
+        <circle cx="52" cy="68" r="10" fill="#C59B43"/>
+        <circle cx="184" cy="68" r="10" fill="#C59B43"/>
+        <polygon points="118,51 122.76,63.24 135,68 122.76,72.76 118,85 113.24,72.76 101,68 113.24,63.24" fill="#C59B43"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

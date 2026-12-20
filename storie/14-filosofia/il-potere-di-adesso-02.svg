@@ -1,0 +1,29 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s135-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s135-2-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#04282f" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <!-- Quiet baseboard wall on right housing the arched thought mouse-hole -->
+      <rect x="528" y="88" width="212" height="280" rx="8" fill="#04282f" stroke="#ebf6f8" stroke-width="2.5" opacity="0.88"/>
+      <!-- Luminous open stillness gap right in front of the hole -->
+      <circle cx="524" cy="304" r="134" fill="#ed8ec0" opacity="0.14"/><circle cx="524" cy="304" r="96.5" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.38"/>
+      <!-- Arched dark mouse hole -->
+      <path d="M 594 368 L 594 282 A 42 42 0 0 1 678 282 L 678 368 Z" fill="#033c45" stroke="#ed8ec0" stroke-width="3.5"/>
+      <!-- Poised watchful minimalist cat silhouette facing the hole -->
+      <g transform="translate(264, 168)">
+        <!-- Upright alert tail curling gracefully -->
+        <path d="M -52 192 Q -96 164 -82 88 Q -76 58 -58 72" fill="none" stroke="#ebf6f8" stroke-width="14" stroke-linecap="round"/>
+        <!-- Sleek seated body -->
+        <path d="M -54 200 C -54 114 -18 68 38 68 L 56 200 Z" fill="#ebf6f8"/>
+        <!-- Head & perked pointed ears -->
+        <circle cx="42" cy="46" r="32" fill="#ebf6f8"/>
+        <polygon points="18,24 22,-8 44,16" fill="#ebf6f8"/>
+        <polygon points="44,16 66,-6 68,26" fill="#ebf6f8"/>
+        <!-- Alert glowing eye focused forward -->
+        <ellipse cx="56" cy="42" rx="6" ry="7" fill="#ed8ec0"/>
+        <circle cx="57" cy="42" r="2.5" fill="#04282f"/>
+      </g>
+      <!-- Laser-calm dotted sightline between cat's gaze and hole -->
+      <line x1="336" y1="216" x2="604" y2="314" stroke="#ed8ec0" stroke-width="2.5" stroke-dasharray="6 9" opacity="0.68"/>
+      <!-- Fading silent bubble puffs far above (empty space between thoughts) -->
+      <circle cx="468" cy="146" r="22" fill="none" stroke="#ebf6f8" stroke-width="2" stroke-dasharray="4 6" opacity="0.34"/>
+      <circle cx="526" cy="108" r="14" fill="none" stroke="#ed8ec0" stroke-width="2" stroke-dasharray="4 6" opacity="0.34"/>
+      <polygon points="436,195 439.08,202.92 447,206 439.08,209.08 436,217 432.92,209.08 425,206 432.92,202.92" fill="#ed8ec0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

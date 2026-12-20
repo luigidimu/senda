@@ -1,0 +1,37 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s22-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s22-1-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#32131b" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="316" height="450" fill="#32131b" opacity="0.45"/><line x1="316" y1="44" x2="316" y2="404" stroke="#F4EFE6" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: small impulse sale pressed by heavy stamp piston -->
+      <g transform="translate(88, 92)" opacity="0.68">
+        <rect x="44" y="0" width="44" height="106" rx="4" fill="#ae8386"/>
+        <rect x="14" y="106" width="104" height="32" rx="6" fill="#ae8386"/>
+        <polygon points="36,144 96,144 66,184" fill="#ae8386"/>
+        <!-- Tiny price tag/coin beneath downward push -->
+        <circle cx="66" cy="242" r="34" fill="#32131b" stroke="#F4EFE6" stroke-width="3"/>
+        <circle cx="66" cy="242" r="16" fill="#F4EFE6" opacity="0.7"/>
+        <line x1="66" y1="186" x2="66" y2="206" stroke="#C89B3C" stroke-width="4" stroke-dasharray="4 4"/>
+      </g>
+      <!-- RIGHT: grand consultative table with balanced golden scales & blueprint -->
+      <g transform="translate(362, 74)">
+        <circle cx="196" cy="128" r="138" fill="#C89B3C" opacity="0.12"/><circle cx="196" cy="128" r="99.4" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.34"/>
+        <!-- Tall architectural arched window behind -->
+        <path d="M 116 240 V 96 A 80 80 0 0 1 276 96 V 240 Z" fill="#32131b" stroke="#F4EFE6" stroke-width="2" opacity="0.6"/>
+        <!-- Balanced brass-like scale above table -->
+        <line x1="196" y1="68" x2="196" y2="178" stroke="#C89B3C" stroke-width="6" stroke-linecap="round"/>
+        <line x1="114" y1="92" x2="278" y2="92" stroke="#F4EFE6" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="196" cy="92" r="10" fill="#C89B3C"/>
+        <line x1="120" y1="92" x2="120" y2="138" stroke="#F4EFE6" stroke-width="2.5"/>
+        <path d="M 92 138 Q 120 162 148 138 Z" fill="#C89B3C"/>
+        <line x1="272" y1="92" x2="272" y2="138" stroke="#F4EFE6" stroke-width="2.5"/>
+        <path d="M 244 138 Q 272 162 300 138 Z" fill="#C89B3C"/>
+        <!-- Solid conference table -->
+        <rect x="44" y="218" width="304" height="18" rx="6" fill="#F4EFE6"/>
+        <rect x="82" y="236" width="18" height="62" fill="#32131b"/>
+        <rect x="292" y="236" width="18" height="62" fill="#32131b"/>
+        <!-- Calm two figures on either side -->
+        <circle cx="62" cy="148" r="22" fill="#F4EFE6"/>
+        <path d="M 32 218 V 196 A 30 30 0 0 1 92 196 V 218 Z" fill="#F4EFE6"/>
+        <circle cx="330" cy="148" r="22" fill="#C89B3C"/>
+        <path d="M 300 218 V 196 A 30 30 0 0 1 360 196 V 218 Z" fill="#C89B3C"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

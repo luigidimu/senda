@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s124-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#633f01"/><stop offset="1" stop-color="#472f05"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#472f05"/><rect class="sfondo" width="800" height="450" fill="url(#s124-6-sfondo)"/><g class="opera">
+      <rect x="0" y="382" width="800" height="68" fill="#2e2109" opacity="0.5"/><line x1="0" y1="382" x2="800" y2="382" stroke="#f9f2eb" stroke-width="1.6" opacity="0.2"/>
+      <!-- Classical neoclassical pediment evoking Whitehall -->
+      <polygon points="88,92 286,38 484,92" fill="#f9f2eb" opacity="0.82"/>
+      <rect x="98" y="88" width="376" height="10" rx="3" fill="#2e2109"/>
+      <rect x="116" y="104" width="340" height="42" rx="6" fill="#2e2109" stroke="#f9f2eb" stroke-width="2" opacity="0.63"/><rect x="138" y="118" width="160" height="12" rx="6" fill="#f9f2eb" opacity="0.72"/><rect x="116" y="158" width="340" height="42" rx="6" fill="#2e2109" stroke="#f9f2eb" stroke-width="2" opacity="0.75"/><rect x="138" y="172" width="144" height="12" rx="6" fill="#f9f2eb" opacity="0.72"/><rect x="116" y="212" width="340" height="42" rx="6" fill="#2e2109" stroke="#f9f2eb" stroke-width="2" opacity="0.87"/><rect x="138" y="226" width="128" height="12" rx="6" fill="#f9f2eb" opacity="0.72"/><rect x="116" y="266" width="340" height="42" rx="6" fill="#2e2109" stroke="#0ec7de" stroke-width="3.5" opacity="0.99"/><rect x="138" y="280" width="112" height="12" rx="6" fill="#0ec7de" opacity="0.72"/><rect x="116" y="320" width="340" height="42" rx="6" fill="#2e2109" stroke="#0ec7de" stroke-width="3.5" opacity="1.00"/><rect x="138" y="334" width="96" height="12" rx="6" fill="#0ec7de" opacity="0.72"/>
+      <!-- Heart pulse monitor running beside every career rung -->
+      <!-- Top rung: smooth gentle heartbeat -->
+      <polyline points="484,125 538,125 548,112 558,136 568,125 712,125" fill="none" stroke="#f9f2eb" stroke-width="3" opacity="0.65"/>
+      <!-- Mid rung: faster pulse -->
+      <polyline points="484,232 518,232 528,208 538,252 548,232 586,232 596,208 606,252 616,232 712,232" fill="none" stroke="#348a7b" stroke-width="3.5"/>
+      <!-- Bottom rungs: intense spiked cardiac stress -->
+      <polyline points="484,338 504,338 514,296 526,368 538,338 558,338 568,286 580,368 592,338 612,338 622,292 634,368 646,338 712,338"
+                fill="none" stroke="#0ec7de" stroke-width="4.5" stroke-linejoin="round"/>
+      <!-- Crisp heart emblem at lower right highlighting risk -->
+      <path d="M 718 286 C 692 266 692 242 708 238 C 714 236 717 242 718 246 C 719 242 722 236 728 238 C 744 242 744 266 718 286 Z"
+            fill="#0ec7de"/>
+      <!-- Vertical dashed guide separating building & monitor -->
+      <line x1="472" y1="100" x2="472" y2="376" stroke="#f9f2eb" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.28"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f9f2eb" stroke-opacity=".13"/></svg>

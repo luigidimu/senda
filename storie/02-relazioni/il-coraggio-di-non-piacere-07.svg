@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s15-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s15-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Distant dimmed obsession podium & tilted crown fading behind -->
+      <g opacity="0.34">
+        <rect x="92" y="220" width="56" height="156" rx="4" fill="#512820" stroke="#d69e8f" stroke-width="2"/>
+        <rect x="152" y="142" width="68" height="234" rx="4" fill="#512820" stroke="#d69e8f" stroke-width="2"/>
+        <rect x="224" y="248" width="52" height="128" rx="4" fill="#512820" stroke="#d69e8f" stroke-width="2"/>
+        <polygon points="154,116 164,86 184,104 198,82 212,108 228,94 222,126" fill="#d69e8f" transform="rotate(-14 190 104)"/>
+      </g>
+      <!-- Dropped whip curving harmlessly to the ground -->
+      <path d="M 192 368 Q 254 328 312 356 Q 354 374 378 342" fill="none" stroke="#d69e8f" stroke-width="5" stroke-linecap="round"/>
+      <rect x="148" y="362" width="52" height="10" rx="5" fill="#512820" stroke="#d69e8f" stroke-width="2"/>
+      <!-- Open luminous horizon & peaceful golden path -->
+      <circle cx="578" cy="188" r="152" fill="#E8846B" opacity="0.14"/><circle cx="578" cy="188" r="109.4" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.36"/>
+      <path d="M 332 376 L 560 226 L 598 226 L 748 376 Z" fill="#E8846B" opacity="0.28"/>
+      <path d="M 332 376 L 560 226" fill="none" stroke="#E8846B" stroke-width="4"/>
+      <path d="M 748 376 L 598 226" fill="none" stroke="#E8846B" stroke-width="4"/>
+      <!-- Calm symmetric hills -->
+      <path d="M 304 376 Q 436 254 578 316 Q 690 264 780 376 Z" fill="#512820" opacity="0.4"/>
+      <!-- Ordinary radiant figure stepping serenely forward -->
+      <g opacity="1.0"><circle cx="568" cy="156" r="21.6" fill="#F7F3EC"/><path d="M 538.6 257.9 L 538.6 214.8 A 29.4 29.4 0 0 1 597.4 214.8 L 597.4 257.9 Z" fill="#F7F3EC"/><rect x="546.4" y="255.9" width="17.6" height="66.6" rx="4.9" fill="#F7F3EC"/><rect x="571.9" y="255.9" width="17.6" height="66.6" rx="4.9" fill="#F7F3EC"/></g>
+      <circle cx="568" cy="156" r="34" fill="none" stroke="#E8846B" stroke-width="2.5" opacity="0.65"/>
+      <!-- Balanced soft constellation of ordinary stars -->
+      <polygon points="442,109 444.52,115.48 451,118 444.52,120.52 442,127 439.48,120.52 433,118 439.48,115.48" fill="#F7F3EC"/>
+      <polygon points="686,97 689.08,104.92 697,108 689.08,111.08 686,119 682.92,111.08 675,108 682.92,104.92" fill="#F7F3EC"/>
+      <polygon points="632,67 633.96,72.04 639,74 633.96,75.96 632,81 630.04,75.96 625,74 630.04,72.04" fill="#E8846B"/>
+      <polygon points="498,66 499.68,70.32 504,72 499.68,73.68 498,78 496.32,73.68 492,72 496.32,70.32" fill="#d26d55"/>
+      <circle cx="386" cy="162" r="4" fill="#c77765"/>
+      <circle cx="722" cy="186" r="5" fill="#d26d55"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

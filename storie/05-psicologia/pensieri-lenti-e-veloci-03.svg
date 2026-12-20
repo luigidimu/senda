@@ -1,0 +1,15 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s41-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s41-3-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#171827" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <path d="M 400 184 L 514.0 184.0 A 114 114 0 0 1 480.6 264.6 Z" fill="#E07A5F" opacity="0.92"/><path d="M 400 184 L 480.6 264.6 A 114 114 0 0 1 400.0 298.0 Z" fill="#F5F3EE" opacity="0.35"/><path d="M 400 184 L 400.0 298.0 A 114 114 0 0 1 319.4 264.6 Z" fill="#E07A5F" opacity="0.35"/><path d="M 400 184 L 319.4 264.6 A 114 114 0 0 1 286.0 184.0 Z" fill="#F5F3EE" opacity="0.35"/><path d="M 400 184 L 286.0 184.0 A 114 114 0 0 1 319.4 103.4 Z" fill="#E07A5F" opacity="0.92"/><path d="M 400 184 L 319.4 103.4 A 114 114 0 0 1 400.0 70.0 Z" fill="#F5F3EE" opacity="0.35"/><path d="M 400 184 L 400.0 70.0 A 114 114 0 0 1 480.6 103.4 Z" fill="#E07A5F" opacity="0.35"/><path d="M 400 184 L 480.6 103.4 A 114 114 0 0 1 514.0 184.0 Z" fill="#F5F3EE" opacity="0.35"/>
+      <circle cx="400" cy="184" r="114" fill="none" stroke="#F5F3EE" stroke-width="4"/>
+      <circle cx="400" cy="184" r="22" fill="#222138" stroke="#F5F3EE" stroke-width="3"/>
+      <!-- Pointer triangle at top -->
+      <polygon points="400,86 382,48 418,48" fill="#E07A5F"/>
+      <!-- Left low anchor & Right high anchor gauges -->
+      <rect x="116" y="302" width="128" height="16" rx="8" fill="#171827"/>
+      <rect x="116" y="302" width="32" height="16" rx="8" fill="#F5F3EE"/>
+      <rect x="556" y="302" width="128" height="16" rx="8" fill="#171827"/>
+      <rect x="556" y="302" width="104" height="16" rx="8" fill="#E07A5F"/>
+      <line x1="286" y1="226" x2="180" y2="294" stroke="#F5F3EE" stroke-width="2" stroke-dasharray="4 5" opacity="0.5"/>
+      <line x1="514" y1="226" x2="620" y2="294" stroke="#E07A5F" stroke-width="2" stroke-dasharray="4 5" opacity="0.65"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

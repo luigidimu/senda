@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s168-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s168-3-sfondo)"/><g class="opera">
+      <!-- Architectural chart card backdrop -->
+      <rect x="74" y="64" width="652" height="322" rx="16" fill="#172439" opacity="0.58" stroke="#eff4fc" stroke-width="2" stroke-opacity="0.28"/>
+      <!-- Subtle chart grid -->
+      <line x1="126" y1="128" x2="674" y2="128" stroke="#8b9ab6" stroke-width="1" stroke-dasharray="4 8" opacity="0.28"/>
+      <line x1="126" y1="204" x2="674" y2="204" stroke="#8b9ab6" stroke-width="1" stroke-dasharray="4 8" opacity="0.28"/>
+      <line x1="126" y1="280" x2="674" y2="280" stroke="#8b9ab6" stroke-width="1" stroke-dasharray="4 8" opacity="0.28"/>
+      <!-- Axes -->
+      <line x1="126" y1="100" x2="126" y2="344" stroke="#eff4fc" stroke-width="3" opacity="0.65"/>
+      <line x1="126" y1="344" x2="684" y2="344" stroke="#eff4fc" stroke-width="3" opacity="0.65"/>
+      <!-- Dim cramming forgetting curve plunging steeply -->
+      <path d="M 126 138 Q 168 312 318 338" fill="none" stroke="#8b9ab6" stroke-width="4" stroke-dasharray="8 8" opacity="0.65"/>
+      <!-- Luminous spaced-repetition curve bouncing higher & flatter across 4 review nodes -->
+      <path d="M 126 138 Q 168 236 226 248 L 226 124 Q 302 192 384 202 L 384 114 Q 474 154 552 162 L 552 106 Q 618 118 672 126"
+            fill="none" stroke="#f69370" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Spaced review anchor pins along the axis -->
+      <circle cx="226" cy="124" r="10" fill="#eff4fc" stroke="#f69370" stroke-width="3"/>
+      <circle cx="384" cy="114" r="10" fill="#eff4fc" stroke="#f69370" stroke-width="3"/>
+      <circle cx="552" cy="106" r="11" fill="#eff4fc" stroke="#f69370" stroke-width="3"/>
+      <circle cx="672" cy="126" r="42" fill="#f69370" opacity="0.22"/><circle cx="672" cy="126" r="30.2" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="672" cy="126" r="14" fill="#f69370"/>
+      <!-- Vertical rhythm markers -->
+      <line x1="226" y1="252" x2="226" y2="344" stroke="#eff4fc" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.4"/>
+      <line x1="384" y1="208" x2="384" y2="344" stroke="#eff4fc" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.4"/>
+      <line x1="552" y1="168" x2="552" y2="344" stroke="#eff4fc" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.4"/>
+      <!-- Tick dots on timeline -->
+      <circle cx="226" cy="344" r="6" fill="#eff4fc"/>
+      <circle cx="384" cy="344" r="6" fill="#eff4fc"/>
+      <circle cx="552" cy="344" r="6" fill="#eff4fc"/>
+      <circle cx="672" cy="344" r="6" fill="#f69370"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

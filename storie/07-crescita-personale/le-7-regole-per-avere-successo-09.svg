@@ -1,0 +1,11 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s61-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s61-9-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#1e2a23" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F6F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Intact golden egg protected in nest -->
+      <circle cx="200" cy="206" r="98" fill="#D4A03D" opacity="0.18"/><circle cx="200" cy="206" r="70.6" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.5"/>
+      <ellipse cx="200" cy="206" rx="48" ry="66" fill="#D4A03D"/>
+      <path d="M 118 268 Q 200 336 282 268" fill="none" stroke="#F6F3EC" stroke-width="10" stroke-linecap="round"/>
+      <!-- RIGHT: Cracked empty shell -->
+      <polygon points="546,278 564,218 584,252 600,206 616,252 636,218 654,278" fill="none" stroke="#96a193" stroke-width="5" stroke-linejoin="round"/>
+      <line x1="518" y1="308" x2="682" y2="308" stroke="#96a193" stroke-width="4" stroke-dasharray="6 6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

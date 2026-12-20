@@ -1,0 +1,13 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s81-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s81-4-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#0f262f" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Rigid huge gray megastore left -->
+      <rect x="76" y="132" width="298" height="234" fill="#0f262f" stroke="#839ca1" stroke-width="3"/>
+      <rect x="114" y="178" width="222" height="22" fill="#839ca1" opacity="0.35"/>
+      <rect x="114" y="232" width="222" height="22" fill="#839ca1" opacity="0.35"/>
+      <!-- Warm artisan bakery arch & golden loaf right -->
+      <circle cx="584" cy="232" r="128" fill="#D9A441" opacity="0.16"/><circle cx="584" cy="232" r="92.2" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.45"/>
+      <path d="M 484 366 L 484 214 A 100 100 0 0 1 684 214 L 684 366 Z" fill="#F5F3EC"/>
+      <ellipse cx="584" cy="272" rx="64" ry="38" fill="#D9A441"/>
+      <line x1="558" y1="254" x2="574" y2="274" stroke="#F5F3EC" stroke-width="4" stroke-linecap="round"/>
+      <line x1="588" y1="250" x2="604" y2="270" stroke="#F5F3EC" stroke-width="4" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

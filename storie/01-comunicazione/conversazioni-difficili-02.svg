@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s2-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s2-2-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#111f30" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Two angled frames tilting inward -->
+      <g transform="translate(186, 118) rotate(-8)">
+        <rect x="0" y="0" width="168" height="196" rx="10" fill="#111f30" stroke="#F6F2EA" stroke-width="4"/>
+        <circle cx="84" cy="86" r="34" fill="#F6F2EA" opacity="0.82"/>
+        <rect x="34" y="138" width="100" height="18" rx="4" fill="#8692a2"/>
+      </g>
+      <g transform="translate(446, 118) rotate(8)">
+        <rect x="0" y="0" width="168" height="196" rx="10" fill="#111f30" stroke="#D96B43" stroke-width="4"/>
+        <polygon points="84,48 128,118 40,118" fill="#D96B43"/>
+        <rect x="34" y="138" width="100" height="18" rx="4" fill="#8692a2"/>
+      </g>
+      <!-- Shared glowing bridge dot uniting both -->
+      <circle cx="400" cy="214" r="48" fill="#D96B43" opacity="0.2"/><circle cx="400" cy="214" r="34.6" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="400" cy="214" r="20" fill="#F6F2EA"/>
+      <circle cx="400" cy="214" r="8" fill="#D96B43"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

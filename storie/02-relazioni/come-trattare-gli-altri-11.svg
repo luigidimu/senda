@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s11-11-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s11-11-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- LEFT: Messy draft sheet -->
+      <g transform="translate(116, 128)" opacity="0.65">
+        <rect x="0" y="0" width="176" height="222" rx="8" fill="#512820" stroke="#d69e8f" stroke-width="3"/>
+        <line x1="28" y1="44" x2="138" y2="54" stroke="#d69e8f" stroke-width="6" stroke-linecap="round"/>
+        <line x1="34" y1="86" x2="152" y2="74" stroke="#d69e8f" stroke-width="6" stroke-linecap="round"/>
+        <line x1="26" y1="126" x2="120" y2="138" stroke="#d69e8f" stroke-width="6" stroke-linecap="round"/>
+        <line x1="38" y1="170" x2="146" y2="162" stroke="#d69e8f" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <!-- Transform arrow -->
+      <line x1="322" y1="238" x2="438" y2="238" stroke="#E8846B" stroke-width="5" stroke-dasharray="8 7"/>
+      <polygon points="452,238 426,222 426,254" fill="#E8846B"/>
+      <!-- RIGHT: Crisp polished report under golden crown -->
+      <g transform="translate(476, 128)">
+        <circle cx="94" cy="0" r="74" fill="#E8846B" opacity="0.14"/><circle cx="94" cy="0" r="53.3" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.4"/>
+        <!-- Minimalist crown above report -->
+        <polygon points="48,-16 56,-52 78,-32 94,-58 110,-32 132,-52 140,-16" fill="#E8846B"/>
+        <rect x="0" y="0" width="188" height="228" rx="10" fill="#F7F3EC"/>
+        <rect x="28" y="34" width="96" height="12" rx="4" fill="#E8846B"/>
+        <rect x="28" y="68" width="132" height="8" rx="4" fill="#512820" opacity="0.55"/>
+        <rect x="28" y="92" width="118" height="8" rx="4" fill="#512820" opacity="0.55"/>
+        <rect x="28" y="116" width="132" height="8" rx="4" fill="#512820" opacity="0.55"/>
+        <rect x="28" y="152" width="132" height="44" rx="6" fill="#E8846B" opacity="0.22"/>
+        <circle cx="140" cy="174" r="18" fill="#E8846B"/><polyline points="131.4,174.7 137.8,181.6 149.4,167.5" fill="none" stroke="#F7F3EC" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

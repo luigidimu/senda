@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s1-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s1-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#111f30" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Weathered central wall opening into an arched doorway -->
+      <rect x="366" y="46" width="68" height="330" fill="#111f30" opacity="0.65"/>
+      <path d="M 358 376 L 358 176 A 42 42 0 0 1 442 176 L 442 376 Z" fill="#1E3A5F"/>
+      <!-- Left: sharp jagged shout rays striking the lens -->
+      <polyline points="118,162 172,188 158,208 242,202 224,224 316,220"
+                fill="none" stroke="#8692a2" stroke-width="5" stroke-linejoin="round" opacity="0.72"/>
+      <polyline points="134,274 188,246 184,264 252,240 250,256 318,236"
+                fill="none" stroke="#D96B43" stroke-width="4" stroke-linejoin="round" opacity="0.65"/>
+      <!-- Left speaker silhouette -->
+      <g opacity="1.0"><circle cx="108" cy="184" r="18.7" fill="#526680"/><path d="M 82.5 272.4 L 82.5 235.0 A 25.5 25.5 0 0 1 133.5 235.0 L 133.5 272.4 Z" fill="#526680"/><rect x="89.3" y="270.4" width="15.3" height="57.8" rx="4.2" fill="#526680"/><rect x="111.4" y="270.4" width="15.3" height="57.8" rx="4.2" fill="#526680"/></g>
+      <!-- Center: radiant magnifying heart-lens inside arch doorway -->
+      <circle cx="400" cy="224" r="96" fill="#D96B43" opacity="0.2"/><circle cx="400" cy="224" r="69.1" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="400" cy="224" r="64" fill="#111f30" stroke="#F6F2EA" stroke-width="4"/>
+      <circle cx="400" cy="224" r="50" fill="none" stroke="#D96B43" stroke-width="2" opacity="0.6"/>
+      <path d="M 400 252 C 368 230 368 202 386 198 C 394 196 398 203 400 208 C 402 203 406 196 414 198 C 432 202 432 230 400 252 Z"
+            fill="#D96B43"/>
+      <!-- Right: smooth warm concentric dialogue waves emerging -->
+      <path d="M 476 178 Q 518 224 476 270" fill="none" stroke="#D96B43" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 510 156 Q 566 224 510 292" fill="none" stroke="#F6F2EA" stroke-width="3.5" stroke-linecap="round" opacity="0.78"/>
+      <path d="M 546 138 Q 614 224 546 310" fill="none" stroke="#D96B43" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+      <!-- Right receptive listener silhouette -->
+      <g opacity="1.0"><circle cx="676" cy="184" r="18.7" fill="#F6F2EA"/><path d="M 650.5 272.4 L 650.5 235.0 A 25.5 25.5 0 0 1 701.5 235.0 L 701.5 272.4 Z" fill="#F6F2EA"/><rect x="657.3" y="270.4" width="15.3" height="57.8" rx="4.2" fill="#F6F2EA"/><rect x="679.4" y="270.4" width="15.3" height="57.8" rx="4.2" fill="#F6F2EA"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

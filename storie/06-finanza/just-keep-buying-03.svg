@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s59-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s59-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0d1820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Long rising market terrace backdrop -->
+      <path d="M 96 368 Q 368 334 714 96" fill="none" stroke="#F6F3EB" stroke-width="3" opacity="0.22"/>
+      <!-- Upper fast path: lump-sum large golden sphere soaring early -->
+      <circle cx="644" cy="114" r="78" fill="#C59B43" opacity="0.16"/><circle cx="644" cy="114" r="56.2" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.42"/>
+      <path d="M 118 278 Q 364 242 644 114" fill="none" stroke="#C59B43" stroke-width="6.5" stroke-linecap="round"/>
+      <circle cx="118" cy="278" r="24" fill="#C59B43" stroke="#F6F3EB" stroke-width="3"/>
+      <circle cx="644" cy="114" r="30" fill="#C59B43"/>
+      <polygon points="644,100 647.92,110.08 658,114 647.92,117.92 644,128 640.08,117.92 630,114 640.08,110.08" fill="#F6F3EB"/>
+      <!-- Lower calm path: 4 neat evenly-spaced stepping-stone deposits moving forward -->
+      <path d="M 118 336 Q 388 320 658 214" fill="none" stroke="#F6F3EB" stroke-width="4" stroke-dasharray="8 7" stroke-linecap="round"/>
+      <circle cx="198" cy="330" r="14" fill="#F6F3EB"/>
+      <circle cx="318" cy="314" r="14" fill="#F6F3EB"/>
+      <circle cx="438" cy="288" r="14" fill="#F6F3EB"/>
+      <circle cx="558" cy="250" r="14" fill="#F6F3EB"/>
+      <circle cx="658" cy="214" r="20" fill="#4c5a64" stroke="#F6F3EB" stroke-width="3"/>
+      <circle cx="658" cy="214" r="13" fill="#F6F3EB"/><polyline points="651.8,214.5 656.4,219.5 664.8,209.3" fill="none" stroke="#12212d" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Starting gate pole -->
+      <line x1="118" y1="226" x2="118" y2="376" stroke="#828a8f" stroke-width="3" stroke-dasharray="5 5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

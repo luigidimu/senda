@@ -1,0 +1,36 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s8-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s8-7-sfondo)"/><g class="opera">
+      <!-- Background subtle radial contour rings -->
+      <circle cx="486" cy="226" r="174" fill="none" stroke="#F6F2EA" stroke-width="1.2" stroke-dasharray="5 9" opacity="0.18"/>
+      <circle cx="486" cy="226" r="120" fill="none" stroke="#F6F2EA" stroke-width="1.2" stroke-dasharray="5 9" opacity="0.22"/>
+      <!-- Left inset: diagnostic narrow corridor forcing one direction -->
+      <g transform="translate(64, 134)" opacity="0.62">
+        <rect x="0" y="0" width="222" height="182" rx="14" fill="#111f30" stroke="#8692a2" stroke-width="2.5"/>
+        <!-- Rigid parallel walls -->
+        <rect x="30" y="44" width="162" height="18" rx="4" fill="#8692a2"/>
+        <rect x="30" y="118" width="162" height="18" rx="4" fill="#8692a2"/>
+        <!-- Forced single arrow -->
+        <line x1="34" y1="90" x2="174" y2="90" stroke="#F6F2EA" stroke-width="6" stroke-linecap="round"/>
+        <polygon points="190,90 166,76 166,104" fill="#F6F2EA"/>
+      </g>
+      <!-- Right hero: open compass rose radiating 4 luminous branching options -->
+      <g transform="translate(486, 226)">
+        <circle cx="0" cy="0" r="148" fill="#D96B43" opacity="0.12"/><circle cx="0" cy="0" r="106.6" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.36"/>
+        <!-- Radial dashed guide spokes -->
+        <line x1="0" y1="0" x2="0" y2="-142" stroke="#F6F2EA" stroke-width="3.5" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="132" y2="-56" stroke="#D96B43" stroke-width="6" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="112" y2="96" stroke="#F6F2EA" stroke-width="3.5" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="-92" y2="112" stroke="#855550" stroke-width="3.5" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="-122" y2="-68" stroke="#F6F2EA" stroke-width="3.5" stroke-dasharray="6 6" opacity="0.7"/>
+        <!-- Destination flag stars -->
+        <circle cx="0" cy="-142" r="14" fill="#F6F2EA"/>
+        <circle cx="132" cy="-56" r="22" fill="#D96B43"/>
+        <polygon points="132,-67 135.08,-59.08 143,-56 135.08,-52.92 132,-45 128.92,-52.92 121,-56 128.92,-59.08" fill="#F6F2EA"/>
+        <circle cx="112" cy="96" r="14" fill="#F6F2EA"/>
+        <circle cx="-92" cy="112" r="12" fill="#855550"/>
+        <circle cx="-122" cy="-68" r="10" fill="#8692a2"/>
+        <!-- Crisp central compass hub -->
+        <circle cx="0" cy="0" r="36" fill="#111f30" stroke="#F6F2EA" stroke-width="4"/>
+        <polygon points="0,-24 8,0 0,24 -8,0" fill="#D96B43"/>
+        <circle cx="0" cy="0" r="7" fill="#F6F2EA"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

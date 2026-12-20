@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s59-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s59-9-sfondo)"/><g class="opera">
+      <!-- Shared starting baseline on left -->
+      <line x1="68" y1="224" x2="148" y2="224" stroke="#F6F3EB" stroke-width="2" stroke-dasharray="4 6" opacity="0.4"/>
+      <!-- UPPER TERRAIN: Favorable sunlit golden decade -->
+      <path d="M 104 202 Q 268 182 424 142 T 712 88" fill="none" stroke="#C59B43" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="712" cy="88" r="66" fill="#C59B43" opacity="0.16"/><circle cx="712" cy="88" r="47.5" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.42"/>
+      <circle cx="712" cy="88" r="16" fill="#C59B43"/>
+      <polygon points="712,78 714.8,85.2 722,88 714.8,90.8 712,98 709.2,90.8 702,88 709.2,85.2" fill="#F6F3EB"/>
+      <!-- Twin steady monthly coin dots along top road -->
+      <circle cx="242" cy="182" r="9" fill="#F6F3EB"/>
+      <circle cx="382" cy="152" r="9" fill="#F6F3EB"/>
+      <circle cx="524" cy="116" r="9" fill="#F6F3EB"/>
+      <!-- Saver A pushing identical coin forward -->
+      <g opacity="1.0"><circle cx="132" cy="128" r="12.3" fill="#F6F3EB"/><path d="M 115.2 186.2 L 115.2 161.6 A 16.8 16.8 0 0 1 148.8 161.6 L 148.8 186.2 Z" fill="#F6F3EB"/><rect x="119.7" y="184.2" width="10.1" height="38.1" rx="2.8" fill="#F6F3EB"/><rect x="134.2" y="184.2" width="10.1" height="38.1" rx="2.8" fill="#F6F3EB"/></g>
+      <circle cx="178" cy="186" r="14" fill="#C59B43"/>
+      <!-- LOWER TERRAIN: Rocky storm sequence despite identical effort -->
+      <path d="M 104 268 Q 222 366 364 336 T 558 314 T 712 246" fill="none" stroke="#828a8f" stroke-width="7" stroke-linecap="round"/>
+      <!-- Storm cloud hovering over early dip -->
+      <path d="M 218 272 Q 218 250 242 250 Q 262 234 286 252 Q 304 256 298 272 Z" fill="#0d1820" stroke="#828a8f" stroke-width="2"/>
+      <!-- Twin identical steady monthly coin dots along tough road -->
+      <circle cx="242" cy="342" r="9" fill="#F6F3EB"/>
+      <circle cx="382" cy="332" r="9" fill="#F6F3EB"/>
+      <circle cx="524" cy="316" r="9" fill="#F6F3EB"/>
+      <circle cx="712" cy="246" r="15" fill="#4c5a64" stroke="#F6F3EB" stroke-width="2.6"/>
+      <!-- Saver B pushing identical coin forward -->
+      <g opacity="1.0"><circle cx="132" cy="266" r="12.3" fill="#4c5a64"/><path d="M 115.2 324.2 L 115.2 299.6 A 16.8 16.8 0 0 1 148.8 299.6 L 148.8 324.2 Z" fill="#4c5a64"/><rect x="119.7" y="322.2" width="10.1" height="38.1" rx="2.8" fill="#4c5a64"/><rect x="134.2" y="322.2" width="10.1" height="38.1" rx="2.8" fill="#4c5a64"/></g>
+      <circle cx="178" cy="322" r="14" fill="#76683f"/>
+      <!-- Vertical altitude gap showing pure sequence luck -->
+      <line x1="712" y1="114" x2="712" y2="224" stroke="#F6F3EB" stroke-width="2.2" stroke-dasharray="5 6" opacity="0.55"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

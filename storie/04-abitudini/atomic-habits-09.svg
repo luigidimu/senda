@@ -1,0 +1,39 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="p-atomic-habits-09-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#142F2B"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#142F2B"/><rect class="sfondo" width="800" height="450" fill="url(#p-atomic-habits-09-sfondo)"/><g class="opera">
+      <!-- Tabletop horizon -->
+      <rect x="0" y="336" width="800" height="114" fill="#0E1D1B" opacity="0.5"/>
+      <line x1="0" y1="336" x2="800" y2="336" stroke="#F5F2EB" stroke-width="2" opacity="0.24"/>
+
+      <!-- Center golden threshold line (0 degrees) -->
+      <line x1="400" y1="42" x2="400" y2="386" stroke="#E09F3E" stroke-width="3" stroke-dasharray="7 6"/>
+      <!-- Minimalist thermometer on threshold -->
+      <rect x="386" y="88" width="28" height="140" rx="14" fill="#0E1D1B" stroke="#F5F2EB" stroke-width="3"/>
+      <rect x="394" y="138" width="12" height="82" rx="6" fill="#E09F3E"/>
+      <circle cx="400" cy="232" r="22" fill="#E09F3E" stroke="#F5F2EB" stroke-width="3"/>
+
+      <!-- LEFT: Frozen solid geometric ice cube -->
+      <g transform="translate(152, 168)">
+        <polygon points="84,0 168,42 84,84 0,42" fill="#F5F2EB" opacity="0.92"/>
+        <polygon points="0,42 84,84 84,168 0,126" fill="#4C8277" opacity="0.72"/>
+        <polygon points="168,42 84,84 84,168 168,126" fill="#F5F2EB" opacity="0.55"/>
+        <!-- Subtle inner highlight facet -->
+        <polyline points="24,42 84,14 144,42" fill="none" stroke="#142F2B" stroke-width="2" opacity="0.2"/>
+        <!-- Small frost dots -->
+        <circle cx="-24" cy="64" r="5" fill="#F5F2EB" opacity="0.4"/>
+        <circle cx="-8" cy="22" r="4" fill="#F5F2EB" opacity="0.32"/>
+      </g>
+
+      <!-- RIGHT: Melting breakthrough into luminous expanding water ripples -->
+      <g transform="translate(592, 336)">
+        <ellipse cx="0" cy="0" rx="142" ry="26" fill="none" stroke="#E09F3E" stroke-width="2.5" opacity="0.48"/>
+        <ellipse cx="0" cy="0" rx="104" ry="18" fill="none" stroke="#F5F2EB" stroke-width="3" opacity="0.72"/>
+        <ellipse cx="0" cy="0" rx="64" ry="12" fill="#E09F3E" opacity="0.88"/>
+        <!-- Smaller softened ice gem melting into pool -->
+        <polygon points="0,-104 42,-80 0,-56 -42,-80" fill="#F5F2EB" opacity="0.9"/>
+        <polygon points="-42,-80 0,-56 0,-18 -42,-42" fill="#4C8277" opacity="0.78"/>
+        <polygon points="42,-80 0,-56 0,-18 42,-42" fill="#F5F2EB" opacity="0.6"/>
+        <!-- Rising radiant breakthrough drop -->
+        <circle cx="0" cy="-142" r="9" fill="#E09F3E"/>
+        <circle cx="-54" cy="-118" r="5" fill="#F5F2EB" opacity="0.7"/>
+        <circle cx="58" cy="-112" r="6" fill="#E09F3E" opacity="0.75"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

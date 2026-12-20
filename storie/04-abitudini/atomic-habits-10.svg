@@ -1,0 +1,46 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="p-atomic-habits-10-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#142F2B"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#142F2B"/><rect class="sfondo" width="800" height="450" fill="url(#p-atomic-habits-10-sfondo)"/><g class="opera">
+      <!-- Floor -->
+      <rect x="0" y="366" width="800" height="84" fill="#0E1D1B" opacity="0.5"/>
+      <line x1="0" y1="366" x2="800" y2="366" stroke="#F5F2EB" stroke-width="1.5" opacity="0.18"/>
+
+      <!-- Radiant glowing cable linking bike pedal sensor to screen -->
+      <path d="M 272 308 Q 396 364 522 282" fill="none" stroke="#E09F3E" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 272 308 Q 396 364 522 282" fill="none" stroke="#F5F2EB" stroke-width="2" stroke-dasharray="8 10" stroke-linecap="round"/>
+
+      <!-- Left: Geometric stationary exercise bike -->
+      <g transform="translate(106, 98)">
+        <!-- Base stabilizer -->
+        <rect x="30" y="252" width="208" height="16" rx="8" fill="#4C8277"/>
+        <!-- Front flywheel -->
+        <circle cx="204" cy="182" r="52" fill="#0E1D1B" stroke="#F5F2EB" stroke-width="6"/>
+        <circle cx="204" cy="182" r="34" fill="none" stroke="#E09F3E" stroke-width="3" stroke-dasharray="8 6"/>
+        <circle cx="204" cy="182" r="10" fill="#E09F3E"/>
+        <!-- Frame posts -->
+        <line x1="78" y1="252" x2="122" y2="112" stroke="#F5F2EB" stroke-width="10" stroke-linecap="round"/>
+        <line x1="122" y1="186" x2="204" y2="182" stroke="#F5F2EB" stroke-width="9"/>
+        <line x1="194" y1="252" x2="174" y2="86" stroke="#F5F2EB" stroke-width="10" stroke-linecap="round"/>
+        <!-- Saddle & handlebar -->
+        <line x1="94" y1="112" x2="146" y2="112" stroke="#E09F3E" stroke-width="12" stroke-linecap="round"/>
+        <line x1="158" y1="86" x2="204" y2="86" stroke="#E09F3E" stroke-width="10" stroke-linecap="round"/>
+        <!-- Glowing amber pedal crank -->
+        <circle cx="144" cy="198" r="24" fill="#E09F3E"/>
+        <circle cx="144" cy="198" r="8" fill="#142F2B"/>
+        <line x1="144" y1="198" x2="168" y2="218" stroke="#F5F2EB" stroke-width="5" stroke-linecap="round"/>
+      </g>
+
+      <!-- Right: Lit cinema/TV screen with bold Play triangle -->
+      <g transform="translate(468, 92)">
+        <!-- Screen glow halo -->
+        <rect x="-14" y="-14" width="278" height="196" rx="22" fill="#E09F3E" opacity="0.16"/>
+        <!-- TV frame -->
+        <rect x="0" y="0" width="250" height="168" rx="14" fill="#0E1D1B" stroke="#F5F2EB" stroke-width="5"/>
+        <!-- Inner glowing canvas -->
+        <rect x="14" y="14" width="222" height="140" rx="8" fill="#1F4E46"/>
+        <!-- Play circle + triangle -->
+        <circle cx="125" cy="84" r="44" fill="#E09F3E"/>
+        <polygon points="113,62 152,84 113,106" fill="#F5F2EB"/>
+        <!-- TV Stand -->
+        <line x1="125" y1="168" x2="125" y2="262" stroke="#F5F2EB" stroke-width="8"/>
+        <rect x="70" y="258" width="110" height="14" rx="6" fill="#F5F2EB"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

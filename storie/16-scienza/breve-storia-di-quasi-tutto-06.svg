@@ -1,0 +1,44 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s151-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s151-6-sfondo)"/><g class="opera">
+      <!-- Dark atmospheric vignette framing microscope lens -->
+      <circle cx="400" cy="225" r="240" fill="#1e2811" opacity="0.45"/>
+      <!-- Monumental circular lens viewport -->
+      <circle cx="400" cy="225" r="192" fill="#87b0ff" opacity="0.14"/><circle cx="400" cy="225" r="138.2" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="400" cy="225" r="164" fill="#3d4f15" stroke="#f1f5ec" stroke-width="5"/>
+      <circle cx="400" cy="225" r="146" fill="none" stroke="#f1f5ec" stroke-width="1.2" stroke-dasharray="5 8" opacity="0.28"/>
+      <!-- Faint concentric crosshair ticks -->
+      <line x1="252" y1="225" x2="274" y2="225" stroke="#f1f5ec" stroke-width="1.8" opacity="0.3"/>
+      <line x1="526" y1="225" x2="548" y2="225" stroke="#f1f5ec" stroke-width="1.8" opacity="0.3"/>
+      <line x1="400" y1="77" x2="400" y2="99" stroke="#f1f5ec" stroke-width="1.8" opacity="0.3"/>
+      <line x1="400" y1="351" x2="400" y2="373" stroke="#f1f5ec" stroke-width="1.8" opacity="0.3"/>
+      <!-- Friendly glowing geometric microbes orbiting harmoniously -->
+      <!-- Capsule bacterium 1 with tail flagellum -->
+      <g transform="translate(334, 178) rotate(-28)">
+        <rect x="-34" y="-14" width="68" height="28" rx="14" fill="#f1f5ec"/>
+        <circle cx="-12" cy="0" r="5" fill="#87b0ff"/>
+        <circle cx="10" cy="0" r="4" fill="#1e2811" opacity="0.45"/>
+        <path d="M 34 0 Q 52 -12 68 2" fill="none" stroke="#f1f5ec" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <!-- Capsule bacterium 2 -->
+      <g transform="translate(466, 268) rotate(22)">
+        <rect x="-32" y="-13" width="64" height="26" rx="13" fill="#87b0ff"/>
+        <circle cx="-8" cy="0" r="5" fill="#f1f5ec"/>
+        <path d="M -32 0 Q -50 14 -68 -2" fill="none" stroke="#87b0ff" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <!-- Ring colony (cocci) -->
+      <g transform="translate(466, 152)">
+        <circle cx="0" cy="0" r="24" fill="none" stroke="#687749" stroke-width="1.5" stroke-dasharray="3 4"/>
+        <circle cx="0" cy="-22" r="9" fill="#87b0ff"/>
+        <circle cx="20" cy="-7" r="9" fill="#f1f5ec"/>
+        <circle cx="13" cy="18" r="9" fill="#87b0ff"/>
+        <circle cx="-13" cy="18" r="9" fill="#f1f5ec"/>
+        <circle cx="-20" cy="-7" r="9" fill="#687749"/>
+      </g>
+      <!-- Spiral spirochete -->
+      <path d="M 304 268 Q 318 242 332 268 T 360 268 T 388 268" fill="none" stroke="#f1f5ec" stroke-width="5" stroke-linecap="round"/>
+      <!-- Center blooming radiolarian star microbe -->
+      <circle cx="402" cy="222" r="24" fill="#1e2811" stroke="#87b0ff" stroke-width="3.5"/>
+      <polygon points="402,206 406.48,217.52 418,222 406.48,226.48 402,238 397.52,226.48 386,222 397.52,217.52" fill="#f1f5ec"/>
+      <!-- Floating micro-dots filling ecosystem -->
+      <circle cx="318.0" cy="224.0" r="5.0" fill="#87b0ff" opacity="0.65"/><circle cx="382.0" cy="132.0" r="5.0" fill="#87b0ff" opacity="0.65"/><circle cx="402.0" cy="316.0" r="5.0" fill="#87b0ff" opacity="0.65"/><circle cx="508.0" cy="212.0" r="5.0" fill="#87b0ff" opacity="0.65"/><circle cx="356.0" cy="326.0" r="5.0" fill="#87b0ff" opacity="0.65"/><circle cx="484.0" cy="318.0" r="5.0" fill="#87b0ff" opacity="0.65"/><circle cx="424.0" cy="156.0" r="5.0" fill="#87b0ff" opacity="0.65"/><circle cx="294.0" cy="198.0" r="5.0" fill="#87b0ff" opacity="0.65"/>
+      <circle cx="352.0" cy="128.0" r="3.5" fill="#f1f5ec" opacity="0.72"/><circle cx="518.0" cy="246.0" r="3.5" fill="#f1f5ec" opacity="0.72"/><circle cx="446.0" cy="328.0" r="3.5" fill="#f1f5ec" opacity="0.72"/><circle cx="288.0" cy="240.0" r="3.5" fill="#f1f5ec" opacity="0.72"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

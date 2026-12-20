@@ -1,0 +1,29 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s79-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s79-2-sfondo)"/><g class="opera">
+      <rect x="0" y="358" width="800" height="92" fill="#14181c" opacity="0.5"/><line x1="0" y1="358" x2="800" y2="358" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle comparison desk line -->
+      <line x1="88" y1="358" x2="712" y2="358" stroke="#F4F4F0" stroke-width="3" opacity="0.35"/>
+      <!-- Left: small easy task frog beside neat invoice stack -->
+      <g transform="translate(182, 0)" opacity="0.72">
+        <rect x="-56" y="304" width="112" height="54" rx="4" fill="#14181c" stroke="#888b8c" stroke-width="2"/>
+        <line x1="-38" y1="322" x2="38" y2="322" stroke="#F4F4F0" stroke-width="3" opacity="0.5"/>
+        <line x1="-38" y1="338" x2="22" y2="338" stroke="#F4F4F0" stroke-width="3" opacity="0.4"/>
+        <g transform="translate(0,268) scale(0.72)"><ellipse cx="-48" cy="24" rx="28" ry="18" transform="rotate(-18 -48 24)" fill="#575a5e" /><ellipse cx="48" cy="24" rx="28" ry="18" transform="rotate(18 48 24)" fill="#575a5e" /><ellipse cx="0" cy="6" rx="58" ry="42" fill="#575a5e" /><ellipse cx="0" cy="20" rx="34" ry="20" fill="#F4F4F0" opacity="0.28"/><circle cx="-26" cy="-34" r="18" fill="#575a5e" /><circle cx="26" cy="-34" r="18" fill="#575a5e" /><circle cx="-26" cy="-34" r="9" fill="#14181c"/><circle cx="26" cy="-34" r="9" fill="#14181c"/><circle cx="-24" cy="-36" r="4" fill="#575a5e"/><circle cx="28" cy="-36" r="4" fill="#575a5e"/><path d="M -30 0 Q 0 14 30 0" fill="none" stroke="#14181c" stroke-width="3.5" stroke-linecap="round"/></g>
+      </g>
+      <!-- Right: huge looming difficult frog perched on classic ringing telephone -->
+      <circle cx="528" cy="206" r="152" fill="#D95D39" opacity="0.16"/><circle cx="528" cy="206" r="109.4" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.48"/>
+      <!-- Acoustic ringing arcs -->
+      <path d="M 382 146 Q 354 118 378 88" fill="none" stroke="#D95D39" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 674 146 Q 702 118 678 88" fill="none" stroke="#D95D39" stroke-width="5" stroke-linecap="round"/>
+      <!-- Vintage telephone base under big frog -->
+      <g transform="translate(528, 316)">
+        <path d="M -98 42 L -74 -12 L 74 -12 L 98 42 Z" fill="#14181c" stroke="#F4F4F0" stroke-width="3"/>
+        <circle cx="0" cy="18" r="18" fill="none" stroke="#F4F4F0" stroke-width="3.5" stroke-dasharray="4 5"/>
+        <!-- Handset cradle -->
+        <rect x="-112" y="-26" width="224" height="22" rx="11" fill="#F4F4F0"/>
+      </g>
+      <!-- Towering hero frog -->
+      <g transform="translate(528,226) scale(1.56)"><ellipse cx="-48" cy="24" rx="28" ry="18" transform="rotate(-18 -48 24)" fill="#D95D39" stroke="#F4F4F0" stroke-width="3"/><ellipse cx="48" cy="24" rx="28" ry="18" transform="rotate(18 48 24)" fill="#D95D39" stroke="#F4F4F0" stroke-width="3"/><ellipse cx="0" cy="6" rx="58" ry="42" fill="#D95D39" stroke="#F4F4F0" stroke-width="3"/><ellipse cx="0" cy="20" rx="34" ry="20" fill="#F4F4F0" opacity="0.28"/><circle cx="-26" cy="-34" r="18" fill="#D95D39" stroke="#F4F4F0" stroke-width="3"/><circle cx="26" cy="-34" r="18" fill="#D95D39" stroke="#F4F4F0" stroke-width="3"/><circle cx="-26" cy="-34" r="9" fill="#1c2126"/><circle cx="26" cy="-34" r="9" fill="#1c2126"/><circle cx="-24" cy="-36" r="4" fill="#D95D39"/><circle cx="28" cy="-36" r="4" fill="#D95D39"/><path d="M -30 0 Q 0 14 30 0" fill="none" stroke="#1c2126" stroke-width="3.5" stroke-linecap="round"/></g>
+      <!-- Priority downward pointer badge straight over the biggest frog -->
+      <polygon points="528,118 504,76 552,76" fill="#F4F4F0"/>
+      <line x1="256" y1="210" x2="352" y2="210" stroke="#888b8c" stroke-width="2" stroke-dasharray="5 7" opacity="0.45"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

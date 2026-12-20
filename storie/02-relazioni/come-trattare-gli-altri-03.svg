@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s11-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s11-3-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#512820" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#512820" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F7F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Monologue wall cloud -->
+      <g transform="translate(88, 116)">
+        <rect x="0" y="138" width="90" height="112" rx="8" fill="#512820" stroke="#d69e8f" stroke-width="3"/>
+        <rect x="16" y="156" width="58" height="32" rx="4" fill="#B8503A"/>
+        <rect x="30" y="218" width="30" height="24" rx="3" fill="#d69e8f" opacity="0.6"/>
+        <!-- Giant overwhelming monologue bubble -->
+        <rect x="108" y="12" width="174" height="112" rx="22" fill="#d69e8f" opacity="0.34" stroke="#d69e8f" stroke-width="2.5"/>
+        <line x1="132" y1="42" x2="258" y2="42" stroke="#F7F3EC" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+        <line x1="132" y1="68" x2="244" y2="68" stroke="#F7F3EC" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+        <line x1="132" y1="94" x2="252" y2="94" stroke="#F7F3EC" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+        <circle cx="152" cy="186" r="22" fill="#d69e8f" opacity="0.5"/>
+      </g>
+      <!-- RIGHT: Warm attentive coffee cup + glowing question arc -->
+      <g transform="translate(474, 96)">
+        <circle cx="130" cy="128" r="112" fill="#E8846B" opacity="0.14"/><circle cx="130" cy="128" r="80.6" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.4"/>
+        <!-- Steaming cup -->
+        <path d="M 74 176 L 186 176 L 172 258 Q 168 270 152 270 L 108 270 Q 92 270 88 258 Z" fill="#F7F3EC"/>
+        <path d="M 184 190 Q 218 190 218 214 Q 218 238 180 238" fill="none" stroke="#F7F3EC" stroke-width="9" stroke-linecap="round"/>
+        <ellipse cx="130" cy="272" rx="74" ry="10" fill="#E8846B" opacity="0.88"/>
+        <!-- Graceful question mark in warm steam -->
+        <path d="M 102 88 A 28 28 0 1 1 144 112 C 134 120 130 128 130 138" fill="none" stroke="#E8846B" stroke-width="9" stroke-linecap="round"/>
+        <circle cx="130" cy="156" r="6" fill="#E8846B"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

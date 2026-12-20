@@ -1,0 +1,41 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s151-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s151-4-sfondo)"/><g class="opera">
+      <!-- Deep sea lower-left corner -->
+      <rect x="0" y="328" width="440" height="122" fill="#1e2811" opacity="0.72"/>
+      <path d="M 0 328 Q 74 316 148 328 T 296 328 T 440 328" fill="none" stroke="#f1f5ec" stroke-width="2.5" opacity="0.58"/>
+      <!-- Towering stratified limestone cliff rising diagonally on right -->
+      <polygon points="326,450 384,234 456,120 554,74 800,66 800,450" fill="#1e2811"/>
+      <!-- Geological rock strata stripes curving across cliff face -->
+      <path d="M 416 184 Q 608 168 800 182" fill="none" stroke="#939f7c" stroke-width="2.5" opacity="0.34"/>
+      <path d="M 392 252 Q 596 236 800 250" fill="none" stroke="#939f7c" stroke-width="2.5" opacity="0.34"/>
+      <path d="M 362 322 Q 584 304 800 320" fill="none" stroke="#939f7c" stroke-width="2.5" opacity="0.34"/>
+      <path d="M 338 386 Q 574 374 800 388" fill="none" stroke="#939f7c" stroke-width="2.5" opacity="0.28"/>
+      <!-- Warm lantern illumination cone from Mary Anning onto fossil wall -->
+      <polygon points="244,296 588,92 688,308" fill="#87b0ff" opacity="0.16"/>
+      <!-- Monumental embedded fossilized marine skeleton (curved neck, ribs, spine) -->
+      <g transform="translate(566, 224)">
+        <path d="M -112 42 Q -68 -24 18 -18 Q 72 -14 114 -72" fill="none" stroke="#f1f5ec" stroke-width="7" stroke-linecap="round"/>
+        <!-- Sleek skull -->
+        <polygon points="104,-68 134,-94 142,-78 118,-56" fill="#f1f5ec"/>
+        <!-- Ribcage arcs -->
+        <path d="M -42 -4 Q -32 34 -46 58" fill="none" stroke="#f1f5ec" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M -16 -12 Q -4 34 -20 62" fill="none" stroke="#f1f5ec" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M 10 -14 Q 24 30 6 58" fill="none" stroke="#f1f5ec" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M 36 -10 Q 48 22 32 46" fill="none" stroke="#f1f5ec" stroke-width="4.5" stroke-linecap="round"/>
+        <!-- Coiled spiral ammonite nestled beneath -->
+        <path d="M -78 102 A 28 28 0 1 1 -50 130 A 18 18 0 1 1 -68 112 A 9 9 0 1 1 -59 121"
+              fill="none" stroke="#87b0ff" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- Rocky coastal ledge foreground left & Mary Anning silhouette -->
+      <path d="M 68 450 L 96 342 L 326 332 L 352 450 Z" fill="#2d3b13"/>
+      <g transform="translate(216, 266)">
+        <circle cx="0" cy="-18" r="18" fill="#f1f5ec"/>
+        <path d="M -26 70 L -14 4 L 14 4 L 28 70 Z" fill="#f1f5ec"/>
+        <!-- Raised lantern glowing bright -->
+        <line x1="12" y1="18" x2="36" y2="2" stroke="#f1f5ec" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="42" cy="16" r="30" fill="#87b0ff" opacity="0.25"/><circle cx="42" cy="16" r="21.6" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.65"/>
+        <rect x="34" y="4" width="16" height="24" rx="4" fill="#87b0ff"/>
+        <!-- Small geologist hammer lowered in other hand -->
+        <line x1="-18" y1="30" x2="-38" y2="54" stroke="#939f7c" stroke-width="4" stroke-linecap="round"/>
+        <rect x="-48" y="48" width="16" height="8" rx="2" fill="#f1f5ec"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

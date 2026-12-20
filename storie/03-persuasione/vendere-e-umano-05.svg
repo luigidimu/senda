@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s28-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s28-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Blurred background store shelves packed with spec boxes -->
+      <g opacity="0.34">
+        <rect x="88" y="64" width="68" height="44" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2"/><rect x="180" y="64" width="68" height="44" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2"/><rect x="272" y="64" width="68" height="44" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2"/><rect x="364" y="64" width="68" height="44" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2"/><rect x="456" y="64" width="68" height="44" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2"/><rect x="548" y="64" width="68" height="44" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2"/><rect x="640" y="64" width="68" height="44" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2"/><rect x="88" y="126" width="68" height="44" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2"/><rect x="180" y="126" width="68" height="44" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2"/><rect x="272" y="126" width="68" height="44" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2"/><rect x="364" y="126" width="68" height="44" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2"/><rect x="456" y="126" width="68" height="44" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2"/><rect x="548" y="126" width="68" height="44" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2"/><rect x="640" y="126" width="68" height="44" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="2"/>
+      </g>
+      <!-- Left: oversized wrong wrench dimmed & crossed out -->
+      <g transform="translate(152, 256) rotate(-22)" opacity="0.52">
+        <rect x="0" y="-12" width="136" height="24" rx="8" fill="#ae8386"/>
+        <circle cx="0" cy="0" r="28" fill="#ae8386"/>
+        <rect x="-32" y="-12" width="28" height="24" fill="#4f1924"/>
+        <line x1="20" y1="-44" x2="108" y2="44" stroke="#F4EFE6" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <!-- Right hero: crisp magnifying glass spotlighting exact hexagonal key into lock -->
+      <g transform="translate(526, 232)">
+        <circle cx="0" cy="0" r="134" fill="#C89B3C" opacity="0.16"/><circle cx="0" cy="0" r="96.5" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.45"/>
+        <!-- Lock cylinder -->
+        <rect x="44" y="-44" width="96" height="88" rx="14" fill="#32131b" stroke="#F4EFE6" stroke-width="4"/>
+        <polygon points="92,-16 112,-4 112,18 92,30 72,18 72,-4" fill="#C89B3C"/>
+        <!-- Exact matching golden key -->
+        <rect x="-78" y="-10" width="122" height="20" rx="6" fill="#C89B3C"/>
+        <circle cx="-78" cy="0" r="26" fill="none" stroke="#F4EFE6" stroke-width="8"/>
+        <!-- Magnifying lens framing exact fit -->
+        <circle cx="-6" cy="0" r="96" fill="#F4EFE6" fill-opacity="0.06" stroke="#F4EFE6" stroke-width="5"/>
+        <line x1="62" y1="68" x2="122" y2="128" stroke="#F4EFE6" stroke-width="14" stroke-linecap="round"/>
+      </g>
+      <!-- Three luminous diagnostic dots curving toward lock -->
+      <circle cx="318" cy="192" r="9" fill="#F4EFE6"/>
+      <circle cx="352" cy="176" r="11" fill="#a06335"/>
+      <circle cx="388" cy="168" r="13" fill="#C89B3C"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

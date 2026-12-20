@@ -1,0 +1,8 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s41-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s41-8-sfondo)"/><g class="opera">
+      <circle cx="326" cy="224" r="134" fill="#F5F3EE" fill-opacity="0.16" stroke="#F5F3EE" stroke-width="4"/>
+      <circle cx="484" cy="224" r="134" fill="#8d8a99" fill-opacity="0.18" stroke="#8d8a99" stroke-width="3" stroke-dasharray="7 6"/>
+      <!-- Tiny highlighted overlap lens (strictly smaller than left circle!) -->
+      <circle cx="405" cy="224" r="62" fill="#E07A5F" opacity="0.22"/><circle cx="405" cy="224" r="44.6" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.6"/>
+      <path d="M 405 116 A 134 134 0 0 1 405 332 A 134 134 0 0 1 405 116 Z" fill="#E07A5F"/>
+      <circle cx="405" cy="224" r="14" fill="#F5F3EE"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

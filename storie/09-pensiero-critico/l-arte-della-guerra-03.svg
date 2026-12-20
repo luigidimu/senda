@@ -1,0 +1,13 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s81-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s81-3-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#0f262f" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Mountain horizon -->
+      <polygon points="88,366 264,174 440,366" fill="#0f262f"/>
+      <polygon points="356,366 544,122 728,366" fill="#0f262f"/>
+      <!-- Chaotic dashed storm track (Scott) -->
+      <polyline points="88,342 184,296 226,338 308,266 376,312 436,246" fill="none" stroke="#839ca1" stroke-width="3.5" stroke-dasharray="6 6"/>
+      <!-- Neat prepared golden route with supply flags (Amundsen) -->
+      <polyline points="88,342 238,248 396,196 544,126" fill="none" stroke="#D9A441" stroke-width="6"/>
+      <circle cx="238" cy="248" r="10" fill="#F5F3EC"/>
+      <circle cx="396" cy="196" r="10" fill="#F5F3EC"/>
+      <polygon points="544,90 550.72,107.28 568,114 550.72,120.72 544,138 537.28,120.72 520,114 537.28,107.28" fill="#D9A441"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

@@ -1,0 +1,12 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s81-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s81-8-sfondo)"/><g class="opera">
+      <!-- Steep mountain slope descending right -->
+      <polygon points="0,126 226,126 746,450 0,450" fill="#0f262f"/>
+      <line x1="0" y1="126" x2="226" y2="126" stroke="#F5F3EC" stroke-width="3"/>
+      <line x1="226" y1="126" x2="746" y2="450" stroke="#F5F3EC" stroke-width="3"/>
+      <!-- Giant golden boulder poised right on the edge -->
+      <circle cx="256" cy="78" r="72" fill="#D9A441" opacity="0.14"/><circle cx="256" cy="78" r="51.8" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="256" cy="78" r="54" fill="#D9A441"/>
+      <!-- Kinetic momentum trajectory downslope -->
+      <path d="M 326 112 L 626 298" stroke="#D9A441" stroke-width="6" stroke-dasharray="10 10"/>
+      <polygon points="646,310 612,306 628,282" fill="#D9A441"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

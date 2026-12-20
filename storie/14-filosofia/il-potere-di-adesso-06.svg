@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s135-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#01515c"/><stop offset="1" stop-color="#033c45"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#033c45"/><rect class="sfondo" width="800" height="450" fill="url(#s135-6-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#04282f" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#ebf6f8" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#04282f" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#ebf6f8" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Fighting the rain — tossed umbrella, dark storm cloud, tense posture -->
+      <path d="M 92 108 A 34 34 0 0 1 154 84 A 42 42 0 0 1 236 86 A 30 30 0 0 1 294 108 Z" fill="#71a0a7" opacity="0.72"/>
+      <line x1="94" y1="118" x2="78" y2="156" stroke="#71a0a7" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/><line x1="154" y1="148" x2="138" y2="186" stroke="#71a0a7" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/><line x1="222" y1="106" x2="206" y2="144" stroke="#71a0a7" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/><line x1="294" y1="136" x2="278" y2="174" stroke="#71a0a7" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/><line x1="128" y1="218" x2="112" y2="256" stroke="#71a0a7" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/><line x1="264" y1="212" x2="248" y2="250" stroke="#71a0a7" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/><line x1="186" y1="268" x2="170" y2="306" stroke="#71a0a7" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/><line x1="336" y1="192" x2="320" y2="230" stroke="#71a0a7" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/>
+      <g opacity="0.85"><circle cx="208" cy="232" r="17.2" fill="#397981"/><path d="M 184.6 313.1 L 184.6 278.8 A 23.4 23.4 0 0 1 231.4 278.8 L 231.4 313.1 Z" fill="#397981"/><rect x="190.8" y="311.1" width="14.0" height="53.0" rx="3.9" fill="#397981"/><rect x="211.1" y="311.1" width="14.0" height="53.0" rx="3.9" fill="#397981"/></g>
+      <!-- Tense clenched frustration lines -->
+      <path d="M 164 202 L 150 186 M 252 202 L 266 186" stroke="#ed8ec0" stroke-width="3.5" stroke-linecap="round"/>
+      <!-- Closed folded umbrella dropped beside feet -->
+      <line x1="258" y1="358" x2="334" y2="334" stroke="#71a0a7" stroke-width="9" stroke-linecap="round"/>
+      <!-- RIGHT: Accepting the rain — wide serene dome umbrella & cozy thermos basket -->
+      <circle cx="600" cy="262" r="128" fill="#ed8ec0" opacity="0.14"/><circle cx="600" cy="262" r="92.2" fill="none" stroke="#ed8ec0" stroke-width="1.8" opacity="0.36"/>
+      <line x1="478" y1="92" x2="466" y2="120" stroke="#837393" stroke-width="2.2" stroke-linecap="round" opacity="0.68"/><line x1="554" y1="72" x2="542" y2="100" stroke="#837393" stroke-width="2.2" stroke-linecap="round" opacity="0.68"/><line x1="636" y1="86" x2="624" y2="114" stroke="#837393" stroke-width="2.2" stroke-linecap="round" opacity="0.68"/><line x1="712" y1="114" x2="700" y2="142" stroke="#837393" stroke-width="2.2" stroke-linecap="round" opacity="0.68"/><line x1="456" y1="178" x2="444" y2="206" stroke="#837393" stroke-width="2.2" stroke-linecap="round" opacity="0.68"/><line x1="728" y1="196" x2="716" y2="224" stroke="#837393" stroke-width="2.2" stroke-linecap="round" opacity="0.68"/>
+      <!-- Graceful wide open umbrella sheltering calmly -->
+      <path d="M 484 218 A 116 86 0 0 1 716 218 Z" fill="#ed8ec0"/>
+      <path d="M 484 218 Q 522 204 560 218 Q 600 204 640 218 Q 678 204 716 218" fill="none" stroke="#ebf6f8" stroke-width="3"/>
+      <line x1="600" y1="126" x2="600" y2="338" stroke="#ebf6f8" stroke-width="6" stroke-linecap="round"/>
+      <!-- Calm seated figure + warm thermos underneath -->
+      <g opacity="1.0"><circle cx="566" cy="256" r="14.5" fill="#ebf6f8"/><path d="M 546.2 324.6 L 546.2 295.6 A 19.8 19.8 0 0 1 585.8 295.6 L 585.8 324.6 Z" fill="#ebf6f8"/><rect x="551.5" y="322.6" width="11.9" height="44.9" rx="3.3" fill="#ebf6f8"/><rect x="568.6" y="322.6" width="11.9" height="44.9" rx="3.3" fill="#ebf6f8"/></g>
+      <rect x="634" y="312" width="44" height="60" rx="8" fill="#ebf6f8"/>
+      <path d="M 644 312 Q 656 294 668 312" fill="none" stroke="#ed8ec0" stroke-width="5"/>
+      <rect x="634" y="330" width="44" height="10" fill="#ed8ec0"/>
+      <polygon points="600,60 603.36,68.64 612,72 603.36,75.36 600,84 596.64,75.36 588,72 596.64,68.64" fill="#ebf6f8"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#ebf6f8" stroke-opacity=".13"/></svg>

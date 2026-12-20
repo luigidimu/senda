@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s41-14-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s41-14-sfondo)"/><g class="opera">
+      <!-- Intense hidden fire glow underneath floorboards -->
+      <ellipse cx="400" cy="368" rx="220" ry="74" fill="#E07A5F" opacity="0.34"/>
+      <!-- Floor beam splitting right beneath firefighter -->
+      <rect x="86" y="294" width="298" height="22" fill="#F5F3EE"/>
+      <rect x="416" y="294" width="298" height="22" fill="#F5F3EE"/>
+      <!-- Rising heat wave chevrons -->
+      <path d="M 326 392 Q 348 348 326 322" fill="none" stroke="#E07A5F" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 400 398 Q 422 346 400 318" fill="none" stroke="#E07A5F" stroke-width="7" stroke-linecap="round"/>
+      <path d="M 474 392 Q 452 348 474 322" fill="none" stroke="#E07A5F" stroke-width="6" stroke-linecap="round"/>
+      <!-- Firefighter silhouette stepping safely back to left -->
+      <g opacity="1.0"><circle cx="226" cy="128" r="19.8" fill="#F5F3EE"/><path d="M 199.0 221.6 L 199.0 182.0 A 27.0 27.0 0 0 1 253.0 182.0 L 253.0 221.6 Z" fill="#F5F3EE"/><rect x="206.2" y="219.6" width="16.2" height="61.2" rx="4.5" fill="#F5F3EE"/><rect x="229.6" y="219.6" width="16.2" height="61.2" rx="4.5" fill="#F5F3EE"/></g>
+      <!-- Helmet brim accent -->
+      <path d="M 200 124 A 26 24 0 0 1 252 124 Z" fill="#E07A5F"/>
+      <line x1="190" y1="124" x2="262" y2="124" stroke="#E07A5F" stroke-width="6" stroke-linecap="round"/>
+      <!-- Alert spark above cracked gap -->
+      <circle cx="400" cy="194" r="42" fill="#E07A5F" opacity="0.2"/><circle cx="400" cy="194" r="30.2" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.6"/>
+      <line x1="400" y1="176" x2="400" y2="198" stroke="#F5F3EE" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="400" cy="212" r="4" fill="#F5F3EE"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

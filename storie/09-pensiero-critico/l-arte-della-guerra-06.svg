@@ -1,0 +1,12 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s81-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s81-6-sfondo)"/><g class="opera">
+      <rect x="0" y="356" width="800" height="94" fill="#0f262f" opacity="0.5"/><line x1="0" y1="356" x2="800" y2="356" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: magnifying glass obsessing over tiny circle -->
+      <circle cx="208" cy="206" r="76" fill="#0f262f" stroke="#839ca1" stroke-width="8"/>
+      <line x1="262" y1="260" x2="318" y2="316" stroke="#839ca1" stroke-width="14" stroke-linecap="round"/>
+      <circle cx="208" cy="206" r="14" fill="#F5F3EC" opacity="0.6"/>
+      <!-- Right: Fast sleek ship speeding forward across water -->
+      <polygon points="452,306 692,306 654,352 486,352" fill="#F5F3EC"/>
+      <polygon points="562,102 562,288 672,288" fill="#D9A441"/>
+      <line x1="396" y1="264" x2="452" y2="264" stroke="#D9A441" stroke-width="4" stroke-linecap="round"/>
+      <line x1="376" y1="292" x2="442" y2="292" stroke="#F5F3EC" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

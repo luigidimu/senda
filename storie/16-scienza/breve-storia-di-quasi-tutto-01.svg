@@ -1,0 +1,35 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s151-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s151-1-sfondo)"/><g class="opera">
+      <!-- Deep cosmic orbit arcs -->
+      <circle cx="468" cy="222" r="204" fill="none" stroke="#f1f5ec" stroke-width="1" stroke-dasharray="4 9" opacity="0.2"/>
+      <circle cx="468" cy="222" r="168" fill="#3d4f15" opacity="0.32"/>
+      <!-- Monumental cutaway Earth globe -->
+      <circle cx="468" cy="222" r="160" fill="#87b0ff" opacity="0.14"/><circle cx="468" cy="222" r="115.2" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.35"/>
+      <!-- Full outer crust circle -->
+      <circle cx="468" cy="222" r="144" fill="#1e2811" stroke="#f1f5ec" stroke-width="4"/>
+      <!-- Subtle curved ocean/continent silhouettes on intact right side -->
+      <path d="M 488 94 Q 542 126 528 176 Q 568 214 552 272 Q 528 318 486 346 L 468 222 Z" fill="#87b0ff" opacity="0.28"/>
+      <!-- Crisp front-left cutaway wedge exposing concentric Earth layers -->
+      <path d="M 468 222 L 324 222 A 144 144 0 0 1 468 78 Z" fill="#687749"/>
+      <path d="M 468 222 L 352 222 A 116 116 0 0 1 468 106 Z" fill="#939f7c"/>
+      <path d="M 468 222 L 386 222 A 82 82 0 0 1 468 140 Z" fill="#87b0ff"/>
+      <path d="M 468 222 L 424 222 A 44 44 0 0 1 468 178 Z" fill="#f1f5ec"/>
+      <!-- Crisp divider cuts -->
+      <line x1="468" y1="222" x2="324" y2="222" stroke="#1e2811" stroke-width="3.5"/>
+      <line x1="468" y1="222" x2="468" y2="78" stroke="#1e2811" stroke-width="3.5"/>
+      <!-- Subtle seismic/inquiry wave rings projecting outward toward child -->
+      <path d="M 278 242 A 120 120 0 0 1 344 140" fill="none" stroke="#87b0ff" stroke-width="2" stroke-dasharray="5 6" opacity="0.55"/>
+      <!-- Small curious child silhouette bottom-left peering upward -->
+      <g transform="translate(154, 294)">
+        <circle cx="0" cy="-16" r="24" fill="#f1f5ec"/>
+        <path d="M -28 18 Q 0 6 28 18 L 26 96 L -26 96 Z" fill="#f1f5ec"/>
+        <!-- Large inquisitive glowing question mark floating above head -->
+        <path d="M -12 -88 A 24 24 0 1 1 20 -66 C 12 -58 6 -52 6 -42" fill="none" stroke="#87b0ff" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="6" cy="-24" r="5" fill="#87b0ff"/>
+      </g>
+      <!-- Dotted gaze line straight into the Earth's glowing core -->
+      <line x1="184" y1="258" x2="438" y2="206" stroke="#f1f5ec" stroke-width="2.2" stroke-dasharray="5 7" opacity="0.55"/>
+      <!-- Faint stars -->
+      <polygon points="664,98 666.8,105.2 674,108 666.8,110.8 664,118 661.2,110.8 654,108 661.2,105.2" fill="#f1f5ec"/>
+      <polygon points="690,288 692.24,293.76 698,296 692.24,298.24 690,304 687.76,298.24 682,296 687.76,293.76" fill="#87b0ff"/>
+      <polygon points="264,77 265.96,82.04 271,84 265.96,85.96 264,91 262.04,85.96 257,84 262.04,82.04" fill="#f1f5ec"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

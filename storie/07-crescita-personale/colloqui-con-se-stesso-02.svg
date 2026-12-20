@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s62-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s62-2-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#1e2a23" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F6F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#1e2a23" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F6F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Fragile expectation shattered by horn/chaos -->
+      <circle cx="144" cy="128" r="34" fill="#96a193" opacity="0.48"/>
+      <!-- Sharp blaring horn arcs & chaotic zig-zags -->
+      <g transform="translate(274, 154)">
+        <polygon points="0,0 56,-28 56,28" fill="#D4A03D" opacity="0.85"/>
+        <rect x="-24" y="-12" width="24" height="24" rx="6" fill="#F6F3EC" opacity="0.72"/>
+        <path d="M -38 -20 L -56 -32 M -44 0 L -68 0 M -38 20 L -56 32" stroke="#D4A03D" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <!-- Cracked bubble over startled figure -->
+      <g opacity="1.0"><circle cx="176" cy="224" r="17.6" fill="#6a7c6a"/><path d="M 152.0 307.2 L 152.0 272.0 A 24.0 24.0 0 0 1 200.0 272.0 L 200.0 307.2 Z" fill="#6a7c6a"/><rect x="158.4" y="305.2" width="14.4" height="54.4" rx="4.0" fill="#6a7c6a"/><rect x="179.2" y="305.2" width="14.4" height="54.4" rx="4.0" fill="#6a7c6a"/></g>
+      <path d="M 118 228 A 66 66 0 0 1 224 198" fill="none" stroke="#F6F3EC" stroke-width="3" stroke-dasharray="8 6" opacity="0.42"/>
+      <polyline points="172,158 184,182 168,196 188,212" fill="none" stroke="#D4A03D" stroke-width="3.5" stroke-linejoin="round"/>
+      <!-- RIGHT: Calm morning sun & protective umbrella-shield deflecting spikes -->
+      <circle cx="604" cy="128" r="72" fill="#D4A03D" opacity="0.16"/><circle cx="604" cy="128" r="51.8" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.42"/>
+      <circle cx="604" cy="128" r="34" fill="#D4A03D"/>
+      <!-- Curved calm umbrella dome deflecting small obstacles -->
+      <path d="M 508 216 A 96 76 0 0 1 700 216 Z" fill="#F6F3EC"/>
+      <line x1="604" y1="216" x2="604" y2="296" stroke="#F6F3EC" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 604 296 Q 604 312 588 312" fill="none" stroke="#F6F3EC" stroke-width="5" stroke-linecap="round"/>
+      <!-- Small spiky obstacle dots bouncing harmlessly off dome -->
+      <circle cx="512" cy="156" r="8" fill="#96a193"/>
+      <path d="M 526 164 L 548 152 M 526 164 L 516 138" stroke="#D4A03D" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="702" cy="172" r="9" fill="#96a193"/>
+      <path d="M 686 178 L 710 144" stroke="#D4A03D" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Steady composed figure beneath -->
+      <g opacity="1.0"><circle cx="604" cy="244" r="15.8" fill="#D4A03D"/><path d="M 582.4 318.9 L 582.4 287.2 A 21.6 21.6 0 0 1 625.6 287.2 L 625.6 318.9 Z" fill="#D4A03D"/><rect x="588.2" y="316.9" width="13.0" height="49.0" rx="3.6" fill="#D4A03D"/><rect x="606.9" y="316.9" width="13.0" height="49.0" rx="3.6" fill="#D4A03D"/></g>
+      <circle cx="688" cy="286" r="18" fill="#D4A03D"/><polyline points="679.4,286.7 685.8,293.6 697.4,279.5" fill="none" stroke="#F6F3EC" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

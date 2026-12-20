@@ -1,0 +1,11 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s101-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s101-7-sfondo)"/><g class="opera">
+      <rect x="0" y="356" width="800" height="94" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="356" x2="800" y2="356" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Suspension bridge towers & cables -->
+      <rect x="196" y="176" width="24" height="180" fill="#edf6f0"/>
+      <rect x="580" y="176" width="24" height="180" fill="#edf6f0"/>
+      <path d="M 68 316 Q 136 286 208 182 Q 400 286 592 182 Q 664 286 732 316" fill="none" stroke="#b7a0fb" stroke-width="5"/>
+      <line x1="68" y1="316" x2="732" y2="316" stroke="#edf6f0" stroke-width="7"/>
+      <!-- Rocket trajectory overhead -->
+      <path d="M 152 146 Q 400 26 648 96" fill="none" stroke="#edf6f0" stroke-width="3" stroke-dasharray="6 8" opacity="0.6"/>
+      <polygon points="658,76 664.16,91.84 680,98 664.16,104.16 658,120 651.84,104.16 636,98 651.84,91.84" fill="#b7a0fb"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

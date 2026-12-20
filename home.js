@@ -80,6 +80,8 @@ function disegnaHome() {
   sess.onclick = () => { vibra(12); avviaSessione(); };
   const azioni = el('div', 'hero-vai'); azioni.append(vai, sess);
   hero.append(azioni); box.append(hero);
+  // domenica e lunedì: il riepilogo della settimana (riepilogo.js)
+  const rpCarta = typeof cartaRiepilogo === 'function' ? cartaRiepilogo() : null; if (rpCarta) box.append(rpCarta);
 
   const perc = totali ? Math.round((viste / totali) * 100) : 0;
   box.append(el('div', 'home-numeri entra', `

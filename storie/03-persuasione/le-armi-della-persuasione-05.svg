@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s21-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s21-5-sfondo)"/><g class="opera">
+      <rect x="0" y="354" width="800" height="96" fill="#32131b" opacity="0.5"/><line x1="0" y1="354" x2="800" y2="354" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Crosswalk stripes -->
+      <rect x="60" y="354" width="66" height="18" fill="#F4EFE6" opacity="0.22"/><rect x="168" y="354" width="66" height="18" fill="#F4EFE6" opacity="0.22"/><rect x="276" y="354" width="66" height="18" fill="#F4EFE6" opacity="0.22"/><rect x="384" y="354" width="66" height="18" fill="#F4EFE6" opacity="0.22"/><rect x="492" y="354" width="66" height="18" fill="#F4EFE6" opacity="0.22"/><rect x="600" y="354" width="66" height="18" fill="#F4EFE6" opacity="0.22"/><rect x="708" y="354" width="66" height="18" fill="#F4EFE6" opacity="0.22"/>
+      <!-- Red traffic light pillar center -->
+      <rect x="384" y="138" width="32" height="216" fill="#32131b"/>
+      <rect x="366" y="64" width="68" height="114" rx="14" fill="#32131b" stroke="#F4EFE6" stroke-width="3"/>
+      <circle cx="400" cy="102" r="34" fill="#C89B3C" opacity="0.25"/><circle cx="400" cy="102" r="24.5" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.65"/>
+      <circle cx="400" cy="102" r="20" fill="#C89B3C"/>
+      <circle cx="400" cy="146" r="18" fill="#ae8386" opacity="0.24"/>
+      <!-- LEFT: Lone casual figure ignored -->
+      <g opacity="0.65"><circle cx="176" cy="178" r="18.7" fill="#ae8386"/><path d="M 150.5 266.4 L 150.5 229.0 A 25.5 25.5 0 0 1 201.5 229.0 L 201.5 266.4 Z" fill="#ae8386"/><rect x="157.3" y="264.4" width="15.3" height="57.8" rx="4.2" fill="#ae8386"/><rect x="179.4" y="264.4" width="15.3" height="57.8" rx="4.2" fill="#ae8386"/></g>
+      <!-- RIGHT: Suited leader with tie leading 3 followers -->
+      <g opacity="1.0"><circle cx="504" cy="166" r="20.9" fill="#F4EFE6"/><path d="M 475.5 264.8 L 475.5 223.0 A 28.5 28.5 0 0 1 532.5 223.0 L 532.5 264.8 Z" fill="#F4EFE6"/><rect x="483.1" y="262.8" width="17.1" height="64.6" rx="4.8" fill="#F4EFE6"/><rect x="507.8" y="262.8" width="17.1" height="64.6" rx="4.8" fill="#F4EFE6"/></g>
+      <polygon points="504,198 496,214 504,244 512,214" fill="#C89B3C"/>
+      <g opacity="0.7"><circle cx="592" cy="186" r="17.2" fill="#F4EFE6"/><path d="M 568.6 267.1 L 568.6 232.8 A 23.4 23.4 0 0 1 615.4 232.8 L 615.4 267.1 Z" fill="#F4EFE6"/><rect x="574.8" y="265.1" width="14.0" height="53.0" rx="3.9" fill="#F4EFE6"/><rect x="595.1" y="265.1" width="14.0" height="53.0" rx="3.9" fill="#F4EFE6"/></g>
+      <g opacity="0.55"><circle cx="664" cy="192" r="15.8" fill="#F4EFE6"/><path d="M 642.4 266.9 L 642.4 235.2 A 21.6 21.6 0 0 1 685.6 235.2 L 685.6 266.9 Z" fill="#F4EFE6"/><rect x="648.2" y="264.9" width="13.0" height="49.0" rx="3.6" fill="#F4EFE6"/><rect x="666.9" y="264.9" width="13.0" height="49.0" rx="3.6" fill="#F4EFE6"/></g>
+      <g opacity="0.4"><circle cx="724" cy="198" r="14.5" fill="#F4EFE6"/><path d="M 704.2 266.6 L 704.2 237.6 A 19.8 19.8 0 0 1 743.8 237.6 L 743.8 266.6 Z" fill="#F4EFE6"/><rect x="709.5" y="264.6" width="11.9" height="44.9" rx="3.3" fill="#F4EFE6"/><rect x="726.6" y="264.6" width="11.9" height="44.9" rx="3.3" fill="#F4EFE6"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

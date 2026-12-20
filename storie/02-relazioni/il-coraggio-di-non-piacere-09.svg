@@ -1,0 +1,35 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s15-9-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s15-9-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#512820" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F7F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Heavy locked contract & chains (credit, not trust) -->
+      <g transform="translate(114, 108)" opacity="0.86">
+        <rect x="0" y="0" width="174" height="218" rx="10" fill="#512820" stroke="#d69e8f" stroke-width="3.5"/>
+        <line x1="28" y1="44" x2="146" y2="44" stroke="#d69e8f" stroke-width="5" stroke-linecap="round"/>
+        <line x1="28" y1="74" x2="132" y2="74" stroke="#d69e8f" stroke-width="5" stroke-linecap="round"/>
+        <line x1="28" y1="104" x2="140" y2="104" stroke="#d69e8f" stroke-width="5" stroke-linecap="round"/>
+        <line x1="28" y1="168" x2="112" y2="168" stroke="#F7F3EC" stroke-width="2.5" opacity="0.45"/>
+        <!-- Heavy chain bands across document -->
+        <line x1="-10" y1="128" x2="184" y2="128" stroke="#F7F3EC" stroke-width="6" stroke-dasharray="16 8" opacity="0.5"/>
+        <!-- Chunky padlock -->
+        <path d="M 112 134 L 112 108 A 24 24 0 0 1 160 108 L 160 134" fill="none" stroke="#d69e8f" stroke-width="9"/>
+        <rect x="100" y="132" width="72" height="58" rx="10" fill="#B8503A" stroke="#d69e8f" stroke-width="4"/>
+        <circle cx="136" cy="158" r="8" fill="#512820"/>
+        <rect x="132" y="160" width="8" height="16" rx="2" fill="#512820"/>
+      </g>
+      <!-- RIGHT: Two open palms cradling a free glowing orb of trust -->
+      <circle cx="600" cy="198" r="128" fill="#E8846B" opacity="0.16"/><circle cx="600" cy="198" r="92.2" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.45"/>
+      <!-- Floating free luminous orb (zero locks, zero tethers) -->
+      <circle cx="600" cy="186" r="46" fill="#E8846B"/>
+      <path d="M 600 208 C 578 190 578 170 591 166 C 596 164 599 169 600 173 C 601 169 604 164 609 166 C 622 170 622 190 600 208 Z"
+            fill="#F7F3EC"/>
+      <!-- Open cupped left palm -->
+      <path d="M 454 276 Q 512 316 588 286 Q 560 258 518 264 L 466 244 Z" fill="#F7F3EC"/>
+      <rect x="424" y="248" width="44" height="34" rx="8" fill="#F7F3EC" opacity="0.82"/>
+      <!-- Open cupped right palm -->
+      <path d="M 746 276 Q 688 316 612 286 Q 640 258 682 264 L 734 244 Z" fill="#F7F3EC"/>
+      <rect x="732" y="248" width="44" height="34" rx="8" fill="#F7F3EC" opacity="0.82"/>
+      <!-- Subtle radiating trust sparks -->
+      <polygon points="528,114 530.8,121.2 538,124 530.8,126.8 528,134 525.2,126.8 518,124 525.2,121.2" fill="#F7F3EC"/>
+      <polygon points="672,114 674.8,121.2 682,124 674.8,126.8 672,134 669.2,126.8 662,124 669.2,121.2" fill="#F7F3EC"/>
+      <polygon points="600,82 603.92,92.08 614,96 603.92,99.92 600,110 596.08,99.92 586,96 596.08,92.08" fill="#d26d55"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

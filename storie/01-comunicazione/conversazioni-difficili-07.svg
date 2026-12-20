@@ -1,0 +1,15 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s2-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s2-7-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#111f30" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Minimalist desk top hiding kettle below -->
+      <rect x="132" y="138" width="536" height="18" rx="6" fill="#F6F2EA"/>
+      <line x1="168" y1="156" x2="168" y2="366" stroke="#F6F2EA" stroke-width="6"/>
+      <line x1="632" y1="156" x2="632" y2="366" stroke="#F6F2EA" stroke-width="6"/>
+      <!-- Glowing pressure kettle underneath -->
+      <circle cx="400" cy="294" r="96" fill="#D96B43" opacity="0.2"/><circle cx="400" cy="294" r="69.1" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.45"/>
+      <path d="M 326 362 A 74 74 0 0 1 474 362 Z" fill="#D96B43"/>
+      <rect x="372" y="274" width="56" height="18" rx="6" fill="#F6F2EA"/>
+      <!-- Sharp rising steam spikes piercing upward -->
+      <path d="M 400 264 Q 368 228 400 202 Q 432 178 400 156" fill="none" stroke="#D96B43" stroke-width="7" stroke-linecap="round"/>
+      <line x1="346" y1="244" x2="316" y2="188" stroke="#F6F2EA" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+      <line x1="454" y1="244" x2="484" y2="188" stroke="#F6F2EA" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

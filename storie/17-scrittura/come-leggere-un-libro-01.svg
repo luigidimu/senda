@@ -1,0 +1,32 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s161-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2e4675"/><stop offset="1" stop-color="#223456"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#223456"/><rect class="sfondo" width="800" height="450" fill="url(#s161-1-sfondo)"/><g class="opera">
+      <!-- Warm intimate concentric reading attention waves -->
+      <circle cx="400" cy="225" r="196" fill="none" stroke="#eff4fc" stroke-width="1" stroke-dasharray="5 9" opacity="0.18"/>
+      <circle cx="400" cy="225" r="154" fill="none" stroke="#f69370" stroke-width="1.6" opacity="0.28"/>
+      <circle cx="400" cy="212" r="134" fill="#f69370" opacity="0.14"/><circle cx="400" cy="212" r="96.5" fill="none" stroke="#f69370" stroke-width="1.8" opacity="0.35"/>
+      <!-- Tilted cream envelope & rising letter sheet -->
+      <g transform="translate(400, 240) rotate(-6)">
+        <!-- Back flap triangle open upward -->
+        <polygon points="-148,-46 0,-152 148,-46" fill="#172439" stroke="#eff4fc" stroke-width="3" stroke-linejoin="round"/>
+        <!-- Letter sheet emerging generously upward -->
+        <rect x="-118" y="-134" width="236" height="170" rx="8" fill="#eff4fc"/>
+        <line x1="-84" y1="-98" x2="84" y2="-98" stroke="#172439" stroke-width="4.5" stroke-linecap="round" opacity="0.5"/>
+        <line x1="-84" y1="-70" x2="66" y2="-70" stroke="#f69370" stroke-width="5" stroke-linecap="round"/>
+        <line x1="-84" y1="-42" x2="80" y2="-42" stroke="#172439" stroke-width="4.5" stroke-linecap="round" opacity="0.45"/>
+        <!-- Envelope pocket front -->
+        <rect x="-148" y="-46" width="296" height="172" rx="10" fill="#2e4675" stroke="#eff4fc" stroke-width="3.5"/>
+        <polygon points="-148,-46 0,56 148,-46" fill="#172439" opacity="0.72"/>
+        <!-- Wax seal holding the heart -->
+        <circle cx="0" cy="48" r="30" fill="#f69370"/>
+        <path d="M 0.0 60.9 C -16.1 49.5 -17.7 35.4 -7.3 33.9 C -2.1 33.1 -0.5 37.5 0.0 40.6 C 0.5 37.5 2.1 33.1 7.3 33.9 C 17.7 35.4 16.1 49.5 0.0 60.9 Z" fill="#eff4fc"/>
+      </g>
+      <!-- Close-up hovering magnifying glass signifying rereading every word -->
+      <g transform="translate(534, 152)">
+        <circle cx="0" cy="0" r="38" fill="#2e4675" fill-opacity="0.35" stroke="#eff4fc" stroke-width="5"/>
+        <circle cx="-12" cy="-12" r="8" fill="#eff4fc" opacity="0.35"/>
+        <line x1="27" y1="27" x2="58" y2="58" stroke="#f69370" stroke-width="9" stroke-linecap="round"/>
+      </g>
+      <!-- Gentle sparkles -->
+      <polygon points="222,121 225.08,128.92 233,132 225.08,135.08 222,143 218.92,135.08 211,132 218.92,128.92" fill="#f69370"/>
+      <polygon points="248,85 249.96,90.04 255,92 249.96,93.96 248,99 246.04,93.96 241,92 246.04,90.04" fill="#eff4fc"/>
+      <polygon points="606,259 608.52,265.48 615,268 608.52,270.52 606,277 603.48,270.52 597,268 603.48,265.48" fill="#eff4fc"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#eff4fc" stroke-opacity=".13"/></svg>

@@ -1,0 +1,42 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s104-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s104-1-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#0c2a1e" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#edf6f0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Sleek tablet surrounded by polite flattering smile-heart ribbon -->
+      <g transform="translate(200, 214)" opacity="0.72">
+        <rect x="-78" y="-102" width="156" height="204" rx="18" fill="#0c2a1e" stroke="#7ba28f" stroke-width="4"/>
+        <rect x="-60" y="-78" width="120" height="148" rx="6" fill="#125535"/>
+        <!-- Recipe tiles -->
+        <rect x="-46" y="-62" width="42" height="42" rx="6" fill="#7ba28f" opacity="0.45"/>
+        <rect x="4" y="-62" width="42" height="42" rx="6" fill="#7ba28f" opacity="0.45"/>
+        <rect x="-46" y="-8" width="92" height="14" rx="4" fill="#7ba28f" opacity="0.45"/>
+        <rect x="-46" y="18" width="68" height="10" rx="4" fill="#7ba28f" opacity="0.35"/>
+        <!-- Flattering polite heart bubble hovering above -->
+        <circle cx="72" cy="-98" r="28" fill="#6d7ea2"/>
+        <path d="M 72 -85 C 58 -96 58 -110 66 -112 C 69 -113 71 -109 72 -106 C 73 -109 75 -113 78 -112 C 86 -110 86 -96 72 -85 Z"
+              fill="#edf6f0"/>
+      </g>
+      <!-- RIGHT: Reality — open well-loved printed cookbook + wooden spoon -->
+      <circle cx="600" cy="224" r="134" fill="#b7a0fb" opacity="0.14"/><circle cx="600" cy="224" r="96.5" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.44"/>
+      <g transform="translate(600, 238)">
+        <!-- Wooden spoon resting behind -->
+        <g transform="translate(76, -86) rotate(28)">
+          <rect x="-6" y="10" width="12" height="128" rx="6" fill="#6d7ea2"/>
+          <ellipse cx="0" cy="-4" rx="22" ry="30" fill="#b7a0fb"/>
+        </g>
+        <!-- Open book cover -->
+        <rect x="-122" y="-58" width="244" height="150" rx="8" fill="#0c2a1e" stroke="#edf6f0" stroke-width="3"/>
+        <!-- Left page -->
+        <path d="M -112 -48 Q -58 -60 0 -46 L 0 82 Q -58 68 -112 80 Z" fill="#edf6f0"/>
+        <!-- Right page -->
+        <path d="M 112 -48 Q 58 -60 0 -46 L 0 82 Q 58 68 112 80 Z" fill="#edf6f0" opacity="0.92"/>
+        <!-- Book printed lines -->
+        <line x1="-92" y1="-16" x2="-22" y2="-16" stroke="#0c2a1e" stroke-width="4" opacity="0.35"/>
+        <line x1="-92" y1="6" x2="-28" y2="6" stroke="#0c2a1e" stroke-width="4" opacity="0.35"/>
+        <line x1="-92" y1="28" x2="-22" y2="28" stroke="#0c2a1e" stroke-width="4" opacity="0.35"/>
+        <rect x="24" y="-22" width="66" height="44" rx="5" fill="#b7a0fb" opacity="0.28"/>
+        <line x1="24" y1="42" x2="88" y2="42" stroke="#0c2a1e" stroke-width="4" opacity="0.35"/>
+        <!-- Ribbon bookmark draped over spine -->
+        <path d="M -6 -46 L 6 -46 L 6 106 L 0 96 L -6 106 Z" fill="#b7a0fb"/>
+      </g>
+      <circle cx="692" cy="134" r="22" fill="#b7a0fb"/><polyline points="681.4,134.9 689.4,143.2 703.4,126.1" fill="none" stroke="#edf6f0" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

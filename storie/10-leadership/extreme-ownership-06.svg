@@ -1,0 +1,9 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s91-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6e3334"/><stop offset="1" stop-color="#4f2729"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f2729"/><rect class="sfondo" width="800" height="450" fill="url(#s91-6-sfondo)"/><g class="opera">
+      <circle cx="146" cy="134" r="18" fill="none" stroke="#b28e8e" stroke-width="2.5" stroke-dasharray="4 5" opacity="0.45"/><circle cx="654" cy="138" r="18" fill="none" stroke="#b28e8e" stroke-width="2.5" stroke-dasharray="4 5" opacity="0.45"/><circle cx="126" cy="294" r="18" fill="none" stroke="#b28e8e" stroke-width="2.5" stroke-dasharray="4 5" opacity="0.45"/><circle cx="674" cy="292" r="18" fill="none" stroke="#b28e8e" stroke-width="2.5" stroke-dasharray="4 5" opacity="0.45"/><circle cx="242" cy="336" r="18" fill="none" stroke="#b28e8e" stroke-width="2.5" stroke-dasharray="4 5" opacity="0.45"/><circle cx="558" cy="334" r="18" fill="none" stroke="#b28e8e" stroke-width="2.5" stroke-dasharray="4 5" opacity="0.45"/>
+      <circle cx="400" cy="212" r="128" fill="#60ca90" opacity="0.16"/><circle cx="400" cy="212" r="92.2" fill="none" stroke="#60ca90" stroke-width="1.8" opacity="0.6"/>
+      <circle cx="400" cy="212" r="76" fill="none" stroke="#fcf0f0" stroke-width="4"/>
+      <line x1="400" y1="108" x2="400" y2="316" stroke="#60ca90" stroke-width="3"/>
+      <line x1="296" y1="212" x2="504" y2="212" stroke="#60ca90" stroke-width="3"/>
+      <circle cx="400" cy="212" r="24" fill="#60ca90"/>
+      <circle cx="400" cy="212" r="9" fill="#fcf0f0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#fcf0f0" stroke-opacity=".13"/></svg>

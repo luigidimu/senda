@@ -1,0 +1,47 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s15-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s15-4-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#512820" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Night sky mood outside left -->
+      <rect x="44" y="54" width="290" height="320" rx="16" fill="#512820" opacity="0.52"/>
+      <!-- Buzzing unwanted invitation envelope & phone -->
+      <g transform="translate(122, 162) rotate(-10)">
+        <rect x="0" y="0" width="144" height="96" rx="10" fill="#B8503A" stroke="#d69e8f" stroke-width="3.5"/>
+        <polyline points="4,6 72,56 140,6" fill="none" stroke="#d69e8f" stroke-width="3.5"/>
+        <!-- Vibration arcs -->
+        <path d="M -22 20 Q -36 48 -22 76" fill="none" stroke="#E8846B" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+        <path d="M 166 20 Q 180 48 166 76" fill="none" stroke="#E8846B" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+        <circle cx="136" cy="4" r="18" fill="#512820" stroke="#F7F3EC" stroke-width="2.5"/>
+        <line x1="127" y1="-5" x2="145" y2="13" stroke="#E8846B" stroke-width="3.5" stroke-linecap="round"/>
+        <line x1="145" y1="-5" x2="127" y2="13" stroke="#E8846B" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+      <!-- Solid closed doorway dividing outside demands from warm sanctuary -->
+      <rect x="336" y="48" width="26" height="326" rx="6" fill="#F7F3EC"/>
+      <circle cx="349" cy="236" r="7" fill="#E8846B"/>
+      <!-- Polite curved boundary arc -->
+      <path d="M 314 148 Q 282 214 314 280" fill="none" stroke="#E8846B" stroke-width="3" stroke-dasharray="6 6" opacity="0.65"/>
+      <!-- RIGHT: Warm sanctuary interior -->
+      <rect x="362" y="48" width="394" height="326" rx="16" fill="#B8503A" opacity="0.62"/>
+      <!-- Arched window with serene crescent moon & stars -->
+      <path d="M 594 176 L 594 114 A 48 48 0 0 1 690 114 L 690 176 Z" fill="#512820" stroke="#F7F3EC" stroke-width="3"/>
+      <path d="M 642 92 A 22 22 0 1 0 658 128 A 17 17 0 1 1 642 92 Z" fill="#F7F3EC"/>
+      <polygon points="616,111 617.96,116.04 623,118 617.96,119.96 616,125 614.04,119.96 609,118 614.04,116.04" fill="#E8846B"/>
+      <polygon points="668,140.5 669.54,144.46 673.5,146 669.54,147.54 668,151.5 666.46,147.54 662.5,146 666.46,144.46" fill="#F7F3EC"/>
+      <!-- Warm halo around cozy evening sanctuary -->
+      <circle cx="506" cy="232" r="126" fill="#E8846B" opacity="0.16"/><circle cx="506" cy="232" r="90.7" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.42"/>
+      <!-- Armchair -->
+      <path d="M 432 252 Q 432 210 474 210 L 538 210 Q 580 210 580 252 L 580 318 L 432 318 Z" fill="#E8846B"/>
+      <rect x="412" y="274" width="34" height="58" rx="14" fill="#F7F3EC"/>
+      <rect x="566" y="274" width="34" height="58" rx="14" fill="#F7F3EC"/>
+      <rect x="444" y="302" width="124" height="30" rx="10" fill="#F7F3EC" opacity="0.92"/>
+      <rect x="434" y="332" width="14" height="42" rx="4" fill="#512820"/>
+      <rect x="564" y="332" width="14" height="42" rx="4" fill="#512820"/>
+      <!-- Small side table with steaming warm mug -->
+      <rect x="616" y="294" width="92" height="10" rx="5" fill="#F7F3EC"/>
+      <rect x="656" y="304" width="12" height="70" fill="#512820"/>
+      <rect x="638" y="260" width="36" height="34" rx="6" fill="#F7F3EC"/>
+      <path d="M 674 268 Q 688 268 688 278 Q 688 288 674 288" fill="none" stroke="#F7F3EC" stroke-width="5"/>
+      <path d="M 648 250 Q 642 238 652 228" fill="none" stroke="#d26d55" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 664 250 Q 658 238 668 228" fill="none" stroke="#d26d55" stroke-width="3" stroke-linecap="round"/>
+      <!-- Open calm book resting on cushion -->
+      <rect x="478" y="280" width="56" height="22" rx="4" fill="#512820" opacity="0.82"/>
+      <line x1="506" y1="280" x2="506" y2="302" stroke="#F7F3EC" stroke-width="2"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

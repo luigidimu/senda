@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s41-11-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s41-11-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#171827" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left clipboard: 90% live (positive bright frame) -->
+      <g transform="translate(148, 92)">
+        <rect x="0" y="0" width="186" height="248" rx="14" fill="#171827" stroke="#F5F3EE" stroke-width="4"/>
+        <rect x="58" y="-12" width="70" height="24" rx="6" fill="#F5F3EE"/>
+        <circle cx="41" cy="74" r="8" fill="#F5F3EE"/><circle cx="67" cy="74" r="8" fill="#F5F3EE"/><circle cx="93" cy="74" r="8" fill="#F5F3EE"/><circle cx="119" cy="74" r="8" fill="#F5F3EE"/><circle cx="145" cy="74" r="8" fill="#F5F3EE"/><circle cx="41" cy="100" r="8" fill="#F5F3EE"/><circle cx="67" cy="100" r="8" fill="#F5F3EE"/><circle cx="93" cy="100" r="8" fill="#F5F3EE"/><circle cx="119" cy="100" r="8" fill="#F5F3EE"/><circle cx="145" cy="100" r="8" fill="#F5F3EE"/><circle cx="41" cy="126" r="8" fill="#F5F3EE"/><circle cx="67" cy="126" r="8" fill="#F5F3EE"/><circle cx="93" cy="126" r="8" fill="#F5F3EE"/><circle cx="119" cy="126" r="8" fill="#F5F3EE"/><circle cx="145" cy="126" r="8" fill="#F5F3EE"/><circle cx="41" cy="152" r="8" fill="#F5F3EE"/><circle cx="67" cy="152" r="8" fill="#F5F3EE"/><circle cx="93" cy="152" r="8" fill="#F5F3EE"/><circle cx="119" cy="152" r="8" fill="#E07A5F"/><circle cx="145" cy="152" r="8" fill="#E07A5F"/>
+      </g>
+      <!-- Equals sign -->
+      <line x1="376" y1="204" x2="424" y2="204" stroke="#F5F3EE" stroke-width="6" stroke-linecap="round"/>
+      <line x1="376" y1="226" x2="424" y2="226" stroke="#F5F3EE" stroke-width="6" stroke-linecap="round"/>
+      <!-- Right clipboard: 10% die (alarm accent frame) -->
+      <g transform="translate(466, 92)">
+        <rect x="0" y="0" width="186" height="248" rx="14" fill="#171827" stroke="#E07A5F" stroke-width="4"/>
+        <rect x="58" y="-12" width="70" height="24" rx="6" fill="#E07A5F"/>
+        <circle cx="41" cy="74" r="8" fill="#E07A5F"/><circle cx="67" cy="74" r="8" fill="#E07A5F"/><circle cx="93" cy="74" r="8" fill="#8d8a99"/><circle cx="119" cy="74" r="8" fill="#8d8a99"/><circle cx="145" cy="74" r="8" fill="#8d8a99"/><circle cx="41" cy="100" r="8" fill="#8d8a99"/><circle cx="67" cy="100" r="8" fill="#8d8a99"/><circle cx="93" cy="100" r="8" fill="#8d8a99"/><circle cx="119" cy="100" r="8" fill="#8d8a99"/><circle cx="145" cy="100" r="8" fill="#8d8a99"/><circle cx="41" cy="126" r="8" fill="#8d8a99"/><circle cx="67" cy="126" r="8" fill="#8d8a99"/><circle cx="93" cy="126" r="8" fill="#8d8a99"/><circle cx="119" cy="126" r="8" fill="#8d8a99"/><circle cx="145" cy="126" r="8" fill="#8d8a99"/><circle cx="41" cy="152" r="8" fill="#8d8a99"/><circle cx="67" cy="152" r="8" fill="#8d8a99"/><circle cx="93" cy="152" r="8" fill="#8d8a99"/><circle cx="119" cy="152" r="8" fill="#8d8a99"/><circle cx="145" cy="152" r="8" fill="#8d8a99"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

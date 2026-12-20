@@ -1,0 +1,33 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s151-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3d4f15"/><stop offset="1" stop-color="#2d3b13"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2d3b13"/><rect class="sfondo" width="800" height="450" fill="url(#s151-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#1e2811" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#f1f5ec" stroke-width="1.6" opacity="0.2"/>
+      <!-- Closed dark lab room wall on left with narrow keyhole/door slit -->
+      <rect x="0" y="0" width="206" height="450" fill="#1e2811"/>
+      <rect x="196" y="182" width="12" height="58" rx="4" fill="#87b0ff"/>
+      <!-- Shy scientist eye & brass telescope peering from outside left -->
+      <g transform="translate(116, 212)">
+        <circle cx="-38" cy="0" r="18" fill="#f1f5ec" opacity="0.88"/>
+        <polygon points="-24,-10 78,-18 78,18 -24,10" fill="#687749"/>
+        <rect x="74" y="-22" width="12" height="44" rx="4" fill="#f1f5ec"/>
+      </g>
+      <!-- Fine optical sightline crossing chamber to torsion mirror -->
+      <line x1="208" y1="211" x2="496" y2="211" stroke="#87b0ff" stroke-width="2.2" stroke-dasharray="6 6" opacity="0.72"/>
+      <!-- Torsion balance apparatus box outline -->
+      <rect x="292" y="72" width="428" height="278" rx="12" fill="#3d4f15" fill-opacity="0.4" stroke="#f1f5ec" stroke-width="2.5" stroke-dasharray="8 8" opacity="0.5"/>
+      <!-- Vertical suspension filament from ceiling beam -->
+      <line x1="506" y1="72" x2="506" y2="212" stroke="#f1f5ec" stroke-width="2.5"/>
+      <rect x="498" y="196" width="16" height="32" rx="3" fill="#87b0ff"/>
+      <!-- Horizontal torsion rod with small hanging lead spheres -->
+      <line x1="362" y1="212" x2="650" y2="212" stroke="#f1f5ec" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="362" cy="212" r="16" fill="#f1f5ec"/>
+      <circle cx="650" cy="212" r="16" fill="#f1f5ec"/>
+      <!-- Massive stationary lead attracting spheres creating subtle gravity pull arcs -->
+      <circle cx="398" cy="294" r="58" fill="#87b0ff" opacity="0.14"/><circle cx="398" cy="294" r="41.8" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.35"/>
+      <circle cx="398" cy="294" r="40" fill="#1e2811" stroke="#87b0ff" stroke-width="3.5"/>
+      <circle cx="614" cy="132" r="58" fill="#87b0ff" opacity="0.14"/><circle cx="614" cy="132" r="41.8" fill="none" stroke="#87b0ff" stroke-width="1.8" opacity="0.35"/>
+      <circle cx="614" cy="132" r="40" fill="#1e2811" stroke="#87b0ff" stroke-width="3.5"/>
+      <!-- Subtle curved gravitational attraction arcs -->
+      <path d="M 366 234 Q 368 262 378 272" fill="none" stroke="#87b0ff" stroke-width="2.8" stroke-dasharray="4 4"/>
+      <path d="M 646 190 Q 644 162 634 152" fill="none" stroke="#87b0ff" stroke-width="2.8" stroke-dasharray="4 4"/>
+      <!-- Tiny earth balance hint dot on center pedestal -->
+      <circle cx="506" cy="376" r="16" fill="#87b0ff" opacity="0.85"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#f1f5ec" stroke-opacity=".13"/></svg>

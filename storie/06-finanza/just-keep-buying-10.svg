@@ -1,0 +1,38 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s59-10-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s59-10-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#0d1820" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Expansive serene golden halo centering the hourglass -->
+      <circle cx="400" cy="212" r="184" fill="#C59B43" opacity="0.12"/><circle cx="400" cy="212" r="132.5" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.28"/>
+      <!-- Hourglass caps -->
+      <rect x="292" y="54" width="216" height="20" rx="10" fill="#F6F3EB"/>
+      <rect x="292" y="346" width="216" height="20" rx="10" fill="#F6F3EB"/>
+      <!-- Side pillars -->
+      <line x1="316" y1="74" x2="316" y2="346" stroke="#828a8f" stroke-width="4" opacity="0.45"/>
+      <line x1="484" y1="74" x2="484" y2="346" stroke="#828a8f" stroke-width="4" opacity="0.45"/>
+      <!-- Glass bulbs -->
+      <path d="M 326 74 H 474 Q 474 168 412 206 L 412 214 Q 474 252 474 346 H 326 Q 326 252 388 214 L 388 206 Q 326 168 326 74 Z"
+            fill="#12212d" stroke="#F6F3EB" stroke-width="4"/>
+      <!-- Top bulb: irreplaceable warm golden sands & tiny radiant life stars -->
+      <path d="M 342 126 Q 400 144 458 126 Q 446 176 406 202 H 394 Q 354 176 342 126 Z" fill="#C59B43"/>
+      <polygon points="378,97 380.52,103.48 387,106 380.52,108.52 378,115 375.48,108.52 369,106 375.48,103.48" fill="#F6F3EB"/>
+      <polygon points="426,87 429.08,94.92 437,98 429.08,101.08 426,109 422.92,101.08 415,98 422.92,94.92" fill="#C59B43"/>
+      <polygon points="400,142 403.36,150.64 412,154 403.36,157.36 400,166 396.64,157.36 388,154 396.64,150.64" fill="#F6F3EB"/>
+      <!-- Irreversible falling stream through neck -->
+      <line x1="400" y1="202" x2="400" y2="306" stroke="#C59B43" stroke-width="4.5" stroke-dasharray="6 5"/>
+      <!-- Bottom bulb: lived golden dune mound -->
+      <path d="M 336 342 Q 400 284 464 342 Z" fill="#76683f"/>
+      <!-- Quiet twin silhouettes standing peacefully beside base -->
+      <g opacity="0.72">
+        <g opacity="1.0"><circle cx="178" cy="258" r="12.3" fill="#F6F3EB"/><path d="M 161.2 316.2 L 161.2 291.6 A 16.8 16.8 0 0 1 194.8 291.6 L 194.8 316.2 Z" fill="#F6F3EB"/><rect x="165.7" y="314.2" width="10.1" height="38.1" rx="2.8" fill="#F6F3EB"/><rect x="180.2" y="314.2" width="10.1" height="38.1" rx="2.8" fill="#F6F3EB"/></g>
+        <g opacity="1.0"><circle cx="226" cy="266" r="11.4" fill="#76683f"/><path d="M 210.4 320.1 L 210.4 297.2 A 15.6 15.6 0 0 1 241.6 297.2 L 241.6 320.1 Z" fill="#76683f"/><rect x="214.6" y="318.1" width="9.4" height="35.4" rx="2.6" fill="#76683f"/><rect x="228.1" y="318.1" width="9.4" height="35.4" rx="2.6" fill="#76683f"/></g>
+      </g>
+      <!-- Extra muted coins piled ignored off to the right -->
+      <g opacity="0.54">
+        <ellipse cx="614" cy="364" rx="28" ry="8" fill="#828a8f"/>
+        <ellipse cx="614" cy="350" rx="28" ry="8" fill="#4c5a64"/>
+        <ellipse cx="614" cy="336" rx="28" ry="8" fill="#828a8f"/>
+        <ellipse cx="668" cy="366" rx="24" ry="7" fill="#828a8f"/>
+        <ellipse cx="668" cy="354" rx="24" ry="7" fill="#4c5a64"/>
+      </g>
+      <polygon points="628,132 630.8,139.2 638,142 630.8,144.8 628,152 625.2,144.8 618,142 625.2,139.2" fill="#F6F3EB"/>
+      <polygon points="178,140 181.36,148.64 190,152 181.36,155.36 178,164 174.64,155.36 166,152 174.64,148.64" fill="#C59B43"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

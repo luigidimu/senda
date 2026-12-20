@@ -1,0 +1,9 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s101-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#125535"/><stop offset="1" stop-color="#0f3f29"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#0f3f29"/><rect class="sfondo" width="800" height="450" fill="url(#s101-2-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#0c2a1e" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#edf6f0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="86" y="274" width="50" height="92" rx="4" fill="#7ba28f" opacity="0.48"/><rect x="154" y="274" width="50" height="92" rx="4" fill="#7ba28f" opacity="0.48"/><rect x="222" y="274" width="50" height="92" rx="4" fill="#7ba28f" opacity="0.48"/><rect x="290" y="274" width="50" height="92" rx="4" fill="#7ba28f" opacity="0.48"/>
+      <circle cx="576" cy="178" r="128" fill="#b7a0fb" opacity="0.14"/><circle cx="576" cy="178" r="92.2" fill="none" stroke="#b7a0fb" stroke-width="1.8" opacity="0.45"/>
+      <rect x="524" y="122" width="104" height="244" rx="8" fill="#edf6f0"/>
+      <polygon points="524,122 576,58 628,122" fill="#b7a0fb"/>
+      <rect x="556" y="176" width="40" height="40" rx="6" fill="#b7a0fb"/>
+      <rect x="556" y="236" width="40" height="40" rx="6" fill="#0f3f29"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#edf6f0" stroke-opacity=".13"/></svg>

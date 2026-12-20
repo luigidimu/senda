@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="p-atomic-habits-11-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#142F2B"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#142F2B"/><rect class="sfondo" width="800" height="450" fill="url(#p-atomic-habits-11-sfondo)"/><g class="opera">
+      <!-- Desk surface -->
+      <rect x="0" y="366" width="800" height="84" fill="#0E1D1B" opacity="0.52"/>
+      <line x1="0" y1="366" x2="800" y2="366" stroke="#F5F2EB" stroke-width="2" opacity="0.24"/>
+
+      <!-- Arcing golden trajectory between jars -->
+      <path d="M 248 154 Q 400 32 552 154" fill="none" stroke="#E09F3E" stroke-width="2.5" stroke-dasharray="6 8" opacity="0.7"/>
+      <!-- Mid-air golden flying paperclip -->
+      <g transform="translate(400, 92) rotate(-12)">
+        <circle cx="0" cy="0" r="32" fill="#E09F3E" opacity="0.18"/>
+        <rect x="-24" y="-10" width="48" height="20" rx="10" fill="none" stroke="#E09F3E" stroke-width="5.5"/>
+      </g>
+
+      <!-- Left Jar (cream paperclips) -->
+      <g transform="translate(178, 152)">
+        <rect x="20" y="-14" width="80" height="18" rx="6" fill="none" stroke="#F5F2EB" stroke-width="4" opacity="0.72"/>
+        <rect x="0" y="4" width="120" height="210" rx="22" fill="#0E1D1B" fill-opacity="0.55" stroke="#F5F2EB" stroke-width="4"/>
+        <rect x="24" y="169" width="24" height="10" rx="5" fill="none" stroke="#F5F2EB" stroke-width="3.2" transform="rotate(-22 36 174)"/><rect x="60" y="179" width="24" height="10" rx="5" fill="none" stroke="#F5F2EB" stroke-width="3.2" transform="rotate(18 72 184)"/><rect x="40" y="141" width="24" height="10" rx="5" fill="none" stroke="#F5F2EB" stroke-width="3.2" transform="rotate(36 52 146)"/><rect x="74" y="147" width="24" height="10" rx="5" fill="none" stroke="#F5F2EB" stroke-width="3.2" transform="rotate(-32 86 152)"/><rect x="20" y="129" width="24" height="10" rx="5" fill="none" stroke="#F5F2EB" stroke-width="3.2" transform="rotate(12 32 134)"/><rect x="56" y="117" width="24" height="10" rx="5" fill="none" stroke="#F5F2EB" stroke-width="3.2" transform="rotate(-16 68 122)"/><rect x="36" y="93" width="24" height="10" rx="5" fill="none" stroke="#F5F2EB" stroke-width="3.2" transform="rotate(42 48 98)"/>
+        <line x1="18" y1="28" x2="18" y2="188" stroke="#F5F2EB" stroke-width="2.5" opacity="0.2" stroke-linecap="round"/>
+      </g>
+
+      <!-- Right Jar (accumulated golden paperclips + soft glow) -->
+      <g transform="translate(502, 152)">
+        <rect x="-12" y="-6" width="144" height="228" rx="28" fill="#E09F3E" opacity="0.12"/>
+        <rect x="20" y="-14" width="80" height="18" rx="6" fill="none" stroke="#E09F3E" stroke-width="4" opacity="0.88"/>
+        <rect x="0" y="4" width="120" height="210" rx="22" fill="#0E1D1B" fill-opacity="0.55" stroke="#E09F3E" stroke-width="4"/>
+        <rect x="22" y="173" width="24" height="10" rx="5" fill="none" stroke="#E09F3E" stroke-width="3.2" transform="rotate(15 34 178)"/><rect x="60" y="169" width="24" height="10" rx="5" fill="none" stroke="#E09F3E" stroke-width="3.2" transform="rotate(-18 72 174)"/><rect x="42" y="143" width="24" height="10" rx="5" fill="none" stroke="#E09F3E" stroke-width="3.2" transform="rotate(-32 54 148)"/><rect x="76" y="147" width="24" height="10" rx="5" fill="none" stroke="#E09F3E" stroke-width="3.2" transform="rotate(26 88 152)"/><rect x="24" y="123" width="24" height="10" rx="5" fill="none" stroke="#E09F3E" stroke-width="3.2" transform="rotate(38 36 128)"/><rect x="62" y="115" width="24" height="10" rx="5" fill="none" stroke="#E09F3E" stroke-width="3.2" transform="rotate(-14 74 120)"/><rect x="42" y="91" width="24" height="10" rx="5" fill="none" stroke="#E09F3E" stroke-width="3.2" transform="rotate(8 54 96)"/><rect x="70" y="83" width="24" height="10" rx="5" fill="none" stroke="#E09F3E" stroke-width="3.2" transform="rotate(-28 82 88)"/><rect x="30" y="63" width="24" height="10" rx="5" fill="none" stroke="#E09F3E" stroke-width="3.2" transform="rotate(-20 42 68)"/>
+        <line x1="18" y1="28" x2="18" y2="188" stroke="#F5F2EB" stroke-width="2.5" opacity="0.24" stroke-linecap="round"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s28-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s28-8-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="384" height="450" fill="#32131b" opacity="0.45"/><line x1="384" y1="44" x2="384" y2="406" stroke="#F4EFE6" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: "Sì, ma..." idea blocked flat against brick wall -->
+      <g transform="translate(68, 128)" opacity="0.62">
+        <!-- Heavy brick barrier wall -->
+        <rect x="196" y="34" width="66" height="214" rx="6" fill="#32131b" stroke="#ae8386" stroke-width="3"/>
+        <line x1="196" y1="72" x2="262" y2="72" stroke="#ae8386" stroke-width="2.5"/><line x1="196" y1="114" x2="262" y2="114" stroke="#ae8386" stroke-width="2.5"/><line x1="196" y1="156" x2="262" y2="156" stroke="#ae8386" stroke-width="2.5"/><line x1="196" y1="198" x2="262" y2="198" stroke="#ae8386" stroke-width="2.5"/>
+        <!-- Crumpled dropped plane -->
+        <g transform="translate(86, 178) rotate(22)">
+          <polygon points="0,0 78,-14 54,32 42,10" fill="#ae8386"/>
+        </g>
+        <path d="M 16 118 Q 108 118 178 148" fill="none" stroke="#ae8386" stroke-width="4" stroke-dasharray="6 6"/>
+      </g>
+      <!-- RIGHT: "Sì, e..." collaborative stepping blocks lifting straight toward launch -->
+      <g transform="translate(426, 86)">
+        <circle cx="186" cy="138" r="132" fill="#C89B3C" opacity="0.14"/><circle cx="186" cy="138" r="95.0" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.4"/>
+        <!-- Three interlocking escalating blocks -->
+        <rect x="16" y="218" width="92" height="72" rx="10" fill="#F4EFE6"/>
+        <rect x="114" y="156" width="92" height="134" rx="10" fill="#a06335" stroke="#F4EFE6" stroke-width="3"/>
+        <rect x="212" y="92" width="92" height="198" rx="10" fill="#C89B3C"/>
+        <!-- Plus emblem joining blocks smoothly -->
+        <circle cx="112" cy="184" r="18" fill="#32131b" stroke="#F4EFE6" stroke-width="3"/>
+        <line x1="103" y1="184" x2="121" y2="184" stroke="#F4EFE6" stroke-width="4" stroke-linecap="round"/>
+        <line x1="112" y1="175" x2="112" y2="193" stroke="#F4EFE6" stroke-width="4" stroke-linecap="round"/>
+        <!-- Glowing paper plane soaring free upward -->
+        <polygon points="212,62 322,12 276,94 258,64" fill="#F4EFE6"/>
+        <polygon points="178,39 181.64,48.36 191,52 181.64,55.64 178,65 174.36,55.64 165,52 174.36,48.36" fill="#C89B3C"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

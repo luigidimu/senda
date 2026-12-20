@@ -1,0 +1,8 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s71-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s71-4-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#14181c" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <circle cx="400" cy="178" r="128" fill="#F4F4F0" opacity="0.08"/><circle cx="400" cy="178" r="92.2" fill="none" stroke="#F4F4F0" stroke-width="1.8" opacity="0.25"/>
+      <g opacity="1.0"><circle cx="400" cy="152" r="23.1" fill="#F4F4F0"/><path d="M 368.5 261.2 L 368.5 215.0 A 31.5 31.5 0 0 1 431.5 215.0 L 431.5 261.2 Z" fill="#F4F4F0"/><rect x="376.9" y="259.2" width="18.9" height="71.4" rx="5.2" fill="#F4F4F0"/><rect x="404.2" y="259.2" width="18.9" height="71.4" rx="5.2" fill="#F4F4F0"/></g>
+      <!-- Subtle glowing phone resting quiet & dark off to the side -->
+      <rect x="606" y="294" width="44" height="72" rx="8" fill="#14181c" stroke="#888b8c" stroke-width="3" opacity="0.55"/>
+      <line x1="614" y1="306" x2="642" y2="354" stroke="#D95D39" stroke-width="2.5" opacity="0.5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

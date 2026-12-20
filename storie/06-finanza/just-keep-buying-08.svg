@@ -1,0 +1,31 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s59-8-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s59-8-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#0d1820" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="356" height="450" fill="#0d1820" opacity="0.45"/><line x1="356" y1="40" x2="356" y2="410" stroke="#F6F3EB" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Frantic panic headline smartphone blasting alarm rings -->
+      <g transform="translate(174, 214)" opacity="0.82">
+        <path d="M -86 -48 A 96 96 0 0 0 -86 48" fill="none" stroke="#C59B43" stroke-width="4" stroke-linecap="round"/>
+        <path d="M 86 -48 A 96 96 0 0 1 86 48" fill="none" stroke="#C59B43" stroke-width="4" stroke-linecap="round"/>
+        <rect x="-46" y="-84" width="92" height="168" rx="14" fill="#0d1820" stroke="#828a8f" stroke-width="3.6"/>
+        <rect x="-32" y="-58" width="64" height="92" rx="6" fill="#12212d"/>
+        <!-- Jagged panic headline bars -->
+        <polyline points="-22,6 -8,-18 4,12 20,-24" fill="none" stroke="#C59B43" stroke-width="4.5" stroke-linecap="round"/>
+        <circle cx="0" cy="60" r="7" fill="#828a8f"/>
+      </g>
+      <!-- RIGHT: Calm lighthouse beam illuminating real personal life milestone -->
+      <circle cx="506" cy="134" r="72" fill="#C59B43" opacity="0.16"/><circle cx="506" cy="134" r="51.8" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.42"/>
+      <!-- Wide serene golden lighthouse beam -->
+      <polygon points="506,126 738,242 738,374 506,154" fill="#C59B43" opacity="0.14"/>
+      <!-- Minimalist lighthouse tower -->
+      <polygon points="482,374 494,162 518,162 530,374" fill="#F6F3EB"/>
+      <rect x="490" y="128" width="32" height="34" rx="4" fill="#C59B43"/>
+      <polygon points="486,128 506,104 526,128" fill="#F6F3EB"/>
+      <rect x="488" y="232" width="36" height="24" fill="#C59B43"/>
+      <rect x="485" y="302" width="42" height="24" fill="#C59B43"/>
+      <!-- Calm home milestone lit gently inside the beam -->
+      <g transform="translate(658, 308)">
+        <polygon points="-44,0 0,-36 44,0" fill="#C59B43"/>
+        <rect x="-32" y="0" width="64" height="66" rx="4" fill="#F6F3EB"/>
+        <path d="M -12 66 V 36 A 12 12 0 0 1 12 36 V 66 Z" fill="#12212d"/>
+      </g>
+      <polygon points="506,130 509.92,140.08 520,144 509.92,147.92 506,158 502.08,147.92 492,144 502.08,140.08" fill="#F6F3EB"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s2-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s2-5-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#111f30" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Wall divider -->
+      <rect x="388" y="64" width="24" height="302" fill="#111f30" stroke="#F6F2EA" stroke-width="2"/>
+      <!-- Left: harsh jagged midnight sound waves -->
+      <polyline points="116,204 162,152 204,254 252,144 294,242 356,204" fill="none" stroke="#D96B43" stroke-width="6" stroke-linejoin="miter"/>
+      <circle cx="102" cy="108" r="24" fill="#F6F2EA" opacity="0.85"/>
+      <circle cx="114" cy="100" r="20" fill="#172c47"/>
+      <!-- Right: peaceful headphones & neutral circle -->
+      <circle cx="596" cy="212" r="92" fill="#F6F2EA" opacity="0.1"/><circle cx="596" cy="212" r="66.2" fill="none" stroke="#F6F2EA" stroke-width="1.8" opacity="0.35"/>
+      <path d="M 526 226 A 70 70 0 0 1 666 226" fill="none" stroke="#F6F2EA" stroke-width="10"/>
+      <rect x="508" y="218" width="28" height="62" rx="12" fill="#D96B43"/>
+      <rect x="656" y="218" width="28" height="62" rx="12" fill="#D96B43"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>
