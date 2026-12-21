@@ -724,5 +724,233 @@
       }
     ],
     "idLibreria": 30
+  },
+  {
+    "categoria": "Persuasione",
+    "libro": "Pre-Suasione",
+    "autore": "Robert Cialdini",
+    "schede": [
+      {
+        "tema": "persuasione",
+        "titolo": "Il momento privilegiato",
+        "testo": "Una proposta convince molto di più se arriva dopo aver aperto nella mente dell'altro la cornice giusta. Prima di chiedere o spiegare, conviene curare l'istante subito precedente, quando l'attenzione è ancora aperta.",
+        "storia": "Due venditori propongono la stessa polizza di assicurazione sulla casa. Il primo apre subito il listino prezzi ed elenca le clausole, ricevendo risposte fredde. Il secondo inizia chiedendo al cliente di ricordare un piccolo guasto imprevisto avvenuto a un amico o in quartiere. Quando poi mostra la polizza, il cliente si ferma a leggere anche le garanzie accessorie.",
+        "pratica": "Prima della tua prossima richiesta importante, dedica i primi trenta secondi a richiamare il contesto giusto invece di andare dritto al prezzo."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Ciò che è focale è causale",
+        "testo": "Tendiamo ad attribuire più importanza a qualsiasi cosa ci occupi lo sguardo o il pensiero in quel momento. Orientare l'attenzione su un aspetto preciso fa apparire quel fattore decisivo, anche se esistono altri elementi altrettanto pesanti.",
+        "storia": "Durante una riunione su un ritardo di consegna, il responsabile proietta sullo schermo solo il grafico del magazzino e lascia fuori gli altri reparti. A fine discussione quasi tutti indicano il magazzino come unico colpevole, dimenticando che il problema era partito dagli ordini tardivi.",
+        "pratica": "Quando devi prendere una decisione delicata, metti sul tavolo almeno un elemento che di solito resta fuori dall'inquadratura."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "La domanda che indirizza la mente",
+        "testo": "Una domanda ben posta spinge l'ascoltatore a cercare nella propria memoria esattamente gli episodi che confermano l'idea suggerita. Chi riceve 'Ti consideri una persona attenta alla qualità?' ripercorre subito le occasioni in cui ha scelto bene.",
+        "storia": "In un esperimento di marketing, alcuni intervistatori chiedevano ai passanti se si sentissero persone avventurose prima di proporre un nuovo prodotto. Quasi tutti rispondevano di sì, riportando alla mente un viaggio o una scelta audace fatta tempo prima. Subito dopo, la quota di persone disposte a provare il prodotto sconosciuto superava quella del gruppo di controllo.",
+        "pratica": "Prima di proporre una novità, fai una domanda sincera che aiuti l'altro a riconoscersi nel valore legato a quella scelta."
+      },
+      {
+        "tema": "marketing",
+        "titolo": "Le immagini sul muro contano",
+        "testo": "L'ambiente visivo che circonda un messaggio attiva associazioni automatiche prima ancora che la persona inizi a ragionare. Uno sfondo coerente con il risultato desiderato orienta il modo in cui il testo verrà letto.",
+        "storia": "Un negozio di vini online testò due sfondi per la stessa pagina di vendita: nuvole soffici su una versione e monetine lucenti sull'altra. Con le nuvole i visitatori si soffermavano più a lungo sul comfort e sulla morbidezza del prodotto; con le monete confrontavano soprattutto i prezzi e sceglievano le bottiglie più economiche.",
+        "pratica": "Controlla le immagini o le parole che compaiono nella tua pagina prima del bottone principale e verifica che richiamino il beneficio giusto."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "La trappola dell'associazione forzata",
+        "testo": "Le associazioni funzionano anche quando sono ingiuste: chi porta una cattiva notizia rischia di assorbire parte del fastidio che suscita. Allo stesso modo, legare la propria immagine a contesti sereni e chiari facilita la fiducia spontanea.",
+        "storia": "Un consulente finanziario usava inviare l'estratto conto mensile solo quando il mercato scendeva, accompagnandolo con lunghe mail di allarme. Quando doveva proporre un'idea nuova in un mese tranquillo, i clienti la aprivano già con un nodo allo stomaco. Bastò affiancare agli aggiornamenti critici una comunicazione regolare anche nei periodi calmi per cambiare il clima delle telefonate.",
+        "pratica": "Associa la tua presenza a soluzioni e aggiornamenti utili anche quando non ci sono emergenze da comunicare."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "La forza di essere dello stesso gruppo",
+        "testo": "Le persone dicono sì più volentieri a chi percepiscono come parte di un 'noi' condiviso. Un'appartenenza comune, anche familiare o di mestiere, crea una fiducia immediata che le sole argomentazioni tecniche faticano a costruire.",
+        "storia": "Due artigiani presentano un preventivo simile a una piccola libreria di quartiere. Il primo parla solo di tempi e materiali. Il secondo racconta di essere cresciuto in un negozio simile gestito dai suoi nonni e di conoscere la fatica di tenere in ordine gli scaffali tra un cliente e l'altro. La libreria sceglie il secondo preventivo.",
+        "pratica": "Quando scrivi o parli a un nuovo interlocutore, parti da un'esperienza o da un valore concreto che condividete."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "Chiedere un consiglio apre la porta",
+        "testo": "Domandare un parere sincero sposta l'interlocutore su una posizione di alleanza e lo coinvolge nell'esito. Chi contribuisce a riflettere su una scelta tende poi a sostenerla molto più di chi ha solo ascoltato una presentazione.",
+        "storia": "Una ristoratrice voleva cambiare il menù serale temendo la reazione dei clienti storici. Invece di stampare la lista nuova e sperare per il meglio, chiese a dieci abituali di assaggiare due piatti e dirle cosa funzionava. Quando il nuovo menù entrò in sala, proprio quei dieci diventarono i primi a consigliarlo agli amici di passaggio.",
+        "pratica": "Coinvolgi una persona scettica chiedendole un consiglio pratico su un dettaglio del tuo progetto prima di presentarlo finito."
+      }
+    ],
+    "idLibreria": 189
+  },
+  {
+    "categoria": "Persuasione",
+    "libro": "Breakthrough Advertising",
+    "autore": "Eugene M. Schwartz",
+    "schede": [
+      {
+        "tema": "marketing",
+        "titolo": "Il desiderio non si crea, si incanala",
+        "testo": "Un messaggio efficace parte da desideri che le persone hanno già e li guida verso una soluzione precisa. Più ascolti quello che il pubblico cerca, meno fatica fai a vendere.",
+        "storia": "Una palestra di provincia provò per mesi a promuovere corsi con lo slogan 'Scopri la magia del movimento', raccogliendo pochissime iscrizioni. Quando cambiò messaggio puntando su ciò che i residenti chiedevano già agli amici, 'Perdere il mal di schiena da scrivania in tre settimane', il telefono ricominciò a squillare.",
+        "pratica": "Riscrivi la frase principale della tua offerta usando le parole esatte con cui i clienti descrivono ciò che vogliono già ottenere."
+      },
+      {
+        "tema": "marketing",
+        "titolo": "I cinque livelli di consapevolezza",
+        "testo": "Non tutti i lettori partono dallo stesso punto: alcuni sanno già cosa comprare, altri conoscono solo il problema, altri ancora non si sono nemmeno accorti di averlo. Parlare del prezzo a chi non conosce ancora il problema fa perdere attenzione subito.",
+        "storia": "Un tecnico di impianti fotovoltaici distribuì volantini pieni di sigle di inverter e percentuali di sconto a tutto il quartiere. Quasi tutti li buttarono senza leggere. Un mese dopo preparò una lettera diversa per chi non sapeva ancora di poter dimezzare la bolletta estiva, partendo da una domanda semplice sui consumi del condizionatore. Questa volta la gente iniziò a chiedere un preventivo.",
+        "pratica": "Prima di scrivere un annuncio o una mail, stabilisci se chi legge conosce già il tuo prodotto, la soluzione o soltanto il problema."
+      },
+      {
+        "tema": "marketing",
+        "titolo": "La sofisticazione del mercato",
+        "testo": "Quando un mercato è nuovo basta promettere il beneficio in modo diretto, ma quando arrivano decine di concorrenti la promessa generica smette di colpire. A quel punto serve spiegare il meccanismo diverso con cui il tuo metodo mantiene la parola.",
+        "storia": "Quando uscirono le prime creme antirughe bastava scrivere 'Pelle più liscia'. Dopo dieci anni ogni scaffale gridava la stessa frase e nessuno ci credeva più. I marchi che continuarono a distinguersi smisero di alzare la voce sul risultato e cominciarono a mostrare l'ingrediente o il processo preciso che lo rendeva possibile.",
+        "pratica": "Se tutti i tuoi concorrenti promettono lo stesso risultato, togli gli aggettivi e spiega in due righe il meccanismo concreto che usi."
+      },
+      {
+        "tema": "vendita",
+        "titolo": "Il titolo ha un solo compito",
+        "testo": "Un titolo non deve vendere il prodotto né raccontare tutta la storia: deve convincere la persona giusta a leggere la prima riga. Se prova a dire troppo insieme, finisce per non incuriosire nessuno.",
+        "storia": "Un falegname scrisse sul sito 'Arredamento artigianale su misura di alta qualità dal 1984 con legni certificati e consegna rapida'. Nessuno lo cliccava volentieri. Quando lo sostituì con 'Come guadagnare un metro di armadio in una camera piccola senza rifare la parete', le richieste di sopralluogo raddoppiarono.",
+        "pratica": "Controlla il tuo ultimo titolo e taglia ogni parola che non serve a far leggere la frase successiva."
+      },
+      {
+        "tema": "marketing",
+        "titolo": "Intensificare l'immagine del risultato",
+        "testo": "Le promesse astratte scivolano via perché il cervello non riesce a vederle. Mostrare il cliente nel momento concreto in cui usa il prodotto e ne gode l'effetto rende desiderabile una frase che altrimenti resterebbe fredda.",
+        "storia": "Per vendere una macchinetta per il caffè, un annuncio vecchio elencava bar di pressione e capienza del serbatoio. Un'altra versione descriveva il silenzio della cucina alle sette di mattina, il profumo che sale in trenta secondi e la schiuma densa nella tazza senza uscire di casa. Chi leggeva arrivava al prezzo avendo già in mente quella tazza.",
+        "pratica": "Aggiungi al testo una scena concreta di venti secondi che mostri la vita del cliente subito dopo aver risolto il problema."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "L'identificazione batte l'elenco",
+        "testo": "Le persone comprano spesso anche l'idea di chi diventano scegliendo un certo oggetto o servizio. Raccontare lo stile, la cura e i valori che quel prodotto rappresenta crea un legame più forte della semplice lista di funzioni.",
+        "storia": "Due negozi vendono lo stesso taccuino a righe da venti euro. Il primo scrive 'Carta da 100 grammi, copertina rigida, 180 pagine'. Il secondo aggiunge che quel taccuino accompagna progettisti e scrittori che vogliono fermare le idee lontano dalle notifiche dello smartphone. Chi lo compra sceglie anche quel modo di lavorare.",
+        "pratica": "Accanto ai dettagli tecnici, descrivi in una frase che tipo di persona sceglie quella soluzione e perché ne va fiera."
+      },
+      {
+        "tema": "vendita",
+        "titolo": "Portare le prove dopo la promessa",
+        "testo": "Più la promessa è ambiziosa, più lo scetticismo del lettore si alza di colpo. Far seguire subito numeri verificabili, casi reali o dimostrazioni visive abbassa le difese e rende credibile ciò che prima sembrava troppo bello.",
+        "storia": "Un'agenzia di traduzioni sosteneva di consegnare documenti tecnici in metà tempo senza perdere precisione. La frase restava sospetta finché non inserirono accanto un esempio reale: un manuale di quaranta pagine tradotto in quarantotto ore, con il commento del responsabile qualità dell'azienda cliente. Dopo quell'aggiunta i dubbi dei nuovi contatti calarono subito.",
+        "pratica": "Dopo ogni promessa importante nel tuo testo, piazza subito una prova concreta che un lettore scettico possa controllare."
+      }
+    ],
+    "idLibreria": 190
+  },
+  {
+    "categoria": "Persuasione",
+    "libro": "Contagioso",
+    "autore": "Jonah Berger",
+    "schede": [
+      {
+        "tema": "marketing",
+        "titolo": "Moneta sociale: far fare bella figura",
+        "testo": "Le persone condividono volentieri ciò che le fa apparire informate, acute o speciali agli occhi degli altri. Dare al cliente un dettaglio sorprendente o un accesso esclusivo spinge le persone a parlarne di propria iniziativa.",
+        "storia": "A New York un locale nascosto chiamato Please Don't Tell si raggiunge entrando in una vecchia cabina telefonica dentro un negozio di hot dog. Chi lo scopre non resiste alla tentazione di portarci gli amici per mostrare di conoscere quel segreto. Senza cartelloni né pubblicità, è pieno ogni sera.",
+        "pratica": "Inserisci nel tuo servizio un dettaglio curato o curioso che i clienti avranno piacere a raccontare agli amici a cena."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "I trigger che riportano l'idea in mente",
+        "testo": "Si parla più spesso di ciò che l'ambiente quotidiano ricorda di continuo che di ciò che è semplicemente originale. Legare un'idea o un marchio a un momento frequente della giornata aiuta a farlo tornare a galla da solo.",
+        "storia": "Quando il brano 'Friday' divenne virale, le visualizzazioni non salivano in modo uniforme ma avevano un picco ogni singolo venerdì. L'arrivo del fine settimana faceva da promemoria automatico e la riportava in testa settimana dopo settimana.",
+        "pratica": "Associa la tua idea o abitudine a un momento ricorrente della giornata così che venga in mente senza doverla ricordare con uno slogan."
+      },
+      {
+        "tema": "persuasione",
+        "titolo": "Emozioni che accendono, non che spengono",
+        "testo": "Quando ci importa di qualcosa lo condividiamo, ma le emozioni non spingono all'azione allo stesso modo. Meraviglia, entusiasmo, indignazione o divertimento attivano la voglia di inoltrare; la tristezza pura tende invece a chiuderci.",
+        "storia": "Analizzando migliaia di articoli del New York Times, Berger scoprì che contava meno se una notizia fosse positiva o negativa e molto di più la sua carica emotiva. Gli articoli che suscitavano stupore scientifico o rabbia costruttiva circolavano rapidamente via email. Quelli che lasciavano solo malinconia o rassegnazione venivano letti e chiusi.",
+        "pratica": "Prima di pubblicare un contenuto, chiediti quale emozione accesa dovrebbe far venire voglia al lettore di mandarlo a un amico."
+      },
+      {
+        "tema": "marketing",
+        "titolo": "Rendere visibile la scelta privata",
+        "testo": "Le persone imitano ciò che riescono a vedere negli altri. Se un'abitudine o un prodotto restano nascosti, il passaparola fatica a partire; lasciarli ben visibili li rende un segnale facile da notare e imitare.",
+        "storia": "Quando i primi computer Apple avevano la mela capovolta sul coperchio, il proprietario la vedeva dritta ma chi sedeva di fronte al tavolino del bar vedeva il logo sottosopra. Bastò ruotarla verso l'esterno perché ogni portatile aperto in pubblico diventasse pubblicità gratuita per il marchio. Lo stesso principio rese riconoscibili gli auricolari bianchi lungo la strada.",
+        "pratica": "Trova un modo semplice e discreto per far vedere l'uso del tuo lavoro anche a chi non lo sta cercando attivamente."
+      },
+      {
+        "tema": "marketing",
+        "titolo": "Valore pratico: condividere ciò che aiuta",
+        "testo": "Una delle ragioni più semplici per cui passiamo un'informazione è il desiderio di essere utili a chi conosciamo. Guide chiare, scorciatoie vere e confronti onesti circolano molto di più degli elogi autoreferenziali.",
+        "storia": "Un video amatoriale di pochi minuti su come sbucciare una pannocchia senza lasciare fili fu guardato da milioni di persone e rimbalzato in migliaia di chat di famiglia. Non aveva effetti speciali né un marchio dietro, ma risparmiava una piccola seccatura reale in cucina.",
+        "pratica": "Scrivi o condividi un consiglio così chiaro e utile da risolvere un piccolo intoppo concreto in meno di due minuti."
+      },
+      {
+        "tema": "dialettica",
+        "titolo": "Le storie come cavallo di Troia",
+        "testo": "Poche persone amano sentirsi ripetere una lezione frontale o uno slogan commerciale. Se però l'idea viaggia dentro un racconto vivido, il pubblico abbassa le difese, lo ripete volentieri agli altri e porta con sé il messaggio principale.",
+        "storia": "La catena di panini Subway divenne famosa in tutto il mondo grazie alla storia di Jared, uno studente che perse molti chili mangiando ogni giorno i loro panini leggeri. Quando le persone raccontavano quell'episodio agli amici, era quasi impossibile non citare il nome del negozio.",
+        "pratica": "Sostituisci la tua spiegazione astratta con un caso breve e concreto in cui l'idea centrale è impossibile da separare dal racconto."
+      },
+      {
+        "tema": "vendita",
+        "titolo": "Chi si fida di un amico ascolta",
+        "testo": "La pubblicità tradizionale raggiunge molti occhi ma suscita difese automatiche. Un consiglio arrivato da una persona che conosciamo pesa enormemente di più, perché sappiamo che non ha interesse a venderci nulla.",
+        "storia": "Un ristorante nuovo spese tutto il budget iniziale in cartelloni stradali lungo la circonvallazione, attirando solo clienti occasionali che non tornavano. Quando decise di curare bene i pochi tavoli della sera e fare una foto polaroid regalo ai gruppi di amici, iniziò a riempirsi grazie al passaparola diretto.",
+        "pratica": "Sposta una parte delle tue energie dal convincere estranei a creare un'esperienza tale che i tuoi clienti attuali vogliano consigliarla."
+      }
+    ],
+    "idLibreria": 191
+  },
+  {
+    "categoria": "Persuasione",
+    "libro": "The Copywriter's Handbook",
+    "autore": "Robert W. Bly",
+    "schede": [
+      {
+        "tema": "marketing",
+        "titolo": "La formula delle quattro U",
+        "testo": "Un buon titolo regge se combina quattro qualità: utile, urgente, unico e ultra-specifico. Non serve spremerle tutte al massimo ogni volta, ma controllarle in fila aiuta a ripulire i titoli deboli in pochi secondi.",
+        "storia": "Una newsletter finanziaria doveva promuovere una guida sulle tasse. La prima bozza recitava 'Tutto quello che devi sapere sul fisco'. Dopo aver applicato le quattro U diventò 'Tre detrazioni poco note da inserire nella dichiarazione entro il 30 giugno per risparmiare fino a 600 euro'. Le aperture salirono subito, perché nel titolo c'erano un risparmio concreto e una data.",
+        "pratica": "Rileggi il titolo che stai scrivendo e assegna un voto rapido a utilità, urgenza, unicità e specificità prima di pubblicarlo."
+      },
+      {
+        "tema": "vendita",
+        "titolo": "Caratteristiche contro benefici",
+        "testo": "La caratteristica descrive com'è fatto un prodotto; il beneficio spiega cosa cambia nella vita di chi lo usa. I dati tecnici rassicurano la mente razionale, ma è il beneficio a far nascere la voglia di leggere e comprare.",
+        "storia": "Quando si pubblicizzavano i primi lettori musicali portatili, quasi tutte le aziende elencavano megabyte e dimensioni del disco. Apple riassunse la stessa caratteristica in un beneficio immediato: 'Mille canzoni in tasca'. La gente non comprava memoria informatica, comprava la comodità di portare la propria musica ovunque.",
+        "pratica": "Per ogni caratteristica che scrivi, aggiungi subito la frase 'che per te significa...' e metti in primo piano la seconda parte."
+      },
+      {
+        "tema": "vendita",
+        "titolo": "La prova del 'e allora?'",
+        "testo": "Dopo ogni frase di un testo persuasivo conviene immaginare un lettore distratto che alza le spalle e chiede 'E allora?'. Se non hai una risposta chiara e concreta per lui, quel passaggio è solo zavorra da tagliare.",
+        "storia": "Un'azienda di materassi scrisse una pagina intera sul fatto che i propri stabilimenti lavoravano da trent'anni nella stessa zona industriale. Di fronte a quella frase il cliente tipo pensava soltanto 'E allora?'. Quando la riscrissero spiegando che quella continuità permetteva dieci anni di garanzia reale sostituendo il pezzo senza intermediari, la frase finalmente meritò di restare.",
+        "pratica": "Rileggi la tua prossima email chiedendoti 'e allora?' dopo ogni paragrafo e cancella tutto ciò che non risponde."
+      },
+      {
+        "tema": "marketing",
+        "titolo": "Una sola idea forte per pezzo",
+        "testo": "Ammassare cinque promesse sullo stesso volantino crea confusione e indebolisce anche la migliore. Un testo limpido sceglie un'idea portante, la sostiene con prove coerenti e lascia il resto a un secondo messaggio.",
+        "storia": "Un centro sportivo provò a vendere nello stesso post la piscina, il corso di yoga, la sauna e i prezzi ridotti per famiglie. Chi leggeva non ricordava nulla dopo dieci secondi. Quando dedicarono ogni singolo post a un solo vantaggio per volta, il pubblico iniziò a commentare e chiedere informazioni mirate.",
+        "pratica": "Prima di scrivere, annota su un post-it l'unica cosa che vuoi far ricordare al lettore e togli ciò che lo distrae."
+      },
+      {
+        "tema": "dialettica",
+        "titolo": "Scrivi come parli a una persona sola",
+        "testo": "Quando si usa il tono burocratico o si parla a una folla invisibile, il testo suona freddo e distante. Scrivere dando del 'tu' a un lettore immaginario seduto di fronte rende le frasi più vive, brevi e facili da seguire.",
+        "storia": "Un avvocato scriveva email ai clienti iniziando con 'Con la presente si comunica la gentile opportunità di...'. Molti le leggevano a fatica e rimandavano la risposta per giorni. Quando cominciò a scrivere 'Ti mando questo promemoria perché entro venerdì serve una firma', le risposte arrivarono in poche ore.",
+        "pratica": "Leggi ad alta voce la bozza del tuo messaggio e riscrivi ogni frase che non useresti al tavolino di un bar."
+      },
+      {
+        "tema": "vendita",
+        "titolo": "Numeri specifici battono aggettivi gonfi",
+        "testo": "Parole come 'incredibile', 'rapido' o 'conveniente' hanno perso quasi tutto il peso perché chiunque le abusa. Un dato preciso e sobrio, come un tempo, una misura o una percentuale reale, suona subito più sincero e si stampa in memoria.",
+        "storia": "Un dentista tolse dal sito la promessa 'Pulizia denti veloce e senza stress' e la sostituì con 'Seduta di trentacinque minuti, orario rispettato entro cinque minuti e controllo compreso'. I nuovi pazienti arrivavano più rilassati perché sapevano esattamente cosa aspettarsi.",
+        "pratica": "Cerca due aggettivi vaghi nella tua presentazione e sostituiscili con un numero, un tempo o un dettaglio verificabile."
+      },
+      {
+        "tema": "vendita",
+        "titolo": "Chiudi chiedendo un passo chiaro",
+        "testo": "Molti testi ottimi perdono efficacia proprio sull'ultima riga perché restano vaghi su cosa fare dopo. Indicare un'azione unica, semplice e immediata toglie l'incertezza e accompagna il lettore fino in fondo.",
+        "storia": "Una consulente mandava preventivi curatissimi che si chiudevano con un timido 'Resto a disposizione per qualsiasi chiarimento'. Le risposte tardavano settimane. Quando sostituì la chiusura con 'Se vuoi partire lunedì, rispondimi con un sì entro giovedì e ti mando la scaletta della prima riunione', le conferme arrivarono molto prima.",
+        "pratica": "Termina ogni messaggio di lavoro con una sola azione chiara che il destinatario possa compiere in meno di un minuto."
+      }
+    ],
+    "idLibreria": 192
   }
 ]

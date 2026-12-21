@@ -1946,6 +1946,366 @@
       "starterPack": false,
       "hasCover": true,
       "coverPath": "covers/18-biografie/greenlights.webp"
+    },
+    {
+      "id": 181,
+      "category": "01-comunicazione",
+      "title": "Parlare in pubblico",
+      "author": "Carmine Gallo",
+      "summary": "I nove segreti dei migliori interventi TED per catturare attenzione, emozionare e far ricordare un'idea.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/01-comunicazione/parlare-in-pubblico.webp"
+    },
+    {
+      "id": 182,
+      "category": "01-comunicazione",
+      "title": "Simply Said",
+      "author": "Jay Sullivan",
+      "summary": "Come comunicare con chiarezza, sintesi e rispetto in riunioni, email e conversazioni difficili.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/01-comunicazione/simply-said.webp"
+    },
+    {
+      "id": 183,
+      "category": "01-comunicazione",
+      "title": "L'arte di comunicare",
+      "author": "Thich Nhat Hanh",
+      "summary": "Ascolto profondo e parole gentili per trasformare conflitti quotidiani in vera comprensione.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/01-comunicazione/l-arte-di-comunicare.webp"
+    },
+    {
+      "id": 184,
+      "category": "01-comunicazione",
+      "title": "Smart Brevity",
+      "author": "Jim VandeHei, Mike Allen, Roy Schwartz",
+      "summary": "Il metodo dei giornalisti di Axios per dire di più usando molte meno parole e facendosi leggere davvero.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/01-comunicazione/smart-brevity.webp"
+    },
+    {
+      "id": 185,
+      "category": "02-relazioni",
+      "title": "I cinque linguaggi dell'amore",
+      "author": "Gary Chapman",
+      "summary": "Perché le persone danno e ricevono affetto in modi diversi e come capire il linguaggio di chi ami.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/02-relazioni/i-cinque-linguaggi-dell-amore.webp"
+    },
+    {
+      "id": 186,
+      "category": "02-relazioni",
+      "title": "Hold Me Tight",
+      "author": "Sue Johnson",
+      "summary": "Sette conversazioni fondamentali per spezzare i cicli di lite e ricostruire il legame emotivo di coppia.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/02-relazioni/hold-me-tight.webp"
+    },
+    {
+      "id": 187,
+      "category": "02-relazioni",
+      "title": "The Like Switch",
+      "author": "Jack Schafer & Marvin Karlins",
+      "summary": "Tecniche nate nell'FBI per leggere i segnali non verbali, trasmettere calore e conquistare fiducia subito.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/02-relazioni/the-like-switch.webp"
+    },
+    {
+      "id": 188,
+      "category": "02-relazioni",
+      "title": "I sette principi per far funzionare il matrimonio",
+      "author": "John Gottman & Nan Silver",
+      "summary": "Risultati concreti di quarant'anni di osservazione su cosa fa durare le coppie e cosa le logora.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/02-relazioni/i-sette-principi-del-matrimonio.webp"
+    },
+    {
+      "id": 189,
+      "category": "03-persuasione",
+      "title": "Pre-Suasione",
+      "author": "Robert Cialdini",
+      "summary": "Cosa fare nei secondi prima di una richiesta per preparare l'attenzione dell'altro e aumentare il sì.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/03-persuasione/pre-suasione.webp"
+    },
+    {
+      "id": 190,
+      "category": "03-persuasione",
+      "title": "Breakthrough Advertising",
+      "author": "Eugene M. Schwartz",
+      "summary": "I livelli di consapevolezza del mercato e come incanalare un desiderio che esiste già invece di crearlo.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/03-persuasione/breakthrough-advertising.webp"
+    },
+    {
+      "id": 191,
+      "category": "03-persuasione",
+      "title": "Contagioso",
+      "author": "Jonah Berger",
+      "summary": "I sei principi STEPPS che spingono le persone a condividere idee, storie e prodotti col passaparola.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/03-persuasione/contagioso.webp"
+    },
+    {
+      "id": 192,
+      "category": "03-persuasione",
+      "title": "The Copywriter's Handbook",
+      "author": "Robert W. Bly",
+      "summary": "Manuale pratico per scrivere titoli, pagine e messaggi che attirano, convincono e portano all'azione.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/03-persuasione/the-copywriters-handbook.webp"
+    },
+    {
+      "id": 193,
+      "category": "04-abitudini",
+      "title": "The Miracle Morning",
+      "author": "Hal Elrod",
+      "summary": "Una routine mattutina semplice in sei passi (SAVERS) per iniziare la giornata con calma e direzione.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/04-abitudini/the-miracle-morning.webp"
+    },
+    {
+      "id": 194,
+      "category": "04-abitudini",
+      "title": "Mini Habits",
+      "author": "Stephen Guise",
+      "summary": "Azioni quotidiane così piccole da non poter fallire, per battere la pigrizia e creare costanza vera.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/04-abitudini/mini-habits.webp"
+    },
+    {
+      "id": 195,
+      "category": "04-abitudini",
+      "title": "The Slight Edge",
+      "author": "Jeff Olson",
+      "summary": "Come scelte minime ripetute ogni giorno separino silenziosamente successo e stagnazione nel tempo.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/04-abitudini/the-slight-edge.webp"
+    },
+    {
+      "id": 196,
+      "category": "04-abitudini",
+      "title": "Elastic Habits",
+      "author": "Stephen Guise",
+      "summary": "Abitudini flessibili a tre livelli (mini, plus, elite) per restare costanti anche nei giorni difficili.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/04-abitudini/elastic-habits.webp"
+    },
+    {
+      "id": 197,
+      "category": "05-psicologia",
+      "title": "Intelligenza sociale",
+      "author": "Daniel Goleman",
+      "summary": "Come il nostro cervello è cablato per connettersi agli altri e quanto la qualità dei legami influenzi mente e salute.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/05-psicologia/intelligenza-sociale.webp"
+    },
+    {
+      "id": 198,
+      "category": "05-psicologia",
+      "title": "L'effetto Lucifero",
+      "author": "Philip Zimbardo",
+      "summary": "Come sistemi, ruoli e contesto sociale spingano persone normali a comportarsi in modi inattesi.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/05-psicologia/l-effetto-lucifero.webp"
+    },
+    {
+      "id": 199,
+      "category": "05-psicologia",
+      "title": "Scarcity",
+      "author": "Sendhil Mullainathan & Eldar Shafir",
+      "summary": "Perché la mancanza di tempo o soldi restringe lo sguardo mentale e ci fa prendere decisioni peggiori.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/05-psicologia/scarcity.webp"
+    },
+    {
+      "id": 200,
+      "category": "05-psicologia",
+      "title": "Daring Greatly",
+      "author": "Brené Brown",
+      "summary": "La forza pratica della vulnerabilità per costruire coraggio, creatività e relazioni autentiche.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/05-psicologia/daring-greatly.webp"
+    },
+    {
+      "id": 201,
+      "category": "06-finanza",
+      "title": "I soldi fanno la felicità",
+      "author": "Bill Perkins",
+      "summary": "L'approccio Die With Zero per trasformare i risparmi in esperienze memorabili nel momento giusto della vita.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/06-finanza/die-with-zero.webp"
+    },
+    {
+      "id": 202,
+      "category": "06-finanza",
+      "title": "Un passo avanti a Wall Street",
+      "author": "Peter Lynch",
+      "summary": "Come un investitore individuale può battere i professionisti osservando aziende reali nella vita di tutti i giorni.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/06-finanza/un-passo-avanti-a-wall-street.webp"
+    },
+    {
+      "id": 203,
+      "category": "06-finanza",
+      "title": "The Millionaire Next Door",
+      "author": "Thomas J. Stanley & William D. Danko",
+      "summary": "Lo studio sui veri benestanti: vivono sotto i propri mezzi, evitano ostentazione e accumulano con disciplina.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/06-finanza/the-millionaire-next-door.webp"
+    },
+    {
+      "id": 204,
+      "category": "06-finanza",
+      "title": "Same as Ever",
+      "author": "Morgan Housel",
+      "summary": "Le costanti della natura umana che non cambiano mai e aiutano a decidere meglio in un mondo imprevedibile.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/06-finanza/same-as-ever.webp"
+    },
+    {
+      "id": 205,
+      "category": "07-crescita-personale",
+      "title": "L'ego è il nemico",
+      "author": "Ryan Holiday",
+      "summary": "Come restare umili mentre si aspira, si ha successo e si affronta il fallimento senza lasciarsi accecare dall'io.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/07-crescita-personale/l-ego-e-il-nemico.webp"
+    },
+    {
+      "id": 206,
+      "category": "07-crescita-personale",
+      "title": "Mastery",
+      "author": "Robert Greene",
+      "summary": "Il percorso dei maestri tra apprendistato profondo, mentori giusti, creatività disciplinata e padronanza.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/07-crescita-personale/mastery.webp"
+    },
+    {
+      "id": 207,
+      "category": "07-crescita-personale",
+      "title": "Come ottenere il meglio da sé e dagli altri",
+      "author": "Anthony Robbins",
+      "summary": "Strumenti pratici su stato emotivo, domande, obiettivi e comunicazione per cambiare abitudini e risultati.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/07-crescita-personale/come-ottenere-il-meglio.webp"
+    },
+    {
+      "id": 208,
+      "category": "07-crescita-personale",
+      "title": "12 regole per la vita",
+      "author": "Jordan B. Peterson",
+      "summary": "Principi concreti di responsabilità personale, ordine quotidiano e significato per reggere il caos.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/07-crescita-personale/12-regole-per-la-vita.webp"
+    },
+    {
+      "id": 209,
+      "category": "08-produttivita",
+      "title": "Slow Productivity",
+      "author": "Cal Newport",
+      "summary": "Fare meno cose, lavorare a un ritmo naturale e ossessionarsi per la qualità invece del finto affanno.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/08-produttivita/slow-productivity.webp"
+    },
+    {
+      "id": 210,
+      "category": "08-produttivita",
+      "title": "Il metodo Bullet Journal",
+      "author": "Ryder Carroll",
+      "summary": "Un sistema analogico essenziale per ordinare pensieri, compiti e priorità con carta e penna.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/08-produttivita/il-metodo-bullet-journal.webp"
+    },
+    {
+      "id": 211,
+      "category": "08-produttivita",
+      "title": "A Mind for Numbers",
+      "author": "Barbara Oakley",
+      "summary": "Alternare modalità focalizzata e diffusa per capire davvero concetti difficili senza memorizzare a vuoto.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/08-produttivita/a-mind-for-numbers.webp"
+    },
+    {
+      "id": 212,
+      "category": "08-produttivita",
+      "title": "Scrum. Fare il doppio in metà tempo",
+      "author": "Jeff Sutherland",
+      "summary": "Sprint brevi, trasparenza e revisioni frequenti per consegnare valore concreto senza sprechi.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/08-produttivita/scrum.webp"
+    },
+    {
+      "id": 213,
+      "category": "09-pensiero-critico",
+      "title": "Noise. Un difetto del ragionamento umano",
+      "author": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein",
+      "summary": "Perché giudizi umani identici variano in modo casuale e come ridurre il rumore con protocolli chiari.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/09-pensiero-critico/noise.webp"
+    },
+    {
+      "id": 214,
+      "category": "09-pensiero-critico",
+      "title": "Poor Charlie's Almanack",
+      "author": "Charles T. Munger",
+      "summary": "Un reticolo di modelli mentali da discipline diverse per evitare errori stupidi e decidere con lucidità.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/09-pensiero-critico/poor-charlies-almanack.webp"
+    },
+    {
+      "id": 215,
+      "category": "09-pensiero-critico",
+      "title": "The Scout Mindset",
+      "author": "Julia Galef",
+      "summary": "Smettere di difendere le proprie idee come un soldato e imparare a vedere la realtà com'è come un'esploratrice.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/09-pensiero-critico/the-scout-mindset.webp"
+    },
+    {
+      "id": 216,
+      "category": "09-pensiero-critico",
+      "title": "Skin in the Game",
+      "author": "Nassim Nicholas Taleb",
+      "summary": "Perché ha senso fidarsi solo di chi paga di persona le conseguenze delle proprie scelte e previsioni.",
+      "starterPack": false,
+      "hasCover": true,
+      "coverPath": "covers/09-pensiero-critico/skin-in-the-game.webp"
     }
   ]
 }

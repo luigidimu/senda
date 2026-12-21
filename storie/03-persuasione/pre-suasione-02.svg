@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s189-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s189-2-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#32131b" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Overhead projector lamp -->
+      <rect x="358" y="42" width="84" height="28" rx="8" fill="#F4EFE6"/>
+      <polygon points="376,70 424,70 518,366 282,366" fill="#C89B3C" opacity="0.24"/>
+      <polygon points="384,70 416,70 486,366 314,366" fill="#F4EFE6" opacity="0.1"/>
+      <!-- Left dim department (orders gear) -->
+      <g opacity="0.28">
+        <polygon points="210.0,294.0 197.1,308.5 195.9,327.9 176.5,329.1 162.0,342.0 147.5,329.1 128.1,327.9 126.9,308.5 114.0,294.0 126.9,279.5 128.1,260.1 147.5,258.9 162.0,246.0 176.5,258.9 195.9,260.1 197.1,279.5" fill="#ae8386"/><circle cx="162" cy="294" r="16.7" fill="#4f1924"/>
+        <rect x="108" y="346" width="108" height="20" rx="4" fill="#ae8386"/>
+      </g>
+      <!-- Right dim department (truck wheel / transport) -->
+      <g opacity="0.28">
+        <rect x="572" y="274" width="128" height="62" rx="8" fill="#ae8386"/>
+        <circle cx="604" cy="348" r="18" fill="#ae8386"/>
+        <circle cx="670" cy="348" r="18" fill="#ae8386"/>
+      </g>
+      <!-- Center illuminated warehouse boxes (focal = causal) -->
+      <circle cx="400" cy="282" r="86" fill="#C89B3C" opacity="0.16"/><circle cx="400" cy="282" r="61.9" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.45"/>
+      <rect x="342" y="294" width="60" height="72" rx="5" fill="#F4EFE6" stroke="#32131b" stroke-width="3"/>
+      <rect x="406" y="294" width="56" height="72" rx="5" fill="#a06335" stroke="#32131b" stroke-width="3"/>
+      <rect x="366" y="226" width="68" height="68" rx="5" fill="#C89B3C" stroke="#F4EFE6" stroke-width="3"/>
+      <line x1="366" y1="252" x2="434" y2="252" stroke="#F4EFE6" stroke-width="2.5" opacity="0.55"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

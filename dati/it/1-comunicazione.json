@@ -735,5 +735,233 @@
       }
     ],
     "idLibreria": 10
+  },
+  {
+    "categoria": "Comunicazione",
+    "libro": "Parlare in pubblico",
+    "autore": "Carmine Gallo",
+    "schede": [
+      {
+        "tema": "oratoria",
+        "titolo": "La regola del tre",
+        "testo": "Il cervello regge senza fatica tre concetti alla volta, poi comincia a perdere pezzi. Se dividi un discorso in tre punti, chi ascolta ti segue meglio e se lo ricorda.",
+        "storia": "Nel 2007 Steve Jobs presentò l'iPhone fingendo di lanciare tre prodotti distinti: un iPod con controlli touch, un telefono rivoluzionario e un dispositivo per navigare su Internet. Ripeté la lista più volte, poi rivelò che erano un unico oggetto.",
+        "pratica": "Prima della prossima riunione, riduci tutto ciò che vuoi dire a tre soli punti su un foglietto."
+      },
+      {
+        "tema": "oratoria",
+        "titolo": "Le storie muovono più dei numeri",
+        "testo": "I dati parlano alla testa, ma sono le storie personali a tenere attento chi ascolta. Carmine Gallo nota che nelle presentazioni più riuscite oltre metà del tempo va via in racconti concreti.",
+        "storia": "Durante una conferenza sul cambiamento climatico, un ricercatore elencava grafici di temperature medie e parti per milione mentre la sala controllava il telefono. Quando una relatrice dopo di lui mostrò la foto di un pescatore davanti al suo molo ormai sommerso, nessuno distolse lo sguardo.",
+        "pratica": "Affianca al tuo prossimo dato chiave una storia reale di trenta secondi su una persona che lo ha vissuto."
+      },
+      {
+        "tema": "comunicazione",
+        "titolo": "Crea un momento che fa spalancare gli occhi",
+        "testo": "Le persone ricordano una scena fisica o una sorpresa visiva molto più a lungo di cento parole corrette. Un solo gesto inaspettato riaccende l'attenzione e resta in testa quando il discorso è finito.",
+        "storia": "Salito sul palco del TED per parlare della lotta alla malaria, Bill Gates aprì un barattolo di vetro pieno di zanzare vive e disse: «Non c'è motivo per cui solo i poveri debbano fare questa esperienza». Tra risate e tensione, la sala smise di distrarre lo sguardo dal palco.",
+        "pratica": "Scegli un oggetto concreto o un gesto visivo da mostrare dal vivo nella tua prossima presentazione."
+      },
+      {
+        "tema": "oratoria",
+        "titolo": "Limita il messaggio a diciotto minuti",
+        "testo": "L'attenzione del pubblico cala bruscamente dopo circa venti minuti, anche se il tema interessa. Tagliare il superfluo rende l'idea più chiara e fa risparmiare tempo a chi ascolta.",
+        "storia": "Gli organizzatori delle conferenze TED fissarono il limite di diciotto minuti per ogni intervento, la durata di un caffè ma abbastanza lunga per un ragionamento serio. Quando chiesero a un professore abituato a lezioni di due ore di comprimere la sua ricerca, lui scoprì che le parti tagliate non servivano a nessuno. La versione breve fu la più applaudita della sua carriera.",
+        "pratica": "Imposta un timer su diciotto minuti e taglia dal tuo prossimo intervento tutto ciò che non regge l'idea centrale."
+      },
+      {
+        "tema": "oratoria",
+        "titolo": "Parla con il ritmo di una chiacchierata",
+        "testo": "Un tono ingessato alza un muro invisibile tra chi parla e chi ascolta. Pause naturali, ritmo vario e una voce normale ti fanno suonare credibile anche davanti a centinaia di persone.",
+        "storia": "Un manager preparò la presentazione annuale leggendo una scaletta piena di formule burocratiche davanti allo specchio, rigido come una statua. Un collega gli chiese di spiegargli la stessa cosa al bar, senza fogli. In due minuti la voce si scaldò, le mani si mossero da sole e l'idea venne fuori chiara.",
+        "pratica": "Registra sul telefono la tua prossima presentazione come se la raccontassi a un amico a cena, poi riascolta il ritmo."
+      },
+      {
+        "tema": "emozioni",
+        "titolo": "Mostra qualcosa di nuovo e umano",
+        "testo": "Il cervello nota subito ciò che esce dal copione. Un'ammissione personale o un punto di vista inatteso avvicinano chi ascolta molto più di una prestazione impeccabile.",
+        "storia": "Bryan Stevenson aprì il suo intervento sulla giustizia raccontando che sua nonna, nata figlia di schiavi, lo teneva vicino e gli ripeteva di non perdere mai la speranza. Invece di aprire con le statistiche sui tribunali, partì dalla sua famiglia. In pochi secondi la sala si zittì ad ascoltarlo.",
+        "pratica": "Aggiungi all'apertura del tuo prossimo discorso un dettaglio personale vero che spiega perché ti importa quel tema."
+      },
+      {
+        "tema": "comunicazione",
+        "titolo": "Poche parole su ogni slide",
+        "testo": "Una slide piena di elenchi costringe il pubblico a scegliere tra leggerti e ascoltarti, e quasi sempre vince la lettura. Le immagini pulite con pochissimo testo amplificano la tua voce invece di sostituirla.",
+        "storia": "Durante la presentazione del MacBook Air, invece di elencare millimetri e grammi in una tabella fitta, Steve Jobs estrasse il portatile da una semplice busta gialla da ufficio. Dietro di lui c'era una sola foto nitida: si capì quanto fosse sottile il computer prima ancora che dicesse una parola.",
+        "pratica": "Apri la tua prossima presentazione e dimezza le parole su ogni slide sostituendo gli elenchi con un'immagine o una cifra chiave."
+      }
+    ],
+    "idLibreria": 181
+  },
+  {
+    "categoria": "Comunicazione",
+    "libro": "Simply Said",
+    "autore": "Jay Sullivan",
+    "schede": [
+      {
+        "tema": "comunicazione",
+        "titolo": "Metti subito chi ascolta al centro",
+        "testo": "La chiarezza nasce quando sposti il baricentro da ciò che vuoi dire a ciò che serve all'altro in quel momento. Ogni frase inutile che riguarda solo il tuo sforzo rallenta la comprensione.",
+        "storia": "Un analista preparò venti slide per raccontare al direttore quanto lavoro avesse richiesto pulire il database. Dopo cinque minuti il direttore lo interruppe: «Bravo, ma quindi cosa dobbiamo decidere entro venerdì?».",
+        "pratica": "Prima di scrivere un'email o preparare un incontro, annota in una riga cosa deve sapere o fare chi ti legge."
+      },
+      {
+        "tema": "comunicazione",
+        "titolo": "Comincia dalla conclusione",
+        "testo": "Costruire un giallo lento funziona nei romanzi, non nel lavoro quotidiano. Dare subito il punto centrale permette a chi ascolta di inquadrare ogni dettaglio successivo senza ansia né confusione.",
+        "storia": "In una telefonata tra colleghi, Marco raccontò per quattro minuti i ritardi del fornitore, i problemi del traffico e un'email persa. Solo al quarto minuto disse che la consegna slittava di due giorni. La collega dovette riascoltare tutto da capo nella propria testa: bastava aprire con «Arriviamo giovedì invece di martedì».",
+        "pratica": "Riscrivi la prima riga della prossima email importante mettendo subito la richiesta o la decisione."
+      },
+      {
+        "tema": "ascolto",
+        "titolo": "Ascolta senza preparare la risposta",
+        "testo": "Quando ascolti solo per ribattere, ti perdi metà di quello che ti stanno dicendo. Lasciare finire l'altro e riassumere ciò che hai colto crea subito chiarezza e rispetto.",
+        "storia": "Durante una riunione tesa su un progetto in ritardo, Elena invece di difendere il proprio reparto posò la penna e disse: «Se ho capito bene, ti preoccupa soprattutto perdere la fiducia del cliente storico». Il collega si fermò, tirò un sospiro e ammise che il vero problema era proprio quello.",
+        "pratica": "Nel prossimo scambio impegnativo, aspetta due secondi dopo che l'altro ha finito e riassumi il suo punto prima di dire il tuo."
+      },
+      {
+        "tema": "scrittura",
+        "titolo": "Scegli parole semplici e dirette",
+        "testo": "Il gergo aziendale stanca chi legge e nasconde cosa vuoi dire. Le parole di tutti i giorni arrivano prima ed evitano equivoci.",
+        "storia": "Un responsabile inviò un messaggio pieno di «sinergie trasversali», «ottimizzare i flussi» e «allineare gli stakeholder» per avvisare di un cambio d'orario. Tre persone risposero chiedendo cosa dovessero fare lunedì mattina. Bastava scrivere: «La riunione si sposta alle 10:30 in sala B».",
+        "pratica": "Rileggi l'ultimo messaggio di lavoro che hai inviato e sostituisci ogni parola astratta con un verbo semplice e concreto."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Dai il feedback sui fatti, non sull'etichetta",
+        "testo": "Giudicare il carattere di qualcuno accende subito la difesa e chiude ogni spazio di crescita. Descrivere un comportamento preciso e il suo effetto lascia a chi ascolta qualcosa su cui lavorare.",
+        "storia": "Un capoprogetto disse a un collaboratore che era «poco affidabile» e si trovò davanti a un muro di giustificazioni. La volta successiva cambiò approccio: «Nelle ultime due consegne il report è arrivato il giorno dopo la scadenza e il cliente ha aspettato». Senza offese, il collaboratore propose subito un nuovo promemoria.",
+        "pratica": "Quando correggi qualcuno oggi, elimina gli aggettivi sulla persona e indica solo l'episodio concreto e cosa cambiare."
+      },
+      {
+        "tema": "oratoria",
+        "titolo": "Fai parlare anche le pause",
+        "testo": "Correre senza respirare trasmette fretta e fa sembrare insicuro ciò che dici. Una pausa breve prima di un punto chiave lascia depositare le parole e ti restituisce il controllo del ritmo.",
+        "storia": "Una consulente temeva i silenzi durante le trattative e riempiva ogni vuoto con «ecco», «diciamo» e spiegazioni extra. Un giorno, dopo aver comunicato la parcella, chiuse la bocca e contò mentalmente fino a tre. Il cliente annuì e accettò senza nemmeno chiedere uno sconto.",
+        "pratica": "Oggi, quando arrivi alla frase più importante di un discorso, fermati per un battito pieno prima di proseguire."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Chiedi il passo successivo con chiarezza",
+        "testo": "Molte conversazioni utili muoiono perché nessuno dichiara chi fa cosa ed entro quando. Chiudere l'incontro con un'azione chiara evita che resti solo una chiacchierata.",
+        "storia": "Due soci uscirono da un caffè pieni di idee nuove sul lancio di un servizio, salutandosi con un entusiastico «Ci aggiorniamo presto!». Un mese dopo non era partito nulla e ognuno pensava che toccasse all'altro muoversi. Un minuto passato a scrivere due nomi e una data avrebbe salvato l'idea.",
+        "pratica": "Chiudi la tua prossima riunione con una frase esplicita: «Quindi io faccio X entro venerdì, e tu Y entro lunedì»."
+      }
+    ],
+    "idLibreria": 182
+  },
+  {
+    "categoria": "Comunicazione",
+    "libro": "L'arte di comunicare",
+    "autore": "Thich Nhat Hanh",
+    "schede": [
+      {
+        "tema": "ascolto",
+        "titolo": "Il nutrimento della presenza piena",
+        "testo": "Le parole possono nutrire chi ascolta oppure avvelenare lentamente una relazione. Prima di parlare o leggere un messaggio, conta se sei presente lì, con la testa oltre che con il corpo.",
+        "storia": "Due coniugi cenano insieme ogni sera, ma entrambi tengono il telefono accanto al piatto e rispondono alle domande con la testa altrove. Anche se si dicono frasi gentili, nessuno dei due si sente ascoltato. Posare i telefoni in un'altra stanza cambia subito il tono della cena.",
+        "pratica": "Durante la tua prossima conversazione importante, metti il telefono in un'altra stanza o a schermo in giù."
+      },
+      {
+        "tema": "ascolto",
+        "titolo": "Ascoltare in silenzio per alleggerire il peso",
+        "testo": "Ascoltare bene vuol dire fare silenzio dentro e lasciare che l'altro si sfoghi senza sentirsi giudicato o corretto. A volte è tutto il sollievo di cui ha bisogno.",
+        "storia": "Un'amica racconta sfinita una giornata andata storta al lavoro. L'istinto spinge subito a dare consigli, minimizzare o trovare una soluzione rapida. Quando invece le chiedi semplicemente «Deve essere stato pesante, raccontami ancora», le sue spalle scendono e il pianto diventa un respiro leggero.",
+        "pratica": "Oggi ascolta qualcuno in difficoltà senza offrire soluzioni finché non ti chiede esplicitamente un parere."
+      },
+      {
+        "tema": "empatia",
+        "titolo": "Parole gentili e vere insieme",
+        "testo": "La parola amorevole non è mai falsa né sdolcinata: dice la verità con calma, senza il desiderio di ferire o umiliare. Quando il tono nasce dalla cura, anche una critica difficile può essere accolta.",
+        "storia": "Thich Nhat Hanh suggeriva ai suoi allievi di riconoscere il proprio stato d'animo prima di affrontare una tensione. Se entri nella stanza con rabbia trattenuta, anche una frase corretta suonerà come una lama. Aspettare di calmarsi basta spesso a far diventare un litigio un chiarimento.",
+        "pratica": "Prima di dire una cosa scomoda oggi, fai tre respiri lenti e controlla che non ci sia voglia di punire."
+      },
+      {
+        "tema": "emozioni",
+        "titolo": "Prendersi cura della propria rabbia prima di parlare",
+        "testo": "Parlare sull'onda della rabbia semina parole che poi fanno male a lungo a entrambi. Fermarsi, camminare e riconoscere la ferita sotto la rabbia permette di esprimersi senza distruggere.",
+        "storia": "Dopo un litigio al lavoro, un dipendente scrive un'email tagliente di getto pronta a premere «Invia». Poi si ricorda di uscire per dieci minuti in giardino a respirare. Tornato alla scrivania rilegge quel testo e si rende conto che non vuole ferire il collega: vuole solo sentirsi rispettato.",
+        "pratica": "Quando senti salire la rabbia, rimanda il messaggio o la risposta di almeno venti minuti."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Riconoscere la presenza dell'altro",
+        "testo": "Il regalo più semplice e trascurato nella vita quotidiana è dire chiaramente a chi ami che lo vedi. I mantra gentili come «Sono qui per te» e «So che ci sei» sciolgono la solitudine silenziosa.",
+        "storia": "Un figlio torna da scuola e racconta entusiasta un dettaglio di una partita, mentre il padre continua a fissare lo schermo borbottando «Bravo, bravo». Il giorno dopo il padre chiude il laptop per un minuto, lo guarda e dice: «Sono qui, dimmi come è andato quel gol». Il viso del bambino si illumina subito.",
+        "pratica": "Oggi fermati accanto a una persona cara e dille con sguardo pieno una frase che riconosce la sua presenza."
+      },
+      {
+        "tema": "identità",
+        "titolo": "Comunica prima con te stesso",
+        "testo": "Difficilmente riesci ad ascoltare con pazienza gli altri se ignori sistematicamente ciò che provi dentro. Prenderti qualche minuto di silenzio ti aiuta a riconoscere stanchezza, paura o un bisogno concreto.",
+        "storia": "Una donna continua a dire sì a ogni richiesta dei colleghi finché esplode in casa per un piatto lasciato sul tavolo. Quel nervosismo non era per il piatto, ma per settimane di stanchezza non ascoltata. Si è fermata in silenzio, ha capito cos'era e ha chiesto aiuto con calma prima di scoppiare un'altra volta.",
+        "pratica": "Trova cinque minuti oggi in silenzio senza schermi e chiediti semplicemente: «Come sto davvero in questo momento?»."
+      },
+      {
+        "tema": "comunicazione",
+        "titolo": "Riparare con sincerità dopo uno strappo",
+        "testo": "Anche chi vuole bene sbaglia tono e dice parole ingiuste. Ammettere subito il dolore causato e chiedere di essere aiutati a migliorare ricuce la fiducia molto più del silenzio orgoglioso.",
+        "storia": "Dopo aver risposto bruscamente a un collega davanti al team, Giulia lascia passare la tensione e gli si avvicina da sola: «Prima ti ho interrotto con un tono duro e mi dispiace, ero sotto pressione ma non era giusto verso di te».",
+        "pratica": "Se di recente hai usato un tono troppo duro con qualcuno, mandagli oggi due righe sincere per riconoscerlo."
+      }
+    ],
+    "idLibreria": 183
+  },
+  {
+    "categoria": "Comunicazione",
+    "libro": "Smart Brevity",
+    "autore": "Jim VandeHei, Mike Allen, Roy Schwartz",
+    "schede": [
+      {
+        "tema": "scrittura",
+        "titolo": "La brevità intelligente è rispetto",
+        "testo": "Chi salta metà del testo raramente è pigro: riceve solo centinaia di messaggi ogni giorno. Essere brevi senza togliere sostanza fa risparmiare tempo e fatica a chi legge.",
+        "storia": "I fondatori di Axios osservarono che anche i dirigenti più attenti leggevano meno di venti secondi di un'email lunga prima di chiuderla. Invece di dare la colpa alla disattenzione altrui, decisero di ripensare ogni articolo come se il lettore avesse solo un minuto. Le aperture e il passaparola esplosero.",
+        "pratica": "Taglia almeno il trenta per cento delle parole dalla prossima email che stai per spedire."
+      },
+      {
+        "tema": "scrittura",
+        "titolo": "Una frase d'apertura che ferma lo sguardo",
+        "testo": "La prima frase ha un solo lavoro: convincere il lettore a leggere la seconda. Elimina preamboli tiepidi e convenevoli vaghi per entrare subito nella notizia o nel contrasto più forte.",
+        "storia": "Un'azienda apriva la newsletter mensile con «Spero che questa email ti trovi bene e ti auguro una splendida settimana». Solo pochi arrivavano al terzo paragrafo. Quando spostarono in cima il fatto centrale, «Abbiamo ridotto i tempi di spedizione da cinque giorni a due», in un'ora le risposte triplicarono.",
+        "pratica": "Cancella il primo paragrafo di contesto della tua prossima bozza e inizia direttamente dalla frase più forte."
+      },
+      {
+        "tema": "scrittura",
+        "titolo": "Di' subito perché conta",
+        "testo": "Non basta elencare cosa è successo: il lettore vuole capire subito cosa cambia per lui. Aggiungere una riga chiamata «Perché conta» aiuta a passare dall'informazione alla scelta.",
+        "storia": "Un tecnico informatico annunciava gli aggiornamenti del software elencando solo i codici di errore corretti. Nessuno apriva quelle note. Quando aggiunse in grassetto «Perché conta: da lunedì il caricamento dei file impiega la metà del tempo», tutto il team aggiornò il programma la mattina stessa.",
+        "pratica": "Dopo la notizia principale del tuo prossimo aggiornamento, aggiungi una riga che inizia con «Perché conta:»."
+      },
+      {
+        "tema": "scrittura",
+        "titolo": "Scegli una sola idea per messaggio",
+        "testo": "Infilare quattro richieste diverse nella stessa email garantisce che almeno tre vengano ignorate. Un solo obiettivo chiaro permette a chi legge di rispondere in pochi secondi senza rimandare.",
+        "storia": "Un cliente ricevette una mail lunga due schermate che chiedeva di approvare un preventivo, fissare una chiamata, scegliere una foto e correggere una fattura. Rimandò tutto a «quando ho tempo». Dividendo la richiesta principale dalle altre, la risposta arrivò in cinque minuti.",
+        "pratica": "Se la tua email contiene due richieste distinte, spezzala in due messaggi o metti in evidenza l'unica decisione urgente."
+      },
+      {
+        "tema": "scrittura",
+        "titolo": "Usa grassetti ed elenchi per guidare l'occhio",
+        "testo": "Oggi le persone scansionano prima di leggere parola per parola. Paragrafi brevi, elenchi puntati e parole chiave in grassetto aiutano chi va di fretta a cogliere la struttura in tre secondi.",
+        "storia": "Davanti a un muro di testo compatto di diciotto righe su uno schermo del telefono, un manager sospira e lo marca «da leggere dopo». La stessa informazione spezzata in tre punti brevi con la parola iniziale in grassetto si legge interamente mentre si aspetta l'ascensore.",
+        "pratica": "Formatta il tuo prossimo aggiornamento con paragrafi di massimo due frasi e tre punti principali in elenco."
+      },
+      {
+        "tema": "scrittura",
+        "titolo": "Offri profondità solo a chi la cerca",
+        "testo": "Scrivere breve non significa essere superficiali: significa dare il succo subito e lasciare i dettagli a portata di clic o in fondo al testo. Così soddisfi sia chi decide in fretta sia chi vuole studiare tutto.",
+        "storia": "Per un report trimestrale, un responsabile preparò una pagina di sintesi con tre numeri chiave e la decisione proposta, seguita da un allegato completo con tabelle e fonti. Il consiglio approvò in dieci minuti invece di perdersi in un'ora di slide tecniche.",
+        "pratica": "Scrivi in cima al tuo prossimo documento un riassunto di tre righe e sposta i dettagli tecnici in coda o in allegato."
+      },
+      {
+        "tema": "comunicazione",
+        "titolo": "L'oggetto dell'email è già il messaggio",
+        "testo": "Oggetti vaghi come «Aggiornamento» o «Info varie» costringono chi riceve a indovinare la priorità. Un oggetto di cinque parole concrete fa risparmiare tempo e attira subito l'attenzione giusta.",
+        "storia": "Una segretaria vedeva decine di email restare ferme con titoli come «Progetto X» o «Richiesta». Quando chiese al team di scrivere «Decisione budget Q3 entro giovedì», i tempi di risposta si accorciarono molto senza aggiungere una sola riunione.",
+        "pratica": "Rendi l'oggetto della tua prossima email così specifico che chi riceve capisca già la scadenza o l'azione richiesta."
+      }
+    ],
+    "idLibreria": 184
   }
 ]

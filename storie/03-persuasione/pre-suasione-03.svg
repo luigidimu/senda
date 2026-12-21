@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s189-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s189-3-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#32131b" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Thought-horizon arch framing mountain trail -->
+      <path d="M 106 320 A 154 154 0 0 1 398 320" fill="#32131b" stroke="#F4EFE6" stroke-width="3" opacity="0.88"/>
+      <polygon points="146,320 226,184 294,320" fill="#ae8386" opacity="0.55"/>
+      <polygon points="222,320 296,214 366,320" fill="#a06335" opacity="0.72"/>
+      <!-- Winding trail up mountain -->
+      <path d="M 192 320 Q 252 276 232 238 T 296 214" fill="none" stroke="#F4EFE6" stroke-width="4" stroke-dasharray="6 6"/>
+      <!-- Compass rose above -->
+      <circle cx="252" cy="118" r="42" fill="#C89B3C" opacity="0.16"/><circle cx="252" cy="118" r="30.2" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="252" cy="118" r="24" fill="none" stroke="#F4EFE6" stroke-width="2.5"/>
+      <polygon points="252,96 258,118 252,140 246,118" fill="#C89B3C"/>
+      <!-- Flowing priming bridge arrow -->
+      <path d="M 398 228 Q 456 176 516 220" fill="none" stroke="#C89B3C" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="532,228 504,204 498,236" fill="#C89B3C"/>
+      <!-- Glowing new product gift box waiting right -->
+      <circle cx="618" cy="268" r="108" fill="#C89B3C" opacity="0.16"/><circle cx="618" cy="268" r="77.8" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.45"/>
+      <rect x="546" y="218" width="144" height="122" rx="14" fill="#F4EFE6"/>
+      <rect x="536" y="198" width="164" height="28" rx="8" fill="#C89B3C"/>
+      <rect x="606" y="198" width="24" height="142" fill="#C89B3C"/>
+      <path d="M 618 198 C 584 152 552 178 584 198" fill="none" stroke="#C89B3C" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 618 198 C 652 152 684 178 652 198" fill="none" stroke="#C89B3C" stroke-width="8" stroke-linecap="round"/>
+      <polygon points="702,154 705.92,164.08 716,168 705.92,171.92 702,182 698.08,171.92 688,168 698.08,164.08" fill="#F4EFE6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

@@ -1,0 +1,28 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s188-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s188-6-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#512820" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Large balanced yin-yang style split circle backdrop -->
+      <circle cx="400" cy="210" r="144" fill="#512820" stroke="#F7F3EC" stroke-width="4"/>
+      <line x1="400" y1="66" x2="400" y2="354" stroke="#E8846B" stroke-width="4"/>
+      <!-- Left half: calm sea waves & warm sun -->
+      <circle cx="332" cy="146" r="28" fill="#E8846B"/>
+      <path d="M 272 222 Q 308 196 344 222 T 396 222" fill="none" stroke="#F7F3EC" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 278 262 Q 314 238 350 262 T 396 262" fill="none" stroke="#d26d55" stroke-width="6" stroke-linecap="round"/>
+      <!-- Right half: classic art-city domes & arched tower -->
+      <path d="M 426 276 L 426 196 A 34 34 0 0 1 494 196 L 494 276 Z" fill="#F7F3EC"/>
+      <rect x="454" y="138" width="12" height="24" rx="4" fill="#E8846B"/>
+      <circle cx="460" cy="134" r="6" fill="#E8846B"/>
+      <rect x="488" y="218" width="38" height="58" rx="4" fill="#d26d55"/>
+      <path d="M 446 276 L 446 238 A 14 14 0 0 1 474 238 L 474 276 Z" fill="#512820"/>
+      <!-- Shared suitcase balanced dead center underneath -->
+      <circle cx="400" cy="342" r="46" fill="#E8846B" opacity="0.16"/><circle cx="400" cy="342" r="33.1" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.45"/>
+      <rect x="348" y="314" width="104" height="62" rx="10" fill="#E8846B" stroke="#F7F3EC" stroke-width="3"/>
+      <path d="M 380 314 L 380 298 Q 380 290 390 290 L 410 290 Q 420 290 420 298 L 420 314"
+            fill="none" stroke="#F7F3EC" stroke-width="4"/>
+      <line x1="376" y1="314" x2="376" y2="376" stroke="#512820" stroke-width="3" opacity="0.45"/>
+      <line x1="424" y1="314" x2="424" y2="376" stroke="#512820" stroke-width="3" opacity="0.45"/>
+      <!-- Two figures on outer sides nodding inward -->
+      <g opacity="1.0"><circle cx="148" cy="198" r="19.4" fill="#F7F3EC"/><path d="M 121.6 289.5 L 121.6 250.8 A 26.4 26.4 0 0 1 174.4 250.8 L 174.4 289.5 Z" fill="#F7F3EC"/><rect x="128.6" y="287.5" width="15.8" height="59.8" rx="4.4" fill="#F7F3EC"/><rect x="151.5" y="287.5" width="15.8" height="59.8" rx="4.4" fill="#F7F3EC"/></g>
+      <g opacity="1.0"><circle cx="652" cy="198" r="19.4" fill="#E8846B"/><path d="M 625.6 289.5 L 625.6 250.8 A 26.4 26.4 0 0 1 678.4 250.8 L 678.4 289.5 Z" fill="#E8846B"/><rect x="632.6" y="287.5" width="15.8" height="59.8" rx="4.4" fill="#E8846B"/><rect x="655.5" y="287.5" width="15.8" height="59.8" rx="4.4" fill="#E8846B"/></g>
+      <path d="M 192 184 Q 230 162 256 178" fill="none" stroke="#F7F3EC" stroke-width="2.5" stroke-dasharray="5 6" opacity="0.65"/>
+      <path d="M 608 184 Q 570 162 544 178" fill="none" stroke="#E8846B" stroke-width="2.5" stroke-dasharray="5 6" opacity="0.75"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

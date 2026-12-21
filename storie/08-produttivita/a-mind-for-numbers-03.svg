@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s211-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s211-3-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#14181c" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left: scattered loose building blocks -->
+      <rect x="92" y="120" width="48" height="48" rx="8" fill="#888b8c" transform="rotate(-14 116 144)"/>
+      <rect x="172" y="96" width="44" height="44" rx="8" fill="#F4F4F0" opacity="0.7" transform="rotate(12 194 118)"/>
+      <rect x="128" y="216" width="52" height="40" rx="8" fill="#884635" transform="rotate(8 154 236)"/>
+      <rect x="218" y="192" width="46" height="46" rx="8" fill="#888b8c" transform="rotate(-10 241 215)"/>
+      <rect x="180" y="276" width="44" height="44" rx="8" fill="#F4F4F0" opacity="0.65" transform="rotate(16 202 298)"/>
+      <!-- Converging guide arrows -->
+      <path d="M 284 152 Q 368 164 422 196" fill="none" stroke="#D95D39" stroke-width="4" stroke-dasharray="6 6"/>
+      <path d="M 284 268 Q 368 256 422 224" fill="none" stroke="#D95D39" stroke-width="4" stroke-dasharray="6 6"/>
+      <!-- Right: unified sleek golden chunk gearwheel -->
+      <circle cx="562" cy="214" r="134" fill="#D95D39" opacity="0.14"/><circle cx="562" cy="214" r="96.5" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.42"/>
+      <polygon points="664.0,214.0 634.3,237.5 644.5,274.0 606.7,275.5 593.5,311.0 562.0,290.0 530.5,311.0 517.3,275.5 479.5,274.0 489.7,237.5 460.0,214.0 489.7,190.5 479.5,154.0 517.3,152.5 530.5,117.0 562.0,138.0 593.5,117.0 606.7,152.5 644.5,154.0 634.3,190.5" fill="#D95D39"/><circle cx="562" cy="214" r="33.4" fill="#14181c"/><circle cx="562" cy="214" r="12.9" fill="#F4F4F0"/>
+      <circle cx="562" cy="214" r="32" fill="none" stroke="#F4F4F0" stroke-width="4"/>
+      <polygon points="686,96 689.36,104.64 698,108 689.36,111.36 686,120 682.64,111.36 674,108 682.64,104.64" fill="#F4F4F0"/>
+      <polygon points="456,104 458.8,111.2 466,114 458.8,116.8 456,124 453.2,116.8 446,114 453.2,111.2" fill="#D95D39"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

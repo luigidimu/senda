@@ -1,0 +1,11 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s192-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s192-1-sfondo)"/><g class="opera">
+      <!-- Connecting convergence rays -->
+      <line x1="214" y1="134" x2="400" y2="220" stroke="#C89B3C" stroke-width="3.5" stroke-dasharray="6 7" opacity="0.72"/><line x1="586" y1="134" x2="400" y2="220" stroke="#C89B3C" stroke-width="3.5" stroke-dasharray="6 7" opacity="0.72"/><line x1="214" y1="306" x2="400" y2="220" stroke="#C89B3C" stroke-width="3.5" stroke-dasharray="6 7" opacity="0.72"/><line x1="586" y1="306" x2="400" y2="220" stroke="#C89B3C" stroke-width="3.5" stroke-dasharray="6 7" opacity="0.72"/>
+      <!-- Four rounded diamond / pillar emblems -->
+      <circle cx="214" cy="134" r="48" fill="#32131b" stroke="#F4EFE6" stroke-width="3.5"/><circle cx="214" cy="134" r="18" fill="#C89B3C"/><circle cx="586" cy="134" r="48" fill="#32131b" stroke="#F4EFE6" stroke-width="3.5"/><circle cx="586" cy="134" r="18" fill="#C89B3C"/><circle cx="214" cy="306" r="48" fill="#32131b" stroke="#F4EFE6" stroke-width="3.5"/><circle cx="214" cy="306" r="18" fill="#C89B3C"/><circle cx="586" cy="306" r="48" fill="#32131b" stroke="#F4EFE6" stroke-width="3.5"/><circle cx="586" cy="306" r="18" fill="#C89B3C"/>
+      <!-- Central glowing envelope opened upward -->
+      <circle cx="400" cy="220" r="108" fill="#C89B3C" opacity="0.16"/><circle cx="400" cy="220" r="77.8" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.45"/>
+      <rect x="316" y="168" width="168" height="114" rx="12" fill="#F4EFE6" stroke="#C89B3C" stroke-width="4"/>
+      <polyline points="316,172 400,236 484,172" fill="none" stroke="#C89B3C" stroke-width="5" stroke-linejoin="round"/>
+      <polygon points="400,112 404.48,123.52 416,128 404.48,132.48 400,144 395.52,132.48 384,128 395.52,123.52" fill="#C89B3C"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

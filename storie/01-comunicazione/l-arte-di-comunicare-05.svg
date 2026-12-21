@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s183-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s183-5-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#111f30" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Desk at left with laptop CLOSED shut -->
+      <rect x="86" y="256" width="174" height="14" rx="5" fill="#8692a2"/>
+      <rect x="116" y="270" width="12" height="98" fill="#111f30"/>
+      <rect x="218" y="270" width="12" height="98" fill="#111f30"/>
+      <!-- Closed flat laptop -->
+      <rect x="122" y="242" width="102" height="14" rx="4" fill="#111f30" stroke="#8692a2" stroke-width="2.5"/>
+      <!-- Warm halo uniting father & child -->
+      <circle cx="494" cy="212" r="134" fill="#D96B43" opacity="0.16"/><circle cx="494" cy="212" r="96.5" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.42"/>
+      <!-- Father turned fully toward child -->
+      <g opacity="1.0"><circle cx="418" cy="138" r="20.7" fill="#F6F2EA"/><path d="M 389.8 235.8 L 389.8 194.4 A 28.2 28.2 0 0 1 446.2 194.4 L 446.2 235.8 Z" fill="#F6F2EA"/><rect x="397.3" y="233.8" width="16.9" height="63.9" rx="4.7" fill="#F6F2EA"/><rect x="421.8" y="233.8" width="16.9" height="63.9" rx="4.7" fill="#F6F2EA"/></g>
+      <!-- Joyful child holding glowing soccer ball -->
+      <g opacity="1.0"><circle cx="558" cy="204" r="14.5" fill="#D96B43"/><path d="M 538.2 272.6 L 538.2 243.6 A 19.8 19.8 0 0 1 577.8 243.6 L 577.8 272.6 Z" fill="#D96B43"/><rect x="543.5" y="270.6" width="11.9" height="44.9" rx="3.3" fill="#D96B43"/><rect x="560.6" y="270.6" width="11.9" height="44.9" rx="3.3" fill="#D96B43"/></g>
+      <circle cx="614" cy="256" r="22" fill="#F6F2EA"/>
+      <polygon points="614,244 624,251 620,263 608,263 604,251" fill="#111f30"/>
+      <!-- Warm connection sparks above child -->
+      <polygon points="558,128 561.92,138.08 572,142 561.92,145.92 558,156 554.08,145.92 544,142 554.08,138.08" fill="#D96B43"/>
+      <polygon points="492,104 494.8,111.2 502,114 494.8,116.8 492,124 489.2,116.8 482,114 489.2,111.2" fill="#F6F2EA"/>
+      <polygon points="626,164 628.8,171.2 636,174 628.8,176.8 626,184 623.2,176.8 616,174 623.2,171.2" fill="#F6F2EA"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

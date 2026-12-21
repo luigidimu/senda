@@ -29,6 +29,11 @@ from . import (
     batch5_h,
     batch5_i,
     batch5_j,
+    batch6_a,
+    batch6_b,
+    batch6_c,
+    batch6_d,
+    batch6_e,
     book_002_conversazioni,
     book_011_carnegie,
     book_021_cialdini,
@@ -63,6 +68,7 @@ for _mod in (
     batch4_f, batch4_g, batch4_h, batch4_i, batch4_j,
     batch5_a, batch5_b, batch5_c, batch5_d, batch5_e,
     batch5_f, batch5_g, batch5_h, batch5_i, batch5_j,
+    batch6_a, batch6_b, batch6_c, batch6_d, batch6_e,
 ):
     for _bid, _scenes in _mod.SCENES_BY_BOOK.items():
         assert _bid not in BOOKS_SCENES, f"Duplicate book id {_bid}"
@@ -108,12 +114,14 @@ EXPECTED_COUNTS = {
     19: 9, 76: 9, 119: 7, 139: 7, 157: 7, 177: 7,
     50: 9, 77: 9, 120: 7, 140: 7, 158: 7, 178: 7,
     20: 7, 69: 9, 108: 7, 127: 7, 146: 7, 160: 7, 180: 7,
+    # Batch 6 (36 books, 252 scenes — +4 per core category 01..09)
+    **{i: 7 for i in range(181, 217)},
 }
 
-assert len(BOOKS_SCENES) == 179, f"Expected 179 books, got {len(BOOKS_SCENES)}"
+assert len(BOOKS_SCENES) == 215, f"Expected 215 books, got {len(BOOKS_SCENES)}"
 for bid, expected in EXPECTED_COUNTS.items():
     actual = len(BOOKS_SCENES[bid])
     assert actual == expected, f"Book {bid}: expected {expected} scenes, got {actual}"
 
 TOTAL_SCENES = sum(EXPECTED_COUNTS.values())
-assert TOTAL_SCENES == 1481, f"Expected 1481 scenes, got {TOTAL_SCENES}"
+assert TOTAL_SCENES == 1733, f"Expected 1733 scenes, got {TOTAL_SCENES}"

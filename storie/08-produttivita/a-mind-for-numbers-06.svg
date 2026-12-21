@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s211-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s211-6-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#14181c" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Top: intuitive cutaway water pipe with pressure piston & narrow constriction -->
+      <path d="M 104 128 L 328 128 Q 372 128 386 146 L 414 146 Q 428 128 472 128 L 696 128 L 696 196 L 472 196 Q 428 196 414 178 L 386 178 Q 372 196 328 196 L 104 196 Z"
+            fill="#14181c" stroke="#F4F4F0" stroke-width="3.5" stroke-linejoin="round"/>
+      <!-- Flowing water arrows -->
+      <path d="M 150 162 L 328 162" stroke="#D95D39" stroke-width="10" stroke-linecap="round"/>
+      <path d="M 358 162 L 442 162" stroke="#D95D39" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 472 162 L 642 162" stroke="#D95D39" stroke-width="10" stroke-linecap="round"/>
+      <polygon points="660,162 634,146 634,178" fill="#D95D39"/>
+      <!-- Vertical metaphor bridge lines -->
+      <line x1="210" y1="208" x2="210" y2="256" stroke="#F4F4F0" stroke-width="2" stroke-dasharray="5 6" opacity="0.45"/>
+      <line x1="400" y1="208" x2="400" y2="256" stroke="#F4F4F0" stroke-width="2" stroke-dasharray="5 6" opacity="0.45"/>
+      <line x1="590" y1="208" x2="590" y2="256" stroke="#F4F4F0" stroke-width="2" stroke-dasharray="5 6" opacity="0.45"/>
+      <!-- Bottom: clean circuit ring -->
+      <rect x="148" y="266" width="504" height="72" rx="34" fill="none" stroke="#F4F4F0" stroke-width="4.5"/>
+      <!-- Resistor zigzag matching narrow pipe -->
+      <polyline points="348,266 362,250 378,282 394,250 410,282 426,250 442,266" fill="none" stroke="#D95D39" stroke-width="5" stroke-linejoin="round"/>
+      <circle cx="400" cy="266" r="54" fill="#D95D39" opacity="0.14"/><circle cx="400" cy="266" r="38.9" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.35"/>
+      <!-- Glowing battery symbol on left -->
+      <rect x="196" y="246" width="12" height="40" rx="4" fill="#D95D39"/>
+      <rect x="218" y="256" width="8" height="20" rx="3" fill="#F4F4F0"/>
+      <!-- Lightbulb glowing on right -->
+      <circle cx="590" cy="266" r="22" fill="#D95D39"/>
+      <circle cx="590" cy="266" r="10" fill="#F4F4F0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

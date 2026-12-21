@@ -1,0 +1,33 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s195-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s195-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#112726" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Center minimalist clock with glowing half-hour wedge -->
+      <circle cx="400" cy="212" r="96" fill="#112726" stroke="#F5F2EB" stroke-width="3.5"/>
+      <path d="M 400 212 L 400 124 A 88 88 0 0 1 400 300 Z" fill="#E09F3E" opacity="0.82"/>
+      <circle cx="400" cy="212" r="8" fill="#F5F2EB"/>
+      <!-- Left branch: passive phone scroll -->
+      <line x1="292" y1="212" x2="218" y2="212" stroke="#869d95" stroke-width="3" stroke-dasharray="5 6"/>
+      <g transform="translate(96, 134)" opacity="0.65">
+        <rect x="0" y="0" width="96" height="156" rx="16" fill="#112726" stroke="#869d95" stroke-width="3.5"/>
+        <line x1="20" y1="36" x2="76" y2="36" stroke="#869d95" stroke-width="6" stroke-linecap="round"/>
+        <line x1="20" y1="62" x2="64" y2="62" stroke="#869d95" stroke-width="6" stroke-linecap="round"/>
+        <line x1="20" y1="88" x2="72" y2="88" stroke="#869d95" stroke-width="6" stroke-linecap="round"/>
+        <line x1="20" y1="114" x2="54" y2="114" stroke="#869d95" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <!-- Right branch: open draft notebook + glowing pen -->
+      <line x1="508" y1="212" x2="564" y2="212" stroke="#E09F3E" stroke-width="3.5"/>
+      <polygon points="576,212 558,202 558,222" fill="#E09F3E"/>
+      <g transform="translate(588, 128)">
+        <circle cx="64" cy="84" r="88" fill="#E09F3E" opacity="0.14"/><circle cx="64" cy="84" r="63.4" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.38"/>
+        <rect x="0" y="0" width="128" height="168" rx="10" fill="#F5F2EB"/>
+        <rect x="20" y="28" width="88" height="12" rx="4" fill="#E09F3E"/>
+        <rect x="20" y="54" width="88" height="8" rx="4" fill="#112726" opacity="0.45"/>
+        <rect x="20" y="74" width="76" height="8" rx="4" fill="#112726" opacity="0.45"/>
+        <rect x="20" y="94" width="88" height="8" rx="4" fill="#112726" opacity="0.45"/>
+        <rect x="20" y="114" width="64" height="8" rx="4" fill="#112726" opacity="0.45"/>
+        <!-- Angled pen writing -->
+        <g transform="translate(88, 126) rotate(-42)">
+          <polygon points="0,0 16,-7 16,7" fill="#112726"/>
+          <rect x="16" y="-7" width="68" height="14" rx="3" fill="#E09F3E"/>
+        </g>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

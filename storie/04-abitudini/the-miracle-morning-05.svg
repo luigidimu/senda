@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s193-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s193-5-sfondo)"/><g class="opera">
+      <rect x="0" y="366" width="800" height="84" fill="#112726" opacity="0.5"/><line x1="0" y1="366" x2="800" y2="366" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Exercise mat -->
+      <rect x="208" y="346" width="384" height="20" rx="8" fill="#E09F3E"/>
+      <!-- Dull fog clouds pushed cleanly off sides -->
+      <path d="M 74 176 Q 112 138 164 156 Q 186 184 152 204 L 84 204 Z" fill="#869d95" opacity="0.34"/>
+      <path d="M 636 168 Q 674 132 724 148 Q 748 176 716 198 L 644 198 Z" fill="#869d95" opacity="0.34"/>
+      <!-- Bright energy arcs radiating from stretching posture -->
+      <circle cx="400" cy="212" r="144" fill="none" stroke="#E09F3E" stroke-width="3" stroke-dasharray="10 10" opacity="0.58"/>
+      <circle cx="400" cy="144" r="68" fill="#E09F3E" opacity="0.16"/><circle cx="400" cy="144" r="49.0" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.45"/>
+      <!-- Stylized joyful stretching human figure (arms up in V) -->
+      <circle cx="400" cy="146" r="24" fill="#F5F2EB"/>
+      <path d="M 372 268 L 372 198 Q 400 184 428 198 L 428 268 Z" fill="#F5F2EB"/>
+      <line x1="376" y1="196" x2="316" y2="118" stroke="#F5F2EB" stroke-width="18" stroke-linecap="round"/>
+      <line x1="424" y1="196" x2="484" y2="118" stroke="#F5F2EB" stroke-width="18" stroke-linecap="round"/>
+      <rect x="372" y="266" width="22" height="80" rx="8" fill="#F5F2EB"/>
+      <rect x="406" y="266" width="22" height="80" rx="8" fill="#F5F2EB"/>
+      <polygon points="312,84 315.36,92.64 324,96 315.36,99.36 312,108 308.64,99.36 300,96 308.64,92.64" fill="#E09F3E"/>
+      <polygon points="488,84 491.36,92.64 500,96 491.36,99.36 488,108 484.64,99.36 476,96 484.64,92.64" fill="#E09F3E"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

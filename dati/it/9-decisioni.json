@@ -821,5 +821,233 @@
       }
     ],
     "idLibreria": 90
+  },
+  {
+    "categoria": "Pensiero critico",
+    "libro": "Noise. Un difetto del ragionamento umano",
+    "autore": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein",
+    "schede": [
+      {
+        "tema": "variabilità",
+        "titolo": "Dove c'è giudizio, c'è rumore",
+        "testo": "Ogni volta che due professionisti valutano lo stesso caso e arrivano a conclusioni lontane, siamo davanti al rumore: la dispersione indesiderata dei giudizi umani. Non nasce per forza da incompetenza: spesso dipende dal fatto che ognuno pesa gli indizi a modo suo.",
+        "storia": "In una compagnia di assicurazioni, i dirigenti si aspettavano che due periti davanti alla stessa polizza divergessero al massimo del dieci per cento. Quando gli autori sottoposero fascicoli identici a valutatori diversi in cieco, lo scarto medio nei premi superò il cinquanta per cento. Nessuno, nella routine quotidiana, si era mai accorto di quanto oscillassero quelle valutazioni.",
+        "pratica": "Chiedi a un collega di valutare in modo indipendente lo stesso caso o preventivo che hai appena stimato e confronta i due numeri."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Il rumore è diverso dal bias",
+        "testo": "Il bias spinge tutti gli errori sempre nella stessa direzione, mentre il rumore li disperde in modo casuale attorno al bersaglio. Proprio perché gli scarti opposti sembrano compensarsi sulla media, il rumore passa più spesso inosservato pur costando caro.",
+        "storia": "Immagina due arcieri che scoccano dieci frecce ciascuno. Il primo le pianta tutte vicine in alto a sinistra: è il bias, facile da correggere spostando la mira. Il secondo sparge i colpi in alto, in basso, a destra e a sinistra, finendo con una media quasi centrata: ecco il rumore, nascosto dietro una media che sembra precisa.",
+        "pratica": "Quando rivedi una stima passata, non guardare solo la media degli errori ma controlla quanto oscillano i singoli casi."
+      },
+      {
+        "tema": "lucidità",
+        "titolo": "Il rumore d'occasione",
+        "testo": "Non siamo incoerenti solo rispetto agli altri: lo siamo anche rispetto a noi stessi da un'ora all'altra. Stanchezza, fame, meteo e umore inclinano i giudizi mentre restiamo convinti di applicare regole sempre uguali.",
+        "storia": "Ricerche su sentenze giudiziarie e prescrizioni mediche mostrano variazioni sottili tra il mattino e il pomeriggio, oppure dopo una sconfitta inattesa della squadra locale. Il professionista crede in buona fede di seguire criteri stabili, ma bastano una giornata pesante o una notizia irritante per fargli cambiare metro.",
+        "pratica": "Rimanda le decisioni o i giudizi importanti quando sai di essere affamato, molto stanco o appena uscito da una discussione tesa."
+      },
+      {
+        "tema": "metodo",
+        "titolo": "Spezza il giudizio in fattori indipendenti",
+        "testo": "Valutare un'opzione tutta in una volta permette alla prima impressione di contagiare ogni altro dettaglio. Separare i criteri e assegnare un punteggio a ciascuno prima del verdetto finale riduce il peso delle simpatie istantanee.",
+        "storia": "Durante un colloquio, un candidato conquista subito la stanza con una battuta brillante e un sorriso sicuro. Da quel minuto in poi ogni risposta debole viene giustificata con indulgenza. Se invece la commissione valuta competenze tecniche, chiarezza e affidabilità una per una senza scambiarsi impressioni globali, quella prima battuta pesa molto meno.",
+        "pratica": "Prima di giudicare un progetto o una persona, scrivi tre criteri precisi e dai un voto separato a ciascuno."
+      },
+      {
+        "tema": "metodo",
+        "titolo": "La media batte il singolo esperto",
+        "testo": "Nelle riunioni aperte la prima voce autorevole trascina tutte le altre e appiattisce i punti di vista. Raccogliere stime scritte e indipendenti prima del confronto smussa gli eccessi individuali e aiuta il gruppo a leggere meglio la situazione.",
+        "storia": "In un comitato che discute la durata di un lavoro, il capo apre il giro dicendo che basteranno due settimane. Da lì in avanti nessuno osa proporre un mese, anche avendo visto i rischi nascosti. Quando invece ogni membro scrive la propria stima su un foglio prima di parlare, saltano fuori rischi che la pressione di gruppo avrebbe tenuto zitti.",
+        "pratica": "Alla prossima riunione decisionale, fai scrivere a ciascuno la propria stima in silenzio prima di aprire la discussione."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Confronta i casi invece di dar loro un voto isolato",
+        "testo": "Gli esseri umani sono imprecisi sulle scale assolute, ma diventano molto più coerenti quando mettono due casi fianco a fianco. Ancorare un giudizio a un confronto concreto elimina le ambiguità di etichette come alto, medio o buono.",
+        "storia": "Chiedi a due responsabili di valutare la stessa proposta da uno a dieci: per il primo un sette è un complimento raro, per il secondo è appena la sufficienza. Metti però tre proposte sul tavolo e chiedi di ordinarle dalla più solida alla più debole. All'improvviso i giudizi si allineano perché ogni opzione ha un termine di paragone reale.",
+        "pratica": "Quando devi valutare una nuova idea, mettila sempre a confronto diretto con almeno un'alternativa già conosciuta."
+      },
+      {
+        "tema": "metodo",
+        "titolo": "Igiene decisionale prima degli errori",
+        "testo": "L'igiene decisionale agisce come lavarsi le mani in ospedale: non sai quale errore preciso stai evitando, ma riduci il rischio complessivo. Poche procedure semplici applicate con costanza valgono più del fiuto improvvisato.",
+        "storia": "Un chirurgo non vede a occhio nudo i batteri sulle mani prima di entrare in sala operatoria, eppure quel gesto quotidiano salva molte vite. Allo stesso modo, liste di controllo, pause programmate e valutazioni cieche non garantiscono la perfezione su ogni singolo caso. Nel tempo, però, tagliano via una fetta enorme di sviste evitabili.",
+        "pratica": "Prepara una breve lista di tre controlli fissi da scorrere ogni volta che stai per prendere una decisione rilevante."
+      }
+    ],
+    "idLibreria": 213
+  },
+  {
+    "categoria": "Pensiero critico",
+    "libro": "Poor Charlie's Almanack",
+    "autore": "Charles T. Munger",
+    "schede": [
+      {
+        "tema": "modelli",
+        "titolo": "Il reticolo dei modelli mentali",
+        "testo": "Chi conosce soltanto una disciplina finisce per forzare ogni problema dentro quell'unico schema. Costruire una rete di idee chiave tratte da campi diversi aiuta a leggere problemi complessi senza restare bloccati su un solo punto di vista.",
+        "storia": "A un uomo che ha in mano solo un martello, qualunque problema comincia a somigliare a un chiodo, che sia una vite allentata o un vetro crepato. Munger osservava come gli specialisti tendano a spiegare il mondo unicamente con i concetti studiati all'università. Unire nozioni di fisica, biologia, psicologia ed economia offre lo strumento giusto per ogni situazione.",
+        "pratica": "Scegli un problema che ti blocca e chiediti come lo leggerebbe un esperto di un campo completamente diverso dal tuo."
+      },
+      {
+        "tema": "strategia",
+        "titolo": "Inverti, inverti sempre",
+        "testo": "Molti problemi diventano molto più chiari se li affronti al contrario, partendo dal fallimento. Invece di cercare il segreto geniale per riuscire, individua ciò che garantisce il disastro e tienitene lontano.",
+        "storia": "Quando gli chiedevano come costruire una vita serena o un'impresa solida, Munger preferiva elencare tutto ciò che le distrugge con certezza: invidia, inaffidabilità, debiti sconsiderati e rifiuto di imparare dagli errori. Eliminare le trappole prevedibili è spesso molto più semplice che inventare colpi di genio.",
+        "pratica": "Per un obiettivo importante, scrivi tre azioni che ti garantirebbero il fallimento e impegnati oggi a evitarle."
+      },
+      {
+        "tema": "coerenza",
+        "titolo": "Chiediti chi ci guadagna",
+        "testo": "Non sottovalutare mai il peso degli incentivi: spesso spiegano il comportamento umano meglio delle buone intenzioni. Prima di giudicare una scelta o un consiglio, guarda cosa viene premiato.",
+        "storia": "Per anni FedEx faticava a far completare in tempo il turno notturno di smistamento pacchi, nonostante richiami e controlli sempre più severi. Poi cambiò una sola regola: smise di pagare gli operai a ore e iniziò a pagarli a turno, lasciandoli tornare a casa appena gli aerei erano carichi. I ritardi svanirono quasi da un giorno all'altro.",
+        "pratica": "Quando un comportamento altrui ti sembra assurdo, chiediti quale incentivo nascosto lo sta rendendo conveniente."
+      },
+      {
+        "tema": "lucidità",
+        "titolo": "Conosci il tuo cerchio di competenza",
+        "testo": "Non conta quanto sia vasto il tuo sapere, ma conoscere con onestà dove finisce. I disastri più costosi nascono quasi sempre quando si esce dal proprio terreno convinti di poter improvvisare.",
+        "storia": "Un falegname esperto che sa quali incastri padroneggia alla perfezione e quando invece serve un ingegnere strutturale non rischia mai di far crollare un tetto. I guai arrivano quando il successo in un mestiere fa credere di cavarsela ovunque.",
+        "pratica": "Scrivi su un foglio due ambiti in cui hai esperienza verificata e uno in cui ammetti di dover chiedere aiuto."
+      },
+      {
+        "tema": "errori",
+        "titolo": "L'effetto lollapalooza",
+        "testo": "Quando più spinte psicologiche tirano nella stessa direzione, il loro effetto non si somma ma si moltiplica. Riconoscere questo incrocio ti ferma prima che la fretta e la folla prendano il comando.",
+        "storia": "A un'asta affollata o davanti a una promozione in scadenza agiscono insieme scarsità, paura di perdere l'occasione, esempio degli altri e autorità del venditore. Preso da solo, ciascun trucco sarebbe facile da smontare. Sovrapposti nello stesso istante, spengono il senso critico e spingono persone prudenti a pagare cifre folli.",
+        "pratica": "Quando senti una fretta improvvisa di dire sì, fermati ventiquattr'ore per vedere quali pressioni stanno agendo insieme."
+      },
+      {
+        "tema": "pazienza",
+        "titolo": "I grandi guadagni stanno nell'attesa",
+        "testo": "L'agitazione continua dà l'illusione di produrre risultati, ma spesso consuma energie e moltiplica gli sbagli. Trovare poche scelte solide e lasciare lavorare il tempo batte quasi sempre la frenesia.",
+        "storia": "Due giardinieri piantano lo stesso frutteto. Il primo dissotterra spesso i germogli per controllare le radici e cambia varietà ogni volta che un vicino gliene loda una nuova. Il secondo innaffia con regolarità, pota con misura e lascia trascorrere le stagioni. Dieci anni dopo soltanto il secondo raccoglie ombra fitta e frutti maturi.",
+        "pratica": "Individua una scelta buona che stai già portando avanti e resisti alla tentazione di ritoccarla questa settimana."
+      },
+      {
+        "tema": "umiltà",
+        "titolo": "Guadagna il diritto di avere un'opinione",
+        "testo": "Una tesi ti appartiene solo quando sai difendere la posizione opposta meglio di chi la sostiene. Senza questo passaggio, la certezza è soltanto pigrizia travestita da convinzione.",
+        "storia": "Durante una discussione accesa su un nuovo progetto, quasi tutti difendono il proprio istinto e ridicolizzano i dubbi degli altri. Munger rifiutava di bocciare un'idea finché non era in grado di esporne la versione più forte e onesta.",
+        "pratica": "Prima di bocciare un'opinione che non condividi, prova a formularla in due frasi talmente chiare che chi la sostiene direbbe «esatto»."
+      }
+    ],
+    "idLibreria": 214
+  },
+  {
+    "categoria": "Pensiero critico",
+    "libro": "The Scout Mindset",
+    "autore": "Julia Galef",
+    "schede": [
+      {
+        "tema": "lucidità",
+        "titolo": "Il soldato e l'esploratore",
+        "testo": "La mentalità del soldato combatte per difendere ciò che già crede vero, mentre l'esploratore vuole solo mappare il terreno reale. Vedere cosa hai davanti conta più che avere ragione.",
+        "storia": "Due responsabili aprono lo stesso foglio di calcolo che mette in crisi un progetto amato. Il soldato cerca subito un errore nelle formule o mette in dubbio le intenzioni di chi lo ha preparato. L'esploratore si ferma, verifica se i numeri reggono e preferisce conoscere subito il pericolo reale. Solo uno dei due vede in tempo la curva che porta fuori strada.",
+        "pratica": "Davanti a una notizia che ti irrita, chiediti se stai cercando la verità come un esploratore o difendendo una trincea."
+      },
+      {
+        "tema": "obiettività",
+        "titolo": "La prova dell'estraneo",
+        "testo": "Quando siamo troppo coinvolti, orgoglio e abitudine ci impediscono di vedere le mosse più ovvie. Immaginare cosa farebbe un estraneo arrivato oggi al posto nostro rompe subito l'inerzia emotiva.",
+        "storia": "Negli anni Ottanta, mentre i chip di memoria perdevano terreno, Andy Grove chiese a Gordon Moore cosa avrebbe fatto un nuovo amministratore delegato se il consiglio li avesse licenziati entrambi. Moore rispose senza esitare che sarebbe uscito subito da quel mercato. Guardare la crisi con gli occhi di uno sconosciuto permise loro di prendere la scelta decisiva.",
+        "pratica": "Se rimandi una decisione difficile, chiediti quale sarebbe la prima mossa di una persona lucida che subentrasse al tuo posto oggi."
+      },
+      {
+        "tema": "identità",
+        "titolo": "Non fondere le tue idee con chi sei",
+        "testo": "Quando leghi una convinzione alla tua identità, ogni dato contrario suona come un attacco personale. Tenere le opinioni con leggerezza fa sembrare le correzioni un aiuto, non un'offesa.",
+        "storia": "Un cuoco amatoriale convinto di essere «un maestro del risotto» davanti a un piatto salato si offende e dà la colpa al brodo. Chi invece si vede semplicemente come qualcuno a cui piace imparare assaggia, annuisce e regola meglio il sale la volta dopo.",
+        "pratica": "Sostituisci una frase rigida come «io sono fatto così» con una più concreta e modificabile su ciò che stai facendo ora."
+      },
+      {
+        "tema": "errori",
+        "titolo": "Dire «mi sono sbagliato» è un aggiornamento",
+        "testo": "Cambiare idea non equivale a una sconfitta, ma ad aggiornare una mappa che non corrisponde più alla strada. Più difendi un'ipotesi superata, più aumenta il prezzo che paghi per restare coerente con il passato.",
+        "storia": "Durante un viaggio in auto con una vecchia mappa cartacea, scoprire che un ponte è chiuso non fa di te un cattivo guidatore. Insistere a procedere dritto solo per orgoglio ti fa finire nel fiume.",
+        "pratica": "Riconosci ad alta voce almeno una piccola svista questa settimana dicendo semplicemente «avevo valutato male, grazie»."
+      },
+      {
+        "tema": "probabilità",
+        "titolo": "Ragiona per probabilità, non per assoluti",
+        "testo": "Parlare solo di certezze e impossibilità nasconde l'incertezza reale e costringe a brusche marce indietro. Usare gradi di fiducia chiari aiuta te e gli altri a preparare un piano di riserva senza drammi.",
+        "storia": "Un collega ti chiede se una consegna delicata arriverà entro venerdì. Rispondere «sicuramente sì» ti espone a una figuraccia se qualcosa si inceppa in dogana. Dire «circa al settanta per cento, salvo ritardi nei trasporti» trasmette lucidità e permette a tutto il team di tenersi pronta un'alternativa serena.",
+        "pratica": "La prossima volta che fai una previsione, esprimi la tua sicurezza in percentuale invece di dire «di sicuro» o «mai»."
+      },
+      {
+        "tema": "critica",
+        "titolo": "Ascolta chi ti critica senza difenderti subito",
+        "testo": "Anche una critica brusca o formulata male contiene spesso un dettaglio utile da salvare. Filtrare il tono emotivo ti permette di estrarre l'informazione che chi ti loda per cortesia non ti darebbe mai.",
+        "storia": "La titolare di una piccola bottega riceve una recensione secca e sgarbata sulla lentezza alla cassa. L'istinto le suggerisce di bollare il cliente come impaziente ed elencare le difficoltà del sabato mattina. Dopo un respiro profondo osserva la fila e scopre una stampante di scontrini che si inceppa e ruba due minuti a ogni vendita.",
+        "pratica": "Di fronte a una critica sgradevole, cerca prima un solo dettaglio concreto che puoi verificare senza controbattere."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Immagina di essere già stato smentito",
+        "testo": "Usiamo lo scetticismo a corrente alternata: pretendiamo prove schiaccianti dalle idee che ci dispiacciono e lasciamo passare senza controlli quelle che ci piacciono. Applicare lo stesso rigore alle tue tesi preferite scopre in fretta i punti deboli.",
+        "storia": "Quando leggi un titolo che conferma un'abitudine che ami, annuisci subito senza controllare come sia stato raccolto il dato. Davanti a un titolo contrario alla stessa abitudine, inizi invece a interrogare autori, campioni ed eventuali errori di metodo.",
+        "pratica": "Prendi una notizia o un dato che conferma una tua convinzione e fai almeno un controllo rapido come se volessi smentirlo."
+      }
+    ],
+    "idLibreria": 215
+  },
+  {
+    "categoria": "Pensiero critico",
+    "libro": "Skin in the Game",
+    "autore": "Nassim Nicholas Taleb",
+    "schede": [
+      {
+        "tema": "responsabilità",
+        "titolo": "Non fidarti di chi non rischia la pelle",
+        "testo": "I consigli migliori arrivano da chi paga un prezzo personale se sbaglia. Quando parole e conseguenze sono separate, la prudenza scompare e lascia spazio a teorie facili da raccontare ma pericolose da seguire.",
+        "storia": "Due ingegneri firmano il collaudo di un ponte in pietra prima dell'inaugurazione. Il primo invia una relazione entusiasta da un ufficio lontano e passa subito al contratto successivo. Il secondo accetta di dormire sotto l'arcata centrale con la famiglia la notte in cui passa il primo convoglio pesante. Del calcolo di chi ti fideresti?",
+        "pratica": "Prima di seguire un consiglio importante, chiediti cosa perde concretamente chi te lo sta dando se le cose vanno storte."
+      },
+      {
+        "tema": "etica",
+        "titolo": "L'asimmetria crea decisioni tossiche",
+        "testo": "Un sistema marcisce quando chi decide incassa i guadagni in caso di successo e scarica le perdite sugli altri in caso di fallimento. La simmetria tra merito e rischio è la vera garanzia di equilibrio.",
+        "storia": "Un dirigente spinge operazioni rischiose a breve termine che gli assicurano bonus generosi finché il vento soffia a favore. Cinque anni dopo, quando i nodi nascosti esplodono e abbattono l'azienda, lui è già altrove con il bottino al sicuro. A pagare il conto restano dipendenti e clienti che non avevano approvato quella scommessa.",
+        "pratica": "Quando accetti un accordo o una delega, chiarisci prima come si dividono non solo i guadagni ma anche gli eventuali danni."
+      },
+      {
+        "tema": "autenticità",
+        "titolo": "Guarda cosa fanno, non cosa dicono",
+        "testo": "Le opinioni gratuite costano poco e non provano quasi nulla. Contano le scelte concrete in cui una persona mette tempo, denaro o reputazione.",
+        "storia": "Un conoscente tiene discorsi appassionati sull'alimentazione sana, ma tiene sempre confezioni vuote di snack nel sedile posteriore dell'auto. Un altro non fa mai prediche a nessuno, però prepara pasti semplici ogni sera e va al lavoro a piedi anche quando piove.",
+        "pratica": "Valuta la credibilità di un esperto osservando se applica nella propria vita quotidiana esattamente ciò che consiglia agli altri."
+      },
+      {
+        "tema": "competenza",
+        "titolo": "L'apparenza non sostituisce il mestiere",
+        "testo": "La teoria raffinata staccata dall'attrito del mondo reale produce soluzioni fragili. Chi si sporca le mani sul campo conosce eccezioni e imprevisti che raramente entrano nelle presentazioni ordinate.",
+        "storia": "Sulla carta un consulente disegna orari perfetti dando per scontato che i furgoni non trovino traffico, gli attrezzi non si rompano e nessuno si ammali. Un caposquadra con vent'anni di piazzale inserisce invece margini di sicurezza dopo aver affrontato i primi temporali invernali.",
+        "pratica": "Prima di approvare un piano disegnato a tavolino, fallo leggere a chi dovrà eseguirlo ogni giorno sul campo."
+      },
+      {
+        "tema": "coraggio",
+        "titolo": "Sii coraggioso a tue spese",
+        "testo": "Difendere ideali nobili quando a pagarne il prezzo sono gli altri è facile e non dimostra virtù. Il vero coraggio inizia nel momento in cui una scelta ti costa comodità, prestigio o sicurezza.",
+        "storia": "In una riunione aziendale tutti applaudono con entusiasmo a una riforma ambiziosa finché tocca i turni del fine settimana di un altro reparto. Appena qualcuno propone di anticipare i sacrifici sul proprio gruppo di lavoro, nella stanza cade un silenzio gelido.",
+        "pratica": "Se proponi un cambiamento faticoso agli altri, offri per primo un piccolo sacrificio equivalente nel tuo lavoro."
+      },
+      {
+        "tema": "sopravvivenza",
+        "titolo": "Prima evita la rovina",
+        "testo": "Un rischio anche minimo di perdita totale non si compensa mai con rendimenti medi alti. Se un errore ti elimina dal gioco, non avrai una seconda occasione per recuperare.",
+        "storia": "Qualcuno ti offre un gioco in cui vinci una bella somma novantanove volte su cento, ma alla centesima perdi tutto ciò che possiedi. Sulla media aritmetica l'affare sembra allettante e attira giocatori imprudenti. Ripetendo la prova abbastanza a lungo, però, l'unica uscita catastrofica diventa inevitabile e azzera in un colpo ogni guadagno precedente.",
+        "pratica": "Davanti a una scommessa allettante, chiediti subito qual è lo scenario peggiore e se saresti in grado di ripartire dopo."
+      },
+      {
+        "tema": "sistemi",
+        "titolo": "La minoranza intransigente detta la regola",
+        "testo": "In molti contesti non serve convincere la maggioranza per cambiare lo standard comune. Un piccolo gruppo fermo sulle proprie esigenze fa spostare l'intera comunità se la maggioranza non ha motivo di opporsi.",
+        "storia": "A una cena di famiglia di dieci persone, nove mangiano senza problemi qualsiasi piatto mentre una soffre di una grave allergia alle arachidi. Non serve alcuna votazione accesa per scegliere il menu: la cucina prepara un pasto sicuro per tutti.",
+        "pratica": "Nota una regola quotidiana del tuo ambiente e chiediti se sia stata scelta dalla maggioranza o imposta da una piccola parte irremovibile."
+      }
+    ],
+    "idLibreria": 216
   }
 ]

@@ -823,5 +823,233 @@
       }
     ],
     "idLibreria": 70
+  },
+  {
+    "categoria": "Crescita personale",
+    "libro": "L'ego è il nemico",
+    "autore": "Ryan Holiday",
+    "schede": [
+      {
+        "tema": "crescita",
+        "titolo": "Parla meno, costruisci di più",
+        "testo": "Raccontare in anticipo i propri progetti regala una scarica di soddisfazione che ruba energia al lavoro vero. L'ego cerca gli applausi prima del risultato, mentre le cose solide nascono in silenzio.",
+        "storia": "Holiday ricorda che il generale William Tecumseh Sherman lavorò nell'ombra per anni mentre colleghi più chiassosi riempivano i giornali di proclami. Quando arrivò il momento decisivo, chi aveva annunciato tutto si bloccò davanti al primo ostacolo serio. Sherman, che aveva studiato e preparato ogni dettaglio senza clamore, resse il peso del comando.",
+        "pratica": "Scegli un progetto a cui tieni e non parlarne con nessuno finché non hai un primo risultato concreto da mostrare."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Resta sempre uno studente",
+        "testo": "Ogni livello di bravura porta con sé la tentazione di credersi arrivati e smettere di ascoltare. Chi continua a crescere cerca sempre qualcuno più bravo da cui imparare, qualcuno al proprio livello con cui misurarsi e qualcuno più indietro a cui insegnare.",
+        "storia": "Il lottatore e maestro Frank Shamrock chiamava questo schema «più, meno e uguale». Anche da campione del mondo continuava ad allenarsi con avversari capaci di metterlo in difficoltà e a sedersi ad ascoltare tecniche nuove come un principiante.",
+        "pratica": "Scrivi il nome di una persona più esperta di te a cui puoi fare una domanda precisa questa settimana."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Lavora dietro le quinte senza rancore",
+        "testo": "All'inizio della carriera, fare il lavoro che fa brillare gli altri insegna più di qualsiasi corso. La regola è pratica: pulisci la tavola, osserva come funziona la stanza e alleggerisci il peso di chi guida.",
+        "storia": "Benjamin Franklin, ancora giovane tipografo, pubblicava articoli e iniziative senza firmarli sempre col proprio nome e si metteva a disposizione dei cittadini più influenti di Filadelfia. Così osservava da vicino le decisioni reali, evitava gelosie inutili e si costruiva una rete di fiducia. Quando si mise in proprio, tutta la città sapeva quanto valesse.",
+        "pratica": "Nella prossima riunione o lavoro di gruppo, prenditi carico di un compito utile che nessuno ha voglia di fare, senza lamentarti."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Basta il lavoro fatto bene",
+        "testo": "Spesso inseguiamo ruoli, etichette e riconoscimenti dimenticando l'unica cosa che dipende da noi: fare bene il compito che abbiamo davanti.",
+        "storia": "Quando il giovane John Boyd fu assegnato a un incarico d'ufficio noioso nell'aeronautica americana, non si mise a protestare per il mancato riconoscimento. Studiò i manuali di volo con tale costanza da cambiare la teoria del combattimento aereo con una nuova strategia.",
+        "pratica": "Prendi un'attività di routine che consideri «sotto il tuo livello» e svolgila oggi con la massima cura possibile."
+      },
+      {
+        "tema": "stoicismo",
+        "titolo": "Sii lucido nel successo",
+        "testo": "Il successo è un esame più duro della sconfitta perché fa credere di essere invulnerabili e spegne il senso del limite. Le storie che crollano dopo un trionfo seguono quasi tutte lo stesso copione: dimenticano ciò che ha permesso di arrivare fin lì.",
+        "storia": "Howard Hughes costruì un impero cinematografico e aeronautico curando ogni dettaglio. Quando denaro e fama crebbero a dismisura, si convinse di non dover più ascoltare nessuno: licenziò i collaboratori sinceri, spese fortune in capricci e finì isolato nei suoi deliri di controllo.",
+        "pratica": "Dopo un buon risultato, chiediti quale abitudine o aiuto esterno ti ha permesso di ottenerlo."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Usa la sconfitta come tempo vivo",
+        "testo": "Nei periodi difficili puoi scegliere se subire i fatti lamentandoti o usarli per ricostruirti con più disciplina. Holiday distingue il «tempo morto», passato ad aspettare e rimuginare, dal «tempo vivo», speso a studiare e cambiare rotta.",
+        "storia": "Malcolm X entrò in carcere con molta rabbia e un passato di espedienti. Avrebbe potuto passare gli anni a covare rancore, invece fece della cella una biblioteca: copiò a mano l'intero dizionario e lesse centinaia di libri di storia e filosofia.",
+        "pratica": "Di fronte a un intoppo di oggi, individua un'abilità concreta che puoi allenare proprio mentre aspetti che la situazione si sblocchi."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Usa la tua misura personale",
+        "testo": "Se lasci che i like, lo stipendio o il giudizio degli altri decidano quanto vali, resti esposto agli umori di chi ti guarda. Un metro più stabile è l'onestà con cui fai il tuo lavoro giorno dopo giorno.",
+        "storia": "L'allenatore di basket John Wooden non parlava mai ai giocatori di vincere il campionato o battere gli avversari. Ripeteva che il successo è la tranquillità di sapere di aver fatto il possibile per diventare il meglio di cui si è capaci. Con quel metodo la squadra vinse dieci titoli nazionali in dodici anni.",
+        "pratica": "Stasera giudica la tua giornata con una sola domanda: «Ho fatto davvero ciò che dipendeva da me?», lasciando perdere i risultati fuori dal tuo controllo."
+      }
+    ],
+    "idLibreria": 205
+  },
+  {
+    "categoria": "Crescita personale",
+    "libro": "Mastery",
+    "autore": "Robert Greene",
+    "schede": [
+      {
+        "tema": "senso",
+        "titolo": "Torna alla tua inclinazione originaria",
+        "testo": "Prima che genitori, scuola e denaro ci dicessero cosa fosse «sensato», quasi tutti avevamo una curiosità spontanea che ci faceva perdere la cognizione del tempo. Ritrovare quella scintilla aiuta a scegliere un percorso che regge anche negli anni duri.",
+        "storia": "Da bambino Albert Einstein rimase colpito da una piccola bussola regalatagli dal padre: l'ago che si muoveva da solo senza fili gli fece intuire che nello spazio vuoto agivano forze invisibili. Quella curiosità lo accompagnò per decenni, anche negli anni passati in un modesto ufficio brevetti.",
+        "pratica": "Scrivi tre attività o argomenti che ti rapivano prima dei quattordici anni e cerca quale filo comune li lega."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Scegli l'apprendimento prima dei soldi",
+        "testo": "All'inizio di un percorso la scelta più utile spesso paga meno subito, ma ti mette davanti a sfide e persone da cui puoi imparare. Lo stipendio iniziale si spende; il mestiere che acquisisci resta.",
+        "storia": "Charles Darwin aveva la strada spianata per una vita tranquilla di provincia, come voleva suo padre. Accettò invece di imbarcarsi sul Beagle per cinque anni duri, senza stipendio e soffrendo il mal di mare, pur di osservare specie e fossili dal vivo. Quel viaggio gli diede il materiale per l'intera opera.",
+        "pratica": "Davanti a due opzioni lavorative o di studio, valuta quale ti costringerà a imparare di più nei prossimi dodici mesi."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Sopporta la noia delle basi",
+        "testo": "Ogni mestiere ha una fase lunga e ripetitiva in cui i gesti vanno rifatti centinaia di volte finché entrano nelle mani. Chi cerca scorciatoie resta in superficie; chi accetta le basi impara sul serio il mestiere.",
+        "storia": "Nelle botteghe fiorentine del Rinascimento i giovani apprendisti cominciavano macinando pigmenti, preparando le tavole e disegnando drappeggi semplici. Solo quando il maestro riteneva ferma la loro mano passavano a lavorare sugli affreschi.",
+        "pratica": "Scegli il fondamentale più semplice della tua disciplina e dedicagli quindici minuti di pratica attenta senza cercare effetti speciali."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Impara da un mentore con umiltà",
+        "testo": "Un buon mentore ti risparmia anni di tentativi perché ti passa la tecnica e, insieme, il modo di leggere le situazioni sotto pressione. Per guadagnarti la sua attenzione serve offrire aiuto concreto, ascoltare senza mettersi sulla difensiva e poi trovare una strada tua.",
+        "storia": "Il giovane Michael Faraday rilegava libri in una bottega londinese e passava la notte a studiare testi di chimica. Quando riuscì ad assistere alle lezioni di Humphry Davy, trascrisse appunti così precisi e li rilegò con cura prima di regalarglieli. Davy fu colpito dalla serietà del gesto e lo assunse come assistente: da lì Faraday superò il maestro.",
+        "pratica": "Prepara un lavoro curato o una domanda ben documentata prima di chiedere tempo a una persona esperta."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Leggi le persone con intelligenza sociale",
+        "testo": "Il talento tecnico fatica da solo se ignori le insicurezze, le priorità e gli equilibri di chi lavora con te. Si capiscono meglio le persone quando si smette di guardarle solo attraverso i propri bisogni e si osserva come agiscono.",
+        "storia": "Greene racconta come l'ingegnere Paul Graham e altri inventori si siano scontrati all'inizio con l'incomprensione di capi e colleghi. I più lucidi smisero di cercare scontri di principio e adattarono il modo di parlare a chi avevano davanti, proponendo l'idea come una soluzione utile al gruppo.",
+        "pratica": "In una conversazione delicata di oggi, ascolta fino in fondo e chiediti qual è la vera preoccupazione dell'altra persona."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Collega idee di mondi diversi",
+        "testo": "Dopo anni di pratica solida puoi iniziare a mescolare ciò che hai imparato con discipline lontane. Le idee originali nascono quasi sempre da esperienze diverse assimilate a fondo.",
+        "storia": "Leonardo da Vinci riempiva i taccuini disegnando ali di uccelli, vortici d'acqua, muscoli umani e ingranaggi di mulini fianco a fianco. Quando progettava una macchina o dipingeva un volto, applicava principi visti in tutt'altro campo.",
+        "pratica": "Sfoglia o guarda per venti minuti qualcosa fuori dal tuo settore e annota una sola idea che potresti riadattare al tuo lavoro."
+      },
+      {
+        "tema": "tempo",
+        "titolo": "Un giorno tutto scorre senza sforzo",
+        "testo": "A chi guarda dall'esterno un esperto sembra fare tutto senza fatica, perché anni di pratica hanno addestrato anche l'intuito. Quello che oggi ti chiede uno sforzo continuo, col tempo diventa automatico.",
+        "storia": "Una pianista esperta non legge più una nota alla volta come un bambino che sillaba: coglie intere frasi musicali e le dita sanno già dove andare. Lo stesso succede al chirurgo, allo scrittore rodato o all'artigiano del legno dopo migliaia di ore di esercizio attento.",
+        "pratica": "Ricorda un'abilità che oggi ti viene facile e pensa a quanto ti sembrava impossibile i primi giorni: usa quel ricordo per non mollare oggi."
+      }
+    ],
+    "idLibreria": 206
+  },
+  {
+    "categoria": "Crescita personale",
+    "libro": "Come ottenere il meglio da sé e dagli altri",
+    "autore": "Anthony Robbins",
+    "schede": [
+      {
+        "tema": "crescita",
+        "titolo": "Cambia il corpo per cambiare lo stato",
+        "testo": "Come ti senti dipende anche da postura, respiro e ritmo dei movimenti. Quando sei spento o bloccato, partire dal corpo è spesso il modo più veloce per schiarire la testa.",
+        "storia": "Immagina qualcuno molto giù di morale: spalle chiuse, sguardo basso, respiro corto, voce spenta. Se assumi per un minuto la postura opposta (schiena dritta, passo svelto, respiro lento e ampio), il cervello riceve segnali fisici diversi. Robbins usa questo esercizio prima di ogni decisione importante.",
+        "pratica": "Quando senti calare l'energia oggi, alzati, fai cinque respiri profondi e cammina due minuti con passo deciso."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Fai domande migliori alla tua mente",
+        "testo": "Il cervello risponde sempre alla domanda che gli poni, che sia utile o distruttiva. Chiedersi «perché succede sempre a me?» scova solo colpevoli; chiedersi «cosa posso fare ora con ciò che ho?» attiva soluzioni concrete.",
+        "storia": "Due persone subiscono lo stesso ritardo su un progetto con scadenza stretta. La prima passa il pomeriggio a chiedersi «come ho potuto sbagliare così tanto?» e si blocca per il senso di colpa. La seconda si domanda «qual è la mossa più semplice per recuperare almeno metà del tempo entro domani?» e in mezz'ora ha già un piano.",
+        "pratica": "Sostituisci una domanda lamentosa che ripeti spesso con una domanda che inizia con «Come posso…?»."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Studia chi ottiene già quel risultato",
+        "testo": "Prima di reinventare tutto per tentativi, puoi risparmiare tempo osservando da vicino chi fa già bene ciò che ti interessa. Studiarne l'ordine dei gesti e le abitudini evita molti errori inutili.",
+        "storia": "Robbins chiama questo metodo «modellamento»: invece di leggere teorie astratte su come parlare in pubblico o vendere in modo onesto, osservava dal vivo i professionisti migliori, annotando come aprivano la conversazione, dove facevano pause e come rispondevano alle obiezioni. Ripetendo quei passaggi otteneva risultati simili in molto meno tempo.",
+        "pratica": "Individua una persona che padroneggia un'abilità che vuoi imparare e nota tre comportamenti concreti che puoi imitare subito."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Scegli parole che non ti schiacciano",
+        "testo": "Il linguaggio che usi per descrivere un ostacolo cambia fisicamente quanto ti pesa affrontarlo. Chiamare un piccolo intoppo «una tragedia» manda in allarme il sistema nervoso; chiamarlo «un fastidio risolvibile» ti lascia lucido.",
+        "storia": "Un cliente ritarda un pagamento e un professionista dice al socio: «Siamo rovinati, è un disastro». La stanza si gela e nessuno ragiona più. Se invece dice: «Abbiamo un problema di cassa questa settimana, vediamo tre modi per coprirla», lo stesso fatto diventa un problema gestibile.",
+        "pratica": "Fai caso oggi a una parola esagerata che usi quando sei nervoso e sostituiscila con una descrizione più realistica e calma."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Crea sintonia partendo dal ritmo dell'altro",
+        "testo": "Ci si fida più volentieri di chi si sente vicino nel tono, nella velocità e nel modo di vedere le cose. Adattarti al ritmo dell'altro senza forzare il tuo scioglie molte difese in pochi minuti.",
+        "storia": "Se un collega agitato entra in ufficio parlando veloce e tu gli rispondi con un sorriso piatto e un tono lentissimo, è probabile che si senta ignorato. Se prima accogli la sua urgenza con voce ferma e partecipe, e solo dopo rallenti poco alla volta, ti segue più volentieri verso una soluzione calma.",
+        "pratica": "Nella prossima conversazione importante, adegua per un minuto la velocità del tuo parlato a quella dell'interlocutore prima di esporre la tua idea."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Rendi misurabile un obiettivo vago",
+        "testo": "Un desiderio generico come «voglio stare meglio» o «voglio guadagnare di più» non suggerisce nessuna azione per oggi. Definire cosa vuoi, entro quando e come capirai di esserci arrivato ti fa smettere di girare a vuoto.",
+        "storia": "A gennaio molti dicono «quest'anno voglio leggere di più», ma senza decidere né quando né quanto i libri restano sul comodino fino a dicembre. Chi stabilisce invece «leggo quindici pagine tutte le sere sul divano prima di accendere lo schermo» sa già cosa fare alle nove di sera.",
+        "pratica": "Riscrivi un tuo obiettivo vago aggiungendo una quantità precisa, un momento della giornata e una data di controllo."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Correggi la rotta in base ai risultati",
+        "testo": "Un intoppo pesa poco finché impari qualcosa e cambi approccio. Il problema vero nasce quando ripeti la stessa mossa sperando che stavolta vada diversamente.",
+        "storia": "Un venditore invia cento email identiche e riceve solo due risposte tiepide. Invece di concludere che «non è portato» o che «nessuno compra più», cambia oggetto, accorcia il testo e telefona alle prime dieci persone più adatte. Robbins la riassume così: guarda cosa succede e adatta la mossa finché funziona.",
+        "pratica": "Prendi un'iniziativa che non sta dando frutti e modifica un solo elemento concreto prima di riprovarci."
+      }
+    ],
+    "idLibreria": 207
+  },
+  {
+    "categoria": "Crescita personale",
+    "libro": "12 regole per la vita",
+    "autore": "Jordan B. Peterson",
+    "schede": [
+      {
+        "tema": "crescita",
+        "titolo": "Stai dritto con le spalle indietro",
+        "testo": "Affrontare la giornata con postura chiusa alimenta l'insicurezza e attira chi prova ad approfittarne. Raddrizzare la schiena e guardare in faccia ciò che arriva è un segnale fisico prima ancora che mentale: dice che accetti il peso delle tue responsabilità.",
+        "storia": "Peterson apre il libro con i crostacei: persino nelle aragoste la posizione nella gerarchia cambia la serotonina e l'atteggiamento del corpo dopo uno scontro. Negli esseri umani succede qualcosa di simile. Quando cammini curvo e ti scusi di esserci, il cervello legge il mondo come più minaccioso del reale.",
+        "pratica": "Prima di entrare in una stanza impegnativa oggi, ferma un attimo i piedi, apri le spalle e alza lo sguardo all'orizzonte."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Confrontati con te stesso di ieri",
+        "testo": "Guardare sempre chi è più ricco, più rapido o più fortunato di te logora in fretta. L'unico confronto utile è tra come stai oggi e come stavi qualche mese fa.",
+        "storia": "C'è sempre qualcuno più avanti su una scala che magari non hai neanche scelto di salire. Se misuri la palestra sul fisico di un atleta professionista, molli in tre settimane. Se invece controlli di fare due piegamenti o un chilometro in più rispetto al mese scorso, hai un riferimento chiaro.",
+        "pratica": "Annota un piccolo miglioramento concreto che hai fatto negli ultimi trenta giorni rispetto al passato."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Scegli amici che vogliono il tuo bene",
+        "testo": "La lealtà non obbliga a sopportare all'infinito chi ti trascina giù o gioisce in silenzio quando sbagli. Tenere vicino persone contente dei tuoi progressi cambia molto la qualità delle giornate.",
+        "storia": "Quando decidi di smettere di bere troppo o di studiare la sera, vedi subito chi sta dalla tua parte. Qualcuno dirà «dai, stai diventando noioso» perché il tuo cambiamento lo mette a disagio; altri rispetteranno la tua scelta. Peterson consiglia di fidarsi di chi vuole vedere crescere la parte migliore di te.",
+        "pratica": "Pensa a una persona che ti fa sempre sentire più lucido e motivato dopo averla vista e scrivile un messaggio oggi."
+      },
+      {
+        "tema": "crescita",
+        "titolo": "Metti ordine nella tua stanza prima di giudicare",
+        "testo": "È facile indignarsi per i problemi del mondo mentre casa tua, i conti o i rapporti più vicini restano nel disordine. Mettere a posto quello che hai già sotto mano dà forza concreta e abbassa l'arroganza.",
+        "storia": "Un ragazzo passava le sere a lamentarsi della politica e della società ingiusta, mentre lasciava piatti sporchi, bollette scadute e promesse mancate sul tavolo di cucina. Quando cominciò a sistemare una piccola cosa al giorno intorno a sé, la rabbia astratta lasciò spazio a una sensazione più solida di utilità.",
+        "pratica": "Scegli oggi una piccola area trascurata di casa tua o del tuo lavoro e riportala completamente in ordine."
+      },
+      {
+        "tema": "senso",
+        "titolo": "Insegui ciò che ha senso, non ciò che conviene",
+        "testo": "Scegliere sempre la via comoda regala sollievo sul momento, ma col tempo svuota. Un senso più stabile nasce quando accetti una fatica scelta per qualcosa che ritieni giusto.",
+        "storia": "Mentire per evitare una discussione scomoda sembra conveniente stasera, ma incrina il rapporto e ti obbliga a ricordarti la bugia domani. Dire una verità rispettosa costa un minuto di tensione e lascia intatta la stima verso te stesso.",
+        "pratica": "Individua una piccola comodità che stai usando per rimandare un compito giusto e affronta quel compito per quindici minuti."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Ascolta pensando di non sapere ancora tutto",
+        "testo": "Se ascolti solo per preparare la risposta o smontare la tesi dell'altro, non scopri niente di nuovo. Un dialogo utile comincia quando ammetti che l'interlocutore potrebbe sapere qualcosa che a te sfugge.",
+        "storia": "In una discussione familiare accesa, invece di preparare subito la battuta tagliente, prova a riassumere con parole tue ciò che l'altro sta dicendo finché annuisce. Spesso il tono si abbassa subito e salta fuori che stavate litigando sul problema sbagliato.",
+        "pratica": "Nella prossima discussione, riassumi la posizione dell'altro prima di esporre la tua."
+      },
+      {
+        "tema": "felicità",
+        "titolo": "Accarezza un gatto quando lo incontri per strada",
+        "testo": "La vita porta dolori e fatiche reali che nessuno può eliminare del tutto. Proprio per questo vale la pena non farsi sfuggire i brevi momenti di bellezza, tenerezza o sollievo che compaiono a sorpresa lungo la giornata.",
+        "storia": "Peterson osserva che nei periodi neri tendiamo a restringere lo sguardo fino a vedere solo i problemi. Eppure anche nelle settimane pesanti capitano un raggio di sole sul marciapiede, un caffè buono o un gatto che si lascia accarezzare vicino a un portone. Fermarsi su quel dettaglio non cancella la fatica, ma ti aiuta a reggerla.",
+        "pratica": "Fermati oggi trenta secondi su un piccolo dettaglio piacevole che incontri e vivilo senza guardare il telefono."
+      }
+    ],
+    "idLibreria": 208
   }
 ]

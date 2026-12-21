@@ -714,5 +714,233 @@
       }
     ],
     "idLibreria": 60
+  },
+  {
+    "categoria": "Finanza",
+    "libro": "I soldi fanno la felicità",
+    "autore": "Bill Perkins",
+    "schede": [
+      {
+        "tema": "soldi",
+        "titolo": "I ricordi pagano interessi per tutta la vita",
+        "testo": "Un'esperienza vissuta al momento giusto non finisce quando torni a casa: continua a dare piacere ogni volta che la racconti o ci ripensi. Perkins li chiama dividendi di memoria.",
+        "storia": "Un ragazzo spende parte dei primi risparmi per un viaggio in zaino con gli amici dopo la laurea. Trent'anni dopo ha dimenticato il modello del telefono che usava allora, ma basta una cena insieme per rivivere le stesse risate di quella sera.",
+        "pratica": "Scegli una piccola esperienza con persone care da programmare nei prossimi tre mesi invece di rimandarla senza data."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "L'obiettivo non è morire con il conto pieno",
+        "testo": "Risparmiare senza sapere per cosa si accumula può diventare un'abitudine cieca che mangia anni di vita. Con buon senso, i soldi servono a comprare tempo, serenità e ricordi lungo il percorso.",
+        "storia": "Per quarant'anni un uomo fa straordinari continui e taglia ogni piacere per far crescere il patrimonio. Quando va in pensione ha energie ridotte e una lista di viaggi che ormai lo affaticano troppo.",
+        "pratica": "Accanto ai tuoi obiettivi di risparmio, scrivi anche una spesa importante che vuoi goderti entro i prossimi due anni."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "Salute, tempo e soldi non crescono insieme",
+        "testo": "A vent'anni hai energia e tempo ma pochi soldi; a quarant'anni hai soldi ma poco tempo; da anziano hai tempo e risparmi ma salute più fragile. Bilanciare le tre risorse evita di arrivare tardi alle esperienze più belle.",
+        "storia": "Un trekking in montagna è semplice a venticinque anni, fattibile ma più faticoso a cinquanta, quasi impossibile a settantacinque. Una crociera funziona a ogni età, per cui conviene non invertire l'ordine.",
+        "pratica": "Annota due attività che richiedono piena energia fisica e controlla se stanno ancora aspettando «un giorno» senza data."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "Ogni stagione della vita ha il suo secchio",
+        "testo": "La vita procede per capitoli irripetibili. Ciò che vivi con i figli piccoli o con i genitori ancora in salute non torna identico dieci anni dopo.",
+        "storia": "Un padre rimanda per anni una settimana di vacanza col figlio bambino perché il lavoro stringe. Quando finalmente si libera, il ragazzo è adolescente e preferisce partire con gli amici.",
+        "pratica": "Pensa a un'esperienza irripetibile legata all'età attuale delle persone che ami e fissa un mese preciso sul calendario."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "Dai ai figli quando il denaro fa la differenza",
+        "testo": "Lasciare un'eredità molto tardi significa dare soldi a figli ormai stabili e vicini alla pensione. Aiutarli con misura quando costruiscono casa o famiglia moltiplica l'effetto di ogni euro.",
+        "storia": "Un genitore può lasciare una somma a ottantacinque anni a un figlio di cinquantotto che ha già finito di pagare il mutuo. Oppure può anticiparne una parte ragionata quando il figlio ha trent'anni e quei soldi gli tolgono anni di affanno.",
+        "pratica": "Se pensi a un aiuto per chi ami, ragiona su quale età della sua vita gli darebbe il beneficio più utile."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "Scegli il momento in cui smettere di accumulare",
+        "testo": "Per una parte della vita il saldo cresce; a un certo punto, con un margine di sicurezza ben calcolato, conviene usare gradualmente parte delle risorse invece di correre sempre allo stesso ritmo.",
+        "storia": "A cinquantotto anni un professionista raggiunge la cifra necessaria per coprire comodamente il suo tenore di vita e gli imprevisti. Continua ad accettare clienti tossici per inerzia, finché si ferma a fare i conti e scopre che può tagliare le ore e riprendersi il venerdì libero.",
+        "pratica": "Calcola quanto ti serve per vivere sereno, così il risparmio ha una meta chiara invece di una corsa infinita."
+      },
+      {
+        "tema": "investimenti",
+        "titolo": "La prudenza protegge il piano",
+        "testo": "Spendere con intenzione non vuol dire sperperare tutto domani. Significa coprire spese necessarie ed emergenze, smettendo però di accumulare per pura paura di un futuro peggiore di ogni previsione.",
+        "storia": "Due pensionati hanno lo stesso capitale ben diversificato. Uno controlla il saldo ogni sera temendo il peggio e non si concede nemmeno un weekend fuori. L'altro tiene una riserva liquida per gli imprevisti e usa le rendite in eccesso per godersi i nipoti e il mare.",
+        "pratica": "Verifica se il tuo fondo d'emergenza è già completo e se stai ancora risparmiando solo per abitudine ansiosa."
+      }
+    ],
+    "idLibreria": 201
+  },
+  {
+    "categoria": "Finanza",
+    "libro": "Un passo avanti a Wall Street",
+    "autore": "Peter Lynch",
+    "schede": [
+      {
+        "tema": "investimenti",
+        "titolo": "Osserva il mondo prima dei report di borsa",
+        "testo": "Il piccolo investitore incrocia ogni giorno prodotti riusciti, negozi pieni e abitudini che cambiano molto prima che finiscano nei rapporti di Wall Street. Quel vantaggio è solo l'inizio: poi vanno studiati i conti.",
+        "storia": "Peter Lynch racconta di aver scoperto alcuni dei suoi migliori investimenti osservando cosa compravano sua moglie e i suoi figli al centro commerciale. Poi tornava in ufficio, apriva i bilanci e controllava se l'azienda faceva utili e se il debito era gestibile.",
+        "pratica": "Annota un prodotto o servizio che vedi usare sempre più spesso attorno a te e controlla chi lo produce."
+      },
+      {
+        "tema": "investimenti",
+        "titolo": "Spiega l'investimento in due minuti",
+        "testo": "Se non riesci a spiegare in parole semplici perché un'azienda guadagna e perché potrebbe continuare a crescere, probabilmente non la conosci abbastanza.",
+        "storia": "Prova a raccontare a un amico al bar perché hai comprato una certa azione. Se bastano tre frasi chiare senza nasconderti dietro sigle complicate, hai una tesi leggibile. Se inizi ad arrampicarti su grafici confusi, stai solo sperando nel rialzo.",
+        "pratica": "Prima di comprare un singolo titolo o fondo, scrivi in due righe chiare perché dovrebbe creare valore nel tempo."
+      },
+      {
+        "tema": "investimenti",
+        "titolo": "Non tutte le aziende corrono allo stesso passo",
+        "testo": "Un'utility stabile che distribuisce dividendi non si valuta come una piccola impresa in forte espansione. Capire la categoria di un'azienda evita di chiederle risultati che non può dare.",
+        "storia": "Un investitore si lamenta perché un grande marchio alimentare sale piano mentre una startup tecnologica raddoppia in pochi mesi. Alla prima crisi la startup crolla, mentre il marchio alimentare continua a pagare dividendi regolari.",
+        "pratica": "Controlla che le tue aspettative di rendimento siano coerenti con la natura di ciò che hai in portafoglio."
+      },
+      {
+        "tema": "investimenti",
+        "titolo": "Le previsioni macro distraggono dal lavoro utile",
+        "testo": "Passare ore a indovinare tassi d'interesse, recessioni o elezioni fa perdere tempo senza dare un vantaggio affidabile. È più utile capire la solidità di ciò che si possiede.",
+        "storia": "Per anni gli esperti nei talk show hanno annunciato recessioni imminenti ogni stagione, mentre aziende concrete continuavano a vendere scarpe, farmaci o software e a fare utili. Lynch scherzava dicendo che se dedichi tredici minuti all'anno all'economia generale, ne hai sprecati dieci.",
+        "pratica": "Riduci le notizie finanziarie quotidiane a un controllo rapido settimanale e dedica il tempo a leggere solo i dati che contano."
+      },
+      {
+        "tema": "investimenti",
+        "titolo": "Diffida delle mode del momento",
+        "testo": "Quando un settore finisce sulle copertine dei giornali e tutti al bar ripetono lo stesso nome, il prezzo sconta già aspettative altissime. Spesso le storie migliori nascono in settori noiosi e poco affollati.",
+        "storia": "Lynch preferiva aziende con nomi anonimi e attività poco appariscenti, come la raccolta rifiuti o i tappi per bottiglie, che avevano poca concorrenza e margini costanti. Nel frattempo la folla inseguiva ogni anno la nuova moda, spesso pronta a sgonfiarsi al primo inciampo.",
+        "pratica": "Ogni volta che un investimento viene lodato ovunque, chiediti quanta crescita futura sia già inclusa nel prezzo di oggi."
+      },
+      {
+        "tema": "investimenti",
+        "titolo": "I ribassi sono normali come l'inverno",
+        "testo": "Le correzioni di mercato tornano con regolarità e non annunciano la fine del mondo. Chi si spaventa e vende al primo calo trasforma un'oscillazione temporanea in una perdita certa.",
+        "storia": "Un risparmiatore vede i mercati scendere del quindici per cento e vende tutto per «aspettare tempi migliori». Quando la borsa risale, resta fermo con la liquidità in attesa di un nuovo calo che non arriva.",
+        "pratica": "Scrivi oggi come reagirai al prossimo calo di mercato del venti per cento, quando la testa è ancora lucida."
+      },
+      {
+        "tema": "investimenti",
+        "titolo": "Espandersi troppo spesso peggiora una buona azienda",
+        "testo": "Lynch chiama «peggiorificazione» la tentazione di comprare attività estranee solo perché in cassa ci sono soldi extra. Chi si concentra sul proprio mestiere ottiene risultati più stabili.",
+        "storia": "Un'azienda che produce caffè eccellente decide di acquistare una catena di elettronica per «diversificare». Non conosce quel settore, brucia risorse e distoglie i dirigenti dal prodotto che la rendeva forte.",
+        "pratica": "Applica la stessa regola al tuo portafoglio: pochi strumenti chiari che capisci bene battono decine di scelte sovrapposte."
+      }
+    ],
+    "idLibreria": 202
+  },
+  {
+    "categoria": "Finanza",
+    "libro": "The Millionaire Next Door",
+    "autore": "Thomas J. Stanley & William D. Danko",
+    "schede": [
+      {
+        "tema": "soldi",
+        "titolo": "Un alto reddito non equivale alla ricchezza",
+        "testo": "La ricchezza sta nel patrimonio che conservi e fai crescere nel tempo, non in ciò che incassi né in ciò che mostri fuori dal garage. Chi guadagna molto e spende tutto resta fragile tanto quanto chi guadagna poco.",
+        "storia": "Sulla stessa strada abitano due vicini. Il primo guida un'auto di lusso in leasing, cena nei locali di moda e ha un reddito altissimo, ma sul conto tiene poche mensilità. Il secondo guida una berlina sobria da otto anni, evita loghi vistosi e ha accumulato un patrimonio solido senza farlo notare.",
+        "pratica": "Misura i tuoi progressi finanziari con il patrimonio netto che resta, non con la cifra lorda che entra ogni mese."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "La frugalità regge l'accumulo",
+        "testo": "La maggioranza dei milionari studiati da Stanley e Danko vive nettamente sotto le proprie possibilità, scegliendo con cura su cosa spendere.",
+        "storia": "Gli autori intervistarono centinaia di milionari aspettandosi Champagne e orologi rari. Trovarono persone comuni che confrontavano i prezzi, evitavano abiti vistosi e tenevano la stessa casa per decenni.",
+        "pratica": "Scegli una spesa fissa che fai più per abitudine o immagine che per piacere e valuta se ridurla."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "La libertà batte lo status apparente",
+        "testo": "Chi mette l'indipendenza davanti al bisogno di impressionare gli altri accumula di più e dorme più sereno. I simboli di lusso costano due volte: quando li compri e quando bloccano capitale che avrebbe potuto lavorare per te.",
+        "storia": "Un medico cambia auto ogni tre anni per mantenere l'immagine che i colleghi si aspettano da lui; le rate alte gli tolgono margine per investire e lo costringono a non rallentare i turni. Un collega meno appariscente arriva a lavorare quattro giorni a settimana dieci anni prima.",
+        "pratica": "Prima di un acquisto costoso e visibile, chiediti se lo compreresti uguale anche se nessuno dovesse mai saperlo."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "Pianificare il patrimonio richiede tempo",
+        "testo": "Chi costruisce ricchezza dedica ogni mese ore precise a budget, tasse, risparmi e investimenti, senza affidarsi al caso né all'improvvisazione di fine anno.",
+        "storia": "Dalle interviste emerse un divario netto a parità di stipendio: gli accumulatori più efficaci dedicavano in media il doppio del tempo a controllare spese e pianificare il futuro rispetto a chi restava sempre a corto di risparmi.",
+        "pratica": "Fissa in agenda un appuntamento mensile di trenta minuti per rivedere entrate, uscite e stato del risparmio."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "Gli aiuti continui possono indebolire i figli adulti",
+        "testo": "Stanley e Danko chiamano «cura ambulatoriale economica» l'abitudine di pagare costantemente spese e tenore di vita a figli ormai adulti. Spesso crea abitudini fragili e rallenta la loro autonomia.",
+        "storia": "Una coppia benestante integra ogni anno le vacanze, la casa e l'auto del figlio trentacinquenne perché non debba «fare sacrifici». Quando però deve affrontare un imprevisto da solo, il figlio non sa tagliare le spese né creare una riserva.",
+        "pratica": "Se vuoi aiutare un giovane adulto, privilegia competenze, studi o indipendenza invece delle spese ricorrenti."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "I lavori noiosi costruiscono patrimoni solidi",
+        "testo": "Molte fortune familiari nascono da imprese ordinarie e utili: manutenzione, logistica, impianti, commercio locale. La costanza in un settore con domanda stabile paga più della fama.",
+        "storia": "Nel campione degli autori compaiono spesso titolari di piccole imprese di saldatura, pulizia industriale o commercio all'ingrosso. Non finiscono sulle riviste e nessuno li riconosce per strada, ma generano flussi regolari da vent'anni e non hanno debiti.",
+        "pratica": "Valuta una scelta professionale o imprenditoriale dalla solidità della domanda, non da quanto suona affascinante."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "Conta la parte che trattieni",
+        "testo": "Uno stipendio o un anno eccezionale non garantiscono nulla se le spese salgono allo stesso ritmo. La misura che conta è il rapporto tra quanto possiedi e quanto hai guadagnato finora.",
+        "storia": "Due avvocati di cinquant'anni hanno incassato cifre simili lungo tutta la carriera. Il primo ha adeguato casa, scuole e vacanze a ogni aumento di parcella e lavora ancora a pieno ritmo. Il secondo ha tenuto lo stile di vita di dieci anni fa e oggi guarda il futuro senza affanno.",
+        "pratica": "Al prossimo aumento di reddito, destina automaticamente almeno la metà dell'incremento al risparmio prima di adattare le abitudini."
+      }
+    ],
+    "idLibreria": 203
+  },
+  {
+    "categoria": "Finanza",
+    "libro": "Same as Ever",
+    "autore": "Morgan Housel",
+    "schede": [
+      {
+        "tema": "investimenti",
+        "titolo": "Studia ciò che non cambia",
+        "testo": "Molti si affannano a indovinare quale tecnologia o moda dominerà fra dieci anni. Eppure conviene concentrarsi sulle costanti umane: paura, avidità, invidia e bisogno di sicurezza restano sempre gli stessi.",
+        "storia": "Jeff Bezos raccontò spesso che quasi nessuno gli chiede cosa resterà uguale nei prossimi dieci anni. I clienti vorranno ancora prezzi bassi, consegna rapida e scelta ampia.",
+        "pratica": "Prima di rincorrere una nuova tendenza, chiediti quale bisogno umano stabile sta servendo."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "La felicità nasce dallo spazio tra realtà e aspettative",
+        "testo": "Il benessere non dipende solo da quanto possiedi in assoluto, ma da quanto ciò che hai supera ciò che ti aspettavi. Quando le aspettative corrono più del reddito, anche l'abbondanza sembra poco.",
+        "storia": "Un impiegato degli anni Settanta con una sola auto e una vacanza d'estate poteva sentirsi soddisfatto. Oggi chi ha due schermi in tasca e voli economici si sente indietro solo perché scorre sui social vite irraggiungibili.",
+        "pratica": "Quando senti insoddisfazione per i tuoi risultati, chiediti se è peggiorata la realtà o si è solo alzata l'asticella del confronto."
+      },
+      {
+        "tema": "investimenti",
+        "titolo": "Il rischio più grande è quello che nessuno prevede",
+        "testo": "I rischi peggiori non compaiono nei piani costruiti guardando lo specchietto retrovisore. Proprio perché nessuno li aveva messi nel foglio di calcolo, colpiscono più forte chi non ha margini.",
+        "storia": "Un viaggiatore porta l'ombrello per la pioggia prevista, il cappello per il sole e una felpa per la sera, poi resta bloccato per un guasto imprevisto di cui nessuno aveva parlato. Per Housel l'unico modo serio di prepararsi all'ignoto sono riserve elastiche: liquidità, tempo e pochi debiti.",
+        "pratica": "Chiediti se il tuo piano finanziario reggerebbe anche a un imprevisto che al momento ti sembra impossibile."
+      },
+      {
+        "tema": "investimenti",
+        "titolo": "Le cose grandi richiedono tempo lento",
+        "testo": "La fretta rovina sia il buon lavoro sia i buoni investimenti. Interesse composto e reputazione crescono piano all'inizio, poi accelerano per chi resta fedele abbastanza a lungo.",
+        "storia": "Warren Buffett ha costruito oltre il novanta per cento della propria ricchezza dopo i sessantacinque anni. Sapeva scegliere le aziende, certo, ma ha soprattutto iniziato da ragazzo e non ha interrotto la corsa per decenni.",
+        "pratica": "Dai a una buona strategia di risparmio o a un progetto serio abbastanza tempo per mostrare l'effetto del lungo periodo."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "Una storia chiara batte il grafico perfetto",
+        "testo": "Le persone non decidono solo con le tabelle: si muovono attorno a storie chiare e facili da ricordare. Saper comunicare con onestà conta quanto avere i numeri giusti.",
+        "storia": "Per spiegare lo stesso piano di risparmio, un consulente riempie la stanza di percentuali e grafici minuscoli, lasciando la famiglia confusa. Un altro disegna una linea semplice e spiega cosa significherà quel piano per i figli fra vent'anni.",
+        "pratica": "Quando spieghi un'idea importante, aprila con un esempio concreto e lascia i dettagli tecnici al secondo passo."
+      },
+      {
+        "tema": "investimenti",
+        "titolo": "La crescita non sale in linea retta",
+        "testo": "Anche i percorsi più solidi attraversano cadute brusche, fasi lente e dubbi. Pretendere risultati sempre fluidi spinge ad abbandonare la strada proprio prima della ripresa.",
+        "storia": "Guardando qualunque grande economia o azienda nell'arco di cinquant'anni, la linea punta verso l'alto. Mese per mese, invece, trovi crisi, scioperi, paure e rimbalzi violenti. La volatilità non è una multa da pagare per errore, è il biglietto d'ingresso.",
+        "pratica": "Quando il mercato o un progetto attraversano una fase lenta, allarga lo zoom agli ultimi cinque o dieci anni invece di fissare la settimana."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "Le piccole crepe contano prima del crollo",
+        "testo": "Le grandi crisi si preparano quasi sempre mentre tutti diventano troppo sicuri e trascurano i dettagli. Un po' di prudenza nei periodi euforici salva anni di fatica.",
+        "storia": "Housel ricorda che una foresta sopravvive ai piccoli incendi frequenti che puliscono il sottobosco secco. Quando ogni fiamma viene bloccata per decenni, i rami secchi si accumulano finché un solo fulmine accende un incendio incontrollabile.",
+        "pratica": "Affronta oggi una piccola spesa fuori controllo o un debito minimo prima che cresca abbastanza da fare rumore."
+      }
+    ],
+    "idLibreria": 204
   }
 ]

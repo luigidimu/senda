@@ -1,0 +1,22 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s195-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s195-7-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#112726" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Hanging warm kitchen lamp cone -->
+      <line x1="400" y1="34" x2="400" y2="86" stroke="#F5F2EB" stroke-width="2.5" opacity="0.6"/>
+      <path d="M 358 112 Q 400 72 442 112 Z" fill="#E09F3E"/>
+      <polygon points="358,112 442,112 586,296 214,296" fill="#E09F3E" opacity="0.09"/>
+      <!-- Shared dining table -->
+      <rect x="164" y="294" width="472" height="16" rx="6" fill="#F5F2EB" opacity="0.9"/>
+      <rect x="204" y="310" width="16" height="58" fill="#112726"/>
+      <rect x="580" y="310" width="16" height="58" fill="#112726"/>
+      <!-- Stacked plates being cleared at center -->
+      <ellipse cx="400" cy="288" rx="44" ry="8" fill="#F5F2EB"/>
+      <ellipse cx="400" cy="278" rx="42" ry="8" fill="#897b42"/>
+      <ellipse cx="400" cy="268" rx="38" ry="8" fill="#F5F2EB"/>
+      <!-- Parent and teen silhouettes -->
+      <g opacity="1.0"><circle cx="226" cy="152" r="19.4" fill="#F5F2EB"/><path d="M 199.6 243.5 L 199.6 204.8 A 26.4 26.4 0 0 1 252.4 204.8 L 252.4 243.5 Z" fill="#F5F2EB"/><rect x="206.6" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#F5F2EB"/><rect x="229.5" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#F5F2EB"/></g>
+      <g opacity="1.0"><circle cx="574" cy="168" r="17.2" fill="#E09F3E"/><path d="M 550.6 249.1 L 550.6 214.8 A 23.4 23.4 0 0 1 597.4 214.8 L 597.4 249.1 Z" fill="#E09F3E"/><rect x="556.8" y="247.1" width="14.0" height="53.0" rx="3.9" fill="#E09F3E"/><rect x="577.1" y="247.1" width="14.0" height="53.0" rx="3.9" fill="#E09F3E"/></g>
+      <!-- Golden connection bridge arch above table -->
+      <path d="M 256 156 Q 400 84 544 170" fill="none" stroke="#E09F3E" stroke-width="4" stroke-dasharray="7 8"/>
+      <circle cx="400" cy="134" r="34" fill="#E09F3E" opacity="0.2"/><circle cx="400" cy="134" r="24.5" fill="none" stroke="#E09F3E" stroke-width="1.8" opacity="0.5"/>
+      <circle cx="400" cy="134" r="9" fill="#E09F3E"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

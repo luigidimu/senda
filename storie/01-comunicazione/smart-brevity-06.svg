@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s184-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s184-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#111f30" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Thick appendix sheets neatly tucked behind in depth -->
+      <rect x="292" y="76" width="290" height="256" rx="14" fill="#111f30" stroke="#8692a2" stroke-width="2.5" opacity="0.5"/>
+      <rect x="266" y="92" width="290" height="256" rx="14" fill="#111f30" stroke="#526680" stroke-width="2.5" opacity="0.72"/>
+      <!-- Small grid table hint peeking out on appendix -->
+      <line x1="518" y1="128" x2="518" y2="306" stroke="#8692a2" stroke-width="2" opacity="0.55"/>
+      <line x1="546" y1="128" x2="546" y2="306" stroke="#8692a2" stroke-width="2" opacity="0.55"/>
+      <line x1="504" y1="168" x2="564" y2="168" stroke="#8692a2" stroke-width="2" opacity="0.55"/>
+      <!-- Crisp front executive summary sheet with 3 KPI dots & check -->
+      <circle cx="370" cy="232" r="134" fill="#D96B43" opacity="0.16"/><circle cx="370" cy="232" r="96.5" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.42"/>
+      <rect x="218" y="114" width="302" height="242" rx="16" fill="#F6F2EA"/>
+      <rect x="254" y="148" width="142" height="16" rx="6" fill="#111f30" opacity="0.75"/>
+      <!-- Three crisp key KPI circles -->
+      <circle cx="284" cy="216" r="26" fill="#D96B43"/>
+      <circle cx="368" cy="216" r="26" fill="#111f30"/>
+      <circle cx="452" cy="216" r="26" fill="#855550"/>
+      <!-- Approval bar bottom -->
+      <rect x="254" y="276" width="176" height="42" rx="10" fill="#D96B43" opacity="0.24"/>
+      <circle cx="454" cy="297" r="20" fill="#D96B43"/><polyline points="444.4,297.8 451.6,305.4 464.4,289.8" fill="none" stroke="#F6F2EA" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

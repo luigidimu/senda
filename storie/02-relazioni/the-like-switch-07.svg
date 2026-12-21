@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s187-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s187-7-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#512820" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="364" height="450" fill="#512820" opacity="0.45"/><line x1="364" y1="40" x2="364" y2="410" stroke="#F7F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Hurried scatter of ignored business cards falling -->
+      <g opacity="0.72">
+        <g opacity="1.0"><circle cx="182" cy="134" r="17.2" fill="#d69e8f"/><path d="M 158.6 215.1 L 158.6 180.8 A 23.4 23.4 0 0 1 205.4 180.8 L 205.4 215.1 Z" fill="#d69e8f"/><rect x="164.8" y="213.1" width="14.0" height="53.0" rx="3.9" fill="#d69e8f"/><rect x="185.1" y="213.1" width="14.0" height="53.0" rx="3.9" fill="#d69e8f"/></g>
+        <rect x="108" y="224" width="38" height="22" rx="3" fill="#d69e8f" transform="rotate(-18 127 235)" opacity="0.65"/><rect x="156" y="268" width="38" height="22" rx="3" fill="#d69e8f" transform="rotate(24 175 279)" opacity="0.65"/><rect x="218" y="232" width="38" height="22" rx="3" fill="#d69e8f" transform="rotate(-32 237 243)" opacity="0.65"/><rect x="254" y="304" width="38" height="22" rx="3" fill="#d69e8f" transform="rotate(14 273 315)" opacity="0.65"/><rect x="174" y="336" width="38" height="22" rx="3" fill="#d69e8f" transform="rotate(-10 193 347)" opacity="0.65"/><rect x="112" y="318" width="38" height="22" rx="3" fill="#d69e8f" transform="rotate(28 131 329)" opacity="0.65"/>
+      </g>
+      <!-- RIGHT: Two calm seated figures conversing as partnership sprouts between them -->
+      <circle cx="576" cy="184" r="126" fill="#E8846B" opacity="0.14"/><circle cx="576" cy="184" r="90.7" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.4"/>
+      <rect x="462" y="274" width="228" height="14" rx="5" fill="#F7F3EC"/>
+      <rect x="570" y="288" width="12" height="84" fill="#512820"/>
+      <g opacity="1.0"><circle cx="456" cy="178" r="17.2" fill="#F7F3EC"/><path d="M 432.6 259.1 L 432.6 224.8 A 23.4 23.4 0 0 1 479.4 224.8 L 479.4 259.1 Z" fill="#F7F3EC"/><rect x="438.8" y="257.1" width="14.0" height="53.0" rx="3.9" fill="#F7F3EC"/><rect x="459.1" y="257.1" width="14.0" height="53.0" rx="3.9" fill="#F7F3EC"/></g>
+      <g opacity="1.0"><circle cx="696" cy="178" r="17.2" fill="#E8846B"/><path d="M 672.6 259.1 L 672.6 224.8 A 23.4 23.4 0 0 1 719.4 224.8 L 719.4 259.1 Z" fill="#E8846B"/><rect x="678.8" y="257.1" width="14.0" height="53.0" rx="3.9" fill="#E8846B"/><rect x="699.1" y="257.1" width="14.0" height="53.0" rx="3.9" fill="#E8846B"/></g>
+      <!-- Sprouting glowing plant between them symbolizing lasting collaboration -->
+      <line x1="576" y1="274" x2="576" y2="164" stroke="#F7F3EC" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="550" cy="222" rx="22" ry="11" transform="rotate(-30 550 222)" fill="#F7F3EC"/>
+      <ellipse cx="602" cy="212" rx="22" ry="11" transform="rotate(30 602 212)" fill="#E8846B"/>
+      <ellipse cx="552" cy="184" rx="20" ry="10" transform="rotate(-26 552 184)" fill="#E8846B"/>
+      <ellipse cx="600" cy="176" rx="20" ry="10" transform="rotate(26 600 176)" fill="#F7F3EC"/>
+      <circle cx="576" cy="152" r="14" fill="#E8846B"/>
+      <polygon points="576,100 579.36,108.64 588,112 579.36,115.36 576,124 572.64,115.36 564,112 572.64,108.64" fill="#F7F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

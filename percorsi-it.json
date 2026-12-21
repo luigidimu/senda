@@ -74,5 +74,109 @@
    "Building a StoryBrand",
    "Pitch Anything"
   ]
+ },
+ {
+  "id": "relazioni",
+  "titolo": "Stare bene con gli altri",
+  "sottotitolo": "Capire chi ti sta vicino, mettere limiti chiari e litigare meno",
+  "libri": [
+   "Come trattare gli altri e farseli amici",
+   "I cinque linguaggi dell'amore",
+   "Hold Me Tight",
+   "I sette principi per far funzionare il matrimonio",
+   "Set Boundaries, Find Peace",
+   "Intelligenza sociale"
+  ]
+ },
+ {
+  "id": "palco",
+  "titolo": "Parlare chiaro",
+  "sottotitolo": "Farsi ascoltare in riunione, sul palco e quando scrivi",
+  "libri": [
+   "Parlare in pubblico",
+   "TED Talks",
+   "Simply Said",
+   "Smart Brevity",
+   "L'arte di comunicare",
+   "Conversazioni cruciali"
+  ]
+ },
+ {
+  "id": "scrivere",
+  "titolo": "Scrivere e convincere",
+  "sottotitolo": "Meno giri di parole, titoli che reggono e messaggi che girano",
+  "libri": [
+   "Pre-Suasione",
+   "Contagioso",
+   "The Copywriter's Handbook",
+   "Breakthrough Advertising",
+   "On Writing Well",
+   "Questo è il marketing"
+  ]
+ },
+ {
+  "id": "routine",
+  "titolo": "Routine che reggono",
+  "sottotitolo": "Iniziare piccolo, restare costanti anche nei giorni storti",
+  "libri": [
+   "The Miracle Morning",
+   "Mini Habits",
+   "The Slight Edge",
+   "Elastic Habits",
+   "La dittatura delle abitudini",
+   "L'effetto composto"
+  ]
+ },
+ {
+  "id": "investire",
+  "titolo": "Investire con testa",
+  "sottotitolo": "Scegliere bene, spendere con senso e dormire sereni",
+  "libri": [
+   "Un passo avanti a Wall Street",
+   "The Millionaire Next Door",
+   "I soldi fanno la felicità",
+   "Same as Ever",
+   "A spasso per Wall Street",
+   "I quattro pilastri dell'investimento"
+  ]
+ },
+ {
+  "id": "disciplina",
+  "titolo": "Crescere sul serio",
+  "sottotitolo": "Tenere a bada l'ego, farsi le ossa e reggere la fatica",
+  "libri": [
+   "L'ego è il nemico",
+   "Mastery",
+   "Come ottenere il meglio da sé e dagli altri",
+   "12 regole per la vita",
+   "Grit. Il potere della passione e della perseveranza",
+   "Antifragile"
+  ]
+ },
+ {
+  "id": "lavoro",
+  "titolo": "Lavorare meglio",
+  "sottotitolo": "Meno affanno finto, più cose finite e spazio per pensare",
+  "libri": [
+   "Slow Productivity",
+   "Il metodo Bullet Journal",
+   "A Mind for Numbers",
+   "Scrum. Fare il doppio in metà tempo",
+   "Essentialism",
+   "Detto, fatto!"
+  ]
+ },
+ {
+  "id": "ragionare",
+  "titolo": "Ragionare senza abbagli",
+  "sottotitolo": "Vedersi allo specchio, ascoltare i dati e rispondere dei propri errori",
+  "libri": [
+   "Noise. Un difetto del ragionamento umano",
+   "Poor Charlie's Almanack",
+   "The Scout Mindset",
+   "Skin in the Game",
+   "Factfulness",
+   "Il cigno nero"
+  ]
  }
 ]

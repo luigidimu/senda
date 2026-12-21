@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s206-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#3E5641"/><stop offset="1" stop-color="#2e4032"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#2e4032"/><rect class="sfondo" width="800" height="450" fill="url(#s206-1-sfondo)"/><g class="opera">
+      <!-- Concentric magnetic field waves -->
+      <ellipse cx="400" cy="234" rx="284" ry="134" fill="none" stroke="#D4A03D" stroke-width="2" stroke-dasharray="8 8" opacity="0.28"/>
+      <ellipse cx="400" cy="234" rx="212" ry="164" fill="none" stroke="#F6F3EC" stroke-width="1.6" stroke-dasharray="6 9" opacity="0.22"/>
+      <circle cx="400" cy="234" r="146" fill="#D4A03D" opacity="0.14"/><circle cx="400" cy="234" r="105.1" fill="none" stroke="#D4A03D" stroke-width="1.8" opacity="0.44"/>
+      <!-- Top brass ring of pocket compass -->
+      <circle cx="400" cy="72" r="20" fill="none" stroke="#F6F3EC" stroke-width="7"/>
+      <!-- Compass casing -->
+      <circle cx="400" cy="234" r="126" fill="#1e2a23" stroke="#F6F3EC" stroke-width="7"/>
+      <circle cx="400" cy="234" r="106" fill="none" stroke="#D4A03D" stroke-width="2" opacity="0.6"/>
+      <!-- Cardinal tick marks -->
+      <line x1="490.0" y1="234.0" x2="506.0" y2="234.0" stroke="#F6F3EC" stroke-width="5" stroke-linecap="round"/><line x1="477.9" y1="279.0" x2="491.8" y2="287.0" stroke="#F6F3EC" stroke-width="2.2" stroke-linecap="round"/><line x1="445.0" y1="311.9" x2="453.0" y2="325.8" stroke="#F6F3EC" stroke-width="2.2" stroke-linecap="round"/><line x1="400.0" y1="324.0" x2="400.0" y2="340.0" stroke="#F6F3EC" stroke-width="5" stroke-linecap="round"/><line x1="355.0" y1="311.9" x2="347.0" y2="325.8" stroke="#F6F3EC" stroke-width="2.2" stroke-linecap="round"/><line x1="322.1" y1="279.0" x2="308.2" y2="287.0" stroke="#F6F3EC" stroke-width="2.2" stroke-linecap="round"/><line x1="310.0" y1="234.0" x2="294.0" y2="234.0" stroke="#F6F3EC" stroke-width="5" stroke-linecap="round"/><line x1="322.1" y1="189.0" x2="308.2" y2="181.0" stroke="#F6F3EC" stroke-width="2.2" stroke-linecap="round"/><line x1="355.0" y1="156.1" x2="347.0" y2="142.2" stroke="#F6F3EC" stroke-width="2.2" stroke-linecap="round"/><line x1="400.0" y1="144.0" x2="400.0" y2="128.0" stroke="#F6F3EC" stroke-width="5" stroke-linecap="round"/><line x1="445.0" y1="156.1" x2="453.0" y2="142.2" stroke="#F6F3EC" stroke-width="2.2" stroke-linecap="round"/><line x1="477.9" y1="189.0" x2="491.8" y2="181.0" stroke="#F6F3EC" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- Radiant needle angled toward discovery -->
+      <g transform="translate(400, 234) rotate(36)">
+        <polygon points="0,-88 18,0 -18,0" fill="#D4A03D"/>
+        <polygon points="0,88 18,0 -18,0" fill="#F6F3EC"/>
+        <circle cx="0" cy="0" r="12" fill="#1e2a23" stroke="#D4A03D" stroke-width="4"/>
+      </g>
+      <polygon points="584,90 589.04,102.96 602,108 589.04,113.04 584,126 578.96,113.04 566,108 578.96,102.96" fill="#D4A03D"/>
+      <polygon points="212,120 215.92,130.08 226,134 215.92,137.92 212,148 208.08,137.92 198,134 208.08,130.08" fill="#F6F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EC" stroke-opacity=".13"/></svg>

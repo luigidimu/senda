@@ -644,5 +644,233 @@
       }
     ],
     "idLibreria": 40
+  },
+  {
+    "categoria": "Abitudini",
+    "libro": "The Miracle Morning",
+    "autore": "Hal Elrod",
+    "schede": [
+      {
+        "tema": "abitudini",
+        "titolo": "La prima ora dà il tono al resto",
+        "testo": "Il modo in cui inizi la mattina influenza lucidità, umore e scelte di tutta la giornata. Dedicare anche poco tempo a te stesso prima che arrivino notifiche e urgenze evita di passare il giorno solo a rincorrere gli altri.",
+        "storia": "Un commerciale si svegliava sempre all'ultimo minuto controllando subito le email dal letto. Alle otto era già nervoso per due problemi di ufficio e non trovava più tempo per pensare alle sue priorità. Quando anticipò la sveglia di mezz'ora lasciando il telefono spento in cucina, iniziò ad arrivare in ufficio con la testa più calma e le scelte già chiare.",
+        "pratica": "Domani mattina concediti i primi quindici minuti senza smartphone né notizie prima di iniziare la solita routine."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Silenzio prima del rumore",
+        "testo": "Iniziare la giornata nel silenzio calma la frenesia automatica e restituisce spazio per accorgersi dei propri pensieri. Bastano pochi minuti di respiro lento o di quiete sulla sedia per ridurre lo stress accumulato al risveglio.",
+        "storia": "Una madre di due figli era convinta di non avere alcun talento per la meditazione perché i pensieri correvano senza sosta. Provò a sedersi semplicemente sul divano con una tisana calda per cinque minuti in silenzio, senza musica né radio. Dopo una settimana sentì che quel piccolo cuscinetto iniziale le rendeva più facili anche le corse del pomeriggio.",
+        "pratica": "Siediti in silenzio per tre minuti appena sveglio, contando semplicemente dieci respiri lenti prima di parlare o leggere."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Visualizzare il processo, non solo il trofeo",
+        "testo": "Immaginare solo il traguardo finale fa piacere ma spesso non cambia le azioni quotidiane. Visualizzarti mentre affronti con calma un compito preciso o un ostacolo prepara la mente a reagire meglio quando il momento arriva.",
+        "storia": "Prima di una presentazione delicata in azienda, invece di fantasticare solo sugli applausi finali, un progettista chiuse gli occhi due minuti e si vide aprire il computer con respiro calmo, rispondere pacatamente a una domanda scomoda e chiudere in orario. Quando la riunione iniziò e la domanda arrivò sul serio, non andò nel panico perché l'aveva già attraversata nella testa.",
+        "pratica": "Dedica un minuto al mattino a immaginare mentre porti a termine con calma il compito più impegnativo di oggi."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Dieci pagine al giorno",
+        "testo": "Un obiettivo enorme come 'leggere trenta libri' intimorisce, ma dieci pagine ogni mattina richiedono circa un quarto d'ora. Nel giro di un anno quel ritmo tranquillo si traduce in una dozzina di libri completi e in idee nuove pronte all'uso.",
+        "storia": "Un impiegato si lamentava da anni di non riuscire mai a finire un saggio perché la sera si addormentava dopo due righe sul comodino. Spostò il libro accanto alla caffettiera e si impose di leggere esattamente dieci pagine prima di uscire. Tre settimane dopo aveva già finito il primo volume e ne aveva già scelto un secondo.",
+        "pratica": "Appoggia stasera il libro che vuoi leggere vicino al punto in cui fai colazione e leggi cinque o dieci pagine domattina."
+      },
+      {
+        "tema": "salute",
+        "titolo": "Muovere il corpo per accendere la testa",
+        "testo": "Anche pochi minuti di movimento al mattino riattivano la circolazione, sciolgono il torpore e spingono ossigeno al cervello. Non serve una palestra o un'ora intera di sudore: basta uscire dal blocco fisico del letto.",
+        "storia": "Un grafico che lavorava da casa trascorreva le prime due ore davanti allo schermo con le spalle chiuse e la mente annebbiata. Iniziò a fare cinque minuti di allungamenti e venti saltelli sul tappeto subito dopo essersi lavato la faccia. In poche settimane scoprì che quel breve risveglio fisico gli toglieva la nebbia meglio del secondo caffè.",
+        "pratica": "Fai tre minuti di stretching o una breve sequenza di esercizi a corpo libero appena dopo aver bevuto un bicchiere d'acqua."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Scrivere per mettere in ordine la testa",
+        "testo": "Tenere troppi pensieri sospesi nella memoria aumenta la confusione e consuma energia mentale. Trasferirli su un foglio permette di guardarli da fuori, capire cosa conta e liberare attenzione per l'azione.",
+        "storia": "Una freelance si svegliava spesso con una lista confusa di scadenze che le rimbalzavano nella testa senza ordine. Prese l'abitudine di scrivere ogni mattina su un quaderno solo tre cose: ciò che andava bene, ciò che la preoccupava e l'unica priorità della giornata. Scriverlo le bastava per sbrogliare la mattina.",
+        "pratica": "Scrivi tre righe su un quaderno al risveglio: una cosa per cui sei grato e la priorità numero uno di oggi."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "La versione da sei minuti per i giorni storti",
+        "testo": "I piani rigidi si spezzano al primo imprevisto o dopo una notte corta. Avere una versione condensata della routine mattutina da fare in soli sei minuti protegge la continuità e impedisce di buttare tutto all'aria.",
+        "storia": "Quando il volo di ritorno fece ritardo e si coricò all'una di notte, un imprenditore decise che la mattina dopo non avrebbe fatto un'ora di routine. Invece di saltare tutto, usò la versione ridotta: un minuto di respiro, un minuto per la priorità del giorno, un minuto di lettura, un minuto per scrivere, un minuto di movimento e uno di visualizzazione. Restò fedele alla promessa senza saltare il giorno.",
+        "pratica": "Scrivi oggi la versione lampo da sei minuti della tua routine mattutina da usare nei giorni più affollati."
+      }
+    ],
+    "idLibreria": 193
+  },
+  {
+    "categoria": "Abitudini",
+    "libro": "Mini Habits",
+    "autore": "Stephen Guise",
+    "schede": [
+      {
+        "tema": "abitudini",
+        "titolo": "Ridicolosamente piccolo batte ambizioso",
+        "testo": "Un'abitudine così piccola da sembrare quasi buffa non attiva le difese del cervello e non lascia spazio alle scuse. Quando iniziare costa quasi zero energie, riesci a presentarti ogni giorno e il moto spontaneo fa spesso il resto.",
+        "storia": "Dopo mesi in cui falliva ogni programma da trenta minuti di allenamento, Stephen Guise decise di imporsi una sfida assurda: fare un solo piegamento al giorno. Proprio perché era impossibile non avere tempo o energie per uno solo, si metteva a terra ogni sera. Una volta lì, quasi sempre continuava fino a farne dieci o venti, e l'abitudine finalmente prese radice.",
+        "pratica": "Scegli un'abitudine che rimandi da tempo e riducila a una soglia minima ridicola, come un minuto o una sola pagina."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Perché la motivazione ti tradisce",
+        "testo": "Costruire le proprie routine sull'entusiasmo del momento è come costruire sul ghiaccio sottile: funziona benissimo quando sei carico e si rompe alla prima stanchezza. Un'azione minuscola affidata a poca forza di volontà funziona anche nelle giornate piatte.",
+        "storia": "Due amici si iscrissero in palestra a gennaio pieni di carica. Il primo contava sull'adrenalina di cambiare vita in un mese e dopo due settimane di pioggia e lavoro pesante smise di andare. Il secondo aveva promesso di fare almeno cinque minuti di cyclette anche quando non ne aveva voglia: in primavera era ancora lì ogni tre giorni.",
+        "pratica": "Chiediti se l'obiettivo di oggi lo faresti anche dopo una giornata storta e senza alcuna voglia."
+      },
+      {
+        "tema": "mente",
+        "titolo": "La forza di volontà è preziosa, dosala",
+        "testo": "Ogni grande sforzo di autocontrollo consuma energie mentali preziose. Le mini-abitudini richiedono una spinta piccolissima proprio all'inizio, permettendo di risparmiare risorse e di restare costanti per settimane intere.",
+        "storia": "Un programmatore voleva smettere di scrivere il romanzo solo nel weekend ma arrivava a sera già prosciugato dalle decisioni di ufficio. Quando l'obiettivo era scrivere mille parole, rinunciava quasi sempre. Quando lo abbassò a cinquanta parole al giorno, ci riusciva in tre minuti senza combattere contro la stanchezza serale.",
+        "pratica": "Abbassa la soglia di ingresso del tuo compito quotidiano finché iniziarlo non ti sembri quasi privo di attrito."
+      },
+      {
+        "tema": "salute",
+        "titolo": "Superare la soglia del primo gesto",
+        "testo": "Il momento più difficile di qualsiasi azione sana è quasi sempre il passaggio dallo stare fermi al cominciare. Una volta compiuto il primo gesto minuscolo, la resistenza cala di colpo e proseguire diventa naturale.",
+        "storia": "Una signora voleva camminare ogni pomeriggio ma appena rientrava dal lavoro il divano le sembrava irresistibile. Cambiò patto con sé stessa: doveva soltanto infilare le scarpe da ginnastica e scendere davanti al portone. Una volta in strada, con l'aria fresca sul viso, quasi mai risaliva subito; faceva volentieri almeno venti minuti attorno al parco.",
+        "pratica": "Definisci l'unico micro-gesto fisico che ti fa iniziare e smetti di negoziare con te stesso sul resto."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Nessun fallimento, solo bonus",
+        "testo": "Quando l'obiettivo minimo è garantito, ogni minuto in più diventa un regalo invece che un obbligo. Al posto del senso di colpa resta la soddisfazione di aver mantenuto la parola ogni giorno.",
+        "storia": "Uno studente di inglese fissò l'asticella a due soli minuti di ascolto al giorno. Nei giorni pieni si fermava dopo la prima breve clip e chiudeva il quaderno soddisfatto. Nei giorni sereni finiva per ascoltare un intero podcast di venti minuti.",
+        "pratica": "Separa nettamente la quota minima obbligatoria dal tempo extra, trattando quest'ultimo come un piacevole bonus."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Spegnere il perfezionismo che blocca",
+        "testo": "Spesso rimandiamo non per pigrizia, ma perché temiamo di non fare una sessione degna di nota. Le mini-abitudini sciolgono questa paralisi dimostrando che un passo modesto oggi vale molto più di un piano perfetto lasciato al domani.",
+        "storia": "Un designer rimandava da mesi il riordino del proprio portfolio perché non trovava mai una domenica intera libera. Quando accettò di aprire il file e sistemare una sola immagine al giorno, il lavoro diventò gestibile. In tre settimane il sito era pronto e online.",
+        "pratica": "Se un progetto ti blocca perché ti sembra enorme, eseguine oggi una porzione talmente piccola da finirla in cinque minuti."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Consolidare prima di alzare l'asticella",
+        "testo": "La tentazione di aumentare subito il carico dopo qualche giorno positivo è il modo più rapido per rompere il meccanismo. Conviene tenere l'asticella bassa finché il gesto non diventa automatico come lavarsi i denti.",
+        "storia": "Un giovane iniziò leggendo due pagine la sera e dopo una settimana di successo decise di passare bruscamente a un'ora intera. Due sere più tardi saltò per stanchezza e smise del tutto. Quando ricominciò accettò di restare fermo alle sue due pagine minime per oltre un mese, finché l'abitudine non diventò solida.",
+        "pratica": "Non aumentare la quota minima della tua nuova abitudine finché non l'hai rispettata senza sforzo per trenta giorni."
+      }
+    ],
+    "idLibreria": 194
+  },
+  {
+    "categoria": "Abitudini",
+    "libro": "The Slight Edge",
+    "autore": "Jeff Olson",
+    "schede": [
+      {
+        "tema": "abitudini",
+        "titolo": "Facile da fare, facile da non fare",
+        "testo": "Le scelte che costruiscono una vita serena o la logorano raramente sono gesti spettacolari. Sono azioni quotidiane piccolissime e semplici: talmente facili da compiere quanto è facile saltarle senza accorgersene subito.",
+        "storia": "Bere una bottiglia d'acqua in più e camminare quindici minuti non ti rende un atleta in un pomeriggio. Allo stesso modo, saltare la passeggiata e prendere la solita merendina non ti manda al pronto soccorso in serata. Proprio perché il risultato immediato sembra nullo, molte persone scivolano nella direzione sbagliata senza rumore.",
+        "pratica": "Scegli oggi una piccola azione facile da fare per la tua salute o lavoro e rifiuta di rimandarla proprio perché è semplice."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "La curva del tempo che inganna",
+        "testo": "All'inizio la differenza tra chi segue buone abitudini e chi le trascura sembra quasi invisibile. Solo quando il tempo fa il suo lavoro le due curve si separano nettamente, premiando chi ha avuto pazienza nel tratto piatto.",
+        "storia": "Due colleghi iniziano lo stesso lavoro a venticinque anni. Uno mette da parte cento euro al mese e legge dieci minuti ogni sera; l'altro rimanda tutto all'anno prossimo pensando che tanto ora cambia poco. Dopo sei mesi sembrano identici; dopo dieci anni vivono due vite completamente diverse per serenità economica e competenze.",
+        "pratica": "Continua una buona abitudine quotidiana anche quando dopo due settimane allo specchio non vedi ancora nessun cambiamento."
+      },
+      {
+        "tema": "mente",
+        "titolo": "La parabola del penny che raddoppia",
+        "testo": "L'effetto composto lavora in silenzio per gran parte del percorso e mostra il suo peso soprattutto sul finale. Chi si arrende quando il numero è ancora piccolo perde proprio la parte migliore del raccolto.",
+        "storia": "Chi deve scegliere tra ricevere subito un milione di euro oppure un solo centesimo che raddoppia ogni giorno per trenta giorni è tentato dal milione. Dopo venti giorni il centesimo è arrivato appena a poche migliaia di euro e sembra una pessima idea. Negli ultimi dieci giorni supera i cinque milioni, perché ogni raddoppio moltiplica tutto il lavoro dei giorni precedenti.",
+        "pratica": "Ricorda a te stesso che i risultati invisibili del primo mese stanno solo caricando il peso della curva finale."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Non esistono salti improvvisi",
+        "testo": "I successi che da fuori sembrano fulminei nascono quasi sempre da centinaia di piccole azioni ripetute quando nessuno guardava. Cercare sempre il colpo di genio o la scorciatoia magica fa perdere proprio i mattoni che reggono l'edificio.",
+        "storia": "Un negoziante ammirava un collega molto seguito online e pensava avesse indovinato un unico video miracoloso. Parlandoci davanti a un caffè scoprì che quel collega pubblicava un piccolo consiglio chiaro tre volte alla settimana da quasi tre anni, senza saltare neanche ad agosto. Quella che sembrava fortuna erano tre anni di lavoro continuo.",
+        "pratica": "Smetti di cercare la mossa definitiva questa settimana e ripeti con cura le due azioni principali del tuo mestiere."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Due soli binari ogni giorno",
+        "testo": "In qualsiasi area della vita non restiamo mai fermi: o ci stiamo muovendo piano verso il miglioramento o stiamo scivolando lentamente all'indietro. Riconoscere questo movimento aiuta a correggere la rotta prima che il divario cresca.",
+        "storia": "Un cliente non aveva notato che negli ultimi due anni la sua resistenza fisica era scesa poco alla volta: meno scale a piedi, un caffè zuccherato in più, serate più sedute. Nessun trauma improvviso: gli sono bastati due gesti diversi al giorno per riprendere fiato nel giro di pochi mesi.",
+        "pratica": "Osserva una tua piccola abitudine di oggi e chiediti onestamente se ti sta portando un passo avanti o uno indietro."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "La filosofia guida gli atteggiamenti",
+        "testo": "Le azioni quotidiane non nascono nel vuoto: riflettono l'idea con cui guardiamo il tempo e gli sforzi. Quando ti convinci che le piccole cose contino, smetti di aspettare il giorno perfetto e ti metti in moto.",
+        "storia": "Davanti a una mezz'ora libera tra due appuntamenti, due tecnici reagiscono in modo opposto. Uno scorre le notizie pensando che in trenta minuti non si combini niente di serio. L'altro apre le bozze di una guida tecnica e ne scrive un paragrafo intero. Quella piccola convinzione cambia decine di ore ogni anno.",
+        "pratica": "Sfrutta oggi un ritaglio di quindici minuti per avanzare di un piccolo tratto su un progetto che stai rimandando."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Allearsi con il tempo invece di subirlo",
+        "testo": "Il tempo passa comunque e amplifica ciò che gli consegniamo giorno dopo giorno. Renderlo un alleato richiede gesti semplici ma costanti.",
+        "storia": "Un padre desiderava avere un rapporto stretto con il figlio adolescente ma non sapeva come iniziare discorsi seri. Cominciò a chiedergli ogni sera, mentre sparecchiavano insieme per dieci minuti, quale fosse stata la parte migliore e peggiore della giornata. Nel giro di un anno arrivarono a parlare molto di più.",
+        "pratica": "Scegli un gesto di cinque minuti da regalare ogni giorno a una relazione o competenza che vuoi vedere crescere tra un anno."
+      }
+    ],
+    "idLibreria": 195
+  },
+  {
+    "categoria": "Abitudini",
+    "libro": "Elastic Habits",
+    "autore": "Stephen Guise",
+    "schede": [
+      {
+        "tema": "abitudini",
+        "titolo": "Tre livelli per ogni giorno",
+        "testo": "Invece di fissare un'unica asticella rigida che ti fa vincere solo al massimo o perdere del tutto, definisci tre livelli per la stessa abitudine: mini, plus ed elite. Adatti lo sforzo all'energia reale della giornata senza mai spezzare la catena.",
+        "storia": "Un corridore aveva deciso di correre cinque chilometri ogni mattina. Quando aveva la febbre leggera o una riunione anticipata, saltava e si sentiva in colpa. Passando alle abitudini elastiche fissò tre livelli: cinque minuti di passeggiata (mini), venti minuti di corsa leggera (plus) o i cinque chilometri completi (elite). Così non dovette più scegliere tra sforzo eccessivo e resa.",
+        "pratica": "Per la tua abitudine principale scrivi oggi la versione mini, la versione plus e la versione elite."
+      },
+      {
+        "tema": "mente",
+        "titolo": "L'elasticità batte la rigidità",
+        "testo": "Le regole rigidissime sembrano eroiche sulla carta ma si spezzano al primo imprevisto reale. Un sistema flessibile assorbe le giornate caotiche senza far crollare tutto e ti permette di riprendere il giorno dopo senza drammi.",
+        "storia": "Una consulente in viaggio frequente abbandonava sempre la dieta e lo studio ogni volta che dormiva fuori casa. Quando introdusse alternative elastiche valide in hotel (un'insalata semplice, cinque pagine sull'ebook, dieci minuti di stretching), i viaggi smisero di cancellare i progressi del mese.",
+        "pratica": "Prevedi in anticipo come adattare la tua abitudine quando sei fuori casa, stanco o con un'urgenza improvvisa."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Scegliere il livello secondo l'energia",
+        "testo": "Regolarsi sulle energie del giorno permette di restare costanti nel tempo. Nei giorni brillanti puoi spingere fino al livello elite; nei giorni faticosi ti basta difendere la continuità con il livello mini.",
+        "storia": "Un musicista dilettante studiava pianoforte solo quando aveva almeno un'ora libera, suonando in pratica solo la domenica. Con tre soglie chiare (cinque minuti di scale, venti minuti di brano o un'ora intera) cominciò a sedersi allo strumento quasi ogni sera. Il progresso mensile superò di gran lunga il vecchio metodo.",
+        "pratica": "Stasera controlla la tua energia da uno a dieci e scegli senza sensi di colpa il livello giusto tra mini, plus ed elite."
+      },
+      {
+        "tema": "ambiente",
+        "titolo": "Il piano laterale per non fermarsi",
+        "testo": "A volte non manca la volontà ma l'occasione pratica: piove a dirotto, la palestra è chiusa, il computer non si accende. Avere una mossa laterale alternativa mantiene viva l'abitudine cambiando semplicemente lo strumento o il luogo.",
+        "storia": "Chi aveva promesso di allenarsi sempre all'aperto restava fermo una settimana intera ogni volta che arrivava il temporale. Aggiungendo un piano laterale in salotto, esercizi a corpo libero sul tappeto, la pioggia smise di essere una scusa valida e la serie restò intatta.",
+        "pratica": "Accanto alla tua attività abituale annota un'alternativa laterale da fare in casa se il piano A salta."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Festeggiare anche il livello base",
+        "testo": "Molte persone snobbano la versione mini come se fosse un ripiego mediocre. In realtà mantenere vivo il gesto in una giornata terribile merita la stessa spunta sul calendario, perché protegge la fiducia in sé stessi.",
+        "storia": "Un padre dopo una giornata infinita in ospedale per un imprevisto riuscì a leggere solo una pagina prima di addormentarsi. Invece di giudicarsi severamente, mise comunque il segno verde sul foglio appeso al frigo. Il giorno dopo riprese il ritmo pieno proprio perché non si era sentito sconfitto.",
+        "pratica": "Quando oggi porti a casa anche solo la versione mini, segnala come un successo pieno sul tuo tracker."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Disinnescare il 'tutto o niente'",
+        "testo": "La trappola più comune delle buone intenzioni è pensare che se non fai tutto alla perfezione allora non vale la pena fare nulla. Offrire gradini intermedi toglie forza a quel pensiero estremo e mantiene l'azione accessibile.",
+        "storia": "Una studentessa saltava sempre lo studio serale quando rientrava tardi e sapeva di non reggere due ore sui libri. Quando inserì il gradino intermedio di venti minuti e il gradino mini di cinque, il pensiero 'tanto ormai è tardi' scomparve. Quasi ogni sera riusciva comunque ad avanzare di un piccolo pezzo.",
+        "pratica": "La prossima volta che ti senti dire 'non ho abbastanza tempo per farlo bene', rispondi scegliendo il gradino mini."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Costruire una serie che non si spezza",
+        "testo": "Una serie lunga di piccoli giorni concreti cambia l'identità personale molto più di qualche impresa isolata seguita da settimane di vuoto. L'elasticità rende la costanza sostenibile anche nei mesi complicati.",
+        "storia": "Un disegnatore decise di riempire almeno un riquadro del suo taccuino ogni giorno dell'anno usando tre livelli: uno schizzo veloce a matita, un ritratto di venti minuti o una tavola completa. Arrivato a dicembre aveva completato oltre trecento giorni reali e il suo tratto era irriconoscibile rispetto a gennaio.",
+        "pratica": "Tieni traccia sul calendario di quanti giorni consecutivi completi almeno il livello mini della tua abitudine chiave."
+      }
+    ],
+    "idLibreria": 196
   }
 ]

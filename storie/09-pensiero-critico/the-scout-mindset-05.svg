@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s215-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s215-5-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#0f262f" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="396" height="450" fill="#0f262f" opacity="0.45"/><line x1="396" y1="40" x2="396" y2="410" stroke="#F5F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- Left: brittle rigid 100% pillar cracking -->
+      <g opacity="0.75">
+        <rect x="158" y="106" width="84" height="264" rx="8" fill="#0f262f" stroke="#839ca1" stroke-width="3.5"/>
+        <polyline points="158,214 196,232 178,258 228,278 242,264" fill="none" stroke="#F5F3EC" stroke-width="4" stroke-linejoin="round"/>
+        <line x1="176" y1="138" x2="224" y2="138" stroke="#839ca1" stroke-width="8" stroke-linecap="round"/>
+      </g>
+      <!-- Right: smooth glowing probability distribution curve -->
+      <circle cx="594" cy="242" r="114" fill="#D9A441" opacity="0.12"/><circle cx="594" cy="242" r="82.1" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.35"/>
+      <path d="M 442 332 C 492 332 522 142 594 142 C 666 142 696 332 746 332" fill="#D9A441" opacity="0.22"/>
+      <path d="M 442 332 C 492 332 522 142 594 142 C 666 142 696 332 746 332" fill="none" stroke="#D9A441" stroke-width="6" stroke-linecap="round"/>
+      <line x1="442" y1="332" x2="746" y2="332" stroke="#F5F3EC" stroke-width="3"/>
+      <!-- Shaded confidence marker -->
+      <line x1="594" y1="142" x2="594" y2="332" stroke="#F5F3EC" stroke-width="2.5" stroke-dasharray="6 7"/>
+      <circle cx="594" cy="142" r="10" fill="#F5F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s197-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s197-2-sfondo)"/><g class="opera">
+      <rect x="0" y="384" width="800" height="66" fill="#171827" opacity="0.5"/><line x1="0" y1="384" x2="800" y2="384" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left trigger speaker dot -->
+      <circle cx="132" cy="240" r="48" fill="#E07A5F" opacity="0.16"/><circle cx="132" cy="240" r="34.6" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="132" cy="240" r="18" fill="#E07A5F"/>
+      <!-- Right heart/reaction center -->
+      <circle cx="648" cy="240" r="56" fill="#171827" stroke="#F5F3EE" stroke-width="3.5"/>
+      <path d="M 648 268 C 614 244 612 214 634 208 C 642 206 646 214 648 219 C 650 214 654 206 662 208 C 684 214 682 244 648 268 Z" fill="#E07A5F"/>
+      <!-- HIGH ROAD: Calm slow arched dashed path -->
+      <path d="M 160 212 Q 400 44 622 192" fill="none" stroke="#F5F3EE" stroke-width="4" stroke-dasharray="9 9" opacity="0.65"/>
+      <circle cx="400" cy="128" r="22" fill="#171827" stroke="#F5F3EE" stroke-width="3"/>
+      <circle cx="400" cy="128" r="7" fill="#F5F3EE"/>
+      <!-- LOW ROAD: Fast jagged lightning bolt straight underneath -->
+      <polyline points="168,252 268,284 316,232 424,296 476,228 574,250"
+                fill="none" stroke="#E07A5F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <polygon points="588,252 562,236 560,266" fill="#E07A5F"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

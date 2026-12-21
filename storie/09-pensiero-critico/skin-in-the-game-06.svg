@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s216-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s216-6-sfondo)"/><g class="opera">
+      <!-- Safe elevated track left, sudden cliff abyss right -->
+      <rect x="40" y="254" width="498" height="196" fill="#0f262f" opacity="0.88"/>
+      <line x1="40" y1="254" x2="538" y2="254" stroke="#F5F3EC" stroke-width="4"/>
+      <line x1="538" y1="254" x2="538" y2="450" stroke="#D9A441" stroke-width="4"/>
+      <!-- Dark abyss pit on right -->
+      <rect x="540" y="254" width="260" height="196" fill="#143845"/>
+      <!-- Repeating rising stack of golden winning coins -->
+      <rect x="96" y="218" width="48" height="28" rx="6" fill="#D9A441"/>
+      <rect x="168" y="196" width="48" height="50" rx="6" fill="#D9A441"/>
+      <rect x="240" y="172" width="48" height="74" rx="6" fill="#D9A441"/>
+      <rect x="312" y="148" width="48" height="98" rx="6" fill="#D9A441"/>
+      <rect x="384" y="124" width="48" height="122" rx="6" fill="#F5F3EC"/>
+      <!-- Protective guardrail barrier stopping before ruin -->
+      <circle cx="520" cy="174" r="58" fill="#D9A441" opacity="0.16"/><circle cx="520" cy="174" r="41.8" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.45"/>
+      <rect x="506" y="106" width="28" height="148" rx="8" fill="#F5F3EC"/>
+      <rect x="498" y="106" width="44" height="24" rx="6" fill="#D9A441"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

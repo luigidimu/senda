@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s214-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s214-5-sfondo)"/><g class="opera">
+      <!-- Four converging spotlight beams from corners -->
+      <polygon points="86,62 144,44 400,224 358,246" fill="#D9A441" opacity="0.16"/>
+      <polygon points="714,62 656,44 400,224 442,246" fill="#F5F3EC" opacity="0.14"/>
+      <polygon points="86,388 144,406 400,224 358,202" fill="#F5F3EC" opacity="0.14"/>
+      <polygon points="714,388 656,406 400,224 442,202" fill="#D9A441" opacity="0.16"/>
+      <!-- 4 corner source icons -->
+      <circle cx="112" cy="78" r="24" fill="#0f262f" stroke="#D9A441" stroke-width="3"/>
+      <line x1="112" y1="68" x2="112" y2="82" stroke="#D9A441" stroke-width="3"/>
+      <circle cx="688" cy="78" r="24" fill="#0f262f" stroke="#F5F3EC" stroke-width="3"/>
+      <circle cx="680" cy="78" r="5" fill="#F5F3EC"/>
+      <circle cx="696" cy="78" r="5" fill="#F5F3EC"/>
+      <circle cx="112" cy="372" r="24" fill="#0f262f" stroke="#F5F3EC" stroke-width="3"/>
+      <polygon points="112,358 124,382 100,382" fill="#F5F3EC"/>
+      <circle cx="688" cy="372" r="24" fill="#0f262f" stroke="#D9A441" stroke-width="3"/>
+      <polygon points="688,358 702,372 688,386 674,372" fill="#D9A441"/>
+      <!-- Central intense pulsing core -->
+      <circle cx="400" cy="224" r="96" fill="#D9A441" opacity="0.25"/><circle cx="400" cy="224" r="69.1" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.65"/>
+      <circle cx="400" cy="224" r="46" fill="#D9A441"/>
+      <polygon points="400,196 407.84,216.16 428,224 407.84,231.84 400,252 392.16,231.84 372,224 392.16,216.16" fill="#F5F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

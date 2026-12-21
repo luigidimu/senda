@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s214-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s214-3-sfondo)"/><g class="opera">
+      <rect x="0" y="344" width="800" height="106" fill="#0f262f" opacity="0.5"/><line x1="0" y1="344" x2="800" y2="344" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Night moon -->
+      <g transform="translate(114, 92)">
+        <circle cx="0" cy="0" r="28" fill="#F5F3EC"/>
+        <circle cx="11" cy="-9" r="24" fill="#1A4B5C"/>
+      </g>
+      <!-- Cargo airplane silhouette on right -->
+      <path d="M 412 246 L 656 246 L 728 196 L 748 196 L 718 256 L 718 286 L 412 286 Z" fill="#F5F3EC"/>
+      <polygon points="516,246 574,174 614,174 584,246" fill="#F5F3EC" opacity="0.88"/>
+      <circle cx="486" cy="298" r="14" fill="#0f262f" stroke="#839ca1" stroke-width="4"/>
+      <circle cx="648" cy="298" r="14" fill="#0f262f" stroke="#839ca1" stroke-width="4"/>
+      <!-- Conveyor ramp speeding glowing golden packages straight inside -->
+      <line x1="122" y1="344" x2="432" y2="274" stroke="#D9A441" stroke-width="8" stroke-linecap="round"/>
+      <rect x="164" y="286" width="40" height="34" rx="4" fill="#D9A441" transform="rotate(-12 184 303)"/>
+      <rect x="252" y="266" width="40" height="34" rx="4" fill="#D9A441" transform="rotate(-12 272 283)"/>
+      <rect x="336" y="246" width="40" height="34" rx="4" fill="#F5F3EC" transform="rotate(-12 356 263)"/>
+      <!-- Glowing finish flag cue above plane -->
+      <line x1="652" y1="126" x2="652" y2="210" stroke="#F5F3EC" stroke-width="3"/>
+      <polygon points="652,126 704,142 652,158" fill="#D9A441"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

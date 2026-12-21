@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s184-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s184-2-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#111f30" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- Tall clean newsletter card centered -->
+      <rect x="190" y="56" width="420" height="312" rx="16" fill="#111f30" stroke="#F6F2EA" stroke-width="3"/>
+      <!-- Spotlighted top lead bar popping forward -->
+      <circle cx="400" cy="126" r="124" fill="#D96B43" opacity="0.16"/><circle cx="400" cy="126" r="89.3" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.42"/>
+      <rect x="160" y="88" width="480" height="84" rx="14" fill="#F6F2EA"/>
+      <!-- Visual 5 dots -> 2 dots speed comparison inside hero bar -->
+      <circle cx="212" cy="130" r="10" fill="#8692a2" opacity="0.5"/>
+      <circle cx="240" cy="130" r="10" fill="#8692a2" opacity="0.5"/>
+      <circle cx="268" cy="130" r="10" fill="#8692a2" opacity="0.5"/>
+      <circle cx="296" cy="130" r="10" fill="#8692a2" opacity="0.5"/>
+      <circle cx="324" cy="130" r="10" fill="#8692a2" opacity="0.5"/>
+      <line x1="358" y1="130" x2="454" y2="130" stroke="#D96B43" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="476,130 448,114 448,146" fill="#D96B43"/>
+      <circle cx="516" cy="130" r="14" fill="#D96B43"/>
+      <circle cx="556" cy="130" r="14" fill="#D96B43"/>
+      <!-- Dimmed unimportant fluff below -->
+      <g opacity="0.34">
+        <rect x="234" y="214" width="332" height="10" rx="5" fill="#F6F2EA"/>
+        <rect x="234" y="242" width="290" height="10" rx="5" fill="#F6F2EA"/>
+        <rect x="234" y="270" width="318" height="10" rx="5" fill="#F6F2EA"/>
+        <rect x="234" y="298" width="240" height="10" rx="5" fill="#F6F2EA"/>
+        <rect x="234" y="326" width="280" height="10" rx="5" fill="#F6F2EA"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

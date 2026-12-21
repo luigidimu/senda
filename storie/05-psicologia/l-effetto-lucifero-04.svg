@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s198-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s198-4-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#171827" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left reference card -->
+      <rect x="92" y="96" width="144" height="224" rx="12" fill="#F5F3EE"/>
+      <rect x="156" y="138" width="16" height="142" rx="4" fill="#171827"/>
+      <!-- Right comparison card with 3 bars (middle matches reference exactly) -->
+      <rect x="292" y="96" width="388" height="224" rx="12" fill="#171827" stroke="#F5F3EE" stroke-width="3.5"/>
+      <!-- Short bar -->
+      <rect x="358" y="200" width="16" height="80" rx="4" fill="#8d8a99"/>
+      <!-- Exact matching bar highlighted with faint dashed guide -->
+      <line x1="172" y1="138" x2="494" y2="138" stroke="#E07A5F" stroke-width="1.8" stroke-dasharray="6 7" opacity="0.55"/>
+      <rect x="478" y="138" width="16" height="142" rx="4" fill="#E07A5F"/>
+      <!-- Long bar -->
+      <rect x="598" y="112" width="16" height="168" rx="4" fill="#8d8a99"/>
+      <!-- Group of muted pointers all pointing toward the wrong long bar -->
+      <line x1="520" y1="358" x2="604" y2="294" stroke="#8d8a99" stroke-width="4" stroke-linecap="round" opacity="0.72"/><line x1="552" y1="358" x2="604" y2="294" stroke="#8d8a99" stroke-width="4" stroke-linecap="round" opacity="0.72"/><line x1="584" y1="358" x2="604" y2="294" stroke="#8d8a99" stroke-width="4" stroke-linecap="round" opacity="0.72"/><line x1="616" y1="358" x2="604" y2="294" stroke="#8d8a99" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="486" cy="138" r="28" fill="#E07A5F" opacity="0.22"/><circle cx="486" cy="138" r="20.2" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

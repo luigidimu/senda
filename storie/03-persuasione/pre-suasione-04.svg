@@ -1,0 +1,15 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s189-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s189-4-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#32131b" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left framed backdrop: soft floating clouds -->
+      <rect x="88" y="64" width="268" height="296" rx="18" fill="#32131b" stroke="#F4EFE6" stroke-width="3"/>
+      <path d="M 118 168 Q 124 134 162 134 Q 186 112 222 126 Q 252 114 274 142 Q 302 146 296 172 Z" fill="#F4EFE6" opacity="0.22"/>
+      <path d="M 176 236 Q 182 208 214 208 Q 238 190 266 204 Q 294 196 312 222 Q 332 226 326 246 Z" fill="#F4EFE6" opacity="0.22"/>
+      <rect x="212" y="142" width="20" height="58" rx="4" fill="#a06335"/><path d="M 212 196 Q 190 214 190 244 L 190 336 Q 190 348 202 348 L 242 348 Q 254 348 254 336 L 254 244 Q 254 214 232 196 Z" fill="#a06335"/><rect x="198" y="254" width="48" height="46" rx="4" fill="#F4EFE6" opacity="0.88"/>
+      <!-- Right framed backdrop: gleaming stacked coins -->
+      <rect x="444" y="64" width="268" height="296" rx="18" fill="#32131b" stroke="#C89B3C" stroke-width="3"/>
+      <circle cx="492" cy="130" r="18" fill="#C89B3C" opacity="0.34" stroke="#C89B3C" stroke-width="2"/><circle cx="536" cy="118" r="18" fill="#C89B3C" opacity="0.34" stroke="#C89B3C" stroke-width="2"/><circle cx="662" cy="132" r="18" fill="#C89B3C" opacity="0.34" stroke="#C89B3C" stroke-width="2"/><circle cx="628" cy="176" r="18" fill="#C89B3C" opacity="0.34" stroke="#C89B3C" stroke-width="2"/><circle cx="498" cy="216" r="18" fill="#C89B3C" opacity="0.34" stroke="#C89B3C" stroke-width="2"/><circle cx="668" cy="242" r="18" fill="#C89B3C" opacity="0.34" stroke="#C89B3C" stroke-width="2"/>
+      <rect x="568" y="142" width="20" height="58" rx="4" fill="#a06335"/><path d="M 568 196 Q 546 214 546 244 L 546 336 Q 546 348 558 348 L 598 348 Q 610 348 610 336 L 610 244 Q 610 214 588 196 Z" fill="#a06335"/><rect x="554" y="254" width="48" height="46" rx="4" fill="#F4EFE6" opacity="0.88"/>
+      <!-- Center equals mark showing identical bottles -->
+      <rect x="382" y="204" width="36" height="8" rx="4" fill="#F4EFE6"/>
+      <rect x="382" y="222" width="36" height="8" rx="4" fill="#F4EFE6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

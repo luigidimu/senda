@@ -1,7 +1,5 @@
-import glob
 import json
 import queue
-import re
 import subprocess
 import sys
 import time
@@ -11,9 +9,7 @@ from PIL import Image
 
 SENDA_DIR = Path(r"C:\claude\senda")
 DATI_DIR = SENDA_DIR / "dati"
-IT_DIR = DATI_DIR / "it"
 LIBRI_JSON = SENDA_DIR / "libri-it.json"
-SW_JS = SENDA_DIR / "sw.js"
 SCRATCH_DIR = Path(r"C:\Users\Utente\.gemini\antigravity\brain\3530aac3-3ca6-49ac-ba46-f73854084705\scratch")
 EDGE_EXE = Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
 
@@ -79,6 +75,7 @@ def main() -> None:
         assert len(b["schede"]) == len(fns), f"Book {bid}: JSON schede={len(b['schede'])} != fns={len(fns)}"
         cat = b["cat"]
         slug = Path(b["copertina"]).stem
+        assert slug, f"Missing coverPath/slug for book {bid} — run unisci.py after updating hasCover"
         c = b["colori"]
         pal = derive_palette(c["bg"], c["accent"], c["text"])
         rels = []
@@ -145,26 +142,14 @@ def main() -> None:
         f"(new: {len(tasks)}, {rendered_kb:.1f} KB; total batch: {total_kb:.1f} KB)."
     )
 
-    # Wire image paths into source JSON files under dati/it/*.json
-    updated_files = 0
-    updated_books = 0
-    for path_str in sorted(glob.glob(str(IT_DIR / "*.json"))):
-        p = Path(path_str)
-        content = json.loads(p.read_text(encoding="utf-8"))
-        changed = False
-        for book_obj in content:
-            bid = book_obj.get("idLibreria")
-            if bid in img_map:
-                rels = img_map[bid]
-                assert len(book_obj["schede"]) == len(rels)
-                for s, rel in zip(book_obj["schede"], rels):
-                    s["immagine"] = rel
-                changed = True
-                updated_books += 1
-        if changed:
-            p.write_text(json.dumps(content, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-            updated_files += 1
-    print(f"Updated {updated_books} books across {updated_files} source JSON files.")
+    # Percorsi in dati/immagini.json ("idLibreria|titolo" -> webp), mai in dati/it/*.json: da_testo.py li riscrive
+    p_imm = DATI_DIR / "immagini.json"
+    immagini = json.loads(p_imm.read_text(encoding="utf-8"))
+    for bid, rels in img_map.items():
+        for s, rel in zip(by_id[bid]["schede"], rels):
+            immagini[f"{bid}|{s['titolo']}"] = rel
+    p_imm.write_text(json.dumps(immagini, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"immagini.json: {len(immagini)} percorsi.")
 
     # Rebuild libri-it.json via unisci.py
     subprocess.run([sys.executable, str(DATI_DIR / "unisci.py")], cwd=str(SENDA_DIR), check=True)
@@ -174,17 +159,12 @@ def main() -> None:
     illustrated_books = [b for b in rebuilt if any(s.get("immagine") for s in b["schede"])]
     all_imgs = [s["immagine"] for b in rebuilt for s in b["schede"] if s.get("immagine")]
     missing = [rel for rel in all_imgs if not (SENDA_DIR / rel).exists()]
-    assert len(illustrated_books) == 180, f"Expected 180 illustrated books, got {len(illustrated_books)}"
-    assert len(all_imgs) == 1493, f"Expected 1493 illustrated schede, got {len(all_imgs)}"
+    assert len(illustrated_books) == 216, f"Expected 216 illustrated books, got {len(illustrated_books)}"
+    assert len(all_imgs) == 1745, f"Expected 1745 illustrated schede, got {len(all_imgs)}"
     assert not missing, f"Missing files: {missing[:5]}"
     print(f"Verified libri-it.json: {len(illustrated_books)} books, {len(all_imgs)} illustrated schede, 0 missing files.")
 
-    # Bump Service Worker cache version to senda-v22
-    sw_text = SW_JS.read_text(encoding="utf-8")
-    new_sw = re.sub(r"const CACHE = 'senda-v\d+';", "const CACHE = 'senda-v22';", sw_text)
-    if new_sw != sw_text:
-        SW_JS.write_text(new_sw, encoding="utf-8")
-        print("Bumped sw.js cache to senda-v22.")
+    print("Ricorda: alza a mano la versione di CACHE in sw.js, poi python dati/esporta_svg.py")
 
 
 if __name__ == "__main__":

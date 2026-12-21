@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s192-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s192-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Tall intimidating formal scroll stack left -->
+      <g opacity="0.46">
+        <rect x="86" y="116" width="112" height="260" rx="8" fill="#32131b" stroke="#ae8386" stroke-width="3"/>
+        <line x1="106" y1="152" x2="178" y2="152" stroke="#ae8386" stroke-width="5" stroke-linecap="round"/><line x1="106" y1="180" x2="178" y2="180" stroke="#ae8386" stroke-width="5" stroke-linecap="round"/><line x1="106" y1="208" x2="178" y2="208" stroke="#ae8386" stroke-width="5" stroke-linecap="round"/><line x1="106" y1="236" x2="178" y2="236" stroke="#ae8386" stroke-width="5" stroke-linecap="round"/><line x1="106" y1="264" x2="178" y2="264" stroke="#ae8386" stroke-width="5" stroke-linecap="round"/><line x1="106" y1="292" x2="178" y2="292" stroke="#ae8386" stroke-width="5" stroke-linecap="round"/><line x1="106" y1="320" x2="178" y2="320" stroke="#ae8386" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- Warm direct human-to-human note flying across right -->
+      <g opacity="1.0"><circle cx="308" cy="198" r="18.9" fill="#F4EFE6"/><path d="M 282.2 287.4 L 282.2 249.6 A 25.8 25.8 0 0 1 333.8 249.6 L 333.8 287.4 Z" fill="#F4EFE6"/><rect x="289.1" y="285.4" width="15.5" height="58.5" rx="4.3" fill="#F4EFE6"/><rect x="311.4" y="285.4" width="15.5" height="58.5" rx="4.3" fill="#F4EFE6"/></g>
+      <g opacity="1.0"><circle cx="668" cy="198" r="18.9" fill="#C89B3C"/><path d="M 642.2 287.4 L 642.2 249.6 A 25.8 25.8 0 0 1 693.8 249.6 L 693.8 287.4 Z" fill="#C89B3C"/><rect x="649.1" y="285.4" width="15.5" height="58.5" rx="4.3" fill="#C89B3C"/><rect x="671.4" y="285.4" width="15.5" height="58.5" rx="4.3" fill="#C89B3C"/></g>
+      <path d="M 358 184 Q 488 94 618 184" fill="none" stroke="#C89B3C" stroke-width="4" stroke-dasharray="8 8"/>
+      <circle cx="488" cy="140" r="62" fill="#C89B3C" opacity="0.16"/><circle cx="488" cy="140" r="44.6" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.42"/>
+      <rect x="436" y="104" width="104" height="68" rx="8" fill="#F4EFE6" stroke="#C89B3C" stroke-width="3"/>
+      <polyline points="436,108 488,144 540,108" fill="none" stroke="#C89B3C" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="626,192 600,164 594,192" fill="#C89B3C"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

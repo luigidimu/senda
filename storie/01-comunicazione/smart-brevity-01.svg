@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s184-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s184-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#111f30" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <!-- LEFT: Towering overwhelming long email scroll -->
+      <g transform="translate(94, 58)" opacity="0.62">
+        <rect x="0" y="0" width="174" height="302" rx="10" fill="#111f30" stroke="#8692a2" stroke-width="3"/>
+        <rect x="22" y="28" width="104" height="8" rx="4" fill="#8692a2"/><rect x="22" y="50" width="128" height="8" rx="4" fill="#8692a2"/><rect x="22" y="72" width="128" height="8" rx="4" fill="#8692a2"/><rect x="22" y="94" width="104" height="8" rx="4" fill="#8692a2"/><rect x="22" y="116" width="128" height="8" rx="4" fill="#8692a2"/><rect x="22" y="138" width="128" height="8" rx="4" fill="#8692a2"/><rect x="22" y="160" width="104" height="8" rx="4" fill="#8692a2"/><rect x="22" y="182" width="128" height="8" rx="4" fill="#8692a2"/><rect x="22" y="204" width="128" height="8" rx="4" fill="#8692a2"/><rect x="22" y="226" width="104" height="8" rx="4" fill="#8692a2"/><rect x="22" y="248" width="128" height="8" rx="4" fill="#8692a2"/><rect x="22" y="270" width="128" height="8" rx="4" fill="#8692a2"/>
+      </g>
+      <!-- Crisp folding arrow -->
+      <line x1="300" y1="210" x2="392" y2="210" stroke="#D96B43" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="416,210 384,192 384,228" fill="#D96B43"/>
+      <!-- RIGHT: Compact radiant crisp brief card + 20s mini timer -->
+      <circle cx="574" cy="212" r="134" fill="#D96B43" opacity="0.16"/><circle cx="574" cy="212" r="96.5" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.42"/>
+      <rect x="444" y="128" width="260" height="168" rx="16" fill="#F6F2EA"/>
+      <rect x="478" y="162" width="124" height="18" rx="6" fill="#D96B43"/>
+      <rect x="478" y="198" width="192" height="10" rx="5" fill="#111f30" opacity="0.65"/>
+      <rect x="478" y="220" width="172" height="10" rx="5" fill="#111f30" opacity="0.65"/>
+      <rect x="478" y="242" width="144" height="10" rx="5" fill="#111f30" opacity="0.65"/>
+      <!-- Fast wedge clock resting top-right -->
+      <circle cx="688" cy="126" r="30" fill="#111f30" stroke="#D96B43" stroke-width="3.5"/>
+      <path d="M 688 126 L 688 104 A 22 22 0 0 1 707 137 Z" fill="#D96B43"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

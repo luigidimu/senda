@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s211-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s211-7-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#14181c" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Tall hard problem block on left -->
+      <circle cx="186" cy="176" r="86" fill="#D95D39" opacity="0.12"/><circle cx="186" cy="176" r="61.9" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.35"/>
+      <rect x="116" y="106" width="140" height="262" rx="14" fill="#14181c" stroke="#F4F4F0" stroke-width="3.5"/>
+      <rect x="144" y="142" width="84" height="16" rx="6" fill="#D95D39"/>
+      <line x1="144" y1="184" x2="212" y2="184" stroke="#F4F4F0" stroke-width="4" opacity="0.5"/>
+      <line x1="144" y1="208" x2="196" y2="208" stroke="#F4F4F0" stroke-width="4" opacity="0.35"/>
+      <!-- Curved jump down to easy steps -->
+      <path d="M 264 188 Q 344 180 374 282" fill="none" stroke="#F4F4F0" stroke-width="3.5" stroke-dasharray="6 7"/>
+      <polygon points="378,292 362,272 384,268" fill="#F4F4F0"/>
+      <!-- Three easy golden stepping blocks -->
+      <rect x="348" y="302" width="84" height="66" rx="10" fill="#F4F4F0"/>
+      <rect x="458" y="274" width="84" height="94" rx="10" fill="#F4F4F0"/>
+      <rect x="568" y="246" width="84" height="122" rx="10" fill="#884635"/>
+      <!-- Loop back high arc bringing glowing solution checkmark to hard block -->
+      <path d="M 610 232 Q 446 42 222 108" fill="none" stroke="#D95D39" stroke-width="5" stroke-linecap="round"/>
+      <polygon points="210,112 232,96 234,118" fill="#D95D39"/>
+      <circle cx="186" cy="286" r="26" fill="#D95D39"/><polyline points="173.5,287.0 182.9,296.9 199.5,276.6" fill="none" stroke="#F4F4F0" stroke-width="5.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

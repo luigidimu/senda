@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s191-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s191-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Platform & rolling wheels -->
+      <rect x="208" y="314" width="384" height="18" rx="6" fill="#F4EFE6"/>
+      <circle cx="276" cy="348" r="28" fill="#32131b" stroke="#F4EFE6" stroke-width="5"/>
+      <circle cx="276" cy="348" r="8" fill="#C89B3C"/>
+      <circle cx="524" cy="348" r="28" fill="#32131b" stroke="#F4EFE6" stroke-width="5"/>
+      <circle cx="524" cy="348" r="8" fill="#C89B3C"/>
+      <!-- Stylized geometric Trojan horse body -->
+      <rect x="248" y="164" width="246" height="114" rx="22" fill="#32131b" stroke="#F4EFE6" stroke-width="4"/>
+      <!-- Horse legs -->
+      <rect x="268" y="274" width="32" height="40" rx="4" fill="#F4EFE6"/>
+      <rect x="442" y="274" width="32" height="40" rx="4" fill="#F4EFE6"/>
+      <!-- Neck & stylized geometric head -->
+      <polygon points="448,186 508,82 558,96 492,226" fill="#F4EFE6"/>
+      <polygon points="508,82 608,128 584,164 508,136" fill="#F4EFE6"/>
+      <polygon points="528,88 542,58 556,94" fill="#C89B3C"/>
+      <!-- Tail -->
+      <polygon points="248,184 198,224 218,246 248,218" fill="#ae8386"/>
+      <!-- Glowing cutaway window revealing the core message inside -->
+      <circle cx="372" cy="222" r="54" fill="#C89B3C" opacity="0.2"/><circle cx="372" cy="222" r="38.9" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.45"/>
+      <rect x="308" y="188" width="128" height="66" rx="18" fill="#C89B3C" stroke="#F4EFE6" stroke-width="3"/>
+      <polygon points="372,201 377.6,215.4 392,221 377.6,226.6 372,241 366.4,226.6 352,221 366.4,215.4" fill="#F4EFE6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

@@ -1,0 +1,26 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s203-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s203-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0d1820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Top horizontal income bar -->
+      <rect x="78" y="86" width="644" height="24" rx="10" fill="#F6F3EB"/>
+      <!-- Lower modest expense bar -->
+      <rect x="78" y="216" width="380" height="24" rx="10" fill="#828a8f"/>
+      <!-- Highlighted frugal margin bracket -->
+      <line x1="168" y1="118" x2="168" y2="208" stroke="#C59B43" stroke-width="3" stroke-dasharray="5 5"/>
+      <polygon points="168,116 160,130 176,130" fill="#C59B43"/>
+      <polygon points="168,210 160,196 176,196" fill="#C59B43"/>
+      <!-- Funnel flowing surplus margin into golden jar -->
+      <polygon points="468,118 656,118 594,204 530,204" fill="#C59B43" opacity="0.22"/>
+      <line x1="562" y1="120" x2="562" y2="240" stroke="#C59B43" stroke-width="5" stroke-dasharray="8 8"/>
+      <!-- Glowing savings jar -->
+      <rect x="490" y="216" width="144" height="162" rx="28" fill="#F6F3EB" opacity="0.12"/><rect x="522.3" y="208" width="79.4" height="18" rx="6" fill="none" stroke="#F6F3EB" stroke-width="4"/><rect x="500" y="226" width="124" height="146" rx="20" fill="#0d1820" fill-opacity="0.58" stroke="#F6F3EB" stroke-width="4"/><line x1="516" y1="250" x2="516" y2="348" stroke="#F6F3EB" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+      <rect x="512" y="294" width="100" height="66" rx="10" fill="#C59B43"/>
+      <circle cx="538" cy="272" r="10" fill="#C59B43"/>
+      <circle cx="568" cy="264" r="11" fill="#F6F3EB"/>
+      <circle cx="586" cy="280" r="9" fill="#76683f"/>
+      <!-- Modest timeless house silhouette left -->
+      <g transform="translate(114, 286)" opacity="0.78">
+        <polygon points="0,34 62,0 124,34" fill="#F6F3EB"/>
+        <rect x="14" y="34" width="96" height="56" fill="#0d1820" stroke="#F6F3EB" stroke-width="2.5"/>
+        <rect x="50" y="56" width="24" height="34" fill="#C59B43"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

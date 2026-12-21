@@ -1,0 +1,15 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s212-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s212-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#14181c" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Outer circular continuous improvement ring -->
+      <circle cx="400" cy="214" r="148" fill="none" stroke="#F4F4F0" stroke-width="3" stroke-dasharray="12 10" opacity="0.38"/>
+      <polygon points="400,66 420,56 418,78" fill="#D95D39"/>
+      <!-- Left card: Keep what worked (glowing check) -->
+      <rect x="184" y="136" width="184" height="156" rx="16" fill="#14181c" stroke="#F4F4F0" stroke-width="3"/>
+      <circle cx="276" cy="214" r="52" fill="#F4F4F0" opacity="0.1"/><circle cx="276" cy="214" r="37.4" fill="none" stroke="#F4F4F0" stroke-width="1.8" opacity="0.35"/>
+      <circle cx="276" cy="214" r="30" fill="#F4F4F0"/><polyline points="261.6,215.2 272.4,226.6 291.6,203.2" fill="none" stroke="#14181c" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Right card: One small tweak (sleek golden gear) -->
+      <rect x="432" y="136" width="184" height="156" rx="16" fill="#14181c" stroke="#D95D39" stroke-width="3"/>
+      <circle cx="524" cy="214" r="54" fill="#D95D39" opacity="0.14"/><circle cx="524" cy="214" r="38.9" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.4"/>
+      <polygon points="562.0,214.0 549.9,224.7 550.9,240.9 534.7,239.9 524.0,252.0 513.3,239.9 497.1,240.9 498.1,224.7 486.0,214.0 498.1,203.3 497.1,187.1 513.3,188.1 524.0,176.0 534.7,188.1 550.9,187.1 549.9,203.3" fill="#D95D39"/><circle cx="524" cy="214" r="12.3" fill="#14181c"/><circle cx="524" cy="214" r="4.8" fill="#F4F4F0"/>
+      <polygon points="400,350 403.36,358.64 412,362 403.36,365.36 400,374 396.64,365.36 388,362 396.64,358.64" fill="#D95D39"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

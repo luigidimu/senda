@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s216-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s216-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0f262f" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Tilted seesaw beam -->
+      <polygon points="382,376 418,376 400,318" fill="#F5F3EC"/>
+      <g transform="translate(400, 318) rotate(-18)">
+        <rect x="-268" y="-9" width="536" height="18" rx="6" fill="#F5F3EC"/>
+        <!-- High right side: glowing coin balloon rising -->
+        <circle cx="212" cy="-78" r="36" fill="#D9A441"/>
+        <circle cx="212" cy="-78" r="14" fill="#F5F3EC"/>
+        <line x1="212" y1="-42" x2="212" y2="-9" stroke="#D9A441" stroke-width="3"/>
+      </g>
+      <!-- Left low side: heavy shadow consequence block pressing on crowd -->
+      <rect x="116" y="148" width="134" height="114" rx="12" fill="#0f262f" stroke="#839ca1" stroke-width="3.5"/>
+      <line x1="183" y1="262" x2="183" y2="306" stroke="#839ca1" stroke-width="4" stroke-dasharray="6 5"/>
+      <circle cx="136" cy="348" r="14" fill="#839ca1"/>
+      <circle cx="182" cy="348" r="14" fill="#839ca1"/>
+      <circle cx="228" cy="348" r="14" fill="#839ca1"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

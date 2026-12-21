@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s183-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s183-6-sfondo)"/><g class="opera">
+      <rect x="0" y="372" width="800" height="78" fill="#111f30" opacity="0.5"/><line x1="0" y1="372" x2="800" y2="372" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#111f30" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F6F2EA" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Heavy towering stack of yes-requests pressing down -->
+      <g opacity="0.68">
+        <rect x="118" y="242" width="164" height="44" rx="8" fill="#111f30" stroke="#8692a2" stroke-width="2.5"/>
+        <rect x="130" y="190" width="140" height="44" rx="8" fill="#111f30" stroke="#8692a2" stroke-width="2.5"/>
+        <rect x="112" y="138" width="176" height="44" rx="8" fill="#111f30" stroke="#8692a2" stroke-width="2.5"/>
+        <rect x="140" y="86" width="120" height="44" rx="8" fill="#111f30" stroke="#8692a2" stroke-width="2.5"/>
+        <!-- Cracked plate fragments on floor -->
+        <path d="M 110 348 L 194 348 L 180 364 L 124 364 Z" fill="#8692a2"/>
+        <line x1="152" y1="344" x2="146" y2="366" stroke="#172c47" stroke-width="3"/>
+        <path d="M 218 352 L 266 346 L 258 364 Z" fill="#8692a2"/>
+      </g>
+      <!-- RIGHT: Quiet inward reflection inside serene concentric circles -->
+      <circle cx="596" cy="212" r="134" fill="#D96B43" opacity="0.16"/><circle cx="596" cy="212" r="96.5" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.44"/>
+      <circle cx="596" cy="212" r="88" fill="none" stroke="#F6F2EA" stroke-width="2" stroke-dasharray="5 7" opacity="0.45"/>
+      <circle cx="596" cy="212" r="56" fill="#111f30" stroke="#F6F2EA" stroke-width="3"/>
+      <!-- Minimal heart/core glowing inside center figure chest -->
+      <circle cx="596" cy="184" r="18" fill="#F6F2EA"/>
+      <path d="M 564 252 Q 596 208 628 252 Z" fill="#F6F2EA"/>
+      <circle cx="596" cy="232" r="10" fill="#D96B43"/>
+      <polygon points="596,82 599.36,90.64 608,94 599.36,97.36 596,106 592.64,97.36 584,94 592.64,90.64" fill="#D96B43"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

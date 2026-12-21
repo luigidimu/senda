@@ -1,0 +1,23 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s199-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s199-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#171827" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#171827" opacity="0.45"/><line x1="400" y1="46" x2="400" y2="404" stroke="#F5F3EE" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Windfall coins pouring straight through open bottom funnel -->
+      <circle cx="200" cy="88" r="14" fill="#E07A5F"/>
+      <circle cx="176" cy="122" r="11" fill="#F5F3EE"/>
+      <circle cx="222" cy="128" r="12" fill="#8f5656"/>
+      <polygon points="122,162 278,162 230,236 170,236" fill="none" stroke="#8d8a99" stroke-width="4"/>
+      <line x1="200" y1="246" x2="200" y2="334" stroke="#8d8a99" stroke-width="4" stroke-dasharray="6 8"/>
+      <circle cx="182" cy="356" r="9" fill="#8d8a99"/>
+      <circle cx="218" cy="352" r="10" fill="#8d8a99"/>
+      <!-- RIGHT: Guided abundance split cleanly into reserve jar + enjoying wave -->
+      <circle cx="584" cy="84" r="16" fill="#E07A5F"/>
+      <path d="M 584 106 L 528 166" fill="none" stroke="#E07A5F" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 584 106 L 656 166" fill="none" stroke="#F5F3EE" stroke-width="5" stroke-linecap="round"/>
+      <!-- Reserve jar -->
+      <rect x="456" y="190" width="144" height="178" rx="28" fill="#F5F3EE" opacity="0.12"/><rect x="488.3" y="182" width="79.4" height="18" rx="6" fill="none" stroke="#F5F3EE" stroke-width="4"/><rect x="466" y="200" width="124" height="162" rx="20" fill="#171827" fill-opacity="0.58" stroke="#F5F3EE" stroke-width="4"/><line x1="482" y1="224" x2="482" y2="338" stroke="#F5F3EE" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+      <rect x="484" y="268" width="88" height="76" rx="10" fill="#E07A5F"/>
+      <!-- Enjoyed gentle arc -->
+      <circle cx="668" cy="256" r="56" fill="#8f5656" opacity="0.16"/><circle cx="668" cy="256" r="40.3" fill="none" stroke="#8f5656" stroke-width="1.8" opacity="0.4"/>
+      <circle cx="668" cy="256" r="24" fill="#F5F3EE"/>
+      <circle cx="668" cy="256" r="16" fill="#E07A5F"/><polyline points="660.3,256.6 666.1,262.7 676.3,250.2" fill="none" stroke="#F5F3EE" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

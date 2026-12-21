@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s203-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s203-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0d1820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Equal coin rain top both sides -->
+      <circle cx="164" cy="74" r="8" fill="#C59B43" opacity="0.88"/><circle cx="214" cy="98" r="8" fill="#C59B43" opacity="0.88"/><circle cx="254" cy="68" r="8" fill="#C59B43" opacity="0.88"/><circle cx="546" cy="74" r="8" fill="#C59B43" opacity="0.88"/><circle cx="596" cy="98" r="8" fill="#C59B43" opacity="0.88"/><circle cx="636" cy="68" r="8" fill="#C59B43" opacity="0.88"/>
+      <!-- LEFT: wide leaky bucket draining everything -->
+      <g transform="translate(114, 154)">
+        <polygon points="0,0 194,0 162,158 32,158" fill="#0d1820" stroke="#828a8f" stroke-width="4"/>
+        <rect x="42" y="124" width="110" height="28" rx="4" fill="#828a8f" opacity="0.5"/>
+        <!-- Leaks shooting out bottom -->
+        <line x1="78" y1="158" x2="62" y2="218" stroke="#828a8f" stroke-width="5" stroke-dasharray="7 6"/>
+        <line x1="116" y1="158" x2="132" y2="218" stroke="#828a8f" stroke-width="5" stroke-dasharray="7 6"/>
+      </g>
+      <!-- RIGHT: compact sealed bucket overflowing into golden reserve -->
+      <g transform="translate(506, 166)">
+        <circle cx="90" cy="86" r="114" fill="#C59B43" opacity="0.12"/><circle cx="90" cy="86" r="82.1" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.36"/>
+        <polygon points="10,0 170,0 152,196 28,196" fill="#0d1820" stroke="#F6F3EB" stroke-width="4"/>
+        <rect x="28" y="34" width="124" height="156" rx="10" fill="#C59B43"/>
+        <path d="M 164 34 Q 204 44 204 108 L 204 188" fill="none" stroke="#C59B43" stroke-width="10" stroke-linecap="round"/>
+        <rect x="180" y="156" width="52" height="44" rx="6" fill="#F6F3EB"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

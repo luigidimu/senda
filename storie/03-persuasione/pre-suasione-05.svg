@@ -1,0 +1,16 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s189-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s189-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#32131b" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F4EFE6" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Steep drop line with alarming red/muted mail icons only at bottoms -->
+      <polyline points="68,144 134,148 176,278 232,208 288,318 346,246"
+                fill="none" stroke="#ae8386" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="150" y="294" width="52" height="36" rx="5" fill="#ae8386"/>
+      <polyline points="150,294 176,314 202,294" fill="none" stroke="#32131b" stroke-width="3"/>
+      <rect x="262" y="330" width="52" height="36" rx="5" fill="#ae8386"/>
+      <polyline points="262,330 288,350 314,330" fill="none" stroke="#32131b" stroke-width="3"/>
+      <!-- RIGHT: Steady gentle upward wave with consistent warm envelopes -->
+      <path d="M 454 252 Q 528 228 602 224 T 742 192"
+            fill="none" stroke="#C89B3C" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="482" cy="246" r="7" fill="#F4EFE6"/><rect x="460" y="178" width="44" height="30" rx="4" fill="#F4EFE6" stroke="#C89B3C" stroke-width="2.5"/><polyline points="460,178 482,196 504,178" fill="none" stroke="#C89B3C" stroke-width="2.5"/><circle cx="562" cy="232" r="7" fill="#F4EFE6"/><rect x="540" y="164" width="44" height="30" rx="4" fill="#F4EFE6" stroke="#C89B3C" stroke-width="2.5"/><polyline points="540,164 562,182 584,164" fill="none" stroke="#C89B3C" stroke-width="2.5"/><circle cx="642" cy="218" r="7" fill="#F4EFE6"/><rect x="620" y="150" width="44" height="30" rx="4" fill="#F4EFE6" stroke="#C89B3C" stroke-width="2.5"/><polyline points="620,150 642,168 664,150" fill="none" stroke="#C89B3C" stroke-width="2.5"/><circle cx="722" cy="198" r="7" fill="#F4EFE6"/><rect x="700" y="130" width="44" height="30" rx="4" fill="#F4EFE6" stroke="#C89B3C" stroke-width="2.5"/><polyline points="700,130 722,148 744,130" fill="none" stroke="#C89B3C" stroke-width="2.5"/>
+      <circle cx="600" cy="316" r="22" fill="#C89B3C"/><polyline points="589.4,316.9 597.4,325.2 611.4,308.1" fill="none" stroke="#F4EFE6" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s199-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s199-1-sfondo)"/><g class="opera">
+      <!-- Outer dark tunnel walls converging inward -->
+      <polygon points="0,0 800,0 472,226 328,226" fill="#171827" opacity="0.72"/>
+      <polygon points="0,450 800,450 472,226 328,226" fill="#171827" opacity="0.72"/>
+      <polygon points="0,0 328,226 0,450" fill="#171827" opacity="0.82"/>
+      <polygon points="800,0 472,226 800,450" fill="#171827" opacity="0.82"/>
+      <!-- Bright focused beam at center vanishing point -->
+      <circle cx="400" cy="226" r="98" fill="#E07A5F" opacity="0.2"/><circle cx="400" cy="226" r="70.6" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="400" cy="226" r="52" fill="#F5F3EE"/>
+      <line x1="400" y1="226" x2="400" y2="190" stroke="#171827" stroke-width="5" stroke-linecap="round"/>
+      <line x1="400" y1="226" x2="426" y2="238" stroke="#E07A5F" stroke-width="5" stroke-linecap="round"/>
+      <!-- Dim forgotten envelope, heart & calendar outside tunnel beam -->
+      <g opacity="0.34">
+        <rect x="86" y="138" width="76" height="50" rx="6" fill="none" stroke="#F5F3EE" stroke-width="3"/>
+        <polyline points="86,138 124,166 162,138" fill="none" stroke="#F5F3EE" stroke-width="3"/>
+        <rect x="634" y="128" width="68" height="68" rx="10" fill="none" stroke="#F5F3EE" stroke-width="3"/>
+        <line x1="634" y1="152" x2="702" y2="152" stroke="#F5F3EE" stroke-width="3"/>
+        <path d="M 142 332 C 118 314 118 292 134 288 C 140 287 142 293 142 297 C 142 293 144 287 150 288 C 166 292 166 314 142 332 Z" fill="#F5F3EE"/>
+        <circle cx="672" cy="316" r="24" fill="none" stroke="#F5F3EE" stroke-width="3"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

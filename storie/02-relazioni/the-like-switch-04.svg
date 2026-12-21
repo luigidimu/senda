@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s187-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s187-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Three figures forming warm relay triangle -->
+      <g opacity="1.0"><circle cx="168" cy="212" r="15.8" fill="#F7F3EC"/><path d="M 146.4 286.9 L 146.4 255.2 A 21.6 21.6 0 0 1 189.6 255.2 L 189.6 286.9 Z" fill="#F7F3EC"/><rect x="152.2" y="284.9" width="13.0" height="49.0" rx="3.6" fill="#F7F3EC"/><rect x="170.9" y="284.9" width="13.0" height="49.0" rx="3.6" fill="#F7F3EC"/></g>
+      <g opacity="1.0"><circle cx="400" cy="96" r="15.8" fill="#c77765"/><path d="M 378.4 170.9 L 378.4 139.2 A 21.6 21.6 0 0 1 421.6 139.2 L 421.6 170.9 Z" fill="#c77765"/><rect x="384.2" y="168.9" width="13.0" height="49.0" rx="3.6" fill="#c77765"/><rect x="402.9" y="168.9" width="13.0" height="49.0" rx="3.6" fill="#c77765"/></g>
+      <g opacity="1.0"><circle cx="632" cy="212" r="17.6" fill="#E8846B"/><path d="M 608.0 295.2 L 608.0 260.0 A 24.0 24.0 0 0 1 656.0 260.0 L 656.0 295.2 Z" fill="#E8846B"/><rect x="614.4" y="293.2" width="14.4" height="54.4" rx="4.0" fill="#E8846B"/><rect x="635.2" y="293.2" width="14.4" height="54.4" rx="4.0" fill="#E8846B"/></g>
+      <!-- Glowing relay arc 1: Director -> Colleague (small star) -->
+      <path d="M 206 184 Q 272 112 356 108" fill="none" stroke="#F7F3EC" stroke-width="4" stroke-dasharray="7 6"/>
+      <polygon points="366,108 346,96 346,120" fill="#F7F3EC"/>
+      <polygon points="278,116 281.36,124.64 290,128 281.36,131.36 278,140 274.64,131.36 266,128 274.64,124.64" fill="#F7F3EC"/>
+      <!-- Glowing relay arc 2: Colleague -> Elena (BIG radiant star!) -->
+      <path d="M 444 108 Q 528 112 592 184" fill="none" stroke="#E8846B" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="602,194 598,170 578,186" fill="#E8846B"/>
+      <circle cx="632" cy="212" r="86" fill="#E8846B" opacity="0.2"/><circle cx="632" cy="212" r="61.9" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.5"/>
+      <polygon points="528,106 533.6,120.4 548,126 533.6,131.6 528,146 522.4,131.6 508,126 522.4,120.4" fill="#E8846B"/>
+      <!-- Coffee cup emblem resting at bottom center -->
+      <rect x="382" y="328" width="36" height="32" rx="6" fill="#F7F3EC"/>
+      <ellipse cx="400" cy="364" rx="28" ry="6" fill="#E8846B"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

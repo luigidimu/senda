@@ -1,0 +1,14 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s214-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s214-7-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#0f262f" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Left pillar & balanced glowing crystal -->
+      <rect x="148" y="246" width="128" height="122" rx="12" fill="#0f262f" stroke="#F5F3EC" stroke-width="3"/>
+      <polygon points="212,134 252,188 212,226 172,188" fill="#F5F3EC"/>
+      <!-- Right pillar & balanced glowing crystal -->
+      <rect x="524" y="246" width="128" height="122" rx="12" fill="#0f262f" stroke="#D9A441" stroke-width="3"/>
+      <polygon points="588,134 628,188 588,226 548,188" fill="#D9A441"/>
+      <!-- Shared luminous bridge arch uniting both viewpoints -->
+      <path d="M 276 286 Q 400 186 524 286" fill="none" stroke="#D9A441" stroke-width="8" stroke-linecap="round"/>
+      <line x1="256" y1="188" x2="544" y2="188" stroke="#F5F3EC" stroke-width="2.5" stroke-dasharray="6 8" opacity="0.5"/>
+      <circle cx="400" cy="118" r="44" fill="#D9A441" opacity="0.16"/><circle cx="400" cy="118" r="31.7" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="400" cy="118" r="22" fill="#D9A441"/><polyline points="389.4,118.9 397.4,127.2 411.4,110.1" fill="none" stroke="#F5F3EC" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

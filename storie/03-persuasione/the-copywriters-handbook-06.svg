@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s192-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s192-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Crisp circular stopwatch/timer on left -->
+      <circle cx="276" cy="224" r="122" fill="#C89B3C" opacity="0.14"/><circle cx="276" cy="224" r="87.8" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.36"/>
+      <rect x="256" y="78" width="40" height="18" rx="5" fill="#F4EFE6"/>
+      <circle cx="276" cy="224" r="108" fill="#32131b" stroke="#F4EFE6" stroke-width="5"/>
+      <!-- Precision highlighted wedge slice (exact 35 min) -->
+      <path d="M 276 224 L 276 130 A 94 94 0 0 1 364 256 Z" fill="#C89B3C" opacity="0.86"/>
+      <!-- Tick marks -->
+      <line x1="364.0" y1="224.0" x2="376.0" y2="224.0" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><line x1="352.2" y1="268.0" x2="362.6" y2="274.0" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><line x1="320.0" y1="300.2" x2="326.0" y2="310.6" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><line x1="276.0" y1="312.0" x2="276.0" y2="324.0" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><line x1="232.0" y1="300.2" x2="226.0" y2="310.6" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><line x1="199.8" y1="268.0" x2="189.4" y2="274.0" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><line x1="188.0" y1="224.0" x2="176.0" y2="224.0" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><line x1="199.8" y1="180.0" x2="189.4" y2="174.0" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><line x1="232.0" y1="147.8" x2="226.0" y2="137.4" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><line x1="276.0" y1="136.0" x2="276.0" y2="124.0" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><line x1="320.0" y1="147.8" x2="326.0" y2="137.4" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/><line x1="352.2" y1="180.0" x2="362.6" y2="174.0" stroke="#F4EFE6" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="276" cy="224" r="10" fill="#F4EFE6"/>
+      <!-- Right: clean gleaming tooth/check silhouette -->
+      <path d="M 526 144 C 492 144 484 184 494 226 C 502 262 508 328 532 328 C 548 328 548 272 566 272 C 584 272 584 328 600 328 C 624 328 630 262 638 226 C 648 184 640 144 606 144 C 586 144 576 156 566 156 C 556 156 546 144 526 144 Z"
+            fill="#F4EFE6"/>
+      <polygon points="658,130 663.04,142.96 676,148 663.04,153.04 658,166 652.96,153.04 640,148 652.96,142.96" fill="#C89B3C"/>
+      <polygon points="474,166 477.36,174.64 486,178 477.36,181.36 474,190 470.64,181.36 462,178 470.64,174.64" fill="#C89B3C"/>
+      <circle cx="566" cy="206" r="20" fill="#C89B3C"/><polyline points="556.4,206.8 563.6,214.4 576.4,198.8" fill="none" stroke="#F4EFE6" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

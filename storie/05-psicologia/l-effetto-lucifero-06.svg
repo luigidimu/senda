@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s198-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s198-6-sfondo)"/><g class="opera">
+      <!-- Frozen crowd circle -->
+      <circle cx="400" cy="228" r="144" fill="none" stroke="#8d8a99" stroke-width="2" stroke-dasharray="6 10" opacity="0.35"/>
+      <circle cx="256" cy="128" r="22" fill="#8d8a99" opacity="0.52"/><circle cx="400" cy="96" r="22" fill="#8d8a99" opacity="0.52"/><circle cx="544" cy="128" r="22" fill="#8d8a99" opacity="0.52"/><circle cx="196" cy="236" r="22" fill="#8d8a99" opacity="0.52"/><circle cx="604" cy="236" r="22" fill="#8d8a99" opacity="0.52"/><circle cx="264" cy="344" r="22" fill="#8d8a99" opacity="0.52"/><circle cx="536" cy="344" r="22" fill="#8d8a99" opacity="0.52"/>
+      <!-- Fallen person at center -->
+      <ellipse cx="400" cy="236" rx="34" ry="18" fill="#5d5a71"/>
+      <circle cx="362" cy="228" r="12" fill="#5d5a71"/>
+      <!-- One active hero stepping in (accent halo) pointing clearly at one chosen helper -->
+      <circle cx="536" cy="344" r="48" fill="#E07A5F" opacity="0.22"/><circle cx="536" cy="344" r="34.6" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="536" cy="344" r="24" fill="#E07A5F"/>
+      <!-- Clear directed beam pointing at chosen individual -->
+      <line x1="518" y1="322" x2="224" y2="244" stroke="#E07A5F" stroke-width="5.5" stroke-linecap="round"/>
+      <polygon points="210,240 236,232 230,260" fill="#E07A5F"/>
+      <!-- Chosen bystander wakes up brightly -->
+      <circle cx="196" cy="236" r="40" fill="#F5F3EE" opacity="0.2"/><circle cx="196" cy="236" r="28.8" fill="none" stroke="#F5F3EE" stroke-width="1.8" opacity="0.5"/>
+      <circle cx="196" cy="236" r="24" fill="#F5F3EE"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

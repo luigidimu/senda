@@ -1,0 +1,38 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s181-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#172c47"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#172c47"/><rect class="sfondo" width="800" height="450" fill="url(#s181-4-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#111f30" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F6F2EA" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="390" height="450" fill="#111f30" opacity="0.45"/><line x1="390" y1="40" x2="390" y2="410" stroke="#F6F2EA" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Heavy bloated 2-hour lecture stack crossed out -->
+      <g transform="translate(88, 102)" opacity="0.58">
+        <rect x="0" y="0" width="212" height="224" rx="12" fill="#111f30" stroke="#8692a2" stroke-width="3"/>
+        <line x1="28" y1="36" x2="184" y2="36" stroke="#8692a2" stroke-width="7" stroke-linecap="round"/>
+        <line x1="28" y1="68" x2="168" y2="68" stroke="#8692a2" stroke-width="7" stroke-linecap="round"/>
+        <line x1="28" y1="100" x2="184" y2="100" stroke="#8692a2" stroke-width="7" stroke-linecap="round"/>
+        <line x1="28" y1="132" x2="152" y2="132" stroke="#8692a2" stroke-width="7" stroke-linecap="round"/>
+        <line x1="28" y1="164" x2="178" y2="164" stroke="#8692a2" stroke-width="7" stroke-linecap="round"/>
+        <line x1="28" y1="196" x2="138" y2="196" stroke="#8692a2" stroke-width="7" stroke-linecap="round"/>
+        <!-- Scissors cut line -->
+        <line x1="-16" y1="112" x2="228" y2="112" stroke="#D96B43" stroke-width="3.5" stroke-dasharray="7 6"/>
+      </g>
+      <!-- RIGHT: Crisp 18-minute stopwatch wedge beside warm coffee cup -->
+      <g transform="translate(514, 198)">
+        <circle cx="0" cy="0" r="108" fill="#D96B43" opacity="0.14"/><circle cx="0" cy="0" r="77.8" fill="none" stroke="#D96B43" stroke-width="1.8" opacity="0.4"/>
+        <rect x="-14" y="-102" width="28" height="16" rx="4" fill="#F6F2EA"/>
+        <circle cx="0" cy="0" r="80" fill="#111f30" stroke="#F6F2EA" stroke-width="4.5"/>
+        <!-- 18/60 wedge (~108 degrees from 12 o'clock) -->
+        <path d="M 0 0 L 0 -66 A 66 66 0 0 1 62.8 20.4 Z" fill="#D96B43"/>
+        <circle cx="0" cy="0" r="7" fill="#F6F2EA"/>
+        <!-- Minimal clock ticks -->
+        <line x1="0" y1="-74" x2="0" y2="-64" stroke="#F6F2EA" stroke-width="3"/>
+        <line x1="74" y1="0" x2="64" y2="0" stroke="#F6F2EA" stroke-width="3"/>
+        <line x1="0" y1="74" x2="0" y2="64" stroke="#F6F2EA" stroke-width="3"/>
+        <line x1="-74" y1="0" x2="-64" y2="0" stroke="#F6F2EA" stroke-width="3"/>
+      </g>
+      <!-- Steaming coffee cup on right edge -->
+      <g transform="translate(658, 250)">
+        <path d="M -28 -26 L 28 -26 L 22 26 Q 20 34 10 34 L -10 34 Q -20 34 -22 26 Z" fill="#F6F2EA"/>
+        <path d="M 26 -16 Q 44 -16 44 -2 Q 44 12 24 12" fill="none" stroke="#F6F2EA" stroke-width="5.5" stroke-linecap="round"/>
+        <ellipse cx="0" cy="36" rx="34" ry="6" fill="#D96B43"/>
+        <path d="M -10 -38 Q -16 -52 -6 -62" fill="none" stroke="#D96B43" stroke-width="3" stroke-linecap="round"/>
+        <path d="M 10 -36 Q 4 -50 14 -60" fill="none" stroke="#F6F2EA" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+      </g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F2EA" stroke-opacity=".13"/></svg>

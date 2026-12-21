@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s193-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s193-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#112726" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Calm closed-eye head silhouette on left -->
+      <circle cx="176" cy="212" r="76" fill="#F5F2EB"/>
+      <path d="M 186 208 Q 204 220 222 208" fill="none" stroke="#112726" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 124 376 L 138 286 Q 176 300 214 286 L 228 376 Z" fill="#F5F2EB"/>
+      <!-- Soft projection beam fanning rightward -->
+      <polygon points="248,196 312,126 672,126 672,272 312,272" fill="#E09F3E" opacity="0.14"/>
+      <!-- Three calm process filmstrip frames -->
+      <rect x="296" y="140" width="104" height="116" rx="12" fill="#112726" stroke="#F5F2EB" stroke-width="3.5"/><rect x="422" y="140" width="104" height="116" rx="12" fill="#112726" stroke="#F5F2EB" stroke-width="3.5"/><rect x="548" y="140" width="104" height="116" rx="12" fill="#112726" stroke="#E09F3E" stroke-width="3.5"/>
+      <!-- Frame 1: laptop calm open -->
+      <rect x="318" y="176" width="60" height="36" rx="4" fill="#F5F2EB"/>
+      <rect x="310" y="212" width="76" height="8" rx="3" fill="#897b42"/>
+      <!-- Frame 2: calm soundwave answer -->
+      <path d="M 442 198 Q 458 172 474 198 T 506 198" fill="none" stroke="#E09F3E" stroke-width="5" stroke-linecap="round"/>
+      <!-- Frame 3: poised checkmark clock -->
+      <circle cx="600" cy="198" r="28" fill="#E09F3E"/><polyline points="586.6,199.1 596.6,209.8 614.6,187.9" fill="none" stroke="#F5F2EB" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Subtle dotted linking arrows between frames -->
+      <line x1="402" y1="198" x2="420" y2="198" stroke="#F5F2EB" stroke-width="3" stroke-linecap="round"/>
+      <line x1="528" y1="198" x2="546" y2="198" stroke="#F5F2EB" stroke-width="3" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

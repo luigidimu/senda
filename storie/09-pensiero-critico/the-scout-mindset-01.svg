@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s215-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1A4B5C"/><stop offset="1" stop-color="#143845"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#143845"/><rect class="sfondo" width="800" height="450" fill="url(#s215-1-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#0f262f" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F5F3EC" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#0f262f" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F5F3EC" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- Left: Soldier hiding behind thick shield blocking incoming data arrows -->
+      <g opacity="0.82">
+        <g opacity="1.0"><circle cx="164" cy="152" r="19.4" fill="#839ca1"/><path d="M 137.6 243.5 L 137.6 204.8 A 26.4 26.4 0 0 1 190.4 204.8 L 190.4 243.5 Z" fill="#839ca1"/><rect x="144.6" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#839ca1"/><rect x="167.5" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#839ca1"/></g>
+        <path d="M 232 152 L 268 172 L 268 272 Q 268 318 232 332 L 232 152 Z" fill="#0f262f" stroke="#F5F3EC" stroke-width="4"/>
+        <line x1="342" y1="188" x2="278" y2="210" stroke="#D9A441" stroke-width="5" stroke-linecap="round"/>
+        <line x1="346" y1="242" x2="278" y2="246" stroke="#D9A441" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- Right: Scout lens / binoculars illuminating the true winding road ahead -->
+      <circle cx="592" cy="198" r="126" fill="#D9A441" opacity="0.12"/><circle cx="592" cy="198" r="90.7" fill="none" stroke="#D9A441" stroke-width="1.8" opacity="0.35"/>
+      <!-- Binoculars circles -->
+      <circle cx="514" cy="186" r="36" fill="#0f262f" stroke="#F5F3EC" stroke-width="5"/>
+      <circle cx="586" cy="186" r="36" fill="#0f262f" stroke="#D9A441" stroke-width="5"/>
+      <line x1="546" y1="186" x2="554" y2="186" stroke="#F5F3EC" stroke-width="5"/>
+      <!-- Clear illuminated horizon road curving safely ahead -->
+      <path d="M 464 344 Q 558 292 606 266 T 720 124" fill="none" stroke="#D9A441" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="720" cy="124" r="10" fill="#F5F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EC" stroke-opacity=".13"/></svg>

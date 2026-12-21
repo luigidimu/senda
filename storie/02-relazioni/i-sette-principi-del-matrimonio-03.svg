@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s188-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s188-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Four dark jagged bolts (the four horsemen) coming from left -->
+      <g opacity="0.88">
+        <polygon points="74,98 258,128 242,114 294,142 234,144 250,136 74,116" fill="#d69e8f"/>
+        <polygon points="64,174 242,190 226,178 278,198 220,206 234,196 64,190" fill="#c77765"/>
+        <polygon points="82,254 246,248 232,238 282,250 232,268 246,258 82,272" fill="#d69e8f"/>
+        <polygon points="104,328 264,300 248,292 298,296 254,320 266,308 104,344" fill="#c77765"/>
+      </g>
+      <!-- Deflection spark ticks on shield edge -->
+      <polygon points="328,122 331.36,130.64 340,134 331.36,137.36 328,146 324.64,137.36 316,134 324.64,130.64" fill="#E8846B"/>
+      <polygon points="312,188 314.8,195.2 322,198 314.8,200.8 312,208 309.2,200.8 302,198 309.2,195.2" fill="#F7F3EC"/>
+      <polygon points="314,244 317.36,252.64 326,256 317.36,259.36 314,268 310.64,259.36 302,256 310.64,252.64" fill="#E8846B"/>
+      <polygon points="334,299 336.52,305.48 343,308 336.52,310.52 334,317 331.48,310.52 325,308 331.48,305.48" fill="#F7F3EC"/>
+      <!-- Bold curved protective shield arc -->
+      <path d="M 382 78 C 282 146 282 302 382 368" fill="none" stroke="#E8846B" stroke-width="14" stroke-linecap="round"/>
+      <path d="M 398 96 C 314 156 314 290 398 350" fill="none" stroke="#F7F3EC" stroke-width="3" opacity="0.55"/>
+      <!-- Calm glowing heart & bond protected on right -->
+      <circle cx="536" cy="224" r="126" fill="#E8846B" opacity="0.16"/><circle cx="536" cy="224" r="90.7" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.4"/>
+      <path d="M 536 288 C 446 230 442 156 496 146 C 520 142 532 162 536 176 C 540 162 552 142 576 146 C 630 156 626 230 536 288 Z"
+            fill="#E8846B"/>
+      <path d="M 536 266 C 474 226 472 178 506 172 C 522 169 532 182 536 192 C 540 182 550 169 566 172 C 600 178 598 226 536 266 Z"
+            fill="#F7F3EC" opacity="0.28"/>
+      <circle cx="536" cy="208" r="22" fill="#F7F3EC"/><polyline points="525.4,208.9 533.4,217.2 547.4,200.1" fill="none" stroke="#512820" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

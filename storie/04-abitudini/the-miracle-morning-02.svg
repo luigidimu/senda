@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s193-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s193-2-sfondo)"/><g class="opera">
+      <rect x="0" y="368" width="800" height="82" fill="#112726" opacity="0.5"/><line x1="0" y1="368" x2="800" y2="368" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Wide serene concentric quiet halos -->
+      <circle cx="400" cy="214" r="184" fill="none" stroke="#F5F2EB" stroke-width="1.5" opacity="0.16"/>
+      <circle cx="400" cy="214" r="138" fill="none" stroke="#E09F3E" stroke-width="2" opacity="0.28"/>
+      <circle cx="400" cy="214" r="94" fill="#E09F3E" opacity="0.14"/>
+      <!-- Minimalist curved sofa -->
+      <rect x="242" y="266" width="316" height="58" rx="18" fill="#112726" stroke="#F5F2EB" stroke-width="3.5"/>
+      <rect x="220" y="238" width="44" height="106" rx="16" fill="#112726" stroke="#F5F2EB" stroke-width="3.5"/>
+      <rect x="536" y="238" width="44" height="106" rx="16" fill="#112726" stroke="#F5F2EB" stroke-width="3.5"/>
+      <!-- Calm seated figure head & shoulders -->
+      <circle cx="400" cy="184" r="28" fill="#F5F2EB"/>
+      <path d="M 346 266 A 54 44 0 0 1 454 266 Z" fill="#F5F2EB"/>
+      <!-- Steaming herbal tea mug resting beside -->
+      <rect x="466" y="242" width="34" height="32" rx="6" fill="#E09F3E"/>
+      <path d="M 483 232 Q 475 212 486 194" fill="none" stroke="#897b42" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="328,117 331.08,124.92 339,128 331.08,131.08 328,139 324.92,131.08 317,128 324.92,124.92" fill="#E09F3E"/>
+      <polygon points="492,107 494.52,113.48 501,116 494.52,118.52 492,125 489.48,118.52 483,116 489.48,113.48" fill="#F5F2EB"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

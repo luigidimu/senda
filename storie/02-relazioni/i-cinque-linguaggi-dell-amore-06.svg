@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s185-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s185-6-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#512820" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Shared warm comforting halo enclosing both figures -->
+      <circle cx="400" cy="212" r="156" fill="#E8846B" opacity="0.16"/><circle cx="400" cy="212" r="112.3" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.44"/>
+      <!-- Park/room bench -->
+      <rect x="200" y="294" width="400" height="16" rx="6" fill="#F7F3EC" opacity="0.88"/>
+      <rect x="236" y="310" width="16" height="60" fill="#512820"/>
+      <rect x="548" y="310" width="16" height="60" fill="#512820"/>
+      <!-- Left comforted friend -->
+      <circle cx="348" cy="166" r="24" fill="#F7F3EC"/>
+      <path d="M 314 294 L 314 234 A 34 34 0 0 1 382 234 L 382 294 Z" fill="#F7F3EC"/>
+      <!-- Right comforting friend seated very close -->
+      <circle cx="446" cy="162" r="24" fill="#E8846B"/>
+      <path d="M 412 294 L 412 230 A 34 34 0 0 1 480 230 L 480 294 Z" fill="#E8846B"/>
+      <!-- Gentle reassuring arm crossing onto shoulder -->
+      <path d="M 438 228 Q 400 202 356 218" fill="none" stroke="#E8846B" stroke-width="18" stroke-linecap="round"/>
+      <circle cx="352" cy="218" r="11" fill="#F7F3EC"/>
+      <!-- Soft glow radiating from comforting contact point -->
+      <circle cx="352" cy="218" r="26" fill="none" stroke="#E8846B" stroke-width="2.5" opacity="0.7"/>
+      <polygon points="398,108 401.36,116.64 410,120 401.36,123.36 398,132 394.64,123.36 386,120 394.64,116.64" fill="#F7F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

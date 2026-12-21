@@ -759,5 +759,233 @@
       }
     ],
     "idLibreria": 20
+  },
+  {
+    "categoria": "Relazioni",
+    "libro": "I cinque linguaggi dell'amore",
+    "autore": "Gary Chapman",
+    "schede": [
+      {
+        "tema": "relazioni",
+        "titolo": "Ognuno parla una lingua diversa per amare",
+        "testo": "Spesso una coppia non smette di volersi bene: parla solo due lingue diverse e si convince di non essere ascoltata. Scoprire come l'altro sente l'affetto aiuta a fare gesti che gli arrivano, invece di restare invisibili.",
+        "storia": "Un marito lavora sodo per tenere la casa sempre in ordine e riparare ogni guasto, convinto di dimostrare così il suo affetto. La moglie però si sente sola perché vorrebbe solo dieci minuti di parole dolci e ascolto.",
+        "pratica": "Chiedi oggi a una persona cara: «Qual è il piccolo gesto che ti fa sentire più voluta bene?»."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Parole di rassicurazione e stima",
+        "testo": "Per alcune persone un complimento sincero, un «grazie» preciso o una parola di incoraggiamento valgono più di qualsiasi regalo costoso. Al contrario, una critica tagliente lascia un segno molto più lungo del previsto.",
+        "storia": "Una donna si sente invisibile quando il partner dà per scontato tutto ciò che organizza in casa, anche se poi la porta spesso fuori a cena. Una sera lui le lascia un biglietto sul frigorifero ringraziandola per la pazienza avuta con i figli durante la settimana. Lei lo conserva nel portafoglio per mesi.",
+        "pratica": "Dì oggi a qualcuno vicino una frase concreta di apprezzamento su qualcosa che di solito dai per scontato."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Tempo di qualità senza distrazioni",
+        "testo": "Stare nella stessa stanza non è stare insieme. Per chi parla questo linguaggio, ciò che conta è l'attenzione piena: sguardo, ascolto reale e telefoni messi da parte.",
+        "storia": "Due partner passano tutta la domenica sul divano davanti alla serie TV, convinti di essersi dedicati del tempo. Eppure la sera resta una strana sensazione di distanza. Il weekend dopo spengono la tv per mezz'ora, preparano due caffè e si raccontano come si sentono: sembra di essersi ritrovati.",
+        "pratica": "Prenota venti minuti di attenzione piena con chi ami oggi, senza schermi né faccende in parallelo."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Atti di servizio che alleggeriscono",
+        "testo": "Quando il linguaggio dell'amore sono i gesti concreti, «ti amo» si traduce in «lascia che lo faccia io per te». Togliere un peso pratico dalle spalle dell'altro parla più forte di mille discorsi.",
+        "storia": "Dopo una giornata durissima, una madre rientra già stressata all'idea di dover preparare la cena e riordinare. Trova il tavolo pronto, la cucina pulita e la lavastoviglie già avviata dal compagno senza bisogno di chiederlo. Si siede e, per la prima volta in quella giornata, tira il fiato.",
+        "pratica": "Fai oggi spontaneamente un piccolo compito pratico che sai che pesa a una persona cara, senza fartelo chiedere."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Regali come segni di pensiero",
+        "testo": "Non conta il prezzo: conta il segnale «ho pensato a te anche quando non eri lì». Un fiore raccolto per strada, un libro scelto bene o un dolce preferito rendono l'affetto tangibile.",
+        "storia": "Un uomo che non badava agli oggetti si meravigliava di quanto sua moglie si emozionasse per un sacchetto delle sue pesche preferite portato dal mercato. Le bastava sapere che suo marito l'aveva pensata mentre faceva la spesa.",
+        "pratica": "Porta oggi un piccolo pensiero inatteso a qualcuno che ami, qualcosa che ricordi esattamente i suoi gusti."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Contatto fisico che rassicura",
+        "testo": "Una mano sulla spalla, un abbraccio che dura qualche secondo in più o camminare mano nella mano calmano il sistema nervoso e ricordano al corpo che non si è soli. Nei momenti difficili il tatto arriva prima delle parole.",
+        "storia": "Dopo una brutta notizia al lavoro, un amico provò a consolare il collega elencando possibili soluzioni pratiche senza successo. Poi si sedette accanto a lui e gli strinse forte la spalla in silenzio. Dopo qualche secondo la tensione sulle spalle del collega cedette.",
+        "pratica": "Offri oggi un abbraccio lento o una mano stretta a una persona cara, senza correre via dopo un secondo."
+      },
+      {
+        "tema": "emozioni",
+        "titolo": "Scegli di riempire il serbatoio anche quando non è facile",
+        "testo": "Chapman descrive l'amore maturo come una scelta attiva, non solo una scintilla che capita da sola. Quando il «serbatoio affettivo» dell'altro è pieno, la pazienza e la tenerezza tornano a scorrere da entrambe le parti.",
+        "storia": "Una coppia in crisi smette di aspettare che torni prima l'entusiasmo dei primi mesi e prova per due settimane a parlare consapevolmente il linguaggio dell'altro, anche con gesti piccoli. Dopo pochi giorni i toni taglienti spariscono e rientra la voglia spontanea di cercarsi.",
+        "pratica": "Individua il linguaggio preferito di chi ami e fai oggi un gesto chiaro proprio in quella lingua."
+      }
+    ],
+    "idLibreria": 185
+  },
+  {
+    "categoria": "Relazioni",
+    "libro": "Hold Me Tight",
+    "autore": "Sue Johnson",
+    "schede": [
+      {
+        "tema": "relazioni",
+        "titolo": "Dietro la litigata c'è una domanda di vicinanza",
+        "testo": "I conflitti di coppia quasi mai riguardano i piatti sporchi o i soldi. Sotto il tono acceso si nasconde quasi sempre la paura di perdere il legame: «Ci sei ancora per me?».",
+        "storia": "Una coppia discute animatamente ogni sera sul perché uno risponde tardi ai messaggi. Quando si fermano a scavare sotto la rabbia, lei ammette che quando non riceve risposta si sente invisibile e teme di non contare più.",
+        "pratica": "Nel prossimo battibecco, fermati e chiediti quale paura di solitudine si nasconde sotto la rabbia tua o dell'altro."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Il ciclo di protesta e ritiro",
+        "testo": "Più uno insegue e alza la voce per ottenere attenzione, più l'altro si chiude in silenzio per difendersi. Sue Johnson mostra che il vero nemico della coppia non è il partner, ma questa dinamica che si ripete da sola.",
+        "storia": "Marco si sente criticato a ogni frase e si chiude sul divano guardando il vuoto per evitare guai. Giulia legge quel silenzio come freddezza e alza ancora di più il tono per farsi ascoltare. Più lei incalza, più lui sparisce, finché entrambi restano esausti e convinti di essere sbagliati.",
+        "pratica": "Quando riconosci il solito ciclo di attacco e chiusura, dillo ad alta voce: «Ci risiamo, fermiamoci un attimo insieme»."
+      },
+      {
+        "tema": "emozioni",
+        "titolo": "Riconosci il tuo punto debole emotivo",
+        "testo": "Ognuno porta con sé vecchie ferite (la paura di non bastare, di essere abbandonato o rifiutato) che si accendono con una sola parola sbagliata. Dare un nome al proprio punto sensibile aiuta l'altro a proteggerlo.",
+        "storia": "Un uomo esplode ogni volta che la compagna sospira mentre gli racconta un problema di casa. Scopre poi che quel sospiro gli ricordava la delusione silenziosa di un genitore mai soddisfatto. Dirlo alla compagna cambiò subito la situazione: davanti a sé lei non vedeva più uno scatto di rabbia, ma una vecchia ferita.",
+        "pratica": "Scrivi in due righe qual è la situazione che più ti fa sentire non visto o non abbastanza in una relazione."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Chiedi conforto invece di accusare",
+        "testo": "Una richiesta nata dalla rabbia spinge l'altro a difendersi e chiude il cuore. Mostrare la propria fragilità con parole calme invita chi ti ama ad avvicinarsi.",
+        "storia": "Invece di dire «Non pensi mai a me e lavori sempre fino a tardi», Elena prova una frase più nuda: «Quando torni così tardi mi sento molto sola e mi manchi». Il compagno, che era già pronto a giustificarsi, si ferma, le si siede accanto e le prende la mano.",
+        "pratica": "Trasforma oggi un rimprovero in una frase semplice che comincia con «Mi sento... e avrei bisogno di...»."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "I tre pilastri del legame sicuro",
+        "testo": "Un legame solido regge su tre domande semplici: sei accessibile, rispondi quando ti chiamo e sei emotivamente presente? Quando queste tre risposte sono sì, anche le tempeste esterne diventano gestibili.",
+        "storia": "Durante una settimana pesantissima per il licenziamento di un socio, un uomo dice alla compagna: «Non ho soluzioni ora, ma voglio dirti che ci sono e non ti lascio sola in questa stanza». Non risolse il problema economico, ma tolse subito il peso della paura solitaria.",
+        "pratica": "Rendi esplicita la tua presenza oggi con un breve messaggio o una parola che dice «Io ci sono, parliamone stasera»."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Guarisci le vecchie ferite parlandone insieme",
+        "testo": "Una ferita emotiva non guarisce fingendo che sia passata, ma tornando a quel momento finché chi ha ferito riconosce sinceramente il dolore dell'altro. Solo allora la fiducia smette di tremare.",
+        "storia": "Anni dopo un episodio in cui un uomo non era arrivato in ospedale in tempo per una visita delicata, la moglie continuava a irrigidirsi nei momenti di bisogno. Quando lui finalmente smise di giustificarsi con il traffico e le disse «So che ti sei sentita terribilmente sola e mi fa male averti lasciata così», il nodo si sciolse.",
+        "pratica": "Se una vecchia delusione torna ancora a galla, scegli un momento calmo per ascoltarne il dolore senza difenderti."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Coltiva il legame prima che si logori",
+        "testo": "Le coppie sicure non aspettano una crisi grave per guardarsi dentro: si cercano ogni giorno con piccoli gesti di tenerezza e conversazioni brevi. Il legame è come una pianta viva che chiede poca acqua ma costante.",
+        "storia": "Due partner con due lavori intensi istituiscono una piccola regola: dieci minuti al rientro per un saluto lungo e due domande su come stanno, prima di aprire la posta o pensare alla cena. Quel breve rituale quotidiano tiene viva la complicità anche nei mesi più frenetici.",
+        "pratica": "Crea stasera un piccolo rituale di connessione di cinque minuti con la persona che ami."
+      }
+    ],
+    "idLibreria": 186
+  },
+  {
+    "categoria": "Relazioni",
+    "libro": "The Like Switch",
+    "autore": "Jack Schafer & Marvin Karlins",
+    "schede": [
+      {
+        "tema": "relazioni",
+        "titolo": "La formula dell'amicizia",
+        "testo": "L'ex agente dell'FBI Jack Schafer riassume come nasce la fiducia in quattro ingredienti: vicinanza, frequenza, durata e intensità. Più spesso incroci una persona in un clima rilassato, più la simpatia cresce da sola.",
+        "storia": "Per conquistare la fiducia di un informatore diffidente in un paese straniero, Schafer non gli rivolse subito domande. Si limitava a sedersi nello stesso bar alla stessa ora ogni mattina e a leggere il giornale con calma. Settimane di presenza discreta abbatterono la guardia meglio di qualsiasi interrogatorio.",
+        "pratica": "Rendi più regolari e leggeri i tuoi saluti con una persona che desideri conoscere meglio."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "I tre segnali non verbali di amicizia",
+        "testo": "Prima ancora di parlare, il volto dice all'altro se siamo una minaccia o un alleato. Un rapido lampo delle sopracciglia, la testa leggermente inclinata e un sorriso sincero sciolgono la diffidenza in un secondo.",
+        "storia": "Entrando in una stanza piena di estranei, chi cammina dritto con il volto teso riceve solo sguardi veloci ed evasivi. Chi alza per un istante le sopracciglia incrociando gli occhi dell'altro, inclina leggermente il capo e sorride vede il viso altrui rilassarsi all'istante.",
+        "pratica": "Oggi saluta qualcuno con un sorriso sincero e un lieve cenno di sopracciglia appena incroci il suo sguardo."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Lascia che l'altro si senta intelligente e bravo",
+        "testo": "La regola d'oro di Schafer è semplice: se fai sentire bene una persona quando è con te, ti vorrà rivedere. Non serve mettersi in mostra, basta dare attenzione a chi hai davanti.",
+        "storia": "A una cena aziendale, un giovane racconta per venti minuti tutti i propri successi e resta poi da solo al buffet. Una collega invece fa domande curiose sui progetti degli altri e sottolinea con calore una loro buona intuizione. A fine serata tutti si ricordano soprattutto di lei.",
+        "pratica": "Oggi lascia spazio all'altro e rimarca sinceramente un dettaglio in cui è riuscito bene."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Usa il complimento indiretto",
+        "testo": "Un complimento riferito da una terza persona suona molto più vero perché non sembra un tentativo di adulare. Un modo raffinato per apprezzare qualcuno è anche fargli capire di averlo osservato con rispetto.",
+        "storia": "Un direttore dice a un collega durante il caffè: «Sai che Elena ieri ha gestito quella chiamata difficile con una calma incredibile?». Quella frase arriva alle orecchie di Elena attraverso il collega e pesa il doppio rispetto a una lode frettolosa detta davanti a tutti.",
+        "pratica": "Oggi fai un apprezzamento sincero su qualcuno parlandone bene a un collega o amico comune."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Le frasi empatiche sciolgono la guardia",
+        "testo": "Osservare ad alta voce lo stato d'animo dell'altro con semplicità lo fa sentire compreso senza invadere la sua privacy. Frasi che iniziano con «Sembra che tu abbia...» invitano spontaneamente al racconto.",
+        "storia": "Davanti a un cliente teso seduto in sala d'attesa, un consulente non chiede bruscamente «Che succede?». Dice con tono tranquillo: «Sembra che tu abbia avuto una mattinata proprio intensa». Il cliente abbozza un sorriso e inizia subito a spiegare cosa lo preoccupa.",
+        "pratica": "Prova oggi ad aprire una conversazione osservando con tatto un'emozione o una situazione che vedi nell'altro."
+      },
+      {
+        "tema": "negoziazione",
+        "titolo": "La tecnica del leggero rispecchiamento",
+        "testo": "Quando due persone sono in sintonia, i loro gesti e il ritmo della voce si allineano in modo naturale. Riprendere con discrezione il tono o la postura dell'interlocutore crea un clima familiare e sereno.",
+        "storia": "Un negoziatore nota che il suo interlocutore parla piano e fa pause lunghe prima di ogni risposta. Invece di incalzare veloce come fa di solito, abbassa leggermente la voce e rallenta il ritmo. Dopo cinque minuti la conversazione diventa molto più fluida e collaborativa.",
+        "pratica": "Nella prossima conversazione dal vivo, adegua il volume e la velocità della tua voce a quelli di chi ascolti."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "La curiosità sincera vince sulla fretta",
+        "testo": "Chi si avvicina agli altri solo per ottenere qualcosa trasmette una tensione sottile che tutti percepiscono. Chiedere con curiosità genuina come qualcuno vede il mondo apre porte che il calcolo lascia chiuse.",
+        "storia": "Un imprenditore in una fiera distribuisce cinquanta biglietti da visita parlando solo del proprio prodotto e non ottiene una telefonata. Al tavolo vicino un collega ascolta i problemi di un visitatore chiedendogli cosa gli piacerebbe migliorare. Da quella chiacchierata nasce una collaborazione durata anni.",
+        "pratica": "Chiedi oggi a una persona che incontri qualcosa su un suo interesse o progetto, ascoltando la risposta fino in fondo."
+      }
+    ],
+    "idLibreria": 187
+  },
+  {
+    "categoria": "Relazioni",
+    "libro": "I sette principi per far funzionare il matrimonio",
+    "autore": "John Gottman & Nan Silver",
+    "schede": [
+      {
+        "tema": "relazioni",
+        "titolo": "Aggiorna la mappa del mondo dell'altro",
+        "testo": "Le coppie solide conoscono nel dettaglio sogni, paure, amici e piccole manie del partner, e aggiornano questa mappa nel tempo. Non ci si limita a conoscere chi si era cinque anni fa: si rimane curiosi di chi si sta diventando.",
+        "storia": "Nel suo laboratorio di ricerca, Gottman osservò che alcuni partner sapevano raccontare senza esitazione quale fosse il collega più antipatico della moglie o la sua canzone preferita da ragazza. Quella conoscenza minuta li aiuta a restare vicini anche quando arrivano problemi fuori casa.",
+        "pratica": "Fai oggi una domanda curiosa a chi ami su un sogno o una piccola preoccupazione che non avete mai approfondito."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Raccogli i piccoli inviti alla connessione",
+        "testo": "Ogni giorno il partner lancia micro-inviti come «Guarda questo articolo» o un semplice sospiro. Voltarsi verso l'altro invece di ignorarlo riempie il conto emotivo che protegge la coppia nei momenti difficili.",
+        "storia": "Una sera un marito indica un uccello fuori dalla finestra del soggiorno. La moglie può rispondere stizzita senza alzare lo sguardo dallo schermo, oppure posare il telefono due secondi e guardare fuori con lui. Gottman scoprì che proprio queste minuscole scelte prevedono la stabilità futura della relazione.",
+        "pratica": "Oggi rispondi con attenzione e un sorriso anche al più piccolo commento o invito di chi ti sta vicino."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Difenditi dai quattro cavalieri della crisi",
+        "testo": "Gottman identifica quattro abitudini velenose: critica alla persona, disprezzo, atteggiamento difensivo e chiusura di pietra. Il disprezzo, come il sarcasmo o alzare gli occhi al cielo, è il segnale più pericoloso.",
+        "storia": "Durante una discussione sul bilancio familiare, uno dei due alza gli occhi al cielo e dice ironico: «Certo, sei sempre il genio dei numeri». Quell'unico gesto spegne subito la voglia di collaborare.",
+        "pratica": "Oggi evita ogni forma di sarcasmo o occhi al cielo durante una discussione, anche se sei infastidito."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Coltiva la proporzione di cinque a uno",
+        "testo": "Le coppie felici non evitano i conflitti: mantengono almeno cinque scambi positivi (una risata, una carezza, un grazie, un ascolto) per ogni scambio negativo. Quel margine aiuta la relazione a reggere gli urti.",
+        "storia": "Osservando centinaia di coppie discutere, Gottman riusciva a capire la salute del legame contando anche piccoli sorrisi e battute dentro il litigio stesso. Una coppia che sa ancora dirsi «Hai ragione su questo» o sorridere di un errore comune non cade facilmente nel risentimento.",
+        "pratica": "Oggi bilancia ogni eventuale appunto con almeno un apprezzamento sincero o un piccolo gesto di calore."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Inizia le conversazioni difficili con dolcezza",
+        "testo": "Secondo le ricerche di Gottman, una discussione finisce quasi sempre nello stesso modo in cui inizia. Aprire con calma e descrivere il proprio stato d'animo evita di far scattare la guerra nei primi tre minuti.",
+        "storia": "Quando una compagna entra in cucina dicendo «Non aiuti mai in questa casa», il compagno passa subito sulla difensiva. Se inizia dicendo «Sono molto stanca stasera e mi serve una mano con i piatti», il risultato cambia nel giro di pochi secondi senza alzare la voce.",
+        "pratica": "La prossima volta che devi segnalare un problema, prepara una prima frase morbida che parli di te e non attacchi l'altro."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Accetta l'influenza dell'altro",
+        "testo": "Una relazione sana non è una gara a chi comanda, ma una squadra in cui entrambi accettano di cambiare idea per venire incontro al partner. Saper cedere terreno su una preferenza costruisce fiducia duratura.",
+        "storia": "Due partner discutono su come organizzare le vacanze estive: uno vuole il mare fermo, l'altro visitare una città d'arte. Invece di imporre la propria scelta, trovano una settimana divisa a metà. Quel compromesso dice chiaramente: «Il tuo desiderio conta quanto il mio».",
+        "pratica": "Oggi accogli volentieri una proposta o una preferenza dell'altro anche se tu avresti scelto diversamente."
+      },
+      {
+        "tema": "emozioni",
+        "titolo": "Fai una pausa quando i battiti corrono",
+        "testo": "Quando il cuore accelera e il sangue sale alla testa, la parte lucida del cervello si spegne e si dicono solo cose di cui ci si pente. Chiedere una pausa di venti minuti per calmarsi salva la discussione.",
+        "storia": "Una coppia concorda una parola chiave per fermare le liti prima che degenerino. Quando la voce si alza troppo, uno dice «Pausa, torniamo a parlarne tra mezz'ora» ed esce a fare una passeggiata. Rientrati più calmi, lo stesso problema si risolve in cinque minuti.",
+        "pratica": "Se oggi una conversazione si scalda troppo, chiedi venti minuti di pausa promettendo esattamente quando riprenderla."
+      }
+    ],
+    "idLibreria": 188
   }
 ]

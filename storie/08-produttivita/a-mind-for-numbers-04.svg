@@ -1,0 +1,15 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s211-4-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s211-4-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#14181c" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Resistance jagged line left fading into smooth golden ribbon right -->
+      <polyline points="62,216 96,174 128,254 162,168 196,246 232,196 276,198" fill="none" stroke="#888b8c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 526 198 Q 594 176 662 198 T 744 198" fill="none" stroke="#D95D39" stroke-width="6" stroke-linecap="round"/>
+      <!-- Sleek tomato timer dial -->
+      <circle cx="400" cy="198" r="136" fill="#D95D39" opacity="0.14"/><circle cx="400" cy="198" r="97.9" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.4"/>
+      <circle cx="400" cy="198" r="108" fill="#14181c" stroke="#F4F4F0" stroke-width="5"/>
+      <!-- 25-min active wedge -->
+      <path d="M 400 198 L 400 100 A 98 98 0 0 1 454.0 291.5 Z" fill="#D95D39" opacity="0.88"/>
+      <!-- Top cap / stem -->
+      <rect x="378" y="72" width="44" height="14" rx="5" fill="#F4F4F0"/>
+      <circle cx="400" cy="198" r="12" fill="#F4F4F0"/>
+      <line x1="400" y1="198" x2="454.0" y2="291.5" stroke="#F4F4F0" stroke-width="4" stroke-linecap="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

@@ -684,5 +684,233 @@
       }
     ],
     "idLibreria": 80
+  },
+  {
+    "categoria": "Produttività",
+    "libro": "Slow Productivity",
+    "autore": "Cal Newport",
+    "schede": [
+      {
+        "tema": "lavoro",
+        "titolo": "Non confondere l'affanno con il risultato",
+        "testo": "Nel lavoro d'ufficio manca una catena di montaggio visibile, così molti si giudicano da quante email evadono e quanto sembrano occupati. Questa «pseudo-produttività» riempie le ore di rumore e soffoca il lavoro che conta.",
+        "storia": "Newport descrive giornate di otto ore passate tra chat, riunioni lampo e aggiornamenti continui, in cui si esce sfiniti senza aver chiuso una sola cosa memorabile. Quando invece il lavoro si giudica dai risultati nel lungo periodo, gran parte delle urgenze sparisce.",
+        "pratica": "A fine giornata scrivi l'unica cosa utile che hai portato avanti oggi, lasciando fuori chat ed email."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Fai meno cose insieme",
+        "testo": "Aggiungere un progetto nuovo senza toglierne uno vecchio ti fa solo perdere più tempo a saltare da un'attività all'altra. Ridurre i fronti aperti è il modo più rapido per finire le cose.",
+        "storia": "Una scrittrice o un progettista con sette iniziative aperte insieme passa metà della giornata a ricordare a che punto era su ciascuna. Tenendone attive due o tre e mettendo il resto in attesa, ciascuna richiede meno tempo e viene meglio.",
+        "pratica": "Scegli al massimo tre obiettivi attivi per questa settimana e sposta tutto il resto in una lista «in attesa»."
+      },
+      {
+        "tema": "tempo",
+        "titolo": "Lavora seguendo un ritmo naturale",
+        "testo": "Nessuno riesce a spingere al massimo ogni giorno dell'anno senza bruciarsi o calare di qualità. Chi produce opere che durano alterna periodi intensi a settimane più leggere.",
+        "storia": "Newport cita scienziati e artisti che si prendevano lunghe passeggiate, pause estive o mesi lontani dalle consegne frenetiche proprio per rielaborare le idee. Quegli stacchi servivano a far prendere forma ai pensieri prima di tornare al tavolo.",
+        "pratica": "Metti oggi in calendario un giorno o una mezza giornata più leggera entro fine mese, senza riunioni superflue."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Imponi un tetto alle cose che inizi",
+        "testo": "Senza un limite scritto si dice sì per cortesia o per paura di perdere occasioni, finché si è sommersi. Fissare un numero massimo di impegni ti permette di dire «ora non posso» senza sensi di colpa.",
+        "storia": "Un freelance accettava ogni richiesta arrivata via email, convinto che si sarebbe «organizzato di sera». In poche settimane si accumularono ritardi e la qualità scese. Appena fissò un tetto massimo di clienti attivi, chi voleva lavorare con lui accettò di aspettare il proprio turno.",
+        "pratica": "Decidi un numero massimo di impegni paralleli che vuoi reggere e non accettarne uno nuovo finché non ne chiudi uno."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Rendi lento e curato ciò che lasci in giro",
+        "testo": "Se un lavoro merita attenzione, ha poco senso chiuderlo di corsa solo per passare al prossimo. Curare la qualità ti porta da solo a rallentare e a scegliere solo ciò che vale lo sforzo.",
+        "storia": "Jane Austen visse a lungo in una casa piccola senza uno studio proprio, ma dedicò anni a riscrivere e rifinire con calma pochi romanzi. Invece di rincorrere la quantità per restare sempre in giro, puntò sulla solidità dei testi. Due secoli dopo si leggono ancora.",
+        "pratica": "Prendi il lavoro più importante che hai in mano oggi e dedicagli trenta minuti extra per rifinire i dettagli che gli altri trascurano."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Difendi un rituale di lavoro profondo",
+        "testo": "Una mattina uguale ogni giorno, nello stesso posto e senza notifiche, riduce la fatica di decidere e ti aiuta a concentrarti prima. La routine batte la motivazione improvvisata.",
+        "storia": "Newport ricorda scrittori e studiosi che iniziavano sempre alla stessa ora, con la stessa tazza di caffè, lo stesso quaderno e un orario fisso per chiudere. Anche nei giorni stanchi, il corpo riconosceva il segnale e si rimetteva al lavoro in pochi minuti.",
+        "pratica": "Scegli una fascia oraria di quarantacinque minuti domani mattina e abbinale un gesto d'inizio preciso, sempre lo stesso."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Pianifica le consegne in modo realistico",
+        "testo": "Promettere scadenze troppo strette ti tiene in emergenza continua e rovina sia la concentrazione sia i rapporti. Dare un margine onesto alle stime ti fa uscire dalla fretta cronica e lavorare in modo affidabile.",
+        "storia": "Quando un gruppo stima cinque giorni per una consegna contando solo lo scenario migliore, basta un imprevisto perché tutto salti. Se invece ne chiede sette spiegando il calendario, consegna spesso in anticipo e senza notti in bianco.",
+        "pratica": "La prossima volta che devi dare una scadenza, aggiungi un giorno o un trenta per cento di margine prima di rispondere."
+      }
+    ],
+    "idLibreria": 209
+  },
+  {
+    "categoria": "Produttività",
+    "libro": "Il metodo Bullet Journal",
+    "autore": "Ryder Carroll",
+    "schede": [
+      {
+        "tema": "organizzazione",
+        "titolo": "Usa la carta per svuotare la testa",
+        "testo": "Scrivere a mano rallenta quel tanto che basta per separare ciò che ti serve dal rumore. Un quaderno diventa il posto unico dove posare pensieri, impegni e idee senza lasciarli ronzare in testa.",
+        "storia": "Ryder Carroll inventò il Bullet Journal perché faticava a restare concentrato e le app digitali lo riempivano di notifiche e opzioni inutili. Con una penna e un quaderno a puntini iniziò ad annotare tutto con pochi simboli puliti. La lentezza della carta lo costringeva a fermarsi e scegliere cosa scrivere.",
+        "pratica": "Tieni un foglio bianco vicino a te oggi e scrivi subito ogni pensiero o compito che ti distrae, invece di aprire una scheda nuova."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Separa compiti, eventi e note",
+        "testo": "Una lista infinita che mescola appuntamenti, urgenze e idee sparse diventa presto illeggibile. Usare tre simboli (punto per i compiti, cerchio per gli eventi, trattino per le note) rimette ordine a colpo d'occhio.",
+        "storia": "Davanti a una pagina piena di frasi lunghe senza struttura l'occhio si stanca e richiudi il quaderno. Nel Bullet Journal ogni riga è breve e ha già il suo segno: capisci subito cosa devi fare, cosa è fissato in agenda e cosa va ricordato.",
+        "pratica": "Riscrivi la lista di oggi usando un punto per i compiti da fare, un cerchio per gli orari fissi e un trattino per gli appunti."
+      },
+      {
+        "tema": "tempo",
+        "titolo": "Sposta i compiti non fatti con coscienza",
+        "testo": "Il metodo ti chiede di riscrivere a fine mese ciò che è rimasto in sospeso, non di copiare tutto meccanicamente. Farlo a mano ti obbliga a decidere se quella voce merita ancora tempo o se conviene cancellarla.",
+        "storia": "Carroll chiama questo passaggio «migrazione». Quando per la terza volta ti ritrovi a ricopiare «sistemare vecchie foto» o «leggere quel rapporto», viene spontaneo chiedersi: se non l'ho fatto in sessanta giorni, mi serve sul serio? In pochi minuti scompaiono i falsi doveri che appesantivano la lista.",
+        "pratica": "Prendi un compito che rimandi da più di due settimane: assegnagli un giorno preciso oppure cancellalo."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Crea un indice invece di sprecare sezioni",
+        "testo": "Non serve decidere in anticipo quante pagine serviranno per ogni progetto. Basta numerare le pagine e tenere due fogli d'indice all'inizio per ritrovare qualsiasi nota in pochi secondi senza mai restare senza spazio.",
+        "storia": "Nei quaderni divisi in sezioni rigide restano sempre trenta pagine vuote in «lavoro» e zero spazio in «idee». Con l'indice scrivi sulla prima pagina libera e aggiungi una riga all'inizio, così il quaderno segue quello che fai man mano.",
+        "pratica": "Se usi un quaderno, numera le prime dieci pagine e crea un piccolo indice nella prima facciata."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Fai una verifica breve mattina e sera",
+        "testo": "Bastano cinque minuti la mattina per guardare le priorità e cinque la sera per chiudere la giornata senza questioni in sospeso. Questo breve controllo quotidiano ti fa arrivare a letto con la testa più sgombra.",
+        "storia": "Chi apre la lista solo durante un'emergenza usa il quaderno come un archivio di arretrati. Chi lo sfoglia due volte al giorno controlla cos'è rimasto aperto, nota quello che è andato bene e sposta subito il resto.",
+        "pratica": "Stasera dedica cinque minuti a spuntare ciò che hai fatto oggi e scegliere tre priorità chiare per domani."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Proteggi la lista da tutto ciò che non serve",
+        "testo": "Un quaderno pieno di disegni complicati e tabelle decorative diventa spesso una scusa elegante per rimandare il lavoro. Un sistema funziona quando ti serve, non quando sembra bello in foto.",
+        "storia": "Molti abbandonano i diari cartacei perché sui social vedono pagine illustrate che richiedono due ore a settimana di pennarelli colorati. Carroll ricorda che il metodo originale è nato minimalista: una penna nera, poche righe pulite e nessuna ansia di sbagliare pagina.",
+        "pratica": "Togli un'incombenza estetica o una categoria inutile dal tuo sistema di organizzazione attuale."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Scomponi i grandi obiettivi in piccoli mattoni",
+        "testo": "Un progetto grosso messo come singola riga nella lista giornaliera resta fermo per settimane perché spaventa. Spezzarlo in azioni minuscole da dieci o venti minuti lo rende finalmente affrontabile.",
+        "storia": "Se scrivi «cambiare casa» o «fare il sito web», quando hai mezz'ora libera non sai da dove partire. Se scrivi invece «misurare il divano» o «abbozzare i titoli della pagina principale», hai subito un primo passo chiaro da spuntare.",
+        "pratica": "Prendi la voce più pesante della tua lista e dividila in tre piccoli passi che iniziano con un verbo d'azione."
+      }
+    ],
+    "idLibreria": 210
+  },
+  {
+    "categoria": "Produttività",
+    "libro": "A Mind for Numbers",
+    "autore": "Barbara Oakley",
+    "schede": [
+      {
+        "tema": "apprendimento",
+        "titolo": "Alterna concentrazione e mente libera",
+        "testo": "Il cervello lavora in due modalità: quella focalizzata, che spinge su un singolo passo, e quella diffusa, che collega idee lontane quando stacchi. Restare fissi allo schermo quando sei bloccato ti fa solo girare a vuoto.",
+        "storia": "Oakley racconta che Thomas Edison e Salvador Dalí sfruttavano apposta lo stato tra veglia e sonno: si sedevano con una chiave in mano e appena si assopivano la chiave cadeva, svegliandoli con un'idea fresca. Anche una doccia o una passeggiata senza telefono lasciano spazio alla modalità diffusa per sbloccare un problema ostinato.",
+        "pratica": "Quando non vieni a capo di un esercizio dopo venti minuti, chiudi il quaderno e fai una camminata breve senza auricolari."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Non rileggere: richiama dalla memoria",
+        "testo": "Sottolineare e rileggere crea l'illusione di sapere perché la pagina ti suona familiare. Chiudere il libro e ricostruire il concetto a memoria costa più fatica, ma fissa meglio ciò che studi.",
+        "storia": "Due studenti studiano lo stesso capitolo per un'ora. Il primo lo evidenzia in giallo e lo rilegge tre volte, sentendosi sicuro di sé. Il secondo lo legge una volta sola, lo chiude e scrive su un foglio bianco tutto quello che ricorda, poi controlla gli errori. Una settimana dopo il secondo ricorda molto di più.",
+        "pratica": "Dopo aver letto una pagina impegnativa, distogli lo sguardo e prova a riassumerla a voce in due frasi."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Costruisci blocchi mentali riutilizzabili",
+        "testo": "La mente riunisce più passaggi in un unico «blocco» pronto all'uso, invece di ricordare ogni dettaglio da solo. Quando un concetto diventa saldo, libera memoria per affrontare problemi più difficili.",
+        "storia": "Quando impari a guidare, all'inizio pensi separatamente a frizione, cambio, specchietti e pedali e sei subito saturo. Dopo qualche mese tutto diventa un solo gesto fluido e riesci persino a conversare col passeggero. Nello studio funziona uguale: padroneggiare un problema semplice alla volta crea i mattoni di quelli difficili.",
+        "pratica": "Ripeti un piccolo procedimento finché riesci a svolgerlo senza guardare gli appunti, così diventa un blocco stabile."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Inizia subito con la tecnica del pomodoro",
+        "testo": "Si rimanda spesso per il piccolo fastidio mentale che si prova davanti a un compito impegnativo. Concentrarti sul processo («lavoro venticinque minuti») invece che sul risultato finale riduce subito quella resistenza.",
+        "storia": "Oakley osserva che l'area del cervello legata al dolore si attiva solo prima di iniziare una cosa scomoda; appena lavori per qualche minuto, il fastidio cala in fretta. Un timer da venticinque minuti seguiti da cinque di pausa rende più facile partire anche nelle giornate storte.",
+        "pratica": "Imposta un timer di venticinque minuti sul compito che stai evitando e premiati poi con cinque minuti di pausa vera."
+      },
+      {
+        "tema": "salute",
+        "titolo": "Il sonno pulisce e consolida ciò che studi",
+        "testo": "Saltare le ore di sonno per ripassare di notte è uno dei modi peggiori per preparare una prova. Mentre dormi il cervello elimina gli scarti metabolici della giornata e rafforza le connessioni create durante lo studio.",
+        "storia": "Uno studente fa le tre di notte per memorizzare formule nuove, ma il giorno dopo davanti al foglio d'esame resta bloccato sulla prima riga e non riesce a collegare concetti semplici. Chi dorme bene e ripassa un po' la sera prima si sveglia con le idee in ordine e molta più lucidità.",
+        "pratica": "Stasera ferma lo studio o il lavoro impegnativo almeno mezz'ora prima di andare a dormire invece di rubare ore al sonno."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Spiega con metafore semplici",
+        "testo": "Se non riesci a spiegare un'idea complessa con un paragone quotidiano, probabilmente non l'hai ancora capita fino in fondo. Tradurre un concetto astratto in un'immagine concreta accende la memoria visiva.",
+        "storia": "Un insegnante di fisica spiega la corrente elettrica come acqua che scorre in un tubo, con la pressione al posto del voltaggio e un restringimento al posto della resistenza. In dieci secondi gli studenti smettono di imparare formule a memoria e capiscono come funziona un circuito.",
+        "pratica": "Prendi un concetto difficile che stai studiando e inventa una sola immagine quotidiana per spiegarlo a un amico."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Inizia dal difficile e stacca se ti blocchi",
+        "testo": "All'esame o nel lavoro complesso conviene leggere subito il problema più duro, lavorarci finché procedi e poi passare ai più facili se resti fermo. Così la mente diffusa lavora in sottofondo sul problema difficile mentre tu raccogli punti sicuri.",
+        "storia": "Oakley consiglia il «salto sul difficile»: dai un'occhiata alla domanda più complessa per caricarla in mente, abbozza due righe e se ti blocchi passa subito a un esercizio semplice. Quando torni indietro dieci minuti dopo, spesso la soluzione è molto più chiara.",
+        "pratica": "Nella prossima prova o giornata impegnativa, guarda subito l'attività più tosta e poi alterna se incontri un muro."
+      }
+    ],
+    "idLibreria": 211
+  },
+  {
+    "categoria": "Produttività",
+    "libro": "Scrum. Fare il doppio in metà tempo",
+    "autore": "Jeff Sutherland",
+    "schede": [
+      {
+        "tema": "organizzazione",
+        "titolo": "Lavora in cicli brevi chiamati sprint",
+        "testo": "I piani annuali rigidi reggono poco perché il contesto cambia mentre ci lavori sopra. Dividere il lavoro in cicli fissi di una o due settimane permette di consegnare un pezzo concreto e correggere subito la rotta.",
+        "storia": "Sutherland vide fallire molti progetti software che promettevano un grande lancio dopo diciotto mesi di lavoro chiuso in ufficio. Alla consegna metà di quanto fatto era già superato. Con cicli di due settimane i team mostravano subito qualcosa di funzionante e scoprivano errori reali quando correggerli costava ancora poco.",
+        "pratica": "Scegli un progetto lungo e definisci un risultato piccolo e concreto da completare entro venerdì prossimo."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Una riunione lampo in piedi ogni giorno",
+        "testo": "Le riunioni di un'ora spesso servono solo a chi parla di più mentre gli altri guardano l'orologio. Un confronto di quindici minuti in piedi con tre domande secche tiene tutto il gruppo allineato senza rubare la giornata.",
+        "storia": "Nel metodo Scrum ogni mattina il gruppo si ritrova in piedi alla stessa ora e ciascuno risponde a tre sole domande: cosa ho concluso ieri, cosa farò oggi e cosa mi sta bloccando. Bastano pochi minuti perché tutti vedano i colli di bottiglia prima che diventino ritardi seri.",
+        "pratica": "Prova domani a ridurre una riunione di aggiornamento a dieci minuti, rispondendo solo a: fatto, prossimo passo, blocchi."
+      },
+      {
+        "tema": "organizzazione",
+        "titolo": "Metti tutto in tre colonne visibili",
+        "testo": "Quando il lavoro resta nascosto in cartelle e chat, nessuno sa bene a che punto sia. Una lavagna con tre colonne («Da fare», «In corso» e «Fatto») mostra i progressi e mette in luce i colli di bottiglia.",
+        "storia": "Un piccolo team credeva di essere velocissimo perché tutti avevano la casella email piena e decine di attività aperte. Quando spostarono ogni compito su dei foglietti colorati divisi in tre colonne sul muro, videro subito che la colonna «In corso» esplodeva mentre «Fatto» restava vuota. Da quel giorno decisero di finire prima di aprire cose nuove.",
+        "pratica": "Disegna tre colonne su un foglio (Da fare, In corso, Fatto) e sposta solo i tuoi compiti di questa settimana."
+      },
+      {
+        "tema": "concentrazione",
+        "titolo": "Il costo nascosto del fare troppe cose insieme",
+        "testo": "Saltare da un progetto all'altro dà l'impressione di risparmiare tempo, ma brucia energia a ogni cambio di contesto. Un lavoro alla volta finisce molto prima.",
+        "storia": "Sutherland propone un esperimento rapido: prova a scrivere tre parole riga per riga, poi riscrivile passando di continuo da una colonna all'altra una lettera per volta. Il tempo raddoppia e spuntano errori banali. Negli uffici succede lo stesso a ogni cambio di finestra.",
+        "pratica": "Scegli un solo compito prioritario per la prossima ora e chiudi tutte le finestre che non servono a quello."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Riconosci subito gli sprechi e i blocchi",
+        "testo": "Metà delle ore perse nel lavoro nasce da cose piccole che tutti danno per scontate: approvazioni lente, attese di materiali, riunioni inutili. Eliminare un solo ostacolo ricorrente accelera l'intero gruppo più di qualsiasi straordinario.",
+        "storia": "Un gruppo perdeva mezza giornata a settimana aspettando il via libera di un unico responsabile per modifiche minime. Invece di fare straordinari la sera, fissarono criteri chiari per decidere in autonomia. Nel giro di un mese la produttività salì senza ore extra.",
+        "pratica": "Scrivi l'unico ostacolo ricorrente che ti rallenta ogni settimana e chiedi oggi cosa serve per toglierlo."
+      },
+      {
+        "tema": "apprendimento",
+        "titolo": "Fai una piccola revisione a fine ciclo",
+        "testo": "Se finisci un progetto e corri subito al successivo senza fermarti a guardare cos'è successo, ripeterai sempre gli stessi errori. Pochi minuti di confronto sincero a fine settimana migliorano tutto il mese seguente.",
+        "storia": "Alla fine di ogni sprint le squadre Scrum si fermano per la «retrospettiva»: niente processi alle persone, solo due domande pratiche sul metodo. Cosa ha funzionato bene e merita di restare? Qual è la singola piccola modifica che vogliamo provare la settimana prossima per lavorare meglio?",
+        "pratica": "Venerdì prossimo prenditi dieci minuti per annotare una cosa da ripetere e una sola da cambiare la settimana successiva."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "La felicità del team misura la velocità futura",
+        "testo": "Un gruppo spremuto corre forte per una settimana, poi commette errori e perde persone in gamba. Autonomia, obiettivi chiari e rispetto dei ritmi rendono la velocità sostenibile nel tempo.",
+        "storia": "Sutherland faceva misurare ai gruppi tre cose semplici a fine ciclo: la soddisfazione per il ruolo, la fiducia nella squadra e il senso che l'azienda andasse nella giusta direzione. Notò che un calo di serenità prevedeva quasi sempre un calo di qualità e consegne mancate nei mesi successivi.",
+        "pratica": "Chiedi oggi a una persona con cui lavori cosa potresti fare per renderle la settimana più semplice e chiara."
+      }
+    ],
+    "idLibreria": 212
   }
 ]

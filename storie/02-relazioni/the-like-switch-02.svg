@@ -1,0 +1,28 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s187-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s187-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle circular framing behind both faces -->
+      <circle cx="244" cy="212" r="118" fill="none" stroke="#d69e8f" stroke-width="2" stroke-dasharray="5 8" opacity="0.35"/>
+      <circle cx="536" cy="212" r="134" fill="#E8846B" opacity="0.16"/><circle cx="536" cy="212" r="96.5" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.45"/>
+      <!-- LEFT: Closed tense flat face -->
+      <g transform="translate(244, 212)" opacity="0.65">
+        <circle cx="0" cy="0" r="80" fill="#512820" stroke="#d69e8f" stroke-width="4"/>
+        <line x1="-40" y1="-28" x2="-12" y2="-22" stroke="#d69e8f" stroke-width="5" stroke-linecap="round"/>
+        <line x1="40" y1="-28" x2="12" y2="-22" stroke="#d69e8f" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="-26" cy="-10" r="6" fill="#d69e8f"/>
+        <circle cx="26" cy="-10" r="6" fill="#d69e8f"/>
+        <line x1="-26" y1="30" x2="26" y2="30" stroke="#d69e8f" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- RIGHT: Warm tilted head + raised eyebrow flash + welcoming smile -->
+      <g transform="translate(536, 212) rotate(10)">
+        <circle cx="0" cy="0" r="86" fill="#F7F3EC"/>
+        <!-- Eyebrow flash upward arcs -->
+        <path d="M -46 -38 Q -28 -58 -10 -40" fill="none" stroke="#E8846B" stroke-width="6" stroke-linecap="round"/>
+        <path d="M 10 -40 Q 28 -58 46 -38" fill="none" stroke="#E8846B" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="-28" cy="-16" r="8" fill="#512820"/>
+        <circle cx="28" cy="-16" r="8" fill="#512820"/>
+        <!-- Genuine warm smile -->
+        <path d="M -38 18 Q 0 58 38 18" fill="none" stroke="#E8846B" stroke-width="9" stroke-linecap="round"/>
+      </g>
+      <polygon points="648,114 651.92,124.08 662,128 651.92,131.92 648,142 644.08,131.92 634,128 644.08,124.08" fill="#E8846B"/>
+      <polygon points="426,124 428.8,131.2 436,134 428.8,136.8 426,144 423.2,136.8 416,134 423.2,131.2" fill="#F7F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

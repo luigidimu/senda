@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s199-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s199-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#171827" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Calm sun orb feeding top reservoir -->
+      <circle cx="180" cy="128" r="62" fill="#E07A5F" opacity="0.14"/><circle cx="180" cy="128" r="44.6" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.4"/>
+      <circle cx="180" cy="128" r="26" fill="#E07A5F"/>
+      <!-- Horizontal automated pipe carrying steady golden droplets -->
+      <rect x="218" y="182" width="346" height="24" rx="12" fill="#171827" stroke="#F5F3EE" stroke-width="3"/>
+      <circle cx="272" cy="194" r="7" fill="#E07A5F"/>
+      <circle cx="348" cy="194" r="7" fill="#E07A5F"/>
+      <circle cx="424" cy="194" r="7" fill="#E07A5F"/>
+      <circle cx="500" cy="194" r="7" fill="#E07A5F"/>
+      <!-- Small gear driving automation -->
+      <polygon points="218.0,232.0 205.9,242.7 206.9,258.9 190.7,257.9 180.0,270.0 169.3,257.9 153.1,258.9 154.1,242.7 142.0,232.0 154.1,221.3 153.1,205.1 169.3,206.1 180.0,194.0 190.7,206.1 206.9,205.1 205.9,221.3" fill="#8f5656"/><circle cx="180" cy="232" r="12.3" fill="#222138"/><circle cx="180" cy="232" r="4.8" fill="#F5F3EE"/>
+      <!-- Shielded automatic savings vault receiving steady flow on right -->
+      <rect x="564" y="170" width="146" height="192" rx="28" fill="#F5F3EE" opacity="0.12"/><rect x="596.7" y="162" width="80.6" height="18" rx="6" fill="none" stroke="#F5F3EE" stroke-width="4"/><rect x="574" y="180" width="126" height="176" rx="20" fill="#171827" fill-opacity="0.58" stroke="#F5F3EE" stroke-width="4"/><line x1="590" y1="204" x2="590" y2="332" stroke="#F5F3EE" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+      <rect x="594" y="256" width="86" height="80" rx="10" fill="#E07A5F" opacity="0.88"/>
+      <!-- Calm shield checkmark hovering above stormy cloud -->
+      <circle cx="637" cy="134" r="22" fill="#E07A5F"/><polyline points="626.4,134.9 634.4,143.2 648.4,126.1" fill="none" stroke="#F5F3EE" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 326 322 Q 338 292 368 296 Q 388 278 416 294 Q 440 296 436 324 Z" fill="#8d8a99" opacity="0.38"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

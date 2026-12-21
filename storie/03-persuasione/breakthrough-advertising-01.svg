@@ -1,0 +1,15 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s190-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s190-1-sfondo)"/><g class="opera">
+      <!-- Broad river waves flowing in from left -->
+      <path d="M 48 112 Q 164 112 248 164 T 412 204" fill="none" stroke="#a06335" stroke-width="18" stroke-linecap="round" opacity="0.6"/>
+      <path d="M 48 224 Q 178 224 274 224 T 412 224" fill="none" stroke="#F4EFE6" stroke-width="20" stroke-linecap="round" opacity="0.85"/>
+      <path d="M 48 336 Q 164 336 248 284 T 412 244" fill="none" stroke="#a06335" stroke-width="18" stroke-linecap="round" opacity="0.6"/>
+      <!-- Angled channel gates focusing stream -->
+      <polygon points="274,78 308,78 446,184 412,184" fill="#32131b" stroke="#F4EFE6" stroke-width="3"/>
+      <polygon points="274,372 308,372 446,266 412,266" fill="#32131b" stroke="#F4EFE6" stroke-width="3"/>
+      <!-- Concentrated luminous output jet -->
+      <circle cx="640" cy="224" r="96" fill="#C89B3C" opacity="0.16"/><circle cx="640" cy="224" r="69.1" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.45"/>
+      <line x1="422" y1="224" x2="626" y2="224" stroke="#C89B3C" stroke-width="32" stroke-linecap="round"/>
+      <polygon points="698,224 612,174 612,274" fill="#C89B3C"/>
+      <!-- Small wellness/spine ease spark inside arrow head -->
+      <polygon points="640,202 646.16,217.84 662,224 646.16,230.16 640,246 633.84,230.16 618,224 633.84,217.84" fill="#F4EFE6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

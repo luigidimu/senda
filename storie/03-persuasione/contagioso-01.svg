@@ -1,0 +1,20 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s191-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s191-1-sfondo)"/><g class="opera">
+      <rect x="0" y="378" width="800" height="72" fill="#32131b" opacity="0.5"/><line x1="0" y1="378" x2="800" y2="378" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle radiating light spilling out onto floor -->
+      <polygon points="366,118 456,118 612,378 366,378" fill="#C89B3C" opacity="0.22"/>
+      <!-- Retro phone booth body -->
+      <rect x="274" y="88" width="164" height="290" rx="14" fill="#32131b" stroke="#F4EFE6" stroke-width="4"/>
+      <rect x="292" y="106" width="128" height="22" rx="4" fill="#C89B3C"/>
+      <!-- Glowing interior door ajar -->
+      <rect x="296" y="142" width="120" height="220" rx="6" fill="#C89B3C" opacity="0.88"/>
+      <polygon points="296,142 362,158 362,378 296,362" fill="#4f1924" stroke="#F4EFE6" stroke-width="3"/>
+      <rect x="312" y="176" width="34" height="58" rx="3" fill="#F4EFE6" opacity="0.2"/>
+      <rect x="312" y="248" width="34" height="58" rx="3" fill="#F4EFE6" opacity="0.2"/>
+      <circle cx="348" cy="272" r="5" fill="#C89B3C"/>
+      <!-- Twinkling secret stars floating inside doorway -->
+      <polygon points="388,186 391.36,194.64 400,198 391.36,201.36 388,210 384.64,201.36 376,198 384.64,194.64" fill="#F4EFE6"/>
+      <polygon points="398,249 400.52,255.48 407,258 400.52,260.52 398,267 395.48,260.52 389,258 395.48,255.48" fill="#F4EFE6"/>
+      <!-- Two intrigued silhouettes stepping toward the secret glow -->
+      <g opacity="1.0"><circle cx="526" cy="224" r="17.2" fill="#F4EFE6"/><path d="M 502.6 305.1 L 502.6 270.8 A 23.4 23.4 0 0 1 549.4 270.8 L 549.4 305.1 Z" fill="#F4EFE6"/><rect x="508.8" y="303.1" width="14.0" height="53.0" rx="3.9" fill="#F4EFE6"/><rect x="529.1" y="303.1" width="14.0" height="53.0" rx="3.9" fill="#F4EFE6"/></g>
+      <g opacity="1.0"><circle cx="604" cy="232" r="16.3" fill="#a06335"/><path d="M 581.8 309.0 L 581.8 276.4 A 22.2 22.2 0 0 1 626.2 276.4 L 626.2 309.0 Z" fill="#a06335"/><rect x="587.7" y="307.0" width="13.3" height="50.3" rx="3.7" fill="#a06335"/><rect x="607.0" y="307.0" width="13.3" height="50.3" rx="3.7" fill="#a06335"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

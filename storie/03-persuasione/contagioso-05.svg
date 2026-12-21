@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s191-5-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s191-5-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Branching share links -->
+      <line x1="364" y1="224" x2="564" y2="126" stroke="#C89B3C" stroke-width="3.5" stroke-dasharray="6 7"/>
+      <line x1="364" y1="224" x2="664" y2="212" stroke="#F4EFE6" stroke-width="3.5" stroke-dasharray="6 7"/>
+      <line x1="364" y1="224" x2="576" y2="312" stroke="#C89B3C" stroke-width="3.5" stroke-dasharray="6 7"/>
+      <!-- Cleanly peeled corn cob hero left -->
+      <circle cx="256" cy="224" r="118" fill="#C89B3C" opacity="0.14"/><circle cx="256" cy="224" r="85.0" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.36"/>
+      <ellipse cx="256" cy="212" rx="52" ry="98" fill="#C89B3C" stroke="#F4EFE6" stroke-width="3"/>
+      <!-- Kernel texture grid -->
+      <line x1="214" y1="154" x2="298" y2="154" stroke="#32131b" stroke-width="2" opacity="0.28"/><line x1="214" y1="178" x2="298" y2="178" stroke="#32131b" stroke-width="2" opacity="0.28"/><line x1="214" y1="202" x2="298" y2="202" stroke="#32131b" stroke-width="2" opacity="0.28"/><line x1="214" y1="226" x2="298" y2="226" stroke="#32131b" stroke-width="2" opacity="0.28"/><line x1="214" y1="250" x2="298" y2="250" stroke="#32131b" stroke-width="2" opacity="0.28"/><line x1="214" y1="274" x2="298" y2="274" stroke="#32131b" stroke-width="2" opacity="0.28"/>
+      <line x1="238" y1="122" x2="238" y2="298" stroke="#32131b" stroke-width="2" opacity="0.24"/>
+      <line x1="274" y1="122" x2="274" y2="298" stroke="#32131b" stroke-width="2" opacity="0.24"/>
+      <!-- Fanning peeled husks -->
+      <path d="M 224 274 Q 152 296 156 356 Q 214 334 256 308 Z" fill="#F4EFE6" opacity="0.88"/>
+      <path d="M 288 274 Q 360 296 356 356 Q 298 334 256 308 Z" fill="#F4EFE6" opacity="0.88"/>
+      <!-- Helpful share chat bubbles -->
+      <rect x="522" y="100" width="84" height="52" rx="16" fill="#32131b" stroke="#C89B3C" stroke-width="3"/><circle cx="564" cy="126" r="14" fill="#C89B3C"/><polyline points="557.3,126.6 562.3,131.9 571.3,121.0" fill="none" stroke="#F4EFE6" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/><rect x="622" y="186" width="84" height="52" rx="16" fill="#32131b" stroke="#C89B3C" stroke-width="3"/><circle cx="664" cy="212" r="14" fill="#C89B3C"/><polyline points="657.3,212.6 662.3,217.9 671.3,207.0" fill="none" stroke="#F4EFE6" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/><rect x="534" y="286" width="84" height="52" rx="16" fill="#32131b" stroke="#C89B3C" stroke-width="3"/><circle cx="576" cy="312" r="14" fill="#C89B3C"/><polyline points="569.3,312.6 574.3,317.9 583.3,307.0" fill="none" stroke="#F4EFE6" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

@@ -1,0 +1,24 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s210-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s210-2-sfondo)"/><g class="opera">
+      <!-- Open journal spread -->
+      <rect x="92" y="68" width="616" height="314" rx="14" fill="#F4F4F0"/>
+      <line x1="400" y1="68" x2="400" y2="382" stroke="#14181c" stroke-width="4" opacity="0.35"/>
+      <!-- Left page: dense exhausting wall of wavy lines -->
+      <g opacity="0.45">
+        <line x1="126" y1="118" x2="362" y2="118" stroke="#14181c" stroke-width="7" stroke-linecap="round"/><line x1="126" y1="142" x2="338" y2="142" stroke="#14181c" stroke-width="7" stroke-linecap="round"/><line x1="126" y1="166" x2="362" y2="166" stroke="#14181c" stroke-width="7" stroke-linecap="round"/><line x1="126" y1="190" x2="338" y2="190" stroke="#14181c" stroke-width="7" stroke-linecap="round"/><line x1="126" y1="214" x2="362" y2="214" stroke="#14181c" stroke-width="7" stroke-linecap="round"/><line x1="126" y1="238" x2="338" y2="238" stroke="#14181c" stroke-width="7" stroke-linecap="round"/><line x1="126" y1="262" x2="362" y2="262" stroke="#14181c" stroke-width="7" stroke-linecap="round"/><line x1="126" y1="286" x2="338" y2="286" stroke="#14181c" stroke-width="7" stroke-linecap="round"/><line x1="126" y1="310" x2="362" y2="310" stroke="#14181c" stroke-width="7" stroke-linecap="round"/><line x1="126" y1="334" x2="338" y2="334" stroke="#14181c" stroke-width="7" stroke-linecap="round"/>
+      </g>
+      <!-- Right page: clean categorized rows (dot, circle, dash) -->
+      <circle cx="552" cy="224" r="126" fill="#D95D39" opacity="0.1"/><circle cx="552" cy="224" r="90.7" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.3"/>
+      <!-- Task bullets -->
+      <circle cx="446" cy="126" r="7" fill="#D95D39"/>
+      <line x1="472" y1="126" x2="646" y2="126" stroke="#14181c" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="446" cy="168" r="7" fill="#D95D39"/>
+      <line x1="472" y1="168" x2="616" y2="168" stroke="#14181c" stroke-width="6" stroke-linecap="round"/>
+      <!-- Event bullets -->
+      <circle cx="446" cy="224" r="8" fill="none" stroke="#D95D39" stroke-width="3.5"/>
+      <line x1="472" y1="224" x2="634" y2="224" stroke="#14181c" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="446" cy="266" r="8" fill="none" stroke="#D95D39" stroke-width="3.5"/>
+      <line x1="472" y1="266" x2="594" y2="266" stroke="#14181c" stroke-width="6" stroke-linecap="round"/>
+      <!-- Note bullets -->
+      <line x1="436" y1="322" x2="456" y2="322" stroke="#14181c" stroke-width="5" stroke-linecap="round"/>
+      <line x1="472" y1="322" x2="652" y2="322" stroke="#14181c" stroke-width="6" stroke-linecap="round" opacity="0.58"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

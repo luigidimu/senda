@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s202-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#162A3A"/><stop offset="1" stop-color="#12212d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#12212d"/><rect class="sfondo" width="800" height="450" fill="url(#s202-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#0d1820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F6F3EB" stroke-width="1.6" opacity="0.2"/>
+      <!-- Subtle chart grid -->
+      <line x1="76" y1="84" x2="724" y2="84" stroke="#F6F3EB" stroke-width="1" opacity="0.1"/><line x1="76" y1="140" x2="724" y2="140" stroke="#F6F3EB" stroke-width="1" opacity="0.1"/><line x1="76" y1="196" x2="724" y2="196" stroke="#F6F3EB" stroke-width="1" opacity="0.1"/><line x1="76" y1="252" x2="724" y2="252" stroke="#F6F3EB" stroke-width="1" opacity="0.1"/><line x1="76" y1="308" x2="724" y2="308" stroke="#F6F3EB" stroke-width="1" opacity="0.1"/>
+      <!-- Volatile startup rocket curve (spikes then crashes) -->
+      <polyline points="86,282 178,246 254,116 330,72 396,174 446,326 520,342"
+                fill="none" stroke="#828a8f" stroke-width="5" stroke-dasharray="9 6" stroke-linejoin="round"/>
+      <polygon points="330,52 344,82 316,82" fill="#828a8f"/>
+      <circle cx="446" cy="326" r="9" fill="#12212d" stroke="#828a8f" stroke-width="3"/>
+      <!-- Downward splash lines at crash -->
+      <line x1="428" y1="306" x2="412" y2="288" stroke="#828a8f" stroke-width="2.5" opacity="0.6"/>
+      <line x1="464" y1="306" x2="480" y2="288" stroke="#828a8f" stroke-width="2.5" opacity="0.6"/>
+      <!-- Steady food-brand track with regular golden dividend coins -->
+      <path d="M 86 308 L 218 282 L 350 256 L 482 228 L 614 198 L 716 174"
+            fill="none" stroke="#C59B43" stroke-width="8" stroke-linecap="round"/>
+      <g><circle cx="164" cy="293" r="14" fill="#C59B43" stroke="#F6F3EB" stroke-width="2.5"/><line x1="164" y1="307" x2="164" y2="376" stroke="#F6F3EB" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.28"/></g><g><circle cx="284" cy="269" r="14" fill="#C59B43" stroke="#F6F3EB" stroke-width="2.5"/><line x1="284" y1="283" x2="284" y2="376" stroke="#F6F3EB" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.28"/></g><g><circle cx="404" cy="244" r="14" fill="#C59B43" stroke="#F6F3EB" stroke-width="2.5"/><line x1="404" y1="258" x2="404" y2="376" stroke="#F6F3EB" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.28"/></g><g><circle cx="524" cy="219" r="14" fill="#C59B43" stroke="#F6F3EB" stroke-width="2.5"/><line x1="524" y1="233" x2="524" y2="376" stroke="#F6F3EB" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.28"/></g><g><circle cx="644" cy="191" r="14" fill="#C59B43" stroke="#F6F3EB" stroke-width="2.5"/><line x1="644" y1="205" x2="644" y2="376" stroke="#F6F3EB" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.28"/></g>
+      <circle cx="716" cy="174" r="42" fill="#C59B43" opacity="0.18"/><circle cx="716" cy="174" r="30.2" fill="none" stroke="#C59B43" stroke-width="1.8" opacity="0.48"/>
+      <circle cx="716" cy="174" r="12" fill="#F6F3EB"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F6F3EB" stroke-opacity=".13"/></svg>

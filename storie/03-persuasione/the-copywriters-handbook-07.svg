@@ -1,0 +1,17 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s192-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s192-7-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <!-- Dashed stepping path curving from bottom-left to open doorway -->
+      <circle cx="118" cy="316" r="16" fill="#ae8386" opacity="0.65"/>
+      <circle cx="194" cy="288" r="18" fill="#8e5159"/>
+      <circle cx="278" cy="264" r="20" fill="#F4EFE6"/>
+      <line x1="308" y1="256" x2="424" y2="234" stroke="#C89B3C" stroke-width="6" stroke-dasharray="9 8"/>
+      <polygon points="442,230 412,216 416,248" fill="#C89B3C"/>
+      <!-- Highlighted single target calendar square -->
+      <rect x="464" y="138" width="128" height="128" rx="14" fill="#32131b" stroke="#C89B3C" stroke-width="4"/>
+      <rect x="464" y="138" width="128" height="32" rx="10" fill="#C89B3C"/>
+      <circle cx="528" cy="218" r="28" fill="#F4EFE6"/><polyline points="514.6,219.1 524.6,229.8 542.6,207.9" fill="none" stroke="#32131b" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Glowing open doorway right behind -->
+      <circle cx="662" cy="224" r="96" fill="#C89B3C" opacity="0.14"/><circle cx="662" cy="224" r="69.1" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.42"/>
+      <rect x="622" y="102" width="96" height="274" rx="10" fill="#C89B3C" stroke="#F4EFE6" stroke-width="4"/>
+      <polygon points="622,102 686,128 686,356 622,376" fill="#4f1924" stroke="#F4EFE6" stroke-width="3"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

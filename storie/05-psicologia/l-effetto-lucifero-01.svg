@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s198-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s198-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#171827" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Slatted wooden barrel/basket silhouette casting dark shadows -->
+      <path d="M 244 196 L 556 196 L 516 376 L 284 376 Z" fill="#171827" stroke="#8d8a99" stroke-width="4"/>
+      <line x1="258" y1="254" x2="542" y2="254" stroke="#8d8a99" stroke-width="5"/>
+      <line x1="272" y1="316" x2="528" y2="316" stroke="#8d8a99" stroke-width="5"/>
+      <!-- Vertical prison-bar slats inside -->
+      <line x1="304" y1="196" x2="312" y2="376" stroke="#222138" stroke-width="6" opacity="0.55"/><line x1="342" y1="196" x2="346" y2="376" stroke="#222138" stroke-width="6" opacity="0.55"/><line x1="380" y1="196" x2="380" y2="376" stroke="#222138" stroke-width="6" opacity="0.55"/><line x1="418" y1="196" x2="414" y2="376" stroke="#222138" stroke-width="6" opacity="0.55"/><line x1="456" y1="196" x2="448" y2="376" stroke="#222138" stroke-width="6" opacity="0.55"/><line x1="494" y1="196" x2="482" y2="376" stroke="#222138" stroke-width="6" opacity="0.55"/>
+      <!-- Apples sitting across rim of basket -->
+      <circle cx="332" cy="186" r="28" fill="#F5F3EE" opacity="0.9"/>
+      <circle cx="468" cy="186" r="28" fill="#F5F3EE" opacity="0.9"/>
+      <!-- Spotlighted changed apple in center -->
+      <circle cx="400" cy="168" r="72" fill="#E07A5F" opacity="0.18"/><circle cx="400" cy="168" r="51.8" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.45"/>
+      <circle cx="400" cy="168" r="34" fill="#E07A5F"/>
+      <path d="M 400 134 Q 406 112 422 110" fill="none" stroke="#F5F3EE" stroke-width="4" stroke-linecap="round"/>
+      <!-- Subtle radiating dark context brackets framing the whole basket -->
+      <path d="M 196 154 L 166 154 L 166 376 L 196 376" fill="none" stroke="#E07A5F" stroke-width="3" opacity="0.55"/>
+      <path d="M 604 154 L 634 154 L 634 376 L 604 376" fill="none" stroke="#E07A5F" stroke-width="3" opacity="0.55"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

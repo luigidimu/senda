@@ -1,0 +1,13 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s200-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s200-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#171827" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <!-- Center glowing marble jar -->
+      <rect x="310" y="136" width="180" height="234" rx="28" fill="#F5F3EE" opacity="0.12"/><rect x="348.8" y="128" width="102.4" height="18" rx="6" fill="none" stroke="#F5F3EE" stroke-width="4"/><rect x="320" y="146" width="160" height="218" rx="20" fill="#171827" fill-opacity="0.58" stroke="#F5F3EE" stroke-width="4"/><line x1="336" y1="170" x2="336" y2="340" stroke="#F5F3EE" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+      <circle cx="356" cy="330" r="16" fill="#E07A5F"/><circle cx="394" cy="334" r="16" fill="#F5F3EE"/><circle cx="432" cy="330" r="16" fill="#8f5656"/><circle cx="372" cy="300" r="16" fill="#F5F3EE"/><circle cx="412" cy="302" r="16" fill="#E07A5F"/><circle cx="446" cy="304" r="16" fill="#F5F3EE"/><circle cx="348" cy="272" r="16" fill="#8f5656"/><circle cx="388" cy="268" r="16" fill="#E07A5F"/><circle cx="428" cy="270" r="16" fill="#F5F3EE"/><circle cx="366" cy="238" r="16" fill="#F5F3EE"/><circle cx="408" cy="238" r="16" fill="#8f5656"/>
+      <!-- Single new glowing marble dropping in smoothly from above -->
+      <path d="M 400 44 L 400 112" fill="none" stroke="#E07A5F" stroke-width="3" stroke-dasharray="5 6"/>
+      <circle cx="400" cy="86" r="40" fill="#E07A5F" opacity="0.22"/><circle cx="400" cy="86" r="28.8" fill="none" stroke="#E07A5F" stroke-width="1.8" opacity="0.55"/>
+      <circle cx="400" cy="86" r="18" fill="#E07A5F"/>
+      <circle cx="394" cy="80" r="5" fill="#F5F3EE" opacity="0.72"/>
+      <!-- One faded broken marble drifting away on left -->
+      <circle cx="192" cy="212" r="15" fill="none" stroke="#8d8a99" stroke-width="2.5" stroke-dasharray="4 5" opacity="0.5"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

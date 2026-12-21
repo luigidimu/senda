@@ -1,0 +1,18 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s194-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#1F4E46"/><stop offset="1" stop-color="#183a35"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#183a35"/><rect class="sfondo" width="800" height="450" fill="url(#s194-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#112726" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F5F2EB" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#112726" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F5F2EB" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Nearly drained jar under oversized boulder goal -->
+      <rect x="159.0" y="182" width="81.9" height="18" rx="6" fill="none" stroke="#869d95" stroke-width="4"/><rect x="136" y="200" width="128" height="166" rx="20" fill="#112726" fill-opacity="0.58" stroke="#869d95" stroke-width="4"/><line x1="152" y1="224" x2="152" y2="342" stroke="#869d95" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+      <rect x="148" y="330" width="104" height="24" rx="8" fill="#869d95" opacity="0.55"/>
+      <rect x="122" y="88" width="156" height="62" rx="12" fill="#112726" stroke="#869d95" stroke-width="3.5"/>
+      <!-- RIGHT: Full radiant willpower jar gently fueling a crisp pen nib -->
+      <rect x="486" y="166" width="148" height="206" rx="28" fill="#E09F3E" opacity="0.12"/><rect x="519.0" y="158" width="81.9" height="18" rx="6" fill="none" stroke="#E09F3E" stroke-width="4"/><rect x="496" y="176" width="128" height="190" rx="20" fill="#112726" fill-opacity="0.58" stroke="#E09F3E" stroke-width="4"/><line x1="512" y1="200" x2="512" y2="342" stroke="#E09F3E" stroke-width="2.2" opacity="0.22" stroke-linecap="round"/>
+      <rect x="508" y="204" width="104" height="148" rx="12" fill="#E09F3E" opacity="0.88"/>
+      <rect x="508" y="204" width="104" height="24" rx="8" fill="#F5F2EB" opacity="0.34"/>
+      <!-- Small feather/pen gracefully gliding right -->
+      <g transform="translate(668, 224) rotate(-32)">
+        <polygon points="0,0 24,-9 24,9" fill="#F5F2EB"/>
+        <rect x="24" y="-9" width="84" height="18" rx="4" fill="#E09F3E"/>
+      </g>
+      <polygon points="560,112 563.92,122.08 574,126 563.92,129.92 560,140 556.08,129.92 546,126 556.08,122.08" fill="#E09F3E"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F2EB" stroke-opacity=".13"/></svg>

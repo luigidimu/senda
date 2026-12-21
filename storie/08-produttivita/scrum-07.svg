@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s212-7-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s212-7-sfondo)"/><g class="opera">
+      <rect x="0" y="370" width="800" height="80" fill="#14181c" opacity="0.5"/><line x1="0" y1="370" x2="800" y2="370" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <!-- Three foundational well-being orbs -->
+      <circle cx="224" cy="294" r="48" fill="#D95D39" opacity="0.12"/><circle cx="224" cy="294" r="34.6" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.3"/>
+      <circle cx="224" cy="294" r="30" fill="#14181c" stroke="#F4F4F0" stroke-width="3"/>
+      <path d="M 224 307 C 204 294 202 278 214 276 C 220 275 223 279 224 282 C 225 279 228 275 234 276 C 246 278 244 294 224 307 Z" fill="#D95D39"/>
+
+      <circle cx="400" cy="294" r="48" fill="#D95D39" opacity="0.12"/><circle cx="400" cy="294" r="34.6" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.3"/>
+      <circle cx="400" cy="294" r="30" fill="#14181c" stroke="#F4F4F0" stroke-width="3"/>
+      <polygon points="400,276 416,284 416,302 400,312 384,302 384,284" fill="#F4F4F0"/>
+
+      <circle cx="576" cy="294" r="48" fill="#D95D39" opacity="0.12"/><circle cx="576" cy="294" r="34.6" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.3"/>
+      <circle cx="576" cy="294" r="30" fill="#14181c" stroke="#D95D39" stroke-width="3"/>
+      <polygon points="576,274 588,294 576,314 564,294" fill="#D95D39"/>
+      <!-- Rising future velocity arc above -->
+      <path d="M 118 228 Q 348 206 664 92" fill="none" stroke="#D95D39" stroke-width="7" stroke-linecap="round"/>
+      <polygon points="684,84 654,78 666,108" fill="#D95D39"/>
+      <circle cx="224" cy="212" r="9" fill="#F4F4F0"/>
+      <circle cx="400" cy="182" r="9" fill="#F4F4F0"/>
+      <circle cx="576" cy="126" r="10" fill="#F4F4F0"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

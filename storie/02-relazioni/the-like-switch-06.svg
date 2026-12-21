@@ -1,0 +1,15 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s187-6-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s187-6-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Two opposing profile circles at left & right edges -->
+      <circle cx="116" cy="216" r="46" fill="#F7F3EC"/>
+      <circle cx="684" cy="216" r="46" fill="#E8846B"/>
+      <circle cx="400" cy="216" r="134" fill="#E8846B" opacity="0.12"/><circle cx="400" cy="216" r="96.5" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.35"/>
+      <!-- Fast choppy wave on left gradually slowing into smooth harmonious sine -->
+      <path d="M 180 216 L 198 158 L 216 274 L 234 166 L 252 266 L 274 182 L 298 250 Q 328 170 364 216 T 448 216 T 540 216 T 624 216"
+            fill="none" stroke="#F7F3EC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Matching mirrored companion wave in accent color -->
+      <path d="M 364 216 Q 406 272 448 216 T 540 216 T 624 216"
+            fill="none" stroke="#E8846B" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="448" cy="216" r="9" fill="#E8846B"/>
+      <circle cx="540" cy="216" r="9" fill="#F7F3EC"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>

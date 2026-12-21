@@ -1,0 +1,21 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s191-3-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s191-3-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#32131b" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F4EFE6" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Low-arousal sadness/resignation cloud sinking down -->
+      <g opacity="0.56">
+        <path d="M 118 176 Q 124 134 166 134 Q 194 110 232 128 Q 272 120 286 154 Q 308 164 294 188 L 136 188 Z"
+              fill="#ae8386"/>
+        <line x1="158" y1="208" x2="150" y2="254" stroke="#ae8386" stroke-width="4" stroke-linecap="round"/>
+        <line x1="204" y1="216" x2="196" y2="262" stroke="#ae8386" stroke-width="4" stroke-linecap="round"/>
+        <line x1="250" y1="208" x2="242" y2="254" stroke="#ae8386" stroke-width="4" stroke-linecap="round"/>
+        <rect x="148" y="294" width="112" height="58" rx="8" fill="#32131b" stroke="#ae8386" stroke-width="3"/>
+      </g>
+      <!-- RIGHT: High-arousal awe/action paper airplane soaring upward with spark burst -->
+      <circle cx="608" cy="174" r="126" fill="#C89B3C" opacity="0.14"/><circle cx="608" cy="174" r="90.7" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.42"/>
+      <path d="M 468 328 Q 528 286 562 232" fill="none" stroke="#C89B3C" stroke-width="5" stroke-dasharray="8 8"/>
+      <polygon points="694,104 494,196 588,218 608,298" fill="#F4EFE6"/>
+      <polygon points="694,104 588,218 608,298" fill="#C89B3C" opacity="0.88"/>
+      <polygon points="664,196 668.48,207.52 680,212 668.48,216.48 664,228 659.52,216.48 648,212 659.52,207.52" fill="#C89B3C"/>
+      <polygon points="524,109 527.64,118.36 537,122 527.64,125.64 524,135 520.36,125.64 511,122 520.36,118.36" fill="#F4EFE6"/>
+      <polygon points="716,166 718.8,173.2 726,176 718.8,178.8 716,186 713.2,178.8 706,176 713.2,173.2" fill="#F4EFE6"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

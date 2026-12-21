@@ -799,5 +799,233 @@
       }
     ],
     "idLibreria": 50
+  },
+  {
+    "categoria": "Psicologia",
+    "libro": "Intelligenza sociale",
+    "autore": "Daniel Goleman",
+    "schede": [
+      {
+        "tema": "relazioni",
+        "titolo": "Le emozioni si trasmettono in pochi secondi",
+        "testo": "Attraverso i neuroni specchio e segnali minimi del viso, cogliamo lo stato d'animo di chi ci sta accanto in pochi millisecondi. In ogni incontro lasciamo una traccia emotiva che l'altro si porta dietro anche dopo i saluti.",
+        "storia": "Entri in ufficio di buon umore e sali in ascensore con un collega teso, che fissa il pavimento senza parlare. Quando arrivi alla scrivania hai le spalle un po' rigide e l'umore più cupo, anche se nessuno si è lamentato. Goleman chiama questo passaggio rapido un ponte invisibile tra due sistemi nervosi.",
+        "pratica": "Prima di entrare in una stanza o in una riunione, fai due respiri lenti per non scaricare sugli altri la fretta che ti porti dietro."
+      },
+      {
+        "tema": "mente",
+        "titolo": "La strada bassa corre più veloce della ragione",
+        "testo": "Nelle relazioni usiamo due circuiti: la strada bassa è automatica, veloce ed emotiva; la strada alta è lenta e riflessiva. Quasi tutte le reazioni brusche nascono quando la prima prende il controllo prima che la seconda abbia il tempo di intervenire.",
+        "storia": "Una sera chiedi al tuo partner com'è andata la giornata e lui risponde secco: «Lasciamo stare». Ti si stringe il petto e stai per ribattere con sarcasmo, convinto che ce l'abbia con te. Un minuto dopo scopri che ha appena ricevuto una brutta notizia al lavoro e tu non c'entravi nulla.",
+        "pratica": "Quando una frase ti punge sul vivo, conta fino a cinque prima di rispondere per dare tempo alla parte riflessiva di entrare in gioco."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "La sintonizzazione conta più delle soluzioni pronte",
+        "testo": "Una persona si sente capita quando il tuo tono, lo sguardo e la postura si accordano al suo stato d'animo, anche prima di qualunque consiglio. Ascoltare senza distrazioni abbassa la difesa e apre una conversazione onesta.",
+        "storia": "Un collega in difficoltà si confida con due amici diversi. Il primo gli snocciola rimedi pratici mentre sbircia il telefono. Il secondo posa il cellulare, aspetta un istante e dice solo: «Dev'essere stato pesante reggere tutto da solo».",
+        "pratica": "Oggi, mentre qualcuno ti racconta un problema, tieni lo schermo girato verso il basso e lascia finire la frase senza preparare la risposta."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Le relazioni ostili pesano sul corpo",
+        "testo": "Stare a contatto continuo con ostilità, sarcasmo o umiliazioni tiene accesa la risposta di stress e logora la salute nel tempo. Al contrario, i legami calorosi proteggono il cuore e calmano il sistema nervoso.",
+        "storia": "Una donna lavora per due anni accanto a un responsabile imprevedibile che alterna complimenti esagerati a critiche taglienti davanti a tutti. Dorme male, ha spesso mal di testa e si ammala più del solito, anche se le piace il suo mestiere. Quando cambia squadra, torna a dormire bene nel giro di poche settimane.",
+        "pratica": "Osserva dopo quale incontro ti senti sistematicamente svuotato e riduci almeno un po' il tempo esposto a quella dinamica."
+      },
+      {
+        "tema": "mente",
+        "titolo": "La sincronia si vede nei piccoli ritmi",
+        "testo": "Quando due persone si trovano bene insieme, senza accorgersene si muovono con tempi simili, annuiscono e modulano la voce allo stesso passo. È questo ritmo comune a dare fiducia e fluidità alla conversazione.",
+        "storia": "Al bar, a due tavoli vicini, siedono coppie molto diverse. Al primo parlano due colleghi distratti: uno si china in avanti, l'altro incrocia le braccia e guarda fuori dalla finestra. Al secondo ridono due vecchi amici che sollevano la tazzina quasi nello stesso istante e si completano le frasi a vicenda.",
+        "pratica": "Nella prossima chiacchierata importante, rallenta leggermente il ritmo della voce finché la conversazione scorre più naturale."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Il clima emotivo parte da chi guida",
+        "testo": "In ogni gruppo l'umore di chi ha più potere o visibilità fa da termostato per tutti gli altri. Un gesto calmo o un sospiro spazientito del capo pesano spesso più di dieci email motivazionali.",
+        "storia": "Lunedì mattina, turno affollato in ospedale. In un reparto il primario entra teso e brontola sui ritardi; lo staff lavora rigido, in silenzio, facendo più errori. Nell'altro il primario saluta ciascuno per nome con tono calmo, e la squadra si coordina senza panico.",
+        "pratica": "Se coordini anche una sola persona, cura il tono della tua prima frase della giornata: imposta l'aria dell'intera stanza."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Dall'empatia alla cura pratica",
+        "testo": "Sentire il dolore dell'altro serve a poco se il disagio ci spinge a fuggire. L'intelligenza sociale porta quel segnale verso la compassione pratica: un gesto calmo che aiuta senza invadere.",
+        "storia": "Una signora anziana lascia cadere la busta della spesa sul marciapiede. Un passante distoglie lo sguardo imbarazzato e tira dritto. Un ragazzo si ferma, raccoglie le arance rotolate vicino al bordo e gliele riconsegna con un sorriso, senza farne un dramma.",
+        "pratica": "La prossima volta che noti qualcuno in evidente impaccio, scegli un aiuto piccolo e pratico invece di voltarti per discrezione."
+      }
+    ],
+    "idLibreria": 197
+  },
+  {
+    "categoria": "Psicologia",
+    "libro": "L'effetto Lucifero",
+    "autore": "Philip Zimbardo",
+    "schede": [
+      {
+        "tema": "mente",
+        "titolo": "Prima di giudicare la mela, guarda il cesto",
+        "testo": "Spieghiamo quasi sempre un comportamento scorretto con il carattere della persona, dimenticando il peso dell'ambiente. Sistemi opachi, pressioni continue e ruoli mal definiti possono piegare anche persone equilibrate.",
+        "storia": "Nel 1971 Zimbardo allestisce nel seminterrato dell'università di Stanford una finta prigione e assegna a caso a studenti sani il ruolo di guardie o prigionieri. Nel giro di pochi giorni alcuni ragazzi gentili diventano autoritari e duri, al punto da costringere a interrompere tutto in anticipo.",
+        "pratica": "Quando qualcuno sbaglia in gruppo, chiediti se lo stesso errore potrebbe nascere anche dalla situazione o dalle regole."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "L'anonimato scioglie i freni",
+        "testo": "Quando perdiamo il volto e il nome dietro un'uniforme, uno schermo o una folla, il senso di responsabilità si assottiglia. La deindividuazione rende facile fare cose che a viso scoperto non faremmo mai.",
+        "storia": "Un uomo educato che saluta i vicini sulle scale si siede la sera davanti a un forum anonimo e scrive commenti velenosi a uno sconosciuto. Nessuno vede la sua faccia né sa come si chiama, e non prova vergogna. La mattina dopo torna il cittadino pacato di sempre.",
+        "pratica": "Prima di inviare un commento duro online o in chat, rileggilo immaginando di leggerlo a voce alta davanti all'altra persona."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Le scelte peggiori iniziano con un passo minuscolo",
+        "testo": "Quasi nessuno scivola nell'ingiustizia con un salto improvviso. Si inizia accettando una piccola forzatura innocua, poi la seconda diventa la nuova normalità e fermarsi costa ogni volta di più.",
+        "storia": "Un venerdì sera un impiegato accetta di arrotondare una cifra su un modulo interno perché il capo ha fretta e promette che si sistemerà lunedì. Il mese dopo il favore si ripete su un documento più delicato, poi su un altro ancora. Dopo un anno si ritrova complice di qualcosa che all'inizio avrebbe rifiutato subito.",
+        "pratica": "Difendi la tua linea di principio sul primo compromesso piccolo, perché è l'unico momento in cui fermarsi è semplice."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Il gruppo può farci dubitare dei nostri occhi",
+        "testo": "Pur di non restare isolati o sembrare diversi, spesso mettiamo a tacere una percezione chiara. Il conformismo agisce sottotraccia anche quando nessuno ci minaccia.",
+        "storia": "Negli esperimenti di Solomon Asch alcuni volontari dovevano indicare quale linea su un cartoncino avesse la stessa lunghezza del campione. La risposta era ovvia, eppure quando gli altri partecipanti, complici dello studio, davano tutti quella sbagliata, molti volontari si accodavano contro ogni evidenza.",
+        "pratica": "In una riunione in cui tutti annuiscono in fretta, fai una domanda semplice su un dettaglio che non ti torna."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "L'autorità non sostituisce la tua coscienza",
+        "testo": "Rispettare un ruolo o una divisa aiuta la società a funzionare, ma l'obbedienza cieca spegne il giudizio critico. Quando un ordine chiede di ferire qualcun altro, la responsabilità resta anche nostra.",
+        "storia": "Nell'esperimento di Milgram normali cittadini erano convinti di inviare scosse elettriche sempre più forti a uno sconosciuto dietro una parete, spinti solo dal tono fermo dello sperimentatore in camice bianco. Molti sudavano, provavano disagio e chiedevano rassicurazioni, eppure continuavano a premere il pulsante.",
+        "pratica": "Se una richiesta ti mette molto a disagio, chiedi di metterla per iscritto o prenditi una pausa prima di eseguirla."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "La passività di tutti moltiplica l'indifferenza",
+        "testo": "Quando siamo in tanti davanti a un'emergenza, ciascuno si guarda intorno aspettando che si muova qualcun altro. Così l'inazione collettiva finisce per sembrare prudenza anche quando non lo è.",
+        "storia": "Una sera un pendolare si accascia sulla banchina della metropolitana affollata. Decine di persone rallentano, si scambiano sguardi e pensano che qualcuno avrà già chiamato aiuto. Passano minuti lunghi finché una ragazza si stacca dal flusso, indica una persona precisa e dice: «Chiama tu il 112».",
+        "pratica": "In caso di bisogno in mezzo alla folla, non chiedere aiuto in generale: indica una persona precisa e affidale un compito chiaro."
+      },
+      {
+        "tema": "senso",
+        "titolo": "Anche il bene può diventare un'abitudine",
+        "testo": "Zimbardo ricorda che chi aiuta raramente è un eroe nato coraggioso. Di solito è una persona comune che ha l'abitudine di notare chi ha bisogno e interviene anche quando sarebbe più comodo tacere.",
+        "storia": "In una mensa scolastica un ragazzo nuovo viene preso in giro da un gruppo più grande mentre gli altri continuano a mangiare fissando il piatto. Una compagna seduta poco distante prende il vassoio, si siede accanto a lui e gli chiede con naturalezza se può assaggiare la sua mela. Il clima del tavolo cambia subito.",
+        "pratica": "Fai oggi un piccolo gesto di aiuto verso qualcuno escluso o in difficoltà, senza aspettare che si muova qualcun altro."
+      }
+    ],
+    "idLibreria": 198
+  },
+  {
+    "categoria": "Psicologia",
+    "libro": "Scarcity",
+    "autore": "Sendhil Mullainathan & Eldar Shafir",
+    "schede": [
+      {
+        "tema": "concentrazione",
+        "titolo": "Quando manca qualcosa, la mente entra in un tunnel",
+        "testo": "La scarsità di tempo, soldi o energie concentra l'attenzione sull'urgenza immediata. Ti rende rapido sul bersaglio vicino, ma lascia fuori campo tutto ciò che sta appena oltre.",
+        "storia": "Hai una consegna importante domani e lavori con una lucidità insolita, saltando pause e distrazioni. In quelle stesse ore dimentichi la scadenza di una bolletta, rispondi secco a tua madre e lasci saltare un appuntamento. Il tunnel ha ristretto il campo visivo.",
+        "pratica": "Nei periodi di massima urgenza, imposta un promemoria esterno per l'unica cosa importante che non deve uscire dal tuo radar."
+      },
+      {
+        "tema": "mente",
+        "titolo": "La scarsità impone una tassa sulla lucidità",
+        "testo": "Preoccuparsi continuamente di arrivare a fine mese o incastrare troppi impegni consuma banda mentale. Restano meno energie per pianificare, resistere agli impulsi e ragionare sul lungo periodo.",
+        "storia": "Gli autori hanno osservato gli stessi agricoltori indiani prima e dopo il raccolto. Quando erano a corto di denaro ottenevano punteggi nettamente più bassi negli stessi test di logica e attenzione. Dopo aver incassato i soldi del raccolto, i punteggi risalivano: la persona era la stessa, era sparito il peso in testa.",
+        "pratica": "Non prendere decisioni finanziarie o lavorative complesse mentre hai la testa affollata da urgenze pratiche."
+      },
+      {
+        "tema": "abitudini",
+        "titolo": "Il margine vuoto non è uno spreco",
+        "testo": "Riempire ogni minuto dell'agenda o ogni euro dello stipendio sembra efficiente, ma toglie spazio di manovra. Un po' di margine serve proprio ad assorbire gli imprevisti senza far saltare l'intera settimana.",
+        "storia": "In aeroporto una valigia riempita fino a far saltare la cerniera costringe a lasciare a terra l'ultimo souvenir o a rifare tutto al check-in. Chi ha lasciato un angolo libero infila il regalo in tre secondi e passa al gate senza stress.",
+        "pratica": "Lascia ogni giorno almeno trenta minuti vuoti in agenda senza assegnarli a nessun compito preciso."
+      },
+      {
+        "tema": "soldi",
+        "titolo": "La trappola si chiude quando si vive di rinvii",
+        "testo": "Quando siamo in carenza tendiamo a prendere in prestito dal futuro, con un debito costoso o ore rubate al sonno, pur di spegnere il fuoco oggi. Così la toppa di adesso prepara un'emergenza più grande domani.",
+        "storia": "Un freelance accetta due lavori urgenti per coprire una spesa imprevista e passa il weekend al computer invece di riposare. Lunedì è talmente stanco da consegnare in ritardo il progetto principale e perdere un cliente abituale.",
+        "pratica": "Quando stai per rimandare un problema o tagliare ore di sonno, scrivi in una riga quanto ti costerà la settimana prossima."
+      },
+      {
+        "tema": "decisioni",
+        "titolo": "Costruisci le scelte giuste nei giorni di calma",
+        "testo": "Contare su una forza di volontà infinita mentre si è sotto pressione funziona raramente. Conviene automatizzare le decisioni importanti quando la mente è libera.",
+        "storia": "Una famiglia imposta un bonifico automatico di risparmio il giorno stesso dello stipendio e fa la lista della spesa il sabato mattina. Nei mesi pieni di imprevisti non deve rinegoziare nulla: il sistema regge anche con la stanchezza.",
+        "pratica": "Scegli oggi una buona abitudine finanziaria o domestica e rendila automatica così non dipenderà dall'umore del momento."
+      },
+      {
+        "tema": "lavoro",
+        "titolo": "Un calendario troppo pieno schiaccia il lavoro importante",
+        "testo": "Se ogni mezz'ora è occupata da riunioni e piccole urgenze, la mente salta di emergenza in emergenza. Ciò che conta ma non fa rumore finisce rimandato.",
+        "storia": "Un responsabile commerciale passa otto ore al giorno a rispondere a chiamate e messaggi, chiudendo la serata con la sensazione di aver combinato poco. Cambia passo quando blocca due mattine a settimana per preparare le proposte strategiche senza aprire la posta.",
+        "pratica": "Sposta una riunione di routine o difendi un blocco di due ore questa settimana solo per un'attività importante senza scadenza imminente."
+      },
+      {
+        "tema": "salute",
+        "titolo": "Anche l'abbondanza improvvisa va guidata",
+        "testo": "Uscire da un periodo di carenza può dare un'euforia che brucia subito ogni riserva appena torna il respiro. Mettere da parte qualcosa proprio nei mesi facili spezza l'altalena continua.",
+        "storia": "Dopo mesi stretti, una consulente incassa una fattura abbondante e si toglie subito tutti gli sfizi rimandati. Un mese dopo, al primo ritardo nei pagamenti, si ritrova punto e a capo nella stessa ansia. Con una piccola riserva messa da parte subito avrebbe dormito più tranquilla.",
+        "pratica": "Quando ricevi un'entrata extra o una settimana più leggera, metti al sicuro una quota prima di alzare il passo delle spese."
+      }
+    ],
+    "idLibreria": 199
+  },
+  {
+    "categoria": "Psicologia",
+    "libro": "Daring Greatly",
+    "autore": "Brené Brown",
+    "schede": [
+      {
+        "tema": "senso",
+        "titolo": "La vulnerabilità è una forma di coraggio",
+        "testo": "Esporsi senza garanzie di successo spaventa chiunque, ma è il prezzo per creare legami veri, lavoro originale e fiducia. Chi resta in tribuna a commentare non rischia di cadere, e non entra mai in gioco.",
+        "storia": "Brené Brown apre il libro col discorso di Theodore Roosevelt sull'uomo nell'arena, impolverato e sudato mentre sbaglia e riprova. Il critico seduto a bordo campo sembra lucido e al sicuro, ma la partita la gioca chi scende sulla sabbia.",
+        "pratica": "Condividi oggi un'idea o un progetto ancora imperfetto con una persona di cui ti fidi, invece di tenerlo chiuso nel cassetto."
+      },
+      {
+        "tema": "mente",
+        "titolo": "La colpa corregge, la vergogna paralizza",
+        "testo": "La colpa dice «ho fatto un errore» e lascia spazio per rimediare. La vergogna dice «sono sbagliato» e spinge a nascondersi, mentire o chiudersi in difesa.",
+        "storia": "Dimenticare un allegato in una mail al cliente può finire in due modi. Chi dice «ho sbagliato, lo invio subito e mi scuso» chiude il problema in cinque minuti. Chi resta bloccato dalla vergogna cerca scuse confuse e peggiora l'aria in squadra.",
+        "pratica": "Dopo uno scivolone, descrivi ad alta voce ciò che è successo evitando di trasformarlo in un'etichetta su chi sei."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "Il perfezionismo è una corazza",
+        "testo": "Cercare di sembrare impeccabili serve spesso a difendersi dal giudizio degli altri. Solo che quell'armatura pesa, rallenta ogni iniziativa e tiene le persone a distanza.",
+        "storia": "Un designer rimanda di settimane la consegna di un sito perché il carattere del titolo non gli sembra ancora giusto. In realtà non teme la tipografia: teme che qualcuno critichi il suo lavoro e scopra che non è all'altezza. Quando pubblica una buona versione, riceve solo suggerimenti utili.",
+        "pratica": "Chiudi questa settimana un'attività quando è solida e utile, anche se potresti ritoccarla ancora per ore."
+      },
+      {
+        "tema": "felicità",
+        "titolo": "Non puoi spegnere il dolore senza spegnere la gioia",
+        "testo": "Le emozioni non hanno un interruttore selettivo. Se proviamo ad anestetizzare tristezza o paura con lavoro compulsivo, cibo o schermi, smorziamo anche l'entusiasmo e la gratitudine.",
+        "storia": "Dopo una delusione sentimentale un uomo si butta in turni infiniti e serie tv fino a notte fonda pur di non pensare. Sei mesi dopo il dolore è più sordo, ma durante il viaggio che sognava da anni si accorge di non provare quasi nessuna emozione.",
+        "pratica": "Stasera resta dieci minuti senza schermi né rumore di fondo e lascia affiorare l'emozione del giorno senza giudicarla."
+      },
+      {
+        "tema": "felicità",
+        "titolo": "La gratitudine disinnesca la paura di perdere",
+        "testo": "Spesso, proprio mentre tutto va bene, la mente corre alla tragedia possibile per non farsi trovare impreparata. È un riflesso che rovina il presente senza proteggerti dal futuro.",
+        "storia": "Una madre guarda i figli dormire e, invece di godersi la quiete della stanza, sente un nodo allo stomaco immaginando incidenti e malattie. Brown racconta che la risposta più efficace a questa gioia ansiosa è semplice: fermarsi un istante e dire chiaramente grazie per ciò che c'è adesso.",
+        "pratica": "Quando ti coglie la paura che un bel momento possa finire, nomina subito una cosa concreta per cui sei grato oggi."
+      },
+      {
+        "tema": "relazioni",
+        "titolo": "La fiducia si riempie una biglia alla volta",
+        "testo": "La fiducia nasce nei gesti piccoli ripetuti ogni giorno: mantenere una promessa, ascoltare senza tradire, esserci anche quando non conviene.",
+        "storia": "Brown usa l'immagine di un barattolo vuoto in salotto. Ogni volta che qualcuno ricorda un dettaglio importante, mantiene la parola o ti difende quando non ci sei, nel barattolo cade una biglia. Ogni piccola bugia o distrazione ne toglie una.",
+        "pratica": "Mantieni oggi una piccola promessa fatta a te stesso o a qualcuno vicino, anche se sembra irrilevante."
+      },
+      {
+        "tema": "mente",
+        "titolo": "Ascolta chi scende nell'arena con te",
+        "testo": "Non tutti meritano di orientare le nostre scelte. Chi non rischia nulla distribuisce giudizi facili, mentre chi si mette in gioco offre osservazioni oneste e utili.",
+        "storia": "Una giovane imprenditrice riceve una battuta sarcastica da un conoscente che non ha mai avviato un'attività, e ci rimugina tutta la sera. Il giorno dopo chiede un parere a una collega che ha aperto due negozi: le segnala un difetto preciso su cui può lavorare subito.",
+        "pratica": "Scrivi i nomi di tre persone che stimi per come si mettono in gioco e pesa le critiche in base a quella lista."
+      }
+    ],
+    "idLibreria": 200
   }
 ]

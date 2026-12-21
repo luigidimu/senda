@@ -1,0 +1,27 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s192-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#6E1F2D"/><stop offset="1" stop-color="#4f1924"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#4f1924"/><rect class="sfondo" width="800" height="450" fill="url(#s192-2-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#32131b" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F4EFE6" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="400" height="450" fill="#32131b" opacity="0.45"/><line x1="400" y1="40" x2="400" y2="410" stroke="#F4EFE6" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Technical specs / heavy microchip block -->
+      <g opacity="0.55">
+        <rect x="114" y="142" width="172" height="162" rx="12" fill="#32131b" stroke="#ae8386" stroke-width="4"/>
+        <polygon points="248.0,222.0 235.1,236.5 233.9,255.9 214.5,257.1 200.0,270.0 185.5,257.1 166.1,255.9 164.9,236.5 152.0,222.0 164.9,207.5 166.1,188.1 185.5,186.9 200.0,174.0 214.5,186.9 233.9,188.1 235.1,207.5" fill="#ae8386"/><circle cx="200" cy="222" r="16.7" fill="#4f1924"/>
+        <line x1="138" y1="118" x2="138" y2="142" stroke="#ae8386" stroke-width="6"/><line x1="164" y1="118" x2="164" y2="142" stroke="#ae8386" stroke-width="6"/><line x1="190" y1="118" x2="190" y2="142" stroke="#ae8386" stroke-width="6"/><line x1="216" y1="118" x2="216" y2="142" stroke="#ae8386" stroke-width="6"/><line x1="242" y1="118" x2="242" y2="142" stroke="#ae8386" stroke-width="6"/><line x1="268" y1="118" x2="268" y2="142" stroke="#ae8386" stroke-width="6"/>
+        <line x1="138" y1="304" x2="138" y2="328" stroke="#ae8386" stroke-width="6"/><line x1="164" y1="304" x2="164" y2="328" stroke="#ae8386" stroke-width="6"/><line x1="190" y1="304" x2="190" y2="328" stroke="#ae8386" stroke-width="6"/><line x1="216" y1="304" x2="216" y2="328" stroke="#ae8386" stroke-width="6"/><line x1="242" y1="304" x2="242" y2="328" stroke="#ae8386" stroke-width="6"/><line x1="268" y1="304" x2="268" y2="328" stroke="#ae8386" stroke-width="6"/>
+      </g>
+      <!-- RIGHT: Sleek pocket music player lifting soundwaves & notes -->
+      <circle cx="600" cy="220" r="124" fill="#C89B3C" opacity="0.15"/><circle cx="600" cy="220" r="89.3" fill="none" stroke="#C89B3C" stroke-width="1.8" opacity="0.42"/>
+      <!-- Pocket silhouette -->
+      <path d="M 526 248 L 674 248 L 674 328 L 600 366 L 526 328 Z" fill="#32131b" stroke="#F4EFE6" stroke-width="3"/>
+      <!-- Sleek player rising out of pocket -->
+      <rect x="556" y="142" width="88" height="156" rx="14" fill="#F4EFE6" stroke="#C89B3C" stroke-width="3"/>
+      <rect x="568" y="156" width="64" height="58" rx="6" fill="#C89B3C"/>
+      <circle cx="600" cy="252" r="24" fill="none" stroke="#32131b" stroke-width="6"/>
+      <circle cx="600" cy="252" r="8" fill="#32131b"/>
+      <!-- Musical note symbols floating up -->
+      <circle cx="526" cy="116" r="8" fill="#C89B3C"/>
+      <line x1="533" y1="116" x2="533" y2="76" stroke="#C89B3C" stroke-width="4"/>
+      <line x1="533" y1="76" x2="554" y2="86" stroke="#C89B3C" stroke-width="4"/>
+      <circle cx="672" cy="108" r="8" fill="#F4EFE6"/>
+      <line x1="679" y1="108" x2="679" y2="68" stroke="#F4EFE6" stroke-width="4"/>
+      <line x1="679" y1="68" x2="700" y2="78" stroke="#F4EFE6" stroke-width="4"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4EFE6" stroke-opacity=".13"/></svg>

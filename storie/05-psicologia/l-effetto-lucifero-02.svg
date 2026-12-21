@@ -1,0 +1,19 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s198-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#2D2A4A"/><stop offset="1" stop-color="#222138"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#222138"/><rect class="sfondo" width="800" height="450" fill="url(#s198-2-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#171827" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#F5F3EE" stroke-width="1.6" opacity="0.2"/>
+      <line x1="400" y1="46" x2="400" y2="404" stroke="#F5F3EE" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- LEFT: Calm open daytime figure -->
+      <circle cx="200" cy="196" r="86" fill="#F5F3EE" opacity="0.1"/><circle cx="200" cy="196" r="61.9" fill="none" stroke="#F5F3EE" stroke-width="1.8" opacity="0.28"/>
+      <g opacity="1.0"><circle cx="200" cy="152" r="19.4" fill="#F5F3EE"/><path d="M 173.6 243.5 L 173.6 204.8 A 26.4 26.4 0 0 1 226.4 204.8 L 226.4 243.5 Z" fill="#F5F3EE"/><rect x="180.6" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#F5F3EE"/><rect x="203.5" y="241.5" width="15.8" height="59.8" rx="4.4" fill="#F5F3EE"/></g>
+      <path d="M 244 148 Q 272 132 288 152" fill="none" stroke="#F5F3EE" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+      <!-- RIGHT: Shadowed figure hidden behind blank glowing mask screen emitting spikes -->
+      <rect x="478" y="122" width="244" height="172" rx="16" fill="#171827" stroke="#E07A5F" stroke-width="4"/>
+      <!-- Blank mask silhouette centered inside screen -->
+      <ellipse cx="600" cy="208" rx="44" ry="56" fill="#2D2A4A" stroke="#8d8a99" stroke-width="3"/>
+      <rect x="572" y="194" width="20" height="8" rx="4" fill="#E07A5F"/>
+      <rect x="608" y="194" width="20" height="8" rx="4" fill="#E07A5F"/>
+      <!-- Sharp jagged hostile spikes radiating out -->
+      <polygon points="722,162 762,146 734,192" fill="#E07A5F"/>
+      <polygon points="722,222 768,236 728,256" fill="#E07A5F"/>
+      <polygon points="502,122 482,82 528,112" fill="#8f5656"/>
+      <polygon points="694,122 718,84 672,114" fill="#8f5656"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F5F3EE" stroke-opacity=".13"/></svg>

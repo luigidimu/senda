@@ -1,0 +1,30 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s209-2-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#252A30"/><stop offset="1" stop-color="#1c2126"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#1c2126"/><rect class="sfondo" width="800" height="450" fill="url(#s209-2-sfondo)"/><g class="opera">
+      <rect x="0" y="374" width="800" height="76" fill="#14181c" opacity="0.5"/><line x1="0" y1="374" x2="800" y2="374" stroke="#F4F4F0" stroke-width="1.6" opacity="0.2"/>
+      <rect x="0" y="0" width="384" height="450" fill="#14181c" opacity="0.45"/><line x1="384" y1="40" x2="384" y2="410" stroke="#F4F4F0" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.26"/>
+      <!-- Left: 7 tangled overlapping cards -->
+      <g opacity="0.78">
+        <path d="M 120 124 Q 200 220 264 134 T 164 286" fill="none" stroke="#888b8c" stroke-width="2" stroke-dasharray="4 5" opacity="0.55"/>
+        <g transform="translate(84,96) rotate(-8)"><rect width="98" height="58" rx="8" fill="#14181c" stroke="#888b8c" stroke-width="2.5"/><line x1="16" y1="22" x2="76" y2="22" stroke="#888b8c" stroke-width="5" stroke-linecap="round"/><line x1="16" y1="38" x2="54" y2="38" stroke="#888b8c" stroke-width="4" stroke-linecap="round" opacity="0.5"/></g><g transform="translate(164,88) rotate(6)"><rect width="98" height="58" rx="8" fill="#14181c" stroke="#888b8c" stroke-width="2.5"/><line x1="16" y1="22" x2="76" y2="22" stroke="#888b8c" stroke-width="5" stroke-linecap="round"/><line x1="16" y1="38" x2="54" y2="38" stroke="#888b8c" stroke-width="4" stroke-linecap="round" opacity="0.5"/></g><g transform="translate(242,106) rotate(-5)"><rect width="98" height="58" rx="8" fill="#14181c" stroke="#888b8c" stroke-width="2.5"/><line x1="16" y1="22" x2="76" y2="22" stroke="#888b8c" stroke-width="5" stroke-linecap="round"/><line x1="16" y1="38" x2="54" y2="38" stroke="#888b8c" stroke-width="4" stroke-linecap="round" opacity="0.5"/></g><g transform="translate(110,176) rotate(10)"><rect width="98" height="58" rx="8" fill="#14181c" stroke="#888b8c" stroke-width="2.5"/><line x1="16" y1="22" x2="76" y2="22" stroke="#888b8c" stroke-width="5" stroke-linecap="round"/><line x1="16" y1="38" x2="54" y2="38" stroke="#888b8c" stroke-width="4" stroke-linecap="round" opacity="0.5"/></g><g transform="translate(206,184) rotate(-9)"><rect width="98" height="58" rx="8" fill="#14181c" stroke="#888b8c" stroke-width="2.5"/><line x1="16" y1="22" x2="76" y2="22" stroke="#888b8c" stroke-width="5" stroke-linecap="round"/><line x1="16" y1="38" x2="54" y2="38" stroke="#888b8c" stroke-width="4" stroke-linecap="round" opacity="0.5"/></g><g transform="translate(96,258) rotate(-4)"><rect width="98" height="58" rx="8" fill="#14181c" stroke="#888b8c" stroke-width="2.5"/><line x1="16" y1="22" x2="76" y2="22" stroke="#888b8c" stroke-width="5" stroke-linecap="round"/><line x1="16" y1="38" x2="54" y2="38" stroke="#888b8c" stroke-width="4" stroke-linecap="round" opacity="0.5"/></g><g transform="translate(218,266) rotate(7)"><rect width="98" height="58" rx="8" fill="#14181c" stroke="#888b8c" stroke-width="2.5"/><line x1="16" y1="22" x2="76" y2="22" stroke="#888b8c" stroke-width="5" stroke-linecap="round"/><line x1="16" y1="38" x2="54" y2="38" stroke="#888b8c" stroke-width="4" stroke-linecap="round" opacity="0.5"/></g>
+      </g>
+      <!-- Right: 3 clean active bars finishing smoothly -->
+      <circle cx="576" cy="166" r="114" fill="#D95D39" opacity="0.12"/><circle cx="576" cy="166" r="82.1" fill="none" stroke="#D95D39" stroke-width="1.8" opacity="0.35"/>
+      <g>
+        <rect x="444" y="88" width="268" height="48" rx="12" fill="#F4F4F0"/>
+        <rect x="462" y="106" width="166" height="12" rx="6" fill="#D95D39"/>
+        <circle cx="680" cy="112" r="16" fill="#D95D39"/><polyline points="672.3,112.6 678.1,118.7 688.3,106.2" fill="none" stroke="#F4F4F0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <rect x="444" y="156" width="268" height="48" rx="12" fill="#F4F4F0"/>
+        <rect x="462" y="174" width="138" height="12" rx="6" fill="#D95D39"/>
+        <circle cx="680" cy="180" r="16" fill="#D95D39"/><polyline points="672.3,180.6 678.1,186.7 688.3,174.2" fill="none" stroke="#F4F4F0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <rect x="444" y="224" width="268" height="48" rx="12" fill="#F4F4F0" opacity="0.9"/>
+        <rect x="462" y="242" width="96" height="12" rx="6" fill="#884635"/>
+        <circle cx="680" cy="248" r="10" fill="none" stroke="#14181c" stroke-width="3" opacity="0.5"/>
+      </g>
+      <!-- Parked queue tray -->
+      <rect x="444" y="302" width="268" height="52" rx="10" fill="#14181c" stroke="#888b8c" stroke-width="2" stroke-dasharray="6 5"/>
+      <rect x="464" y="316" width="48" height="24" rx="5" fill="#888b8c" opacity="0.55"/>
+      <rect x="524" y="316" width="48" height="24" rx="5" fill="#888b8c" opacity="0.45"/>
+      <rect x="584" y="316" width="48" height="24" rx="5" fill="#888b8c" opacity="0.35"/>
+      <rect x="644" y="316" width="48" height="24" rx="5" fill="#888b8c" opacity="0.25"/>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F4F4F0" stroke-opacity=".13"/></svg>

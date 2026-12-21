@@ -1,0 +1,25 @@
+<svg class="scena" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="s188-1-sfondo" cx="50%" cy="38%" r="72%" fx="50%" fy="38%"><stop offset="0" stop-color="#B8503A"/><stop offset="1" stop-color="#833b2d"/></radialGradient></defs><rect class="sfondo" width="800" height="450" fill="#833b2d"/><rect class="sfondo" width="800" height="450" fill="url(#s188-1-sfondo)"/><g class="opera">
+      <rect x="0" y="376" width="800" height="74" fill="#512820" opacity="0.5"/><line x1="0" y1="376" x2="800" y2="376" stroke="#F7F3EC" stroke-width="1.6" opacity="0.2"/>
+      <!-- Storm cloud & angled rain overhead -->
+      <path d="M 164 118 Q 168 74 218 74 Q 248 44 306 54 Q 354 34 402 58 Q 452 38 504 60 Q 558 46 592 80 Q 636 86 632 126 Q 628 148 594 148 L 204 148 Q 164 146 164 118 Z"
+            fill="#512820" stroke="#d69e8f" stroke-width="2.5"/>
+      <line x1="196" y1="158" x2="180" y2="196" stroke="#d69e8f" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/><line x1="240" y1="158" x2="224" y2="196" stroke="#d69e8f" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/><line x1="284" y1="158" x2="268" y2="196" stroke="#d69e8f" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/><line x1="328" y1="158" x2="312" y2="196" stroke="#d69e8f" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/><line x1="372" y1="158" x2="356" y2="196" stroke="#d69e8f" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/><line x1="416" y1="158" x2="400" y2="196" stroke="#d69e8f" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/><line x1="460" y1="158" x2="444" y2="196" stroke="#d69e8f" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/><line x1="504" y1="158" x2="488" y2="196" stroke="#d69e8f" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/><line x1="548" y1="158" x2="532" y2="196" stroke="#d69e8f" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/><line x1="592" y1="158" x2="576" y2="196" stroke="#d69e8f" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+      <!-- Protective arched folded love-map canopy -->
+      <circle cx="400" cy="260" r="152" fill="#E8846B" opacity="0.12"/><circle cx="400" cy="260" r="109.4" fill="none" stroke="#E8846B" stroke-width="1.8" opacity="0.34"/>
+      <path d="M 192 252 Q 400 132 608 252 L 584 268 Q 400 164 216 268 Z"
+            fill="#F7F3EC" stroke="#E8846B" stroke-width="3"/>
+      <!-- Map fold creases & pins on canopy -->
+      <line x1="296" y1="212" x2="296" y2="246" stroke="#512820" stroke-width="2" opacity="0.35"/>
+      <line x1="400" y1="184" x2="400" y2="226" stroke="#512820" stroke-width="2" opacity="0.35"/>
+      <line x1="504" y1="212" x2="504" y2="246" stroke="#512820" stroke-width="2" opacity="0.35"/>
+      <polyline points="254,232 332,208 400,204 472,210 546,232"
+                fill="none" stroke="#E8846B" stroke-width="3" stroke-dasharray="6 6"/>
+      <circle cx="254" cy="232" r="7" fill="#E8846B"/>
+      <circle cx="400" cy="204" r="9" fill="#E8846B"/>
+      <circle cx="546" cy="232" r="7" fill="#E8846B"/>
+      <!-- Safety net arc under canopy -->
+      <path d="M 244 358 Q 400 398 556 358" fill="none" stroke="#d26d55" stroke-width="3" stroke-dasharray="7 6" opacity="0.75"/>
+      <!-- Two calm figures sheltered together -->
+      <g opacity="1.0"><circle cx="352" cy="244" r="17.2" fill="#F7F3EC"/><path d="M 328.6 325.1 L 328.6 290.8 A 23.4 23.4 0 0 1 375.4 290.8 L 375.4 325.1 Z" fill="#F7F3EC"/><rect x="334.8" y="323.1" width="14.0" height="53.0" rx="3.9" fill="#F7F3EC"/><rect x="355.1" y="323.1" width="14.0" height="53.0" rx="3.9" fill="#F7F3EC"/></g>
+      <g opacity="1.0"><circle cx="448" cy="244" r="17.2" fill="#E8846B"/><path d="M 424.6 325.1 L 424.6 290.8 A 23.4 23.4 0 0 1 471.4 290.8 L 471.4 325.1 Z" fill="#E8846B"/><rect x="430.8" y="323.1" width="14.0" height="53.0" rx="3.9" fill="#E8846B"/><rect x="451.1" y="323.1" width="14.0" height="53.0" rx="3.9" fill="#E8846B"/></g>
+    </g><rect class="sfondo" x="14" y="14" width="772" height="422" rx="10" fill="none" stroke="#F7F3EC" stroke-opacity=".13"/></svg>
