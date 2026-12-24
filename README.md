@@ -33,3 +33,7 @@ Per provarla in locale: `python -m http.server` nella cartella, poi `http://loca
 ## Chi ha fatto cosa
 
 L'ho costruita con due agenti AI. Claude ha scritto codice e testi delle schede, Antigravity copertine, illustrazioni e alcune versioni dell'interfaccia. Io ho deciso obiettivo e priorità, provato ogni versione e detto diversi no. La sto usando per quattro settimane prima di proporla ad altri.
+
+## Diritti
+
+© 2026 Luigi Di Muzio. **Tutti i diritti riservati.** Il codice è pubblico per essere letto: per copiarlo o riusare schede e illustrazioni serve il mio permesso. Dettagli e materiali di terzi in [LICENSE](LICENSE).
